@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.Complex.Orientation
 import Mathlib.Tactic.TypeStar
 import TauCeti.Analysis.Complex.Determinant
 import TauCeti.Geometry.Manifold.Complex.Orientation.Determinant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orientations of the two Schottky sheets

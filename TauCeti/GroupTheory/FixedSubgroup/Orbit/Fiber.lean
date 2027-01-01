@@ -11,6 +11,7 @@ public import TauCeti.GroupTheory.TwistedConjClasses
 import TauCeti.Algebra.Group.Conj
 import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
 import TauCeti.GroupTheory.GroupAction.ConjAct
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Fixed points in an orbit and fibres of twisted conjugacy classes

@@ -11,6 +11,7 @@ import TauCeti.Combinatorics.Enumerative.Partition.GenFunTerm
 import TauCeti.RingTheory.PowerSeries.EulerTransform
 import TauCeti.RingTheory.PowerSeries.Exp.Subst
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import TauCeti.RingTheory.PowerSeries.PiTopology
 
 /-!
 # The powerset construction on combinatorial classes

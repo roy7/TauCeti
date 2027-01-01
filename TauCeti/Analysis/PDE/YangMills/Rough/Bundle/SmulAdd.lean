@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.YangMills.Rough.Bundle.Equivalence
 public import TauCeti.MeasureTheory.Measure.Haar.SmulAdd
-import TauCeti.Analysis.PDE.YangMills.SobolevGauge.ChangeOfVariables
+public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.ChangeOfVariables
 
 /-!
 # Translations and dilations of rough principal bundles

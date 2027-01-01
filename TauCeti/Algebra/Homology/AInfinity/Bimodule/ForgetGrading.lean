@@ -8,9 +8,13 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Components
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Diagonal
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Ungraded
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.ForgetGrading
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.ForgetGrading
 import TauCeti.Algebra.CharP.NegOnePow
 import TauCeti.LinearAlgebra.Multilinear.Flip
+public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.DG
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Forgetting the grading of an `A∞` bimodule in characteristic two

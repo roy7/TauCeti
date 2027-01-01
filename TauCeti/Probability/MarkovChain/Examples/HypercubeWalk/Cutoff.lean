@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Data.ZMod.Two
 public import TauCeti.Probability.MarkovChain.Examples.HypercubeWalk
 public import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.Analysis.Asymptotics.NatCeil
@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.OneAddExpNegPow
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.FiniteGroup.BooleanCube
 import TauCeti.Probability.MarkovChain.Mixing.Window
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Cutoff for the lazy random walk on the hypercube

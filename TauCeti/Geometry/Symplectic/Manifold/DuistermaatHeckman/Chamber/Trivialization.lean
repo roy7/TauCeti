@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Prod
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Prod
 public import TauCeti.Geometry.Manifold.GroupAction.Restrict
-public import TauCeti.Geometry.Manifold.Submersion.EquivariantTrivialization
+import TauCeti.Geometry.Manifold.Submersion.EquivariantTrivialization
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Trivialization
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
 import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.LinearAlgebra.Dual.Basis
 import TauCeti.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Geometry.Manifold.GroupAction.Quotient
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Equivariant trivialization of the levels of a moment map over a contractible chamber

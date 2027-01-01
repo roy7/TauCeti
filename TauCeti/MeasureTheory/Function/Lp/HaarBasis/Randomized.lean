@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Convergence
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Convergence
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Coordinate
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
 import TauCeti.Analysis.Normed.Module.ProjectionFamily.LpSeries
+import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Projection
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import TauCeti.Probability.Process.Filtration.Comp
 
 /-!
 # Randomized Banach-valued Haar expansions

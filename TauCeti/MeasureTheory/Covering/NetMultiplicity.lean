@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Covering.PackingNumber
+import TauCeti.MeasureTheory.Covering.PackingNumber
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.MetricSpace.Thickening
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nets of bounded multiplicity at all larger scales

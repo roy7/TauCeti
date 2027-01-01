@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.Entire.Basic
 import TauCeti.RingTheory.PowerSeries.Dvd
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Coprime.Basic
 
 /-!
 # Coprime polynomial factorisations of entire power series

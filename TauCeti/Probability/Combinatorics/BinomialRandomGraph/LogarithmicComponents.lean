@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TotalProgeny
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TotalProgeny
 import Mathlib.Probability.Distributions.Poisson.PoissonLimitThm
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.MeasureTheory.Integral.Bochner.Finset
 import TauCeti.Probability.GaltonWatson.BorelTail
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Components of logarithmic size in a sparse binomial random graph

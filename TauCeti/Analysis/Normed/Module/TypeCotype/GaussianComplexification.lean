@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
 import TauCeti.Analysis.Normed.Module.TypeCotype.Bochner
 import TauCeti.Probability.Distributions.Gaussian.Complexification.Embedding
+import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
 
 /-!
 # Type constants of the Gaussian complexification

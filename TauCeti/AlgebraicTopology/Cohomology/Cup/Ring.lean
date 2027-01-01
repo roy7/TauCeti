@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.GradedRing
-public import TauCeti.Algebra.DirectSum.Pow
+import TauCeti.Algebra.DirectSum.Pow
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
 import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The singular cohomology ring

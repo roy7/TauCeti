@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.NuclearlyEmbeddable
+import TauCeti.Analysis.CStarAlgebra.NuclearlyEmbeddable
 
 /-!
 # Checks for nuclearly embeddable C⋆-algebras

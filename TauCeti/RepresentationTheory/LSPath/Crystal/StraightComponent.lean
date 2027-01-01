@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Normal
 public import TauCeti.RepresentationTheory.LSPath.Crystal.Kashiwara
 public import TauCeti.RepresentationTheory.LSPath.Crystal.Normal
 import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lakshmibai–Seshadri paths and the Kashiwara crystal of paths

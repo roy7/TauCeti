@@ -13,6 +13,10 @@ public import TauCeti.Algebra.Module.GradedModule.Homology
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.LinearAlgebra.Dimension.RankNullity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Euler characteristics of the homology of a homogeneous square-zero endomorphism

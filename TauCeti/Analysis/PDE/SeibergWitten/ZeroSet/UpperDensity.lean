@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.MeasureTheory.Measure.FiniteMeasure.UpperDensity
+import TauCeti.MeasureTheory.Measure.FiniteMeasure.UpperDensity
 import TauCeti.Analysis.Calculus.PowerGrowth
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import Mathlib.MeasureTheory.Measure.FiniteMeasure
 
 /-!
 # The quadratic upper bound for the defect energy at large parameter

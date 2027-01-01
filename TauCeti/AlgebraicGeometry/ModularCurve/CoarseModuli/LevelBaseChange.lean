@@ -7,12 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.BaseChange
 public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.JMap
-public import TauCeti.AlgebraicGeometry.ModularCurve.FlatOverJLine
+import TauCeti.AlgebraicGeometry.ModularCurve.FlatOverJLine
 public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.NaiveLevel
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.KatzMazurQuotient
 import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.NaiveLevelInertia
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.BaseChange
+import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Glue
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Base change of the coarse moduli schemes of `[Γ(N)]/H`

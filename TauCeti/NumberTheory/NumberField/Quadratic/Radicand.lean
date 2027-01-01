@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
-public import TauCeti.NumberTheory.QuadraticOrder.Embedding
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.QuadraticOrder.Embedding
 import Mathlib.Algebra.QuadraticAlgebra.Rat
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+public import Mathlib.Algebra.QuadraticAlgebra.Defs
 
 /-!
 # The squarefree radicand of a quadratic field

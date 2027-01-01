@@ -9,6 +9,10 @@ public import TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
 public import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
 public import Mathlib.RingTheory.ClassGroup.ExtendedHom
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Transport of divisor classes on affine models

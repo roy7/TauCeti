@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors, Claude
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.LeastSingularValue.Polynomial
+import TauCeti.Probability.RandomMatrix.LeastSingularValue.Polynomial
 import Mathlib.Analysis.PSeries
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Constructions.Pi.Cond
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.HasLaw
+public import TauCeti.Probability.LittlewoodOfford.ControlledSecondMoment
+public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+public import Mathlib.Probability.HasLaw
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The polynomial least singular value bound for entries of finite second moment

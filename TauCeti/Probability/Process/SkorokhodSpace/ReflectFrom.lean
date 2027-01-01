@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.SkorokhodSpace.Reflection
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Reflecting a càdlàg path from a height, and the reflected path after a time

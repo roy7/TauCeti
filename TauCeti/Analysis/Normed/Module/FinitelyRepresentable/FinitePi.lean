@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
-public import TauCeti.Analysis.Normed.Module.Dual.Norming
+import TauCeti.Analysis.Normed.Module.Dual.Norming
 
 /-!
 # Finite supremum spaces and finite representability

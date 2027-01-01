@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.GroupTheory.Perm.Fin
 public import TauCeti.Data.Finset.Inversions
-public import TauCeti.GroupTheory.Perm.Basic
-public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Multinomial
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.RingTheory.Polynomial.GaussianBinomial.Multinomial
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 
 /-!
 # The inversion generating function of the rearrangements of a word

@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.CharP.Frobenius
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.WittGroup.Basic
-public import TauCeti.RingTheory.WittVector.Truncated.Basic
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Truncated
+import TauCeti.RingTheory.WittVector.Truncated.Basic
+import TauCeti.RingTheory.MvPolynomial.Quotient.Truncated
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 
 /-!
 # The Frobenius of the Witt vector group `W_n` and the finite Witt groups `W_n^m`

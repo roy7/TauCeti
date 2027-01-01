@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.SignInvariant
+import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.SignInvariant
+public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Basic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Final sign-invariant CAD lifting by McCallum projection

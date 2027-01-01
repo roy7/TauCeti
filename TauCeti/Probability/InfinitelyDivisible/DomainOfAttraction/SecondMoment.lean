@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Modulus
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Norming
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The norming constants of a domain of attraction and the second moment

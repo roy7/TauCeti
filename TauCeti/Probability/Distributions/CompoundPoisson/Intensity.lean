@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # Superposition of compound Poisson laws

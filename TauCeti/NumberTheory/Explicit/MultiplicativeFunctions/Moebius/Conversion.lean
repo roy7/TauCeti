@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Explicit.MultiplicativeFunctions.Moebius.MacLeod
+import TauCeti.NumberTheory.Explicit.MultiplicativeFunctions.Moebius.MacLeod
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.MeasureTheory.Function.Jacobian.OneDim
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.NumberTheory.AbelSummation
+public import TauCeti.NumberTheory.Explicit.MultiplicativeFunctions.Moebius.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # From bounds for `M(x)` to bounds for `m(x)`: Balazard's and El Marraki's inequalities

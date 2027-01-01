@@ -8,9 +8,11 @@ module
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
-public import TauCeti.Algebra.Homology.Bifunctor.Support
-public import TauCeti.Algebra.Homology.ComplexShape.Signs
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Support
+import TauCeti.Algebra.Homology.ComplexShape.Signs
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import Mathlib.Algebra.Homology.Bifunctor
 
 /-!
 # Tensor composition of zigzag braid bimodules and complexes

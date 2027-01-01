@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
-public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Separated
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.Separated
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Rigid.GeometricallyPointed
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Rigid.Neighborhood
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Rigid étale covers

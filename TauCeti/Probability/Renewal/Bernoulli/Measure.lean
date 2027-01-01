@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Bernoulli.Basic
+import TauCeti.Probability.Renewal.Bernoulli.Basic
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.MeasureTheory.Measure.Multiples
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import TauCeti.Probability.Renewal.Measure
+public import Mathlib.Probability.Distributions.Bernoulli
 
 /-!
 # Atomic renewal measure for two-point increments

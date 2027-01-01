@@ -8,8 +8,11 @@ module
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.GaloisGroup
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.InfinitePlace
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Quadratic
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.PrincipalGenus
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.PrincipalGenus
 import TauCeti.NumberTheory.NumberField.NarrowClassGroup.TotallyComplex
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.ElementaryTwoQuotient
+public import TauCeti.Data.ZMod.IntUnitsPower
 
 /-!
 # The genus field of a quadratic field has Galois group `Cl⁺(K)/Cl⁺(K)²`

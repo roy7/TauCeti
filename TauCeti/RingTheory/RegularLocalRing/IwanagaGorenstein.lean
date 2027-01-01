@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.IwanagaGorenstein
-public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.Noetherian.MulOpposite
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Regular rings of finite Krull dimension are Iwanaga–Gorenstein

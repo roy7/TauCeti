@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Units.Conjugation
+import TauCeti.Algebra.Group.Units.Conjugation
 public import TauCeti.RingTheory.IntegralOrder.DivisionAlgebra
 import TauCeti.RingTheory.Semisimple.Criteria
 

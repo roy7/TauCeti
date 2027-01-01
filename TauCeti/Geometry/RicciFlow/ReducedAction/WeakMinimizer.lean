@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.ReducedAction.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.WeakMinimizer
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.WeakMinimizer
 
 /-!
 # Smoothness of weak reduced-action minimizers in a chart

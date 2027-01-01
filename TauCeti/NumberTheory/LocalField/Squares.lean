@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.NatCastValuation
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import TauCeti.NumberTheory.LocalField.Uniformizer
-public import TauCeti.Algebra.Group.PowMonoidHom
-public import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import TauCeti.Algebra.Group.PowMonoidHom
+import TauCeti.RingTheory.Valuation.ValuationRing.Basic
 public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.RingTheory.Finite.ArtinSchreier
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+public import Mathlib.Algebra.Group.Subgroup.Even
 
 /-!
 # Deep units are squares, at the sharp depth

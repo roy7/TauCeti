@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.FixedSubmodule.FiniteOrder
 import TauCeti.LinearAlgebra.Charpoly.FixedSubmodule
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.LinearAlgebra.Matrix.Charpoly.DetSign
+import TauCeti.LinearAlgebra.FixedSubmodule
 
 /-!
 # Determinants of finite-order maps

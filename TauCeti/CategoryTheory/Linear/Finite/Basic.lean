@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.CategoryTheory.Generator.Linear
-public import TauCeti.CategoryTheory.Generator.Noetherian
-public import TauCeti.CategoryTheory.Generator.Simple
+import TauCeti.CategoryTheory.Generator.Linear
+import TauCeti.CategoryTheory.Generator.Noetherian
+import TauCeti.CategoryTheory.Generator.Simple
 import TauCeti.CategoryTheory.Adjunction.Additive
 import TauCeti.CategoryTheory.Linear.Biproduct
 import TauCeti.CategoryTheory.Linear.FullyFaithful
 import TauCeti.CategoryTheory.Subobject.Equivalence
+public import TauCeti.CategoryTheory.Simple.Classes
+public import Mathlib.CategoryTheory.Subobject.ArtinianObject
+public import Mathlib.CategoryTheory.Subobject.NoetherianObject
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+public import Mathlib.CategoryTheory.Generator.Basic
 
 /-!
 # Projective generators of finite linear categories

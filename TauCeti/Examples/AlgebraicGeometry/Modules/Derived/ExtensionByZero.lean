@@ -9,6 +9,35 @@ import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 import TauCeti.AlgebraicGeometry.Fibers
 import TauCeti.AlgebraicGeometry.Modules.Derived.ExtensionByZero.MayerVietoris
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
+import TauCeti.AlgebraicGeometry.Modules.Restriction.ExtensionByZero.MayerVietoris
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Coherence
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.CategoryTheory.Comma.Over.Aut
+import TauCeti.Algebra.Homology.EssentiallySmall
+import TauCeti.CategoryTheory.Functor.Derived.RightDerived.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.CategoryTheory.Shift.CommShift.Basic
+import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.CategoryTheory.Limits.ConcreteCategory.ZeroObjects
+import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExtensionByZero
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Sites.GlobalSections
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Limits.Final
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.CategoryTheory.Sites.ExactImageSieve
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.Topology.Sheaves.DisjointGluing
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Checks for the extension-by-zero triangle

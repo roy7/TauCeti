@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capping.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping.CapClass
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capping.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.CompactCore
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Identity.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of the core-perturbed input-exchange family capped at `0` at cap classes

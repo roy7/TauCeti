@@ -9,6 +9,10 @@ public import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Basic
 public import TauCeti.SetTheory.Descriptive.ThinRank
 import TauCeti.ModelTheory.RelationalConfiguration.Observables
 import TauCeti.SetTheory.Cardinal.AlephOne
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Thinness from countable spectra on rank tails

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.IsometricSMul
-public import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Topology.MetricSpace.Bounded
 public import TauCeti.Topology.MetricSpace.CATZero
-public import TauCeti.Topology.MetricSpace.Length.Minimizer
+import TauCeti.Topology.MetricSpace.Length.Minimizer
 
 /-!
 # Circumcentres and the Bruhat–Tits fixed point theorem

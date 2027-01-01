@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Unramified
-public import TauCeti.NumberTheory.LocalField.Tame.Cohomology
-public import TauCeti.RepresentationTheory.OfGL.UpperUnipotent
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Unramified
+import TauCeti.NumberTheory.LocalField.Tame.Cohomology
+import TauCeti.RepresentationTheory.OfGL.UpperUnipotent
+public import TauCeti.NumberTheory.LocalField.Tame.Character
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+public import TauCeti.RepresentationTheory.OfGL
 
 /-!
 # The tangent line of the unipotent-inertia condition

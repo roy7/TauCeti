@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ExponentSumKernel
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.QInvariant
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The constrained span statement at the normal form `x₁^q (x₁, x₂) ⋯ (x_{n-1}, x_n)`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Realization
+import TauCeti.MeasureTheory.OptimalTransport.Realization
 
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
 
 /-!
 # Density of graph plans among couplings

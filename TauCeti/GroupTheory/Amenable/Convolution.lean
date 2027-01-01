@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.OrbitIntegral
+import TauCeti.GroupTheory.Amenable.OrbitIntegral
 public import TauCeti.MeasureTheory.Group.Convolution.UCB
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariant means and convolution of `L∞` with `L¹`

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
-public import TauCeti.Geometry.Symplectic.Restrict
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Geometry.Symplectic.Restrict
 public import TauCeti.Geometry.Symplectic.Spectrum
 import Mathlib.LinearAlgebra.Semisimple
 import TauCeti.LinearAlgebra.Eigenspace.Commute
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
+public import TauCeti.Geometry.Symplectic.Hamiltonian.NondegenerateRankZero
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Splitting nondegenerate quadratic families along symplectic decompositions

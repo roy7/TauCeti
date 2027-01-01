@@ -7,8 +7,10 @@ module
 
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.FaithfulImage
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FaithfulImage
 import TauCeti.RingTheory.Invariant.Basic
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.RepresentationTheory.Quotient
 
 /-!
 # The Galois group of a symmetric algebra over its invariants

@@ -19,6 +19,10 @@ import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Theta.Basic
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tilting map on adic spectra

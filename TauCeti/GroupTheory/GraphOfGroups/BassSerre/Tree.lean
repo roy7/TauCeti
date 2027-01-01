@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GraphOfGroups.NormalForm
+import TauCeti.GroupTheory.GraphOfGroups.NormalForm
 public import TauCeti.GroupTheory.GTree.Basic
 public import Mathlib.Algebra.Group.Action.Sigma
+public import TauCeti.GroupTheory.GraphOfGroups.Path
 
 /-!
 # The Bass–Serre tree of a graph of groups

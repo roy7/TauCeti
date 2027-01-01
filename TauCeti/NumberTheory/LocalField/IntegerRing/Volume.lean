@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.LocalFieldScaling
-public import TauCeti.NumberTheory.LocalField.Monogenic
+import TauCeti.NumberTheory.LocalField.Monogenic
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+import TauCeti.Algebra.Order.Floor.Div
 
 /-!
 # Volumes of balls of `𝒪[L]` in uniformizer coordinates

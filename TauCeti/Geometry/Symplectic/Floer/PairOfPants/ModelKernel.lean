@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Operator
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Operator
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 import TauCeti.Analysis.Complex.HolomorphicFunctions.Lp.ExpWeighted
@@ -14,6 +14,9 @@ import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Integral
 import TauCeti.Geometry.Symplectic.Floer.Linearization.Quadratic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.SmoothTransitionIntegral
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernel of the quadratic model pair of pants

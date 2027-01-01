@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Conductor
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.FiniteCharacter
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Harmonic
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hecke's twisted theta series of a Grossencharacter

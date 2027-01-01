@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Scheme-theoretic images of proper integral curves

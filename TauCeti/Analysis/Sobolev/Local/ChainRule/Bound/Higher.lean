@@ -10,6 +10,8 @@ import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Sobolev.Local.ChainRule.Continuity
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.Higher
 import TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule
+import TauCeti.Topology.Sets.Opens
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Local bounds for composition at every order

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.CubicTorus.Star
-public import TauCeti.Algebra.TemperleyLieb.CubicTorus.Trace
-public import TauCeti.Algebra.TemperleyLieb.Star
+import TauCeti.Algebra.TemperleyLieb.CubicTorus.Trace
+import TauCeti.Algebra.TemperleyLieb.Star
 public import TauCeti.Algebra.TemperleyLieb.Trace.Radical
 -- Private: positive trace quotients, the `A_5` path model, its walk counts and `√3` arithmetic are
 -- used only inside proofs.
@@ -15,6 +15,7 @@ import TauCeti.Algebra.TemperleyLieb.Quotient.Positivity
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Counting
 import TauCeti.RingTheory.TraceFunctional.Positive
+public import TauCeti.Basic.Complex.Basic
 
 /-!
 # The Jones quotient at `δ = √3` as the inversion-fixed cubic quantum torus

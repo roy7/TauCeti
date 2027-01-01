@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
+import TauCeti.RepresentationTheory.SU11.MatrixElement.Basic
 public import Mathlib.Analysis.SpecialFunctions.Arcosh
+public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Basic
+public import TauCeti.RepresentationTheory.SU11.Euler
 
 /-!
 # The addition theorem for the boost matrix elements of `SU(1,1)`

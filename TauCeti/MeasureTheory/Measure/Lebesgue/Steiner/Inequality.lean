@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Slicing.Equality
+import TauCeti.Analysis.BoundedVariation.Slicing.Equality
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic
 import TauCeti.Analysis.Calculus.IntervalIntegral.ParametricPrimitive
 import TauCeti.Analysis.InnerProductSpace.Trace.Projection
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Distribution.TestFunction.Translation
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Analysis.InnerProductSpace.UnitVector
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Steiner's inequality and its equality case

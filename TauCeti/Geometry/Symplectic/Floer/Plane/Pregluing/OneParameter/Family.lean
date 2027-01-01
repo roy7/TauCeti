@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Constraint
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Constraint
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
@@ -17,6 +17,11 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
 import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.OneParameter
 import TauCeti.Geometry.Symplectic.Floer.Plane.Truncation
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.InfinitesimalTranslation
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Constraint
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
 
 /-!
 # The continuous family of planes glued from a broken PSS plane

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
-public import TauCeti.Analysis.Normed.Field.Powers
+import TauCeti.Analysis.Normed.Field.Powers
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
 
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupExtension.Character.Basic
-public import TauCeti.Algebra.GroupAction.Trivial
-public import TauCeti.GroupTheory.Abelianization.Character
+import TauCeti.Algebra.GroupAction.Trivial
+import TauCeti.GroupTheory.Abelianization.Character
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 
 /-!

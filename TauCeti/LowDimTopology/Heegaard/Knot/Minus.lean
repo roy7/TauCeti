@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Homology
-public import TauCeti.LowDimTopology.Heegaard.Grading
+import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.LowDimTopology.Heegaard.Grading
 public import TauCeti.LowDimTopology.Heegaard.Knot.Differential
 public import TauCeti.LowDimTopology.Heegaard.Knot.EulerCharacteristic
 
 import TauCeti.Algebra.MvPolynomial.AevalConstX
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The minus knot Floer complex `CFK⁻` of a doubly pointed Heegaard diagram

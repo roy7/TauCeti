@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
-public import TauCeti.Geometry.Lie.ContinuousFunctor
+import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.ContinuousFunctor
 public import TauCeti.Geometry.Lie.Subgroup.Differential
-public import TauCeti.Geometry.Lie.Subgroup.SpecialOrthogonal
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.SpecialOrthogonal
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.LieAlgebra
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Projection
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Normed
+import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Subalgebra
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.Analysis.Matrix.Normed
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The Lie map of the real Spin projection

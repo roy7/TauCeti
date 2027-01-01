@@ -7,14 +7,15 @@ module
 
 public import Mathlib.RingTheory.Conductor
 public import Mathlib.RingTheory.DedekindDomain.Different
-public import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
+import TauCeti.RingTheory.FittingIdeal.BaseChange
 import Mathlib.RingTheory.LocalProperties.Basic
 import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
 import TauCeti.RingTheory.Adjoin.Conductor
 import TauCeti.RingTheory.DedekindDomain.Conductor
 import TauCeti.RingTheory.Kaehler.Hypersurface
 import TauCeti.RingTheory.Localization.FiniteDimensional
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The Kähler different and the Dedekind different

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.Basic
 import TauCeti.Analysis.Normed.Lp.ProdLp.Dual
+import Mathlib.Analysis.Normed.Operator.Mul
 
 /-!
 # Conjugate duality for Qiu's projection

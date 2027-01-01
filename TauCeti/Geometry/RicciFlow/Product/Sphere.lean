@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Product.Basic
+import TauCeti.Geometry.RicciFlow.Product.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
 import TauCeti.Algebra.Order.Field.Basic
 

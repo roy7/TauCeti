@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.AlmostSure.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.AlmostSure.Basic
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.UnitIntervalEmbedding
 import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Convergence
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Infinite
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
 
 /-!
 # Almost-sure convergence of sampled graphons

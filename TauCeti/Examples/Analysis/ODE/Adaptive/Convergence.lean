@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Adaptive.Completion
-public import TauCeti.Analysis.ODE.Adaptive.Convergence
-public import TauCeti.Analysis.ODE.Adaptive.Reliability
+import TauCeti.Analysis.ODE.Adaptive.Completion
+import TauCeti.Analysis.ODE.Adaptive.Convergence
+import TauCeti.Analysis.ODE.Adaptive.Reliability
 public import TauCeti.Analysis.ODE.RungeKutta.Embedded
 public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import TauCeti.Analysis.ODE.OneStep.Consistency
+public import TauCeti.Analysis.ODE.Adaptive.Run
 
 /-!
 # Checks for the convergence of adaptive runs

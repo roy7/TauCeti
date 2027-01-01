@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Homology.Curved.Duplex
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
 public import Mathlib.RingTheory.Flat.TorsionFree
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 /-!
 # Finite-projective matrix factorizations

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Bilinear
-public import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.HighestWeight.Module
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight spaces of a highest weight module are finite-dimensional

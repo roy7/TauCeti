@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Completion.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
 public import Mathlib.Data.Finsupp.Weight
 
 import TauCeti.RingTheory.Adjoin.Tower
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenIdeal
+public import TauCeti.RingTheory.Huber.WeightedEval.Basic
 
 /-!
 # `A⟨X⟩_T` is a Huber ring

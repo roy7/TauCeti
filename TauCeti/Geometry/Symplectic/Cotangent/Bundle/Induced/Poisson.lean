@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Level
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Level
+import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
 import TauCeti.Algebra.Lie.Coadjoint
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Invariant functions and Poisson brackets on the local model

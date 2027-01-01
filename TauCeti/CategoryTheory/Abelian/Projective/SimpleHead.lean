@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Cover
-public import TauCeti.CategoryTheory.Preadditive.Projective.Cover
+import TauCeti.CategoryTheory.Abelian.Projective.Cover
+import TauCeti.CategoryTheory.Preadditive.Projective.Cover
+public import TauCeti.CategoryTheory.Projective.Cover
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # Endomorphisms of a simple head

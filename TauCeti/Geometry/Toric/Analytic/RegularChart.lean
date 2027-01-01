@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Group.Units.Hom
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Algebra.Group.ZPow
-public import TauCeti.Algebra.Group.FreeAbelianCharacter
-public import TauCeti.Algebra.Group.FreeCommMonoidCharacter
-public import TauCeti.Geometry.Toric.Analytic.AffinePoint.Product
+import TauCeti.Algebra.Group.FreeAbelianCharacter
+import TauCeti.Algebra.Group.FreeCommMonoidCharacter
+import TauCeti.Geometry.Toric.Analytic.AffinePoint.Product
+public import TauCeti.Geometry.Toric.Analytic.AffinePoint.Basic
 
 /-!
 # Mixed coordinates on the complex points of a split affine semigroup

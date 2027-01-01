@@ -17,10 +17,10 @@ public import Mathlib.Algebra.Star.StarAlgHom
 -- `Matrix.specialUnitaryGroup` and the `StarRing (Matrix n n ℂ)` instance.
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.LinearAlgebra.Matrix.Adjugate
-public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.NormForm
 -- `TauCeti.LinearAlgebra.UnitaryGroup` supplies `Matrix.specialUnitaryGroup.star_eq_adjugate`,
 -- which turns the unitarity of a special unitary matrix into four entry identities.
-public import TauCeti.LinearAlgebra.UnitaryGroup
+import TauCeti.LinearAlgebra.UnitaryGroup
 
 /-!
 # The real quaternions as two-by-two complex matrices, and `SU(2)`

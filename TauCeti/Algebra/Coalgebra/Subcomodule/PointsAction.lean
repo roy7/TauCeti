@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 public import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
-public import TauCeti.LinearAlgebra.Semisimple
+import TauCeti.LinearAlgebra.Semisimple
 import Mathlib.RingTheory.Flat.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.PointSeparation
 import TauCeti.LinearAlgebra.Eigenspace.Intertwining
+public import Mathlib.LinearAlgebra.Semisimple
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # Point actions on finite subcomodules

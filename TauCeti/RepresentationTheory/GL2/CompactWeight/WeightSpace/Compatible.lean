@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Complex
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Rotation
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Rotation
 public import TauCeti.RepresentationTheory.GKModule.Compatible
-public import TauCeti.RepresentationTheory.GL2.CompactWeight.Compatible
+import TauCeti.RepresentationTheory.GL2.CompactWeight.Compatible
 public import TauCeti.RepresentationTheory.GL2.CompactWeight.WeightSpace.Basic
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo.Circle
 import TauCeti.RepresentationTheory.Compact.Commutative
+public import TauCeti.RepresentationTheory.GL2.CompactWeight.Orthogonal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Compatible `(𝔤𝔩₂(ℂ), O(2))`-modules have compact weights

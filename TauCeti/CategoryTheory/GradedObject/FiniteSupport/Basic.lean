@@ -12,7 +12,7 @@ public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Zero
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import TauCeti.CategoryTheory.GradedObject
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.CategoryTheory.Limits.Preserves.Finite
 
 /-!

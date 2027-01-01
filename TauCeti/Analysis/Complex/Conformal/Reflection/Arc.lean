@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
 import TauCeti.Analysis.Complex.Conformal.Reflection.Injective
+public import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
 
 /-!
 # The Schwarz reflection principle across an analytic arc

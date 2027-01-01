@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Chart
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Chart
 
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
@@ -15,6 +15,17 @@ import TauCeti.Geometry.Manifold.MFDeriv.Basic
 -- Access the body of `IsLocalDiffeomorphAt` to destructure the partial diffeomorphism witnessing
 -- that the actions are a local diffeomorphism.
 import all Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Liouville–Arnold normal form on the cotangent bundle of a torus

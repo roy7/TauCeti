@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
 
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
 import TauCeti.RingTheory.Valuation.Irreducible
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.NumberTheory.LocalField.NatCastValuation
 
 /-!
 # Squaring on steps of the unit filtration at or below `v_K(2)`

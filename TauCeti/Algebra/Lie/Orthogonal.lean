@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Orthogonal complements of Lie submodules

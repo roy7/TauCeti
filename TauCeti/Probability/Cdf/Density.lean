@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import Mathlib.Probability.CDF
 
 /-!
 # Cumulative distribution functions of laws with densities

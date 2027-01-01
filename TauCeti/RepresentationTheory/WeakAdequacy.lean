@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Eigenspace.Split
 import TauCeti.LinearAlgebra.JordanChevalley.Functoriality
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.LinearAlgebra.Trace.Nondegenerate
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak adequacy with the full adjoint

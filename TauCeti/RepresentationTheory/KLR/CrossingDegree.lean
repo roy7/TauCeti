@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Data.Finsupp.Weight
 public import TauCeti.GroupTheory.Perm.Parabolic
-public import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
+import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
 public import TauCeti.RepresentationTheory.KLR.Sequence
 
 import TauCeti.Data.Fin.Basic
 import TauCeti.GroupTheory.Coxeter.StrongExchange
 import TauCeti.Logic.Equiv.Fin.Rotate
+public import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Symmetrizable
+import TauCeti.GroupTheory.Perm.Inversion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees of coloured crossing words

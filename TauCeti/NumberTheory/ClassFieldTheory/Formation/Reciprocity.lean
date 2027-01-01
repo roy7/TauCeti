@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
 import Mathlib.Topology.Algebra.ClopenNhdofOne
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reciprocity for abelian layers and the lattice of norm subgroups

@@ -5,8 +5,13 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Modular.StripExtension
+import TauCeti.Analysis.InnerProductSpace.Modular.StripExtension
 public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Data
+import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Projection
+public import TauCeti.Analysis.InnerProductSpace.Modular.RegularizedOrbits
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Strip extension of the modular group of a standard real subspace

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Graded.Resolution
-public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
-public import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
+import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+public import TauCeti.CategoryTheory.Exact.Graded.FullSubcategory
+public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Basic
+public import TauCeti.CategoryTheory.Exact.Projective
 
 /-!
 # The graded resolution theorem

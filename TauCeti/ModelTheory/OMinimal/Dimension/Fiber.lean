@@ -8,6 +8,7 @@ module
 public import TauCeti.ModelTheory.OMinimal.Dimension.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.ModelTheory.OMinimal.Cell.Fiber
+import TauCeti.ModelTheory.OMinimal.Cell.Decomposition.Existence
 
 /-!
 # Dimension of fibres and products

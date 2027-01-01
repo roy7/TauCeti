@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.FiberedCategory.Pseudofunctor
 public import Mathlib.CategoryTheory.FiberedCategory.Grothendieck
-public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 
 /-!
 # A pseudofunctor and the pseudofunctor of a cleavage of its Grothendieck construction

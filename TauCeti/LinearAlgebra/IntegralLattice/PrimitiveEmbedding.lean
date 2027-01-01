@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Norm
-public import TauCeti.LinearAlgebra.Submodule.Primitive
+import TauCeti.LinearAlgebra.Submodule.Primitive
 
 import TauCeti.LinearAlgebra.Quotient.Basic
 

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Trivialization
-public import TauCeti.Topology.Homotopy.HurewiczFibration.Numerable
+import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.Homotopy.HurewiczFibration.Numerable
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+public import Mathlib.Topology.PartitionOfUnity
 
 /-!
 # Numerable and paracompact locally trivial bundles are Hurewicz fibrations

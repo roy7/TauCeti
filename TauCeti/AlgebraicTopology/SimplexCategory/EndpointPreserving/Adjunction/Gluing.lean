@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.OrdinalSum
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.OrdinalSum
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
 
 /-!
 # Adjoining a bottom vertex and endpoint gluing

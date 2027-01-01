@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Subdivision.Incidence
+import TauCeti.Geometry.Convex.PolyhedralCochain.Subdivision.Incidence
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Subdivision.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Boundary
 
 /-!
 # Subdivision invariance of signed polyhedral boundaries

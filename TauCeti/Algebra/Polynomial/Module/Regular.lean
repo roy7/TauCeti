@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Module.Basic
+import TauCeti.Algebra.Polynomial.Module.Basic
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import Mathlib.Algebra.Polynomial.Monic
+public import Mathlib.Algebra.Polynomial.Module.Basic
 
 /-!
 # Polynomials acting injectively on polynomial modules

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Presheaf
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Presheaf
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.HigherDirectImage
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Higher direct images of scheme modules as sheafified cohomology

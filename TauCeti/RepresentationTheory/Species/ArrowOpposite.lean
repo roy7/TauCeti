@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Module.Opposite
 public import TauCeti.RepresentationTheory.Species.FiniteDualization
 import TauCeti.LinearAlgebra.Basis.Semilinear
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Opposite arrows and iterated duals

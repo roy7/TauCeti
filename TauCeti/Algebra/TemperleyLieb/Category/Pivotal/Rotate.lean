@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Basic
 public import TauCeti.Algebra.TemperleyLieb.Category.Symmetry
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Basic
-public import TauCeti.Combinatorics.PlanarMatching.Pivotal
+import TauCeti.Combinatorics.PlanarMatching.Pivotal
 import TauCeti.CategoryTheory.Monoidal.Rigid.Sewing
 
 /-!

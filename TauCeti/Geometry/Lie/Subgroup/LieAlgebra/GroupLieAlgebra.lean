@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
-public import TauCeti.Geometry.Lie.Tangent.LieEquiv
+import TauCeti.Geometry.Lie.Tangent.LieEquiv
 
 /-!
 # The Lie algebra of a subgroup, read in the tangent Lie algebra

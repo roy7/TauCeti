@@ -5,12 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Connected.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Connected.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Torus
-public import TauCeti.Algebra.MonoidAlgebra.Etale
+import TauCeti.Algebra.MonoidAlgebra.Etale
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Etale.Descent
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Multiplicative-type groups from Galois descent

@@ -12,6 +12,7 @@ import TauCeti.InformationTheory.Hellinger.Gaussian
 import TauCeti.InformationTheory.Hellinger.Kakutani
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Independence.InfinitePi
+import TauCeti.Probability.Distributions.Gaussian.MeanVariance
 
 /-!
 # Laws of independent Gaussian coordinates

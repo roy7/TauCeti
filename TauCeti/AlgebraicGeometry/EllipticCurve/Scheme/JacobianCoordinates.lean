@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Jacobian
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Points
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Points
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Neg
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PicZero
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Morphism
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Points of the projective Weierstrass model in Jacobian coordinates

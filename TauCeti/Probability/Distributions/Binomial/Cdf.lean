@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Tail
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Distributions.Binomial.Tail
+import TauCeti.Probability.Cdf
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Probability.CDF
 
 /-!
 # The cumulative distribution function of the real binomial law

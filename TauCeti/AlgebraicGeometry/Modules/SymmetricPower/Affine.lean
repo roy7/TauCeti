@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Localization
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Presheaf
+import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Localization
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Presheaf
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Localization
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Affine comparison for symmetric powers

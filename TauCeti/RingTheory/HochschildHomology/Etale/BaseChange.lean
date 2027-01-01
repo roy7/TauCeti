@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.HochschildHomology.BaseChange
 import TauCeti.Algebra.TrivSqZeroExt.SymmetricBimodule
 import TauCeti.RingTheory.Etale.Weakly.Basic
 import TauCeti.RingTheory.HochschildHomology.Etale.Coefficients
+import TauCeti.Algebra.Algebra.Epi
 
 /-!
 # Étale base change for Hochschild homology

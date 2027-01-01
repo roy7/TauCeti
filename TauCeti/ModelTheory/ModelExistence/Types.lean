@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.ExtensionPair
+import TauCeti.ModelTheory.BackAndForth.ExtensionPair
 public import TauCeti.ModelTheory.BackAndForth.Karp
 public import TauCeti.ModelTheory.Infinitary.Theory
+import TauCeti.ModelTheory.Infinitary.Equiv
 
 /-!
 # Complete `L_{ω₁ω}`-types and their isolation

@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.SemidirectProduct.TwistedRoot
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
 import TauCeti.RepresentationTheory.Induction.TwistedRoot
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shintani descent commutes with induction

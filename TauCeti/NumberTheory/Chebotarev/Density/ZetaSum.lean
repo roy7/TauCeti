@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.ZetaSumPartition
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.ZetaSumPartition
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The prime zeta sum over the Frobenius fibres

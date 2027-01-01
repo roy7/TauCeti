@@ -10,6 +10,7 @@ public import Mathlib.Analysis.MeanInequalities
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Horn
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hölder's inequality for Schatten gauges

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Twisted.Weight.Supermodular
+import TauCeti.NumberTheory.Height.Twisted.Weight.Supermodular
 public import Mathlib.Algebra.BigOperators.Finprod
+public import TauCeti.NumberTheory.Height.Twisted.Weight.Basic
 
 /-!
 # Global weights of subspaces

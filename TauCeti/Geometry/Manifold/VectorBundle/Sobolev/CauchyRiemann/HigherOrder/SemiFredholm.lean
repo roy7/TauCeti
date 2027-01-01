@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Estimate
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Estimate
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Perturbation
-public import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The higher-order elliptic estimate for real Cauchy–Riemann operators with rough coefficients

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Union
+import TauCeti.Algebra.Module.Submodule.Union
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Basic
 public import Mathlib.LinearAlgebra.Projection
 

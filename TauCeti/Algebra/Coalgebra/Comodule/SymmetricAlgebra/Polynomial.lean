@@ -12,13 +12,15 @@ public import Mathlib.Algebra.MvPolynomial.Expand
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Dual
-public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.Algebra.Coalgebra.Comodule.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.RingTheory.MvPolynomial.Binomial.Support
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 
 /-!
 # Polynomial functions on a comodule

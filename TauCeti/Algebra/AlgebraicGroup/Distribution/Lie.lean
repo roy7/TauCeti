@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Distribution.FirstOrder
+import TauCeti.Algebra.AlgebraicGroup.Distribution.FirstOrder
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
 import TauCeti.Algebra.Lie.UniversalEnveloping.Range
+public import TauCeti.Algebra.AlgebraicGroup.Distribution.Basic
 
 /-!
 # The Lie algebra of an affine monoid scheme inside its algebra of distributions

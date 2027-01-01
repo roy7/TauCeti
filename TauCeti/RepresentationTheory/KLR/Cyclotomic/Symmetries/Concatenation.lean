@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The cyclotomic anti-involution and strand blocks

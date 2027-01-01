@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Regular.IsSMulRegular
 public import TauCeti.Algebra.Module.Torsion.Snake
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # The torsion–coinvariant sequence with a regular term

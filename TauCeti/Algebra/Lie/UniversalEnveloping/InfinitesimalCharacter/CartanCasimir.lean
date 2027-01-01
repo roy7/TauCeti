@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.Decomposition
 public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.CenterFinite
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 import TauCeti.Algebra.Lie.CartanInvolution.DualBasis
 import TauCeti.Algebra.Lie.UniversalEnveloping.Casimir
 import Mathlib.LinearAlgebra.TensorProduct.Lift

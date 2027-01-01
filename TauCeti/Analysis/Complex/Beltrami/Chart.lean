@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Beltrami.Holder
+import TauCeti.Analysis.Complex.Beltrami.Holder
 public import TauCeti.Analysis.Complex.Beltrami.Linear
 public import TauCeti.Analysis.Complex.Pompeiu.Basic
 public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+public import TauCeti.Analysis.Holder.Normed
 
 /-!
 # Planar `J`-holomorphic charts from the Beltrami equation

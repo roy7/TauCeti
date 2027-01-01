@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.DirectSum
 public import TauCeti.InformationTheory.Coding.Additive.Equivalence
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Direct sums of additive codes

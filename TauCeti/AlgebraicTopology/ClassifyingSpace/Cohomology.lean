@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Contractible
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Functoriality
 public import TauCeti.AlgebraicTopology.Cohomology.GroupCohomology
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The singular cohomology of a classifying space is group cohomology

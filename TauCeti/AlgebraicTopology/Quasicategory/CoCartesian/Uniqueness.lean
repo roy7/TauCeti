@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
-public import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
-public import TauCeti.AlgebraicTopology.Quasicategory.Product
+import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
+import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.Product
 import TauCeti.AlgebraicTopology.Quasicategory.Fiber
+public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Uniqueness of coCartesian lifts, and uniqueness and naturality of coCartesian transports

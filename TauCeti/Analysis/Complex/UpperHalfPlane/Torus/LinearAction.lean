@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Torus.LinearAction
+import TauCeti.AlgebraicTopology.Singular.Torus.LinearAction
 public import TauCeti.Analysis.Complex.UpperHalfPlane.MarkedTorus
+public import TauCeti.Algebra.Module.ZLattice.Quotient.LinearAction
 
 /-!
 # The integral linear action on normalized complex tori

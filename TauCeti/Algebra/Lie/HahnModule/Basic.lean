@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Lie.Basic
 public import TauCeti.RingTheory.HahnSeries.Bilinear
 -- Proof-only: reindexing double sums over antidiagonals.
-import TauCeti.Data.Finset.MulAntidiagonal
+public import TauCeti.Data.Finset.MulAntidiagonal
+public import TauCeti.RingTheory.HahnSeries.Multiplication
 
 /-!
 # Lie algebras of Hahn series with Lie algebra coefficients

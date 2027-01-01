@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Integral.DyadicMaximalFunction
 import TauCeti.MeasureTheory.Integral.Lebesgue.Superlevel
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # Strong type bounds for the dyadic maximal function

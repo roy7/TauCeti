@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Opposite
+import TauCeti.CategoryTheory.Exact.Opposite
 public import TauCeti.CategoryTheory.Exact.Projective
 public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
 import TauCeti.CategoryTheory.EqToHom

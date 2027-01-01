@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Menger.Vertex
+import TauCeti.Combinatorics.Graph.Connectivity.Menger.Vertex
 import TauCeti.Combinatorics.Graph.Connectivity.Walk.Decomposition
 import TauCeti.Combinatorics.Network.Menger.Adjacent
+public import TauCeti.Combinatorics.Graph.Connectivity.Separator
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
+public import Mathlib.Data.Fintype.Card
 
 /-!
 # Menger's theorem for adjacent vertices in multigraphs

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.Kernel.Matrix.Invariance
 public import TauCeti.Probability.MarkovChain.WeakLumpability
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples: lumping a three-state chain from its stationary law

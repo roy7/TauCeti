@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
@@ -17,6 +17,10 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Prod
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
 import TauCeti.Topology.VectorBundle.Coordinates
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuity of fibrewise operations on bundle endomorphisms

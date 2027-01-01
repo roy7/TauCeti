@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.SingleHomology
 public import TauCeti.AlgebraicTopology.Cellular.Coproduct
-public import TauCeti.AlgebraicTopology.Cellular.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Cellular.Naturality
+import TauCeti.AlgebraicTopology.Singular.Contractible
+public import TauCeti.AlgebraicTopology.Cellular.Map
+public import TauCeti.AlgebraicTopology.Cellular.Comparison
 
 /-!
 # The augmented cellular chain complex of a contractible CW complex

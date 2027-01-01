@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Injective
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Injective
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Acyclicity of restricted injectives

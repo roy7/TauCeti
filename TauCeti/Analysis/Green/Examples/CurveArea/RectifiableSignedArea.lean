@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.SignedArea
 public import TauCeti.MeasureTheory.Integral.CurveIntegral.Rectifiable
+import Mathlib.MeasureTheory.Integral.CircleIntegral
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signed area of rectifiable plane curves

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Star.Basic
+import TauCeti.Algebra.Star.Basic
 public import TauCeti.AlgebraicGeometry.GroupAction.GaloisCovering
 public import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
-public import TauCeti.NumberTheory.Zsqrtd.Basic
+import TauCeti.NumberTheory.Zsqrtd.Basic
+public import Mathlib.NumberTheory.Zsqrtd.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # `Spec ℤ√d → Spec ℤ` is a Galois covering that is not étale

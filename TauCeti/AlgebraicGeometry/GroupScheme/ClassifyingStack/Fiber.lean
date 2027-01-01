@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClassifyingStack
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
 import TauCeti.CategoryTheory.Equivalence.Conj
+import TauCeti.CategoryTheory.Limits.Types.Sections
+public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The trivial torsor and the classes of torsors under an affine group scheme

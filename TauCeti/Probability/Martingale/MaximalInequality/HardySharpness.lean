@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Hardy
-public import TauCeti.Probability.Martingale.MaximalInequality.WeakSharpness
+import TauCeti.MeasureTheory.Integral.Hardy
+import TauCeti.Probability.Martingale.MaximalInequality.WeakSharpness
 -- `TauCeti.MeasureTheory.Integral.Lebesgue.Cumulative` is imported privately: it supplies
 -- `TauCeti.monotone_setLIntegral_Ioc`, used only in a proof.
 import TauCeti.MeasureTheory.Integral.Lebesgue.Cumulative
 -- `TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral` is imported privately: it supplies
 -- `MeasureTheory.lintegral_rpow_enorm_eq_eLpNorm_rpow`, used only in a proof.
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+public import TauCeti.Probability.Process.Filtration.HalfLineAtom
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Strong-type Doob constants on the half-line bound Hardy's constant

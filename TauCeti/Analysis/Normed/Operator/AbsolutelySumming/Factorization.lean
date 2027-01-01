@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Pietsch
-public import TauCeti.Analysis.Normed.Operator.Extend
+import TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Pietsch
+import TauCeti.Analysis.Normed.Operator.Extend
 public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
+public import TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic
+import TauCeti.Analysis.Normed.Module.WeakDual.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Pietsch factorization

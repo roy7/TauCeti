@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
-public import TauCeti.RingTheory.Ideal.Cotangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.RingTheory.Ideal.Cotangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
+public import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # Finite projective cotangent spaces of smooth affine monoids

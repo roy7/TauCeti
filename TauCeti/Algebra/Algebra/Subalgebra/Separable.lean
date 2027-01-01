@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Separable.Adjoin
+import TauCeti.FieldTheory.Separable.Adjoin
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.Algebra.Subalgebra.MaximalCommutative
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Separable commutative subalgebras of maximal dimension

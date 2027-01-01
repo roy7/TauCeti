@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Specialization.Kernel
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Specialization.Kernel
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
 public import TauCeti.RingTheory.WittVector.PadicInt
 
 import TauCeti.RingTheory.Perfect.Action
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
+import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
+public import TauCeti.Topology.Algebra.Valued.NormedValued
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Galois action on the cyclotomic periods of `A_inf`

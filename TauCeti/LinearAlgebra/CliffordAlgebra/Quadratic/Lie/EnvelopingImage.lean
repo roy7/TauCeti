@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kernel
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Range
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kernel
+import TauCeti.Algebra.Lie.UniversalEnveloping.Range
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Commutator
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Isotypic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Isotypic
 
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.HighestWeight.AbsoluteIrreducibility
 import TauCeti.Algebra.Lie.HighestWeight.Weyl.Dimension
 import TauCeti.Algebra.Lie.Weights.Rank
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+public import Mathlib.Algebra.Lie.Rank
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import Mathlib.Data.Nat.Choose.Multinomial
+public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The image of the enveloping algebra in the Clifford algebra of the Killing form

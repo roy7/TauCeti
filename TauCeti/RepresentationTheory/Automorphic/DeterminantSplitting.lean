@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Convex.Polyhedron.Chamber
 public import TauCeti.RepresentationTheory.Automorphic.PartialRegularization
-public import TauCeti.RepresentationTheory.Automorphic.VertexSum
+import TauCeti.RepresentationTheory.Automorphic.VertexSum
 import TauCeti.LinearAlgebra.Basis.IndexEquiv
+public import TauCeti.Analysis.Convex.Polyhedron.VertexBasis
 
 /-!
 # Determinant splitting of Arthur families

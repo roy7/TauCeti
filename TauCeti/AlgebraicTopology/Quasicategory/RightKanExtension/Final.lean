@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Final.Colimit
+import TauCeti.AlgebraicTopology.Quasicategory.Final.Colimit
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Coslice
 public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Comma
+public import TauCeti.AlgebraicTopology.Quasicategory.Final
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
 
 /-!
 # Pointwise cones and coinitial comma simplicial sets

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Rigidity
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.MetricSegment
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Rigidity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.MetricSegment
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+public import TauCeti.Topology.MetricSpace.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Minimization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLength
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Points between the centre of a normal ball and another point

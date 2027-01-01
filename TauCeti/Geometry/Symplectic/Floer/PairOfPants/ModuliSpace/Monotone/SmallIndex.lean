@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.ContractibleOrbi
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Index
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Index
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Monotone.Family.SmallIndex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Floer pairs of pants of small index do not bubble in monotone manifolds

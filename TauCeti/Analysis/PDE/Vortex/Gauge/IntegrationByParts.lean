@@ -11,6 +11,7 @@ import TauCeti.Analysis.Distribution.TestFunction.Inner
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.IntegrationByParts
 import TauCeti.LinearAlgebra.Trace.Complex
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # Integration by parts and weak solutions for the gauge-fixed vortex operator

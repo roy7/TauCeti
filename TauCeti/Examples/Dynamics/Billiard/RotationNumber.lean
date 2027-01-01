@@ -8,6 +8,9 @@ module
 public import TauCeti.Dynamics.Billiard.Circle
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 import Mathlib.NumberTheory.Real.Irrational
+import TauCeti.Dynamics.Circle.RotationNumber.Comparison
+import TauCeti.Dynamics.Circle.RotationNumber.Displacement
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strict comparison of rotation numbers and periodic orbits: checks

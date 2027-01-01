@@ -7,11 +7,14 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.LFunction
 public import TauCeti.NumberTheory.ModularForms.Newforms.Galois.Orbit
-public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.Newforms.Newform
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
 import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
 import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Newforms attached to an elliptic curve over `ℚ`

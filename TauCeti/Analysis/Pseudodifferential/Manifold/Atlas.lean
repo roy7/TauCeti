@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
 import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 
 /-!
 # Classical pseudodifferential operators from the charts of one atlas

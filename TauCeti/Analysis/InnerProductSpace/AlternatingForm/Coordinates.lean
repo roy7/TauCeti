@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.Coordinates
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The coordinates of an alternating form in an orthonormal frame

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.ModPresheaf
-public import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.Topology.Sheaves.Cech.Cofinal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Čech class of a closed two-form in `H¹(B; Z¹/Λ)`

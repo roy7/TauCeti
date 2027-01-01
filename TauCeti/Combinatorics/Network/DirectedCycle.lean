@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Network.Walk
-public import TauCeti.Combinatorics.Quiver.Reachable
+import TauCeti.Combinatorics.Quiver.Reachable
+public import Mathlib.Combinatorics.Quiver.ConnectedComponent
 
 /-!
 # Directed cycles and strong connectivity

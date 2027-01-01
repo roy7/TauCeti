@@ -10,6 +10,7 @@ public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.UnitaryGroup
 import TauCeti.Topology.Compactification.OnePoint.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The antipodal map of the projective line and the rotation group `PSU(2)`

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Pullback
-public import TauCeti.Topology.VectorBundle.TensorProduct.Operations
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.VectorBundle.TensorProduct.Operations
+import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Topology.VectorBundle.Hom
 
 /-!
 # Tensor products of maps of vector bundles covering a base map

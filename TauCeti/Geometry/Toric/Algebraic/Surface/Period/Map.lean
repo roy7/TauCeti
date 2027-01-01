@@ -9,16 +9,21 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.ImagePoints
 import TauCeti.GroupTheory.Divisible.Extension
 import TauCeti.Algebra.Group.PowMonoidHom
-public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
-public import TauCeti.Algebra.Category.ModuleCat.HomCocycle
+import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+import TauCeti.Algebra.Category.ModuleCat.HomCocycle
 import TauCeti.Algebra.Group.Subgroup.Ker
-import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.LinearAlgebra.FreeModule.Smith.HomCokernel
+public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.LinearAlgebra.FreeModule.Smith.HomCokernel
 public import TauCeti.Geometry.Toric.Algebraic.Surface.RayCycle
 
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Roots
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.LinearAlgebra.Quotient.CharacterCokernel
+import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
+public import TauCeti.Algebra.Category.ModuleCat.Quotient
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The toric period map and rational orbits

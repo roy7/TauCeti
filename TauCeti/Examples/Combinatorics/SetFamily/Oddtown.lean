@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SetFamily.Oddtown
+import TauCeti.Combinatorics.SetFamily.Oddtown
 import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Finset.Defs
 
 /-!
 # Examples for the oddtown theorem

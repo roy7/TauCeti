@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Tor
-public import TauCeti.CategoryTheory.GradedObject.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+public import Mathlib.CategoryTheory.GradedObject.Monoidal
+public import Mathlib.Algebra.Order.Antidiag.Prod
 
 /-!
 # `Tor` in low degrees: `Tor₀` is the tensor product

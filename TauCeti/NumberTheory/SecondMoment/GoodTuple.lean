@@ -11,6 +11,7 @@ import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Data.Fintype.BigOperators
 import TauCeti.RingTheory.Polynomial.DegreeLT
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Good tuples of labels and their weight

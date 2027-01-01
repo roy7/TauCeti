@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Basis.StringBasis.Basic
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
 import TauCeti.LinearAlgebra.Basis.OfTriangular
 import TauCeti.QuantumGroups.QuantumInteger.Binomial
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 import TauCeti.RepresentationTheory.Crystal.String.Filtration
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Weight
 
 /-!
 # String bases of modules from the formula for `Fᵢ`

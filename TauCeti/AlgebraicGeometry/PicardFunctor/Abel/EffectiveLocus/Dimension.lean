@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Addition
 import TauCeti.AlgebraicGeometry.PicardFunctor.FinitePresentation
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Jacobian
 import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dimension of the locus of effective classes

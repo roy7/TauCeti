@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Symmetric.Dominance
-public import TauCeti.RepresentationTheory.Symmetric.Factorization
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Symmetric.Dominance
+import TauCeti.RepresentationTheory.Symmetric.Factorization
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.RepresentationTheory.InvariantForm.Radical
+public import TauCeti.RepresentationTheory.Symmetric.Vanishing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # James's submodule theorem, and the irreducibility of the Specht module

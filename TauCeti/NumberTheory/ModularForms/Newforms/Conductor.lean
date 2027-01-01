@@ -8,6 +8,16 @@ module
 public import TauCeti.NumberTheory.ModularForms.Newforms.LevelRaise
 import TauCeti.NumberTheory.ModularForms.Newforms.Associated
 import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
+import TauCeti.NumberTheory.ModularForms.CharacterDecomp
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The conductor and primitive associate of a good Hecke eigenform

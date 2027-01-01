@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
 public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 import Mathlib.Topology.Connected.TotallyDisconnected
+public import TauCeti.Geometry.Manifold.Orientation.Pullback
 
 /-!
 # Signed homological orientations in dimension zero

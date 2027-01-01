@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 public import Mathlib.Analysis.InnerProductSpace.Orthonormal
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.ScalarTests
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.ScalarTests
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Function.StronglyMeasurable.Completion
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.ContinuousOn
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteSupport
 import TauCeti.MeasureTheory.Measure.Typeclasses.SFinite
+import TauCeti.Analysis.Normed.Module.Dual.Norming
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 
 /-!
 # Almost everywhere Pettis measurability

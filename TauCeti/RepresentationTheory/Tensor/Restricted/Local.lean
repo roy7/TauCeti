@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Admissible
-public import TauCeti.RepresentationTheory.Tensor.Restricted.Factor
+import TauCeti.RepresentationTheory.Tensor.Restricted.Factor
 
 import TauCeti.Algebra.Module.Projective.Regular
+public import TauCeti.RepresentationTheory.Tensor.Restricted
 
 /-!
 # The local factors of an admissible restricted tensor product

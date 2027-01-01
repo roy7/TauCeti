@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AdjoinRoot
 public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
-public import TauCeti.RingTheory.TensorProduct.Pi
+import TauCeti.RingTheory.TensorProduct.Pi
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RingTheory.AdjoinRoot.Basic
 

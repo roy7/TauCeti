@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Scott.Rank
-public import TauCeti.ModelTheory.BackAndForth.Graph
+import TauCeti.ModelTheory.BackAndForth.Graph
 public import Mathlib.Combinatorics.SimpleGraph.Sum
 import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.ModelTheory.Graph
 
 /-!
 # The internal Scott rank of `K₂ ⊔ K₃`

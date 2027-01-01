@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Structure
 import Mathlib.Order.Extension.Linear
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Essential
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Adapted
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Comparison
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Linear presentations of quasihereditary structures

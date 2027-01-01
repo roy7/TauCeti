@@ -8,9 +8,10 @@ module
 public import Mathlib.Data.Finsupp.Order
 public import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 public import TauCeti.Algebra.MonoidAlgebra.Face
-public import TauCeti.Algebra.MonoidAlgebra.TensorProduct
+import TauCeti.Algebra.MonoidAlgebra.TensorProduct
 
 import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Algebra.MonoidAlgebra.Ideal
 
 /-!
 # The integral boundary of a regular toric chart

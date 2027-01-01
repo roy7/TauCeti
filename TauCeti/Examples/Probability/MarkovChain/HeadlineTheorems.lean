@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Invariance
-public import TauCeti.Probability.MarkovChain.Convergence
-public import TauCeti.Probability.MarkovChain.Equilibrium
-public import TauCeti.Probability.MarkovChain.Occupation
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.MarkovChain.Convergence
+import TauCeti.Probability.MarkovChain.Equilibrium
+import TauCeti.Probability.MarkovChain.Occupation
+public import TauCeti.Probability.MarkovChain.Recurrence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: the main theorems on countable Markov chains in elementary form

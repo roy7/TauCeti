@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.Algebra.Rat
 public import Mathlib.Algebra.Order.Ring.Star
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
 public import TauCeti.LinearAlgebra.IntegralLattice.Signature
 import Mathlib.Algebra.Order.Module.Rat
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Positive definiteness over `ℤ`, `ℚ` and `ℝ`

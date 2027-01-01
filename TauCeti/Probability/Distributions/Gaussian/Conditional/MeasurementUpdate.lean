@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Control.Riccati
 public import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The measurement update as a Gaussian conditional covariance

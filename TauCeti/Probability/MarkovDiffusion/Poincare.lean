@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovDiffusion.DirichletForm
-public import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Moments.Variance
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # Poincaré inequalities on the closed form domain

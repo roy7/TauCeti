@@ -10,13 +10,14 @@ public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.GroupTheory.Commutator.Basic
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.GroupTheory.GroupAlgGeom.VarSubgroup
+import TauCeti.GroupTheory.GroupAlgGeom.VarSubgroup
 import Mathlib.GroupTheory.QuotientGroup.Defs
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.Group.TypeTags.Finite
 import TauCeti.GroupTheory.FreeGroup.Centralizer
 import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
 import Mathlib.Order.Concept
+public import TauCeti.GroupTheory.GroupAlgGeom.ReducedWord
 
 /-!
 # Algebraic sets, ideals and radicals over a group

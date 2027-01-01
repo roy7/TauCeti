@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Naturality
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Naturality
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Hyperregular
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Noether's theorem for Lagrangians with a configuration symmetry

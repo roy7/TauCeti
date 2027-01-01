@@ -12,6 +12,16 @@ import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormalClosure
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Order
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.ParkerLoop
 import TauCeti.RepresentationTheory.ToMultiplicative
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.StandardAut
+import TauCeti.InformationTheory.Coding.Binary.Golay.ParkerLoop
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Arf
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Algebra.Group.End
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The automorphisms of Conway's group `Q_x` above `Co₁`

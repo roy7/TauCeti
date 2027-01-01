@@ -11,6 +11,10 @@ public import TauCeti.Algebra.Module.Primitive.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Triangular
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed root subgroups detected by primitive images

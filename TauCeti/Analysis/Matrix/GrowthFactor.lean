@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.Matrix.GaussianElimination
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.Analysis.Normed.Field.DivMul
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Growth factors of Gaussian elimination without pivoting

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.TopologicalEntropy.NetEntropy
-public import TauCeti.Analysis.Asymptotics.ExpGrowth
+import TauCeti.Analysis.Asymptotics.ExpGrowth
 
 /-!
 # Comparing scales of topological entropy through a time window

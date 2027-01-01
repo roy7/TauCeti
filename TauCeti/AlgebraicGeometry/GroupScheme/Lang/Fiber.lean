@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Basic
-public import TauCeti.AlgebraicGeometry.Frobenius.FieldPoints
+import TauCeti.AlgebraicGeometry.Frobenius.FieldPoints
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
 
 /-!

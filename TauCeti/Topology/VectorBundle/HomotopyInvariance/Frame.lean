@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.HomotopyInvariance
+import TauCeti.Topology.VectorBundle.HomotopyInvariance
 import TauCeti.Topology.FiberBundle.Pullback
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Topology.VectorBundle.Basic
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Frames of vector bundles along homotopic maps

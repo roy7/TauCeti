@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Algebra.Lie.Solvable
 public import TauCeti.Algebra.Lie.Presentation.Serre
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Basic
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Sl2.WeightString
+import TauCeti.Algebra.Lie.Presentation.Basic
+import TauCeti.Algebra.Lie.Quotient
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 
 /-!
 # The Kac–Moody algebra of a realization, by generators and relations

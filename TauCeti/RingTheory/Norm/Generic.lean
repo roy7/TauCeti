@@ -8,8 +8,9 @@ module
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import TauCeti.Algebra.Module.LinearMap.Polynomial
 public import TauCeti.Algebra.MvPolynomial.Affine
-public import TauCeti.RingTheory.Norm.NonZeroDivisors
-public import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.Norm.NonZeroDivisors
+import TauCeti.RingTheory.NormTrace.BaseChange
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Norm form in a basis

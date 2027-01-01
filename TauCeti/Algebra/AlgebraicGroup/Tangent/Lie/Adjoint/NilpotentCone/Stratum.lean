@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.B
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Sl2Triple.Cocharacter
 import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Corestrict
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.WeightedDiagram
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.GradeTwoOrbit
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # The nilpotent stratum of a point

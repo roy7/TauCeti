@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Addition
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Addition
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Transformation
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Derivative
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 
 /-!
 # Addition theorems for the regularized Kummer function

@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Hankel
 public import TauCeti.LinearAlgebra.Matrix.Signature
 import TauCeti.LinearAlgebra.Matrix.Antitriangular
+public import Mathlib.Basic.Sign.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The signature of the triangular Hankel block of a polynomial

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 import Mathlib.Topology.Order.IntermediateValue
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Admissible boundary parts of Lipschitz domains

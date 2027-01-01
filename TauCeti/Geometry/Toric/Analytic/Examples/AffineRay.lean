@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Examples.AffineRay
-public import TauCeti.Geometry.Toric.Analytic.Cone.FaceLocalization
-public import TauCeti.Geometry.Toric.Analytic.Fan.Affine.Basic
+import TauCeti.Geometry.Toric.Analytic.Cone.FaceLocalization
+import TauCeti.Geometry.Toric.Analytic.Fan.Affine.Basic
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
+public import TauCeti.Geometry.Convex.Cone.Face.Basic
 
 /-!
 # The affine toric line and its punctured-line face chart

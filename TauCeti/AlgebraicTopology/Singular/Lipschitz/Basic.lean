@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 public import TauCeti.Analysis.Convex.StdSimplex.EuclideanLipschitz
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero
 import Mathlib.LinearAlgebra.Finsupp.LSum
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
 
 /-!
 # Native Lipschitz singular chains

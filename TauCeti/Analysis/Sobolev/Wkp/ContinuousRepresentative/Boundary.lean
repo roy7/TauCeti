@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Evaluation
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
+import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Evaluation
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
 import TauCeti.Analysis.Sobolev.Wkp.Exponent
 import TauCeti.Analysis.Sobolev.Wkp.StarConvex
 import TauCeti.Analysis.Sobolev.Wkp.Zero
 import TauCeti.Topology.UniformSpace.Extension
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+public import TauCeti.Analysis.Calculus.IteratedGradient.RankOne
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Continuity up to the boundary of `W^{k,p}` functions on star-shaped domains

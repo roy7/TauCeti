@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Prod
 public import Mathlib.MeasureTheory.Measure.WithDensity
-public import TauCeti.Data.ENNReal.Mul
+import TauCeti.Data.ENNReal.Mul
 public import TauCeti.Probability.StochasticOrder.HazardRate
 
 /-!

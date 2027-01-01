@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.ExtremeIndex
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Basic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+public import TauCeti.Geometry.Manifold.Morse.Circle
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The integral continuation maps of the circle examples along a near-rotation

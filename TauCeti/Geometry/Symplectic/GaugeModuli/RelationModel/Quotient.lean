@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Conjugation
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Effective
+import TauCeti.Geometry.Lie.Adjoint.Conjugation
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Effective
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Basic
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Manifold
 import TauCeti.Geometry.Lie.Subgroup.Countable.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
 import TauCeti.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The coprime twisted relation moduli is a smooth manifold

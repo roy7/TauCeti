@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Basic
-public import TauCeti.Probability.Moments.Poisson.Chernoff
+import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Moments.Poisson.Chernoff
 public import TauCeti.Probability.Moments.Poisson.MGF
 import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Chernoff bounds for the binomial law

@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
 import TauCeti.GroupTheory.GroupAction.Stabilizer.DistribMulAction
 import TauCeti.GroupTheory.GroupAction.Stabilizer.GroupWithZero
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The frontier condition at the fixed piece of a linear symplectic representation

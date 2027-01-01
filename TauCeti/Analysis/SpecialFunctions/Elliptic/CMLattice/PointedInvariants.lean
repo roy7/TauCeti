@@ -10,6 +10,7 @@ public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
 import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Invariants of normalised pointed lattices

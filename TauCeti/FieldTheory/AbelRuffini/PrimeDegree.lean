@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.AbelRuffini
-public import TauCeti.FieldTheory.GaloisGroups.Symmetric.PrimeDegree
+import TauCeti.FieldTheory.GaloisGroups.Symmetric.PrimeDegree
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Rational polynomials of prime degree with no radical roots

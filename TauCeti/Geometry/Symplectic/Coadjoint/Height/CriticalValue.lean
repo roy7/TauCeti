@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
 import Mathlib.Algebra.Module.Submodule.Union
 import TauCeti.Geometry.Lie.Adjoint.Compact
 import TauCeti.Topology.Algebra.Module.Baire
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Regular heights with distinct critical values

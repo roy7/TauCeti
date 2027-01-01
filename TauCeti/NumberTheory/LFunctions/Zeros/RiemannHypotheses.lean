@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Hecke.ChangeModulus
-public import TauCeti.NumberTheory.LFunctions.Zeros.CriticalLine
+import TauCeti.NumberTheory.LFunctions.Hecke.ChangeModulus
+import TauCeti.NumberTheory.LFunctions.Zeros.CriticalLine
+public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The extended and generalized Riemann hypotheses over a number field

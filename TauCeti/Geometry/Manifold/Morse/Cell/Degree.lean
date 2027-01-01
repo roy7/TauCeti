@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Singular.Sphere
 public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+public import TauCeti.AlgebraicTopology.Singular.Reduced
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Attaching maps of Morse cells in homology under a change of chart

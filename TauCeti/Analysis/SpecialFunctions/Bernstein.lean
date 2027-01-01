@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Normed.Module.ModulusOfContinuity
 public import TauCeti.RingTheory.Polynomial.Bernstein.Operator
 -- Proof-only: the nodes `ν / n` lie in `[0, 1]`.
 import TauCeti.Data.Nat.Cast.Order.Field
+import TauCeti.RingTheory.Polynomial.Bernstein.Basic
 
 /-!
 # Quantitative approximation by Bernstein polynomials

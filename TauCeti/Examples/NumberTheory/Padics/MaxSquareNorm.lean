@@ -7,6 +7,8 @@ module
 
 import TauCeti.Analysis.Normed.Ring.MaxSquare
 import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A non-Tate norm on the topological Tate ring of p-adic numbers

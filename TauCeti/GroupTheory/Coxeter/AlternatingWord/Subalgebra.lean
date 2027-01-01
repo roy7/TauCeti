@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
-public import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Basic
+public import Mathlib.GroupTheory.Coxeter.Basic
 
 /-!
 # Alternating words of algebra automorphisms and subalgebras

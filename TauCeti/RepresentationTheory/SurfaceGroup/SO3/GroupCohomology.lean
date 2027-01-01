@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.CoadjointOrbit
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
 public import TauCeti.RepresentationTheory.SurfaceGroup.SO3
 import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The deformation cohomology of flat `SO(n)`-connections on a closed surface

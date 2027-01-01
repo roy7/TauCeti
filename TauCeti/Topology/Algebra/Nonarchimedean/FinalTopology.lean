@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Normed.MulAction
 public import Mathlib.Analysis.Normed.Ring.Lemmas
 public import Mathlib.Topology.Algebra.LinearTopology
-public import TauCeti.Topology.Algebra.Nonarchimedean.Lattice
+import TauCeti.Topology.Algebra.Nonarchimedean.Lattice
 
 import Mathlib.LinearAlgebra.Span.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Final nonarchimedean group topologies

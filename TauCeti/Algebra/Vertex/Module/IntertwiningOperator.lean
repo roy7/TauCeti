@@ -11,6 +11,7 @@ import TauCeti.Algebra.Vertex.Module.Identities
 import TauCeti.RingTheory.Binomial
 import Mathlib.Tactic.FastInstance
 import Mathlib.Tactic.Module
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Intertwining operators between modules of a vertex operator algebra

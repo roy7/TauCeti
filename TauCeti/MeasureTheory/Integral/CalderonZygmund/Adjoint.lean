@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Adjoint
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Adjoint
 public import TauCeti.MeasureTheory.Measure.Doubling
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Adjoint kernels on doubling spaces

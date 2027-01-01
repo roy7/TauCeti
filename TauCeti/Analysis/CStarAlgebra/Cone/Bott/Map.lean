@@ -11,6 +11,12 @@ public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
 public import TauCeti.Analysis.Normed.Algebra.Exponential.BottLoop
 import TauCeti.Analysis.CStarAlgebra.Projection.Rotation
 import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import TauCeti.Algebra.Algebra.Unitization.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The positive Bott map `K₀(A) → K₁(SA)`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.InverseGaussian.Transforms
+import TauCeti.Probability.Distributions.InverseGaussian.Transforms
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Probability.Moments.MGFAnalytic
+public import TauCeti.Probability.Distributions.InverseGaussian.Basic
 
 /-!
 # Moments of inverse Gaussian laws

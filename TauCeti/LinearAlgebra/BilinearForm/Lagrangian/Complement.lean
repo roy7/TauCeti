@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isotropic
-public import TauCeti.LinearAlgebra.BilinearForm.QuotientDual
+import TauCeti.LinearAlgebra.BilinearForm.Isotropic
+import TauCeti.LinearAlgebra.BilinearForm.QuotientDual
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Prod.Graph
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Lagrangian complements

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Embedding
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Regularity
 import TauCeti.Topology.FiberBundle.Associated.Section
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.GaugeExponential
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.AdjointSection
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gauge functions of Sobolev sections and limits of smooth gauge transformations

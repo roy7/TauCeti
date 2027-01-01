@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 public import Mathlib.Analysis.Normed.Group.InfiniteSum
-public import TauCeti.Analysis.CStarAlgebra.Module.FiniteFamily
+import TauCeti.Analysis.CStarAlgebra.Module.FiniteFamily
 import TauCeti.Analysis.CStarAlgebra.Module.Action
+public import TauCeti.Analysis.CStarAlgebra.Module.Semidef
 
 /-!
 # Hilbert direct sums of Hilbert C⋆-modules

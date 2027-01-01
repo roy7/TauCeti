@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
-public import TauCeti.LinearAlgebra.Matrix.Trace.Duality
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
+import TauCeti.LinearAlgebra.Matrix.Trace.Duality
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The coadjoint representation of the general linear group

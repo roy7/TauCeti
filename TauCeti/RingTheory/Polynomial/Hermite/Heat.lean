@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Hermite.Derivative
+import TauCeti.RingTheory.Polynomial.Hermite.Derivative
 public import Mathlib.Algebra.Polynomial.Monic
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 import Mathlib.Algebra.BigOperators.NatAntidiagonal
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Nat.Choose.Sum
+public import Mathlib.RingTheory.Polynomial.Hermite.Basic
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # Hermite polynomials with a variance parameter

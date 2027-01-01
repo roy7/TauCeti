@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.TestRing
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.LocalIso
 import TauCeti.AlgebraicGeometry.Scheme.LocallyConstant
 import TauCeti.RingTheory.Spectrum.Prime.Idempotent
+import TauCeti.RingTheory.Henselian.IntegrallyClosed
 
 /-!
 # Étale surjections over test rings

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Quotient.Isospectral.Weak
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum
+import TauCeti.Geometry.Manifold.Quotient.Isospectral.Weak
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Laplacian
+public import TauCeti.GroupTheory.AlmostConjugate
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sunada's theorem for the self-adjoint Laplacian

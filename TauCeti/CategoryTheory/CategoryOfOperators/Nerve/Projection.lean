@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 public import TauCeti.CategoryTheory.CategoryOfOperators.LM
+public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 
 /-!
 # Projection edges of the Assoc and LM operator nerves

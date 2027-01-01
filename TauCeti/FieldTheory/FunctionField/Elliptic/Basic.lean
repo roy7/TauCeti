@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.PointSeparation
+import TauCeti.FieldTheory.FunctionField.Consequences.PointSeparation
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elliptic function fields

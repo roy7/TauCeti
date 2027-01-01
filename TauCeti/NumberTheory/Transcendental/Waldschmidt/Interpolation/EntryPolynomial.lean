@@ -11,6 +11,8 @@ import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Data.Nat.Choose.Bounds
 import TauCeti.RingTheory.MvPolynomial.Basic
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The entries of Waldschmidt's interpolation matrix as polynomials in the coefficients

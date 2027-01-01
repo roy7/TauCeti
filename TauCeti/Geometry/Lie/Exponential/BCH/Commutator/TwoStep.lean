@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BCHGroup
-public import TauCeti.Geometry.Lie.Exponential.BCH.Commutator.ProductFormula
+import TauCeti.Geometry.Lie.Exponential.BCH.Commutator.ProductFormula
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import TauCeti.Geometry.Lie.Interior
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The tangent bracket of a two-step BCH group

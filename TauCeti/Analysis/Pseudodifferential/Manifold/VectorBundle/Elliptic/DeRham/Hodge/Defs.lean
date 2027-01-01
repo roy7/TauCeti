@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
 import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
-import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.AlternatingForm
 
 /-!
 # Setup for the Hodge theory of the complexified de Rham complex

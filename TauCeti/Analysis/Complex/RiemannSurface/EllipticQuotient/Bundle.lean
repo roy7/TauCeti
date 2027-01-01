@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.EllipticQuotient.Basic
-public import TauCeti.Topology.Covering.AutomorphyBundle.Exactness
-public import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Operations
+import TauCeti.Topology.Covering.AutomorphyBundle.Exactness
+import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Operations
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Pullback.Basic
+public import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Picard
+import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Basic
+public import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 /-!
 # Equivariant holomorphic bundles on the multiplicative elliptic curve

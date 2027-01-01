@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 public import Mathlib.RingTheory.WittVector.Isocrystal
 public import Mathlib.RingTheory.WittVector.Teichmuller
-public import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
 public import TauCeti.RingTheory.Valuation.ToAdditive
 public import TauCeti.RingTheory.WittVector.Teichmuller.Basic
 import Mathlib.Algebra.Algebra.Operations

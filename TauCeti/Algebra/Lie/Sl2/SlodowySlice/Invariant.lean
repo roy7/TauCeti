@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
+import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
 public import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Basic
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.Algebra.Polynomial.Roots
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+import TauCeti.Algebra.Lie.Sl2.Spectrum
 
 /-!
 # Invariant polynomial functions on the Slodowy slice

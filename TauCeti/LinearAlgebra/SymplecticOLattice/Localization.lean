@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Plane
-public import TauCeti.NumberTheory.Padics.LatticeIndex
+import TauCeti.NumberTheory.Padics.LatticeIndex
 import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
 -- The defining equation of `dualIndex` as a relative index is private to Basic.
 import all TauCeti.LinearAlgebra.SymplecticOLattice.Basic
+public import TauCeti.NumberTheory.Padics.LocalGlobalLattice
 
 /-!
 # Local self-duality of symplectic order-lattices

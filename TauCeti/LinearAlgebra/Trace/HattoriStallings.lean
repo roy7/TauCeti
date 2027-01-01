@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.StdBasis
 public import Mathlib.RingTheory.Finiteness.Prod
 public import Mathlib.RingTheory.Finiteness.Projective
 public import TauCeti.Algebra.Algebra.CyclicQuotient
-public import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.LinearAlgebra.Basis.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 public import TauCeti.LinearAlgebra.Trace.Projective
 

@@ -8,6 +8,11 @@ module
 public import TauCeti.ModelTheory.RelationalConfiguration.OrderClass
 public import TauCeti.Topology.Algebra.MulAction.Orbit.Closure
 import TauCeti.Dynamics.SymbolicDynamics.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Binary relations, linear orders and orbit closures

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalProperties.Exactness
-public import TauCeti.RingTheory.Idempotents.Module
-public import TauCeti.RingTheory.Idempotents.Prime
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Prime
+public import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 
 /-!
 # Idempotents and localization

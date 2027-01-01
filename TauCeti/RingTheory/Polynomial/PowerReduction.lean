@@ -10,7 +10,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.NumberTheory.Divisors
 public import Mathlib.RingTheory.Radical.Basic
-public import TauCeti.RingTheory.Polynomial.Factors
+import TauCeti.RingTheory.Polynomial.Factors
 
 /-!
 # Removing common powers from a polynomial

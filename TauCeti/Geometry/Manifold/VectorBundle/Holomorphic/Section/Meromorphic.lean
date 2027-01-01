@@ -8,6 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
 import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sections of a line bundle with meromorphic coordinates

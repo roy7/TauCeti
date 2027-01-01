@@ -9,6 +9,11 @@ public import Mathlib.Topology.ExtendFrom
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Edge
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
 import TauCeti.Algebra.BigOperators.Finset.Filter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Complex.ReImTopology
+import Mathlib.Analysis.Calculus.Deriv.Linear
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Boundary values of the Schwarz--Christoffel map

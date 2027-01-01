@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.NeuralNetwork.ReLU.Basic
-public import TauCeti.Geometry.Neuromanifold.Activation.PiecewiseAffine
+import TauCeti.Geometry.Neuromanifold.Activation.PiecewiseAffine
 import TauCeti.Geometry.Neuromanifold.MLP.PiecewiseAffine
+public import TauCeti.Topology.PL.Map
 
 /-!
 # ReLU networks compute piecewise affine functions

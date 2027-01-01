@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
+import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic

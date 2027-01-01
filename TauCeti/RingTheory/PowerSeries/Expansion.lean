@@ -12,6 +12,8 @@ import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.MvPowerSeries
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.Ideal.Span.Basic
+import TauCeti.RingTheory.AdicCompletion.PolynomialApproximation
+import TauCeti.RingTheory.Ideal.IsAugmentation
 
 /-!
 # Expansion along a split principal ideal

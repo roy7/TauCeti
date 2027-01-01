@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
+import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
 public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
 
 /-!

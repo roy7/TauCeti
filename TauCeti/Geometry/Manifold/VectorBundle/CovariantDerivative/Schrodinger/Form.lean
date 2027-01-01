@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Schrodinger.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.Rell
 import TauCeti.MeasureTheory.Function.LpSection.ContinuousHom
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian.OpNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The quadratic form of a Schrödinger operator on a vector bundle

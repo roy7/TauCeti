@@ -10,6 +10,8 @@ public import TauCeti.Topology.ComplexProjectiveSpace.Conjugation
 import Mathlib.Analysis.Normed.Affine.MazurUlam
 import TauCeti.Geometry.Diffeomorphism.Sphere
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex conjugation of `CPⁿ` reverses the Fubini–Study form

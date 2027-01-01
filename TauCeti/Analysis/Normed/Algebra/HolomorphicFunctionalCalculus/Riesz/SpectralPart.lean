@@ -11,6 +11,7 @@ import Mathlib.Topology.Compactification.OnePoint.Basic
 import Mathlib.Topology.ContinuousMap.Units
 import TauCeti.Analysis.Normed.Algebra.Spectrum
 import TauCeti.Topology.Connected.Clopen
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Riesz idempotents of the part of the spectrum in a set

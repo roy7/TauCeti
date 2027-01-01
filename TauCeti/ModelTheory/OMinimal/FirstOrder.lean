@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.ModelTheory.Definability.Basic
 public import TauCeti.ModelTheory.OMinimal.Basic
+public import Mathlib.ModelTheory.Definability
 
 /-!
 # O-minimal structures and first-order definability

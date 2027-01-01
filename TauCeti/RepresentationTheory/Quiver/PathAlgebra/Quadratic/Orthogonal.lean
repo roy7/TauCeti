@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Quadratic.Dual
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Truncation
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Truncation
 
 /-!
 # Double orthogonals of quadratic path relations

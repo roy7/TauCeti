@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Probability.Gibbs.Potential.Coding.Basic
+import TauCeti.Probability.Gibbs.Potential.Coding.Basic
 import TauCeti.Data.Finset.Update
 import TauCeti.Probability.Moments.Pi
+public import TauCeti.Probability.Gibbs.Potential.SingleSite
 
 /-!
 # The conditional weak law on a coding set

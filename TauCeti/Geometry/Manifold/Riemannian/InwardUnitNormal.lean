@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Basic
-public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Comparison
+import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Comparison
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inward unit normal and the sign test

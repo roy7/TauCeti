@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
 public import TauCeti.Topology.PureDimension
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.Topology.Sober
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.Topology.KrullDimension.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Points and local rings of pure-dimensional schemes over a field

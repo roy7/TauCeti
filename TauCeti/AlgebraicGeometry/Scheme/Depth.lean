@@ -8,9 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.AffineScheme
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.CohenMacaulay.Normal
+public import Mathlib.RingTheory.Depth.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Depth of the local rings of a scheme on an affine chart

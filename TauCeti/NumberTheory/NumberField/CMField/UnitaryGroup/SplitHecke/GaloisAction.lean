@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.GaloisAction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.GaloisAction
 import TauCeti.NumberTheory.HeckeRing.GLn.AdicCompletion
 import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 import TauCeti.RepresentationTheory.HeckeOperator.Pullback
 import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction.PrimeOrder
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseChange
 
 /-!
 # The Galois action on the split Hecke operators

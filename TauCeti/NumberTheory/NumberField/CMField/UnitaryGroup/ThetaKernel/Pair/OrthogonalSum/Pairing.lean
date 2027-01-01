@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Decay.Modulus
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Decay.Modulus
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Growth.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Growth
+public import TauCeti.Analysis.HeisenbergModel.Fock.Moment
+public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Pairing theta kernels of an orthogonal sum for data modulo an ideal

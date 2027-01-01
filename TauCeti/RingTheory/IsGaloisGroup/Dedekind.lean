@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
-public import TauCeti.RingTheory.DedekindDomain.IntegralClosure
-public import TauCeti.RingTheory.IsGaloisGroup.IntegralClosure
+import TauCeti.RingTheory.DedekindDomain.IntegralClosure
+import TauCeti.RingTheory.IsGaloisGroup.IntegralClosure
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Integral closures in a Galois extension over a Dedekind base

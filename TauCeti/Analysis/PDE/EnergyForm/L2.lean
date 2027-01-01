@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Measurability
-public import TauCeti.MeasureTheory.Function.Lp.BilinearMap
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+import TauCeti.MeasureTheory.Function.Lp.BilinearMap
+public import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Matrix energy forms on L² vector fields

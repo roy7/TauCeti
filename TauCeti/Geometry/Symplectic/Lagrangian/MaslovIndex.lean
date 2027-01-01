@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov.Symplectomorphism
-public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov.Symplectomorphism
+import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Loop
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Pair
+import TauCeti.Analysis.Matrix.SymplecticGroup.UnitaryFrame
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Robbin–Salamon index of a pair of paths of Lagrangian subspaces

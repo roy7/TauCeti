@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.Decomposition
 import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
 
 /-!
 # The Fredholm alternative in dual systems

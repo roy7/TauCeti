@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.Tangent.Bracket
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Trivial
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Trivial
 
 /-!
 # Gauge transformations on the trivial principal bundle

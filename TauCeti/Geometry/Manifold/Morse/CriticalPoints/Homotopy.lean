@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Topology.Homotopy.Extension.Finite
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Collapsing the critical points of a Morse function by a homotopy

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Naturality
 import TauCeti.Algebra.Polynomial.Laurent.Power.Basic
 import Mathlib.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projective orbits under power restriction of the multiplicative group

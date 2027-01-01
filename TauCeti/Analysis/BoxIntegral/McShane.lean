@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.Lebesgue
+import TauCeti.Analysis.BoxIntegral.Oriented.Lebesgue
+public import TauCeti.Analysis.BoxIntegral.IntervalIntegral
 
 /-!
 # The McShane integral and the Lebesgue integral

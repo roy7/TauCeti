@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Derivation.Center
 public import TauCeti.Algebra.Subalgebra.Center.DividedCommutator
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Algebra.Algebra.Subalgebra.Basic
 
 /-!
 # The derivations of a specialization given by divided commutators

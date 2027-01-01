@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.UniquelyErgodic
-public import TauCeti.Dynamics.Ergodic.InvariantProbabilities.Extreme
+import TauCeti.Dynamics.Ergodic.UniquelyErgodic
+import TauCeti.Dynamics.Ergodic.InvariantProbabilities.Extreme
 public import Mathlib.Dynamics.Ergodic.AddCircle
 public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import TauCeti.Dynamics.Ergodic.InvariantProbabilities
 
 /-!
 # Worked examples: unique ergodicity

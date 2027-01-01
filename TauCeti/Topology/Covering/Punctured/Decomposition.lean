@@ -11,6 +11,8 @@ import TauCeti.Data.Set.Card
 import TauCeti.Topology.Covering.Finite.Basic
 import TauCeti.Topology.Covering.Finite.Components
 import TauCeti.Analysis.Normed.Module.Connected
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Decomposition of a finite cover of the punctured unit disc

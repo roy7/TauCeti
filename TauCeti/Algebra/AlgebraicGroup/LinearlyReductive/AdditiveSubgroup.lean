@@ -5,7 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.FiniteSubgroup
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.FiniteSubgroup
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Bialgebra.Convolution
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Additive subgroups obstruct linear reductivity in positive characteristic

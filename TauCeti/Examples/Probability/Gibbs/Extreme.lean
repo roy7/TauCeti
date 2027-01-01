@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.Gibbs.Specification
-public import TauCeti.Probability.Gibbs.Extreme
-public import TauCeti.MeasureTheory.Group.ErgodicExtreme
-public import TauCeti.Algebra.Group.TypeTags.Countable
+import TauCeti.Probability.Gibbs.Extreme
+import TauCeti.MeasureTheory.Group.ErgodicExtreme
+import TauCeti.Algebra.Group.TypeTags.Countable
 import TauCeti.Dynamics.Ergodic.Action.TimeMap
 import TauCeti.Probability.Process.Tail.ProperAction
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for the face property of invariant Gibbs measures

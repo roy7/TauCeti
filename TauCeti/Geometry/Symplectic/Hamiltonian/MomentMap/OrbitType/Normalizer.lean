@@ -15,6 +15,11 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Level
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.GroupTheory.GroupAction.SubMulAction
+public import TauCeti.Geometry.Lie.Interior
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Stabilizer
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Null directions on orbit-type pieces of a level are normalizer orbit directions

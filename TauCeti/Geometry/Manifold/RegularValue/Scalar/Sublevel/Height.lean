@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
 public import TauCeti.LinearAlgebra.Dimension.Prod
 import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Preferred charts of a height band

@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Operator
 public import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
 import TauCeti.Analysis.InnerProductSpace.Variational.MinMax
+import TauCeti.Analysis.Normed.Operator.Coercive
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index of a form coercive after a shift

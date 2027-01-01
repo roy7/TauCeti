@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.Flow.LpKoopman
 public import TauCeti.MeasureTheory.Measure.AddCircle
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Checks: the `Lᵖ` pullback representation of the circle translations

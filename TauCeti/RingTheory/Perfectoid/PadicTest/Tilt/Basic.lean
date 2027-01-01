@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.FullyFaithful
-public import TauCeti.RingTheory.Perfectoid.Integral.Pi
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Perfectoid.Integral.FullyFaithful
+import TauCeti.RingTheory.Perfectoid.Integral.Pi
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
-public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
-public import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tilting `p`-adic tests: perfection, divisibility and full faithfulness

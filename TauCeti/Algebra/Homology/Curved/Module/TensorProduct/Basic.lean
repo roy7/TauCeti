@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Defs
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Defs
-public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
+import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
 public import TauCeti.LinearAlgebra.LinearMap.Comp
+public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
+import TauCeti.Algebra.Homology.GradedCochainComplex
+public import Mathlib.Algebra.Homology.Homotopy
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Balanced tensor complexes of curved DG modules

@@ -10,13 +10,15 @@ public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 public import Mathlib.Topology.UniformSpace.UniformConvergence
 public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.Calculus.FDeriv.Normal.Segment
 import TauCeti.Analysis.Calculus.IteratedFDeriv.SliceLimit
 import TauCeti.Analysis.Calculus.MeanValue.Quadratic
 import TauCeti.Topology.UniformSpace.HeineCantor
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
+import TauCeti.Topology.Algebra.Module.Equiv.SMul
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normal rescaling of an almost complex structure along a pseudoholomorphic curve

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Distance

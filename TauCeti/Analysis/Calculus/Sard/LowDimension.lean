@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.HausdorffDimension
-public import TauCeti.Analysis.Calculus.FDeriv.Dimension
+import TauCeti.Analysis.Calculus.FDeriv.Dimension
 import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
 
 /-!

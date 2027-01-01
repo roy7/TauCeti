@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactness of the window restriction over a compactly embedded domain

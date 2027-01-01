@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.Walk.InducedPath
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Deletion
 import TauCeti.Combinatorics.SimpleGraph.Walk.Maps
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
 
 /-!
 # Connectivity and longest induced paths

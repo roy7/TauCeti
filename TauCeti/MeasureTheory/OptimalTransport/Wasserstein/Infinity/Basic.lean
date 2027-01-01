@@ -11,6 +11,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 import TauCeti.MeasureTheory.Function.Lp.TendstoExponentTop
 import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
 import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 
 /-!
 # The Wasserstein distance at the infinite exponent

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.ComplexContraction.Basic
 public import TauCeti.LinearAlgebra.ExteriorPower.AlmostComplexType
-public import TauCeti.RingTheory.KoszulComplex.LieMap
+import TauCeti.RingTheory.KoszulComplex.LieMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complex wedge and contraction shift the exterior type

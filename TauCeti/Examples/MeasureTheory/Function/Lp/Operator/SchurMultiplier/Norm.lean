@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Norm
-public import TauCeti.MeasureTheory.Function.Lp.CountBasis
+import TauCeti.MeasureTheory.Function.Lp.CountBasis
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.Analysis.RCLike.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: the `S_p` norms of constant Schur multipliers

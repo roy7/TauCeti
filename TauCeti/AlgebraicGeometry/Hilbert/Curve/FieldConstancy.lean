@@ -5,14 +5,26 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.BaseChange
+import TauCeti.AlgebraicGeometry.Hilbert.BaseChange
 public import TauCeti.AlgebraicGeometry.Hilbert.RelativeDivisor
-public import TauCeti.AlgebraicGeometry.Hilbert.SectionPencil
-public import TauCeti.AlgebraicGeometry.Pullback.FieldValued
+import TauCeti.AlgebraicGeometry.Hilbert.SectionPencil
+import TauCeti.AlgebraicGeometry.Pullback.FieldValued
 import TauCeti.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.CategoryTheory.Adjunction.Naturality
 import TauCeti.CategoryTheory.Comma.Over.Pullback
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+import TauCeti.AlgebraicGeometry.AbelianVariety.RationalCurves
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.Pullback.FirstProjection
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Basic
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Constancy on complete linear systems

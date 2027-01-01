@@ -12,6 +12,8 @@ public import Mathlib.Topology.Algebra.Module.Multilinear.Basic
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
 import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # External products in the Fock model

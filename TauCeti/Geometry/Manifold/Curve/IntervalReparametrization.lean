@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.LipschitzReparametrization
+import TauCeti.Analysis.Calculus.Deriv.LipschitzReparametrization
 public import TauCeti.Geometry.Manifold.PiecewisePath.Reparametrization
 import TauCeti.Geometry.Manifold.Curve.OrientedReparametrization
 import TauCeti.Geometry.Manifold.Lipschitz.Curve

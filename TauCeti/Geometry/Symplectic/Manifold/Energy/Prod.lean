@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.Energy.Surface
-public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Manifold.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of a map into a product

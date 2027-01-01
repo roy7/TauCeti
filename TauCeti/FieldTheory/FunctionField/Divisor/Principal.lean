@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Basic
-public import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.FieldTheory.FunctionField.ConstantField
 public import TauCeti.FieldTheory.FunctionField.Divisor.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Existence
-public import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
 -- Proof-only: an intermediate field algebraic over an algebraically closed base is trivial.
 import Mathlib.FieldTheory.IsAlgClosed.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.AlgebraicClosure
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Principal divisors of an algebraic function field

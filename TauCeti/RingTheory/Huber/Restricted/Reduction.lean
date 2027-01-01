@@ -6,28 +6,32 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
-public import TauCeti.RingTheory.AdicCompletion.UniformCompletion
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.RingTheory.AdicCompletion.UniformCompletion
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import TauCeti.RingTheory.Huber.Adic
-public import TauCeti.RingTheory.Huber.Restricted.Adic
+import TauCeti.RingTheory.Huber.Restricted.Adic
 public import TauCeti.RingTheory.Huber.WeightedEval.Completion
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 import TauCeti.RingTheory.AdicCompletion.AlgHom
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
 import TauCeti.Topology.Algebra.Module.Quotient
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import Mathlib.RingTheory.AdicCompletion.RingHom
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.Huber.Restricted.Adic
 import TauCeti.Topology.Algebra.Module.Quotient
 import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
 import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import Mathlib.RingTheory.Polynomial.Quotient
 
 /-!
 # Polynomial reductions of adic restricted power series

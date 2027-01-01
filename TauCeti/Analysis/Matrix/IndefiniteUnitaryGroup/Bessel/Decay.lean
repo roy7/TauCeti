@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Length
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.OrbitalDecay
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.OrbitalDecay
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Decay of Bessel orbital averages

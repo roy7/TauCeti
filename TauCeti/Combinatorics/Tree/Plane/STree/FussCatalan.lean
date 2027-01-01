@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.FussCatalan
+import TauCeti.Combinatorics.Tree.Plane.FussCatalan
 public import TauCeti.Combinatorics.Tree.Plane.STree.Basic
+public import TauCeti.Combinatorics.Enumerative.Catalan.FussCatalan
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Plane trees with one outdegree

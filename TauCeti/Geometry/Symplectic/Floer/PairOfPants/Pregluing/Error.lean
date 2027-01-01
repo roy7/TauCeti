@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.FloerOperator
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The pre-gluing error of the pre-glued pair of pants

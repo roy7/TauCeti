@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors, Claude
 -/
 module
 
-public import TauCeti.Probability.LittlewoodOfford.LevelSet
-public import TauCeti.Probability.LittlewoodOfford.ProgressionLevelSet
+import TauCeti.Probability.LittlewoodOfford.LevelSet
+import TauCeti.Probability.LittlewoodOfford.ProgressionLevelSet
+public import TauCeti.Probability.LittlewoodOfford.Concentration
+public import TauCeti.Probability.LittlewoodOfford.ControlledSecondMoment
+public import TauCeti.Combinatorics.Additive.GeneralizedProgression
 
 /-!
 # The forward Littlewood–Offord theorem

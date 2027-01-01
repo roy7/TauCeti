@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.Truncated.Basic
+import TauCeti.RingTheory.WittVector.Truncated.Basic
 import TauCeti.RingTheory.WittVector.Units
+public import Mathlib.RingTheory.WittVector.Truncated
 
 /-!
 # Units and products in the truncation filtration

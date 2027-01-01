@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.RankOne.Basic
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.RankOne.Basic
 
 import TauCeti.Algebra.Field.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+public import TauCeti.QuantumGroups.UqSl2.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Basic
 
 /-!
 # The parameter of a rank-one subalgebra

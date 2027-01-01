@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Diameter
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.PlaneTree
-public import TauCeti.Probability.BrownianMotion.ContinuumRandomTree
+import TauCeti.Combinatorics.Tree.Plane.Interpolated.Diameter
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.PlaneTree
+import TauCeti.Probability.BrownianMotion.ContinuumRandomTree
 public import TauCeti.Probability.GaltonWatson.ConditionedTree
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Continuity
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Continuity
 import TauCeti.Topology.ContinuousMap.Compact
+public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Contour
+public import TauCeti.Topology.ContinuousMap.Vervaat
+public import TauCeti.Combinatorics.Tree.Plane.Graph.Basic
 
 /-!
 # Examples: heights and diameters of plane trees

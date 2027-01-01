@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Gauge
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Strict inclusions and spectral gauges

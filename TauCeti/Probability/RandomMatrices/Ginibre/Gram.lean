@@ -12,6 +12,9 @@ import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Gram.Basic
 import TauCeti.Probability.Distributions.Wishart.Agreement
 import TauCeti.Probability.Distributions.Wishart.MatrixGamma
 import TauCeti.Probability.RandomMatrices.Ginibre.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gram matrices of real and complex Ginibre matrices

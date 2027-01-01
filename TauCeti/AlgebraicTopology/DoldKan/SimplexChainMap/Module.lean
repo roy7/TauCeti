@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DoldKan.SimplexChainMap.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.SimplicialGroup.Basic
-import Mathlib.Algebra.BigOperators.GroupWithZero.Action
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.SimplicialGroup.Basic
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Action
+public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 
 /-!
 # The simplicial module of simplex chain maps

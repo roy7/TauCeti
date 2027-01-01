@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleLocal
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleLocal
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Surjective
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Smooth
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Diagonal
+import TauCeti.AlgebraicGeometry.Stack.Representable.Diagonal
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+public import TauCeti.AlgebraicGeometry.Stack.Representable.Property
+public import TauCeti.AlgebraicGeometry.Stack.Pi
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
 
 /-!
 # Algebraic stacks

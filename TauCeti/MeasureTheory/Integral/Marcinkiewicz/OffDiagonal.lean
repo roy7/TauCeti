@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.Integral
-public import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel
-public import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
-public import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.Integral
+import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel
+import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
+import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.Indicator
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The off-diagonal Marcinkiewicz interpolation theorem

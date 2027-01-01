@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.Constructions
-public import TauCeti.AlgebraicTopology.JamesReducedProduct.JamesMap
-public import TauCeti.Topology.Separation.CompletelyRegular
+import TauCeti.AlgebraicTopology.JamesReducedProduct.JamesMap
+import TauCeti.Topology.Separation.CompletelyRegular
+public import TauCeti.AlgebraicTopology.JamesReducedProduct.Basic
+public import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # The James reduced product is Hausdorff

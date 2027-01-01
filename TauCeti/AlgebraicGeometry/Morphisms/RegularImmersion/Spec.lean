@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.RegularImmersion
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.RingTheory.Regular.RegularSequence
 
 /-!

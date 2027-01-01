@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.Concentration
+import TauCeti.Probability.Distributions.Dirichlet.Concentration
 public import Mathlib.Probability.Distributions.Bernoulli
+import TauCeti.Probability.Distributions.Dirichlet.Marginal
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+public import Mathlib.Probability.Distributions.Beta
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Beta concentration at a fixed mean

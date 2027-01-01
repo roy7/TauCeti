@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
-public import TauCeti.AlgebraicGeometry.Birational.FunctionField.Determination
-public import TauCeti.AlgebraicGeometry.Birational.PartialIso
-public import TauCeti.AlgebraicGeometry.Birational.InversePartialIso
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
+import TauCeti.AlgebraicGeometry.Birational.FunctionField.Determination
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.AlgebraicGeometry.Birational.InversePartialIso
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 
 /-!
 # Topological degree one

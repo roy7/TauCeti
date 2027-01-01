@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Frequency.Multiplier
-public import TauCeti.Analysis.Pseudodifferential.UniformSobolev
-public import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
+import TauCeti.Analysis.Pseudodifferential.UniformSobolev
+import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
 import TauCeti.Analysis.Distribution.TemperateGrowth
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Frequency multipliers are not compact on the whole space

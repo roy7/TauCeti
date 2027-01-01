@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Basic
 public import Mathlib.CategoryTheory.Triangulated.Rotate
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cone triangles of curved differential graded right modules

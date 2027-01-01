@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.ZMod
-public import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
-public import TauCeti.Data.ZMod.OrderOf
-public import TauCeti.Data.ZMod.Pow
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import TauCeti.Data.ZMod.OrderOf
+import TauCeti.Data.ZMod.Pow
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
 
 /-!
 # Rader's reduction of a discrete Fourier transform of prime length

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.IteratedFDeriv
+import TauCeti.Analysis.Complex.Wirtinger.IteratedFDeriv
 public import TauCeti.Analysis.Holder.OpenSet.Comp.Left
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.Analysis.Calculus.DiffContOnCl
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Analysis.Holder.Bilinear
 import TauCeti.Analysis.Holder.OpenSet.Zero
 import TauCeti.Analysis.Holder.OpenSet.Compact
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
 
 /-!
 # The Cauchy–Riemann operator and its conjugate on the Hölder space `C^{1,α}(Ω)`

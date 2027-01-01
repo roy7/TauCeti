@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Matching.Capacitated
 public import TauCeti.Combinatorics.Network.AuxiliaryTerminals.Basic
+public import TauCeti.Combinatorics.Network.Flow
 
 /-!
 # The flow network of a bipartite multigraph

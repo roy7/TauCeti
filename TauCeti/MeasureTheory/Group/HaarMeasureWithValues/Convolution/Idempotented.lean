@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
 public import TauCeti.RingTheory.Idempotented.Basic
-public import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
+import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
+public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The Hecke algebra is idempotented

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.LinearAlgebra.Determinant.SMul
+public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
+public import TauCeti.Algebra.Module.Lattice
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Symplectic lattices with an adjoint order action

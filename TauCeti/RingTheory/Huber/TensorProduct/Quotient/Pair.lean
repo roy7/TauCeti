@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Map.Pair
-public import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Basic
+import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Basic
 public import TauCeti.RingTheory.Huber.TensorProduct.Symmetry
 public import TauCeti.RingTheory.Huber.QuotientMapping
 
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Topology.Algebra.Ring.Subring
 
 /-!
 # Quotient mappings of completed tensor products of Huber pairs

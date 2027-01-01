@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Degree
-public import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Etale
-public import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Surjective
+import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Etale
+import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Surjective
 import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
 import TauCeti.AlgebraicGeometry.RationalPoint.Finite.Affine
+public import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Basic
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Finiteness and degree of the Lang map

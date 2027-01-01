@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Faithful
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Faithful
 import TauCeti.Algebra.Bialgebra.GroupLike.Descent
 import Mathlib.FieldTheory.Perfect
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Functoriality
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
 
 /-!
 # Descent of geometric character maps over perfect fields

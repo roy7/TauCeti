@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.WeightedVariance
+import TauCeti.Algebra.BigOperators.Finset.WeightedVariance
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.BigOperators.Option
 import Mathlib.Tactic.FieldSimp
@@ -13,6 +13,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Algebra.BigOperators.Field
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Squared deviations from a finite mean

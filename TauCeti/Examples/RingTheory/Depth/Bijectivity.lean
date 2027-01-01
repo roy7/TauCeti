@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Depth.Bijectivity
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.Depth.Bijectivity
+import TauCeti.RingTheory.MvPolynomial.Ideal
 public import Mathlib.RingTheory.Regular.Flat
 import TauCeti.RingTheory.Localization.Module
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Sharpness of the depth-two bijectivity criterion

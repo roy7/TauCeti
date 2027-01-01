@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Map
 public import TauCeti.RepresentationTheory.Smooth.Center.Level
 public import TauCeti.RepresentationTheory.Smooth.CoefficientChange
+import Mathlib.CategoryTheory.Center.Preadditive
 
 /-!
 # Change of coefficients for the smooth centre

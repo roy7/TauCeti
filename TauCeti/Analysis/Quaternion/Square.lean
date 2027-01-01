@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import TauCeti.Analysis.Quaternion.QuotientDeriv
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The quaternionic square map and one-sided quotient derivatives

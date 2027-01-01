@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.Approximation
+import TauCeti.FieldTheory.FunctionField.Place.Completion.Approximation
 import TauCeti.FieldTheory.FunctionField.Place.Matrix
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CoefficientLattice
+public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
 
 /-!
 # Simultaneous approximation of completed frames

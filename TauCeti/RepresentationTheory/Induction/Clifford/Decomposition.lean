@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
-public import TauCeti.RepresentationTheory.Induction.Clifford.Multiplicity
-public import TauCeti.RepresentationTheory.Induction.Clifford.Orbit.Index
+import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import TauCeti.RepresentationTheory.Induction.Clifford.Multiplicity
+import TauCeti.RepresentationTheory.Induction.Clifford.Orbit.Index
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Automorphism
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Simple.Basic
+public import TauCeti.RepresentationTheory.Induction.Inertia
+public import TauCeti.RepresentationTheory.CharacterTable.Table
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.AsModule
 
 /-!
 # The character form of Clifford's theorem

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Distributions.Geometric.Basic
 
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import Mathlib.Probability.Distributions.Geometric
+public import TauCeti.Probability.GeneratingFunction
 
 /-!
 # Observable formulas for the geometric distribution

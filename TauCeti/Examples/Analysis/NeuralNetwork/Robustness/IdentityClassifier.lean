@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.Robustness.Affine
+import TauCeti.Analysis.NeuralNetwork.Robustness.Affine
 import TauCeti.Order.CompleteLattice.Basic
+public import TauCeti.Analysis.NeuralNetwork.Robustness.Margin
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Certified radii of the identity classifier of the plane

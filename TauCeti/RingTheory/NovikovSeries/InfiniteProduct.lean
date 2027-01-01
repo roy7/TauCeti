@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.Northcott
 public import TauCeti.RingTheory.NovikovSeries.Functoriality
-public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+import TauCeti.RingTheory.NovikovSeries.TopologicalRing
 public import Mathlib.Topology.Algebra.InfiniteSum.Group
 
 /-!

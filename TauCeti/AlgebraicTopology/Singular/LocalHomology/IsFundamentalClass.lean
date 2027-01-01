@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Fundamental classes with coefficients in a ring

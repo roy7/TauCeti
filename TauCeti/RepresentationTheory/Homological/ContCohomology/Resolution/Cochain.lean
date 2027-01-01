@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Homogeneous cochains in the total coinduced resolution

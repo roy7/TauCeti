@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regular levels on an open set

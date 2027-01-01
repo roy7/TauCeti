@@ -9,7 +9,9 @@ public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Basic
 import Mathlib.Analysis.Convex.Cone.Extension
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.Analysis.Convex.Extreme
-public import TauCeti.Analysis.Convex.KreinMilman
+import TauCeti.Analysis.Convex.KreinMilman
+public import Mathlib.Analysis.Convex.Extreme
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # States of an Archimedean cone and pure states

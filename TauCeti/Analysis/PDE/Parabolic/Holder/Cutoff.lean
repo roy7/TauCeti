@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Smooth
+import TauCeti.Analysis.PDE.Parabolic.Holder.Smooth
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Interpolation
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Smooth cutoffs on parabolic cylinders

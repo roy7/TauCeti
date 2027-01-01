@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Pi.Lemmas
-public import TauCeti.Logic.Function.Extend
+import TauCeti.Logic.Function.Extend
 
 /-!
 # Post-composition with a monoid homomorphism, one-point families and restriction

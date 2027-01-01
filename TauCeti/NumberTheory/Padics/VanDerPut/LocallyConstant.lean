@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.VanDerPut.Basic
-public import TauCeti.NumberTheory.Padics.QuotientTower
+import TauCeti.NumberTheory.Padics.QuotientTower
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Finite van der Put expansions

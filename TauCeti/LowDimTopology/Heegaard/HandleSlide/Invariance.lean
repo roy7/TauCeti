@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Cancellation
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.HatDifferential
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Invariance of the hat homology under a handle slide through a basepoint region

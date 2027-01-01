@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
-public import TauCeti.CategoryTheory.Monoidal.Closed.Swap
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.CategoryTheory.Monoidal.Closed.Swap
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct
 public import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
 

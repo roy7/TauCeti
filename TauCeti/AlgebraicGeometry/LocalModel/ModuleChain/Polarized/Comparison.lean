@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.Adjoint
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Comparing two polarizations of a periodic system

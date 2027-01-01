@@ -11,6 +11,7 @@ import TauCeti.AlgebraicTopology.Persistence.Decomposition
 import TauCeti.AlgebraicTopology.Persistence.ImageModule
 import TauCeti.Basic.PEquiv
 import Mathlib.LinearAlgebra.Dimension.DivisionRing
+import TauCeti.Data.EReal.Dist
 
 /-!
 # The interleaving distance is at most the bottleneck distance

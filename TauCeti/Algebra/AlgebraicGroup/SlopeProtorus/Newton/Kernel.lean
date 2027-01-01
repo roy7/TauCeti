@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Rational
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Regular
 import TauCeti.Algebra.AlgebraicGroup.Product.Homomorphism
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.SlopeSpace.Basic
 import TauCeti.Algebra.Bialgebra.Hom.Basic
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
+import TauCeti.Algebra.AlgebraicGroup.Product
 
 /-!
 # Classes with trivial Newton morphism

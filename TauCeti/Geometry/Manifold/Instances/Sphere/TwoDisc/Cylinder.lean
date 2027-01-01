@@ -5,12 +5,20 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Sphere.TwoDisc.Complement
+import TauCeti.Geometry.Manifold.Instances.Sphere.TwoDisc.Complement
 import TauCeti.Data.Set.Pairwise
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.DiscConfiguration
 import TauCeti.Geometry.Diffeomorphism.Sphere.Homogeneity
 import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.DiscComplement
+import TauCeti.Geometry.Manifold.Instances.OpenBall.Diffeomorph
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Diffeomorphism.Sphere
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Topology.Sets.Opens.Prod
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The complement of two supplied smooth discs in a sphere

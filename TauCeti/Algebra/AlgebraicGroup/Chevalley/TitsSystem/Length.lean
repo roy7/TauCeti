@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.TitsSystem.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Length
+import TauCeti.GroupTheory.TitsSystem.Coxeter
+public import TauCeti.GroupTheory.TitsSystem.Length
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.GroupTheory.Coxeter.Length
 
 /-!
 # Tits word length and root inversions for a Chevalley datum

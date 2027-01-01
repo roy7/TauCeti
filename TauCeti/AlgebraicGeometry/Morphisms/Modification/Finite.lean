@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Contraction
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finite modifications with reduced source of normal integral schemes are isomorphisms

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.SobolevRealization
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.Continuation.SobolevRealization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.TrajectoryIndex
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator of the pair of pants capped at `1` is Fredholm

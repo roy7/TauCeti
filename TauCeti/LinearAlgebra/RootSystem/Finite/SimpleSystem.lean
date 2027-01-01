@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Geometry.Convex.Cone.Pointed
 public import Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import Mathlib.LinearAlgebra.QuadraticForm.Dual
 import TauCeti.Geometry.Convex.Cone.Basic
 import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
+public import Mathlib.LinearAlgebra.RootSystem.Reduced
 
 /-!
 # Simple systems of a finite root pairing over an ordered field

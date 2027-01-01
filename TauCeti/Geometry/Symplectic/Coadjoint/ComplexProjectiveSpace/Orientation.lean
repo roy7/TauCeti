@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.ComplexProjectiveSpace
-public import TauCeti.Geometry.Symplectic.Manifold.ComplexProjectiveSpace.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.ComplexProjectiveSpace.Orientation
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kirillov–Kostant–Souriau orientation of `CPⁿ`

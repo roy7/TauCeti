@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Localization
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.LongExactSequence
-public import TauCeti.Algebra.Homology.ShortComplex.SerreClass
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.LongExactSequence
+import TauCeti.Algebra.Homology.ShortComplex.SerreClass
 public import TauCeti.CategoryTheory.Abelian.SerreClass.BoundedTorsion
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.CategoryTheory.Abelian.RightDerived
 
 /-!
 # Right derived functors modulo Serre classes

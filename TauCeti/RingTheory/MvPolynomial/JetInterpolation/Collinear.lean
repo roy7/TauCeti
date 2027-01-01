@@ -11,6 +11,7 @@ import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.InformationTheory.Coding.ReedSolomon
 import TauCeti.RingTheory.MvPolynomial.Harmonic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Double points on a line in the plane

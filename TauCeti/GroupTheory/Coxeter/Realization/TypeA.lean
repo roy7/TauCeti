@@ -8,9 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 public import TauCeti.GroupTheory.Coxeter.Realization.Demazure
 public import TauCeti.GroupTheory.Perm.Coxeter
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 import TauCeti.RepresentationTheory.PermutationModule
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.LinearAlgebra.Reflection
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `gl_n` realization of the Coxeter matrix of type `A_{n-1}`

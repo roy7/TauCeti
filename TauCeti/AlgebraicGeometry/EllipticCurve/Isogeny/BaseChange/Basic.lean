@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FunctionField
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of an isogeny

@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.RingTheory.Artinian.Defs
 public import Mathlib.RingTheory.Length
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 import TauCeti.Algebra.Category.FGModuleCat.Length
 import TauCeti.CategoryTheory.Abelian.HaradaSai
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # The nilpotency index of the radical of `mod A`

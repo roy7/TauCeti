@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Simplex.Ray
+import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Simplex.Ray
 import TauCeti.Analysis.Convex.Polyhedron.Facet
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Boundary
+import TauCeti.LinearAlgebra.AffineSpace.Ordered
 
 /-!
 # Stokes in a transverse triangle at a facet

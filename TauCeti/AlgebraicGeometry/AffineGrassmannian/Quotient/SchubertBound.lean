@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Chamber
 public import TauCeti.LinearAlgebra.RootSystem.Dominance
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.RelativePosition
 import TauCeti.CategoryTheory.Sites.Subsheaf
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # The part of the loop Grassmannian bounded by a coweight

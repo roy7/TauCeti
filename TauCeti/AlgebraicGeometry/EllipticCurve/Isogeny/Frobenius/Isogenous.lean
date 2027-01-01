@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Composition
 import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
 -- Proof-only: `deg (1 - π) = #E(𝔽_q)`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.OneSubFrobenius.Degree
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.PowTrace
 
 /-!
 # Isogenous elliptic curves over a finite field have the same number of points

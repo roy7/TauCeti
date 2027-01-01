@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
+import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Raising
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Complex.UpperHalfPlane.ResToImagAxis
 import TauCeti.NumberTheory.ModularForms.QExpansion.BigO
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 
 /-!
 # Constant terms of Eisenstein series at the cusps

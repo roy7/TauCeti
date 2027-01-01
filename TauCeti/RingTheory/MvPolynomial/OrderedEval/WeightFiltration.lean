@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.OrderedEval
 public import TauCeti.RingTheory.MvPolynomial.WeightFiltration
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Ordered evaluation and natural weight filtrations

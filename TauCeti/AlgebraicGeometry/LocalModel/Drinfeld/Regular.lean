@@ -26,6 +26,10 @@ import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.AlgebraicGeometry.SpecialFiber.Normal
 import TauCeti.RingTheory.Flat.NonZeroDivisors
 import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Flatness, normality and regularity of the Drinfeld local model

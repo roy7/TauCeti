@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
 import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
+public import TauCeti.NumberTheory.QuadraticForm.Global.LocalRealization
+public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Algebra.FiniteSupport.Basic
 
 /-!
 # Realizing ternary global invariants

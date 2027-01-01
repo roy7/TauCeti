@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
 public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
 import TauCeti.Algebra.Homology.ModuleCat.FlatCycles
 import TauCeti.Algebra.Homology.ShortComplex.Exact
 import TauCeti.Algebra.Homology.ShortComplex.Flat
+public import TauCeti.Algebra.Homology.Split
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The Künneth short exact sequence

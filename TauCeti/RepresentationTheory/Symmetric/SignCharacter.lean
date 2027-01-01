@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Perm.Sign
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
-public import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
+import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
 public import TauCeti.GroupTheory.Perm.Coxeter
 public import TauCeti.GroupTheory.Perm.SumCongr
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic

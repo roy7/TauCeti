@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Basic
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
 import TauCeti.LinearAlgebra.Matrix.Range
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Positions are conjugate under the unitary group

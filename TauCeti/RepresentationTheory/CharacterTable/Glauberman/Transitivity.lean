@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Composition
 import TauCeti.GroupTheory.Solvable.Composition.Series
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Independence
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Step
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Transitivity of Glauberman's construction

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Linear
+import TauCeti.Algebra.Homology.DerivedCategory.Linear
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Linear
+import TauCeti.Algebra.Homology.Monoidal.Linear
+public import Mathlib.Algebra.Homology.DerivedCategory.Linear
 
 /-!
 # The derived tensor product is linear in each variable

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
 import TauCeti.Analysis.Calculus.ContDiff.TimeReparametrization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth metric families near an interior time

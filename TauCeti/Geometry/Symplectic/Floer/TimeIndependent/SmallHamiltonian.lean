@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FDeriv.Prod
@@ -19,6 +19,8 @@ import TauCeti.Analysis.Fourier.MixedWirtinger
 import TauCeti.Analysis.Fourier.Wirtinger
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Geometry.Symplectic.CompatibleMetric
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Floer cylinders and strips of small autonomous Hamiltonians are time-independent

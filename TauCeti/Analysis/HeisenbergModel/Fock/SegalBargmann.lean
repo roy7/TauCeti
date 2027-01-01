@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.Schroedinger
 public import TauCeti.Analysis.HeisenbergModel.Fock.UnitaryRepresentation
-public import TauCeti.Analysis.HeisenbergModel.StoneVonNeumann
+import TauCeti.Analysis.HeisenbergModel.StoneVonNeumann
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Segal–Bargmann transform

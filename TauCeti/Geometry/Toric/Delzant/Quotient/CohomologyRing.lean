@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.Graded
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
 public import TauCeti.Geometry.Toric.Delzant.Quotient.StanleyReisner
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The facet ring maps to the cohomology ring of a Delzant toric manifold

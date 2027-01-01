@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Density
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Density
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The Duistermaat–Heckman density over a countable family of sections

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IntegralForm
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IntegralForm
 public import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Algebra.Algebra.Subalgebra.Pointwise
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
@@ -17,6 +17,7 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Triangular
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Verma
 import TauCeti.RingTheory.Ideal.Quotient.Defs
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The Weyl module over the integral form, by generators and relations

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Family
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Family
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Volume
+import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # The relative volume of a family of immersions

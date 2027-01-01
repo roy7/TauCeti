@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
 import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
 import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Shift
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The cohomology of derived tensor products is a homological functor

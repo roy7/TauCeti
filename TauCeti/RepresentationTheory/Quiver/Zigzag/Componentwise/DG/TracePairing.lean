@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Wentao Li
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.DG.Projective
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.WeightedTrace
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.WeightedTrace
 
 /-!
 # Unit-weighted pairings between zero-DG vertex projectives

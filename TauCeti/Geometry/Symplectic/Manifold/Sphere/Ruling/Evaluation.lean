@@ -13,6 +13,9 @@ import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Compactness
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Regularity
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The evaluation map of the ruling classes of `S² × S²`

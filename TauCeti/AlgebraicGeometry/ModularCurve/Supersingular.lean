@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Supersingular.FrobeniusKernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Supersingular.FrobeniusKernel
 public import TauCeti.AlgebraicGeometry.ModularCurve.FullLevel
 public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Supersingular.Basic
 
 /-!
 # Level structures on a supersingular elliptic curve

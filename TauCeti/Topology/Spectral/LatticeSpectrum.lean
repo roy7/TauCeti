@@ -8,7 +8,9 @@ module
 public import Mathlib.Order.PrimeSeparator
 import TauCeti.Order.PFilter.Map
 public import TauCeti.Topology.Sets.CompactOpens
-public import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.PatchCriterion
+public import Mathlib.Topology.Spectral.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # The spectrum of a bounded distributive lattice

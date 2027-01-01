@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Compact.Basic
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.SpecialOrthogonal
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Compact.Basic
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.SpecialOrthogonal
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Compactness of special orthogonal groups over local fields

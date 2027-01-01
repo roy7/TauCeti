@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntCohomology
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
 import TauCeti.Topology.Homotopy.Product
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Basic
 
 /-!
 # Poincaré duals of classes carried by a subset

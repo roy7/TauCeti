@@ -7,9 +7,13 @@ module
 
 import TauCeti.Data.ZMod.Four
 public import TauCeti.Data.ZMod.MulCastHom
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.ZModFourLift
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The mod-two Bockstein in degree one

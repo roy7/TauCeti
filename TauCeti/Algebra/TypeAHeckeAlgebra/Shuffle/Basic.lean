@@ -9,6 +9,11 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
 import TauCeti.Data.Finset.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.GroupTheory.Perm.Support.Disjoint
 
 /-!
 # The shuffle module of the type-A Hecke algebra

@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FundamentalClass
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
+import TauCeti.Analysis.Complex.RiemannSurface.FundamentalClass
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Topology.Perfect
+import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Degree.Global
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The mapping degree of a holomorphic map between compact Riemann surfaces

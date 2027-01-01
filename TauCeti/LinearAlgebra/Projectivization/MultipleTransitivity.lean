@@ -7,13 +7,14 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
-public import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
 import TauCeti.LinearAlgebra.Projectivization.Action
 import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.LinearAlgebra.Projectivization.Collinear
 import TauCeti.LinearAlgebra.Projectivization.Independence
+public import Mathlib.LinearAlgebra.Projectivization.Action
 
 /-!
 # Double and triple transitivity on projective spaces

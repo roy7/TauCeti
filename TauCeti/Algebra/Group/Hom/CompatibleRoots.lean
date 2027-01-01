@@ -10,10 +10,11 @@ public import Mathlib.Algebra.Group.Subgroup.Defs
 public import Mathlib.Algebra.Group.TypeTags.Basic
 public import Mathlib.Data.PNat.Basic
 public import Mathlib.Data.Rat.Lemmas
-public import TauCeti.GroupTheory.Divisible.Rat
+import TauCeti.GroupTheory.Divisible.Rat
 
 import Mathlib.Data.Int.Cast.Lemmas
 import TauCeti.Data.Rat.NumDenDvd
+public import Mathlib.GroupTheory.Divisible
 
 /-!
 # Homomorphisms from `ℚ` attached to compatible systems of roots

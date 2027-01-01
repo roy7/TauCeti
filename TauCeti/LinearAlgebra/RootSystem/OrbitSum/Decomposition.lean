@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Component
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Component
 public import TauCeti.LinearAlgebra.RootSystem.Pi
 
 import TauCeti.LinearAlgebra.RootSystem.Component.Decomposition
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+public import TauCeti.LinearAlgebra.RootSystem.Component.Cycle
 
 /-!
 # The decomposition of an orbit-sum fold over the component cycles

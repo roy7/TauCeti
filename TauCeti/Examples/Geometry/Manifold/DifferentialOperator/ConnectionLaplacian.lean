@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Circle
+import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Circle
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.ExternalTensor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.ExternalTensor
 
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExternalTensor
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for the connection Laplacian and the two symbol conventions

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Field
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Evaluation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evaluation of tangent endomorphism fields

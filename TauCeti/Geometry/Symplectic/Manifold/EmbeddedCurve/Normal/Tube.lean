@@ -7,15 +7,19 @@ module
 
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.ThomClass
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
-public import TauCeti.Topology.VectorBundle.Complex.Orientation
+import TauCeti.Topology.VectorBundle.Complex.Orientation
 public import TauCeti.Topology.VectorBundle.Thom.IntegralCoefficients
 import TauCeti.Geometry.Manifold.Complex.CoordinateDisc
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.Tube
 import TauCeti.Topology.VectorBundle.Orientation.ComplexFiber
 import TauCeti.Topology.VectorBundle.Thom.Tube.Frame
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal tube of an embedded pseudoholomorphic curve and the complex orientations

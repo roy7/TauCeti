@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Basic.Real.Sign
 public import TauCeti.Geometry.Manifold.Current.Mass.Polar
-public import TauCeti.Geometry.Manifold.Current.SmulLeft
+import TauCeti.Geometry.Manifold.Current.SmulLeft
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 import TauCeti.Basic.Real.Sign

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Bandit.PrefixSum
+import TauCeti.Probability.Bandit.PrefixSum
 public import Mathlib.Probability.Distributions.Bernoulli
 
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Moments.SubGaussian.Basic
+public import TauCeti.Probability.Bandit.Stochastic
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # Bandits with bounded rewards

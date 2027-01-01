@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 import Mathlib.RingTheory.Ideal.Nonunits
 import Mathlib.RingTheory.Valuation.Integral
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Meromorphic functions holomorphic on a subset of a Riemann surface

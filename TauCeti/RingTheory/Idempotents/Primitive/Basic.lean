@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.Group.Idempotent
+import TauCeti.Algebra.Group.Idempotent
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 import TauCeti.Algebra.Ring.Idempotent.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Primitive idempotents

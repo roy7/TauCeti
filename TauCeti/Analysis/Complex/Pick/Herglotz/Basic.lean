@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.Pick.Nevanlinna
 import TauCeti.Basic.Complex.Basic
 import TauCeti.Basic.Complex.OfRealSub
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Herglotz representation on the upper half-plane in resolvent convention

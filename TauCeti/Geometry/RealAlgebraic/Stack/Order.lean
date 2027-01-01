@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
-public import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Basic
+import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Basic
+public import TauCeti.RingTheory.Polynomial.SquarefreeBasis
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ambient polynomial orders on sectors

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.KilledByRank
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Convolution
+import TauCeti.Algebra.AlgebraicGroup.KilledByRank
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Convolution
 public import Mathlib.RingTheory.Etale.Basic
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.LocalProperties.Invertible
 import Mathlib.RingTheory.Smooth.Fiber
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Unramified
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # The rank annihilates the cotangent space of a finite flat commutative group

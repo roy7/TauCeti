@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 public import Mathlib.GroupTheory.GroupAction.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.GroupTheory.GroupAction.Quotient
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Uniform laws from finite transitive actions

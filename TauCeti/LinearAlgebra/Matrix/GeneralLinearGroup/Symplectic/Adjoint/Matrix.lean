@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Symplectic.Cartan.Basis
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Adjoint.Basic
+import TauCeti.LinearAlgebra.BilinearForm.OrthonormalBasis
 
 /-!
 # The adjoint action of `Sp(2n, ℝ)` as matrices

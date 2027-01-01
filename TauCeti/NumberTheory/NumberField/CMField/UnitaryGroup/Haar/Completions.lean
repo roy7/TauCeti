@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Completions
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Completions
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.MeasureTheory.Group.MapRestrict
 import TauCeti.NumberTheory.NumberField.CMField.UnimodularHermitian
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Unimodular
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Unitary groups over the completions at finitely many places are unimodular

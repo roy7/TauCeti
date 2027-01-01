@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Module
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Evaluation
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Evaluation
 import TauCeti.GroupTheory.GroupExtension.Basic
+public import Mathlib.RingTheory.SimpleModule.Isotypic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recovering intertwiners from Clifford multiplicities

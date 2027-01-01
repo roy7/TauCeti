@@ -10,6 +10,9 @@ public import TauCeti.Combinatorics.Words.Mechanical.Basic
 public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Dynamics.Rotation.Orbit
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The factor complexity of mechanical words

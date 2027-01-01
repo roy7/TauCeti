@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.LinearAlgebra.Basis.Fin
 import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
 import Mathlib.Data.Int.Interval
 import TauCeti.LinearAlgebra.Basis.Fin
 import TauCeti.LinearAlgebra.BilinearForm.Condensation

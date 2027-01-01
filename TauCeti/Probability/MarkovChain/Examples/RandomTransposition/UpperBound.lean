@@ -15,6 +15,9 @@ import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.Eigenvalue
 import TauCeti.RepresentationTheory.Symmetric.Specht.SumOfSquares
+import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Diaconis–Shahshahani upper bound for random transpositions

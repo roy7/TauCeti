@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Lazard
-public import TauCeti.Analysis.MvPolynomial.Lazard.RootFactorization
-public import TauCeti.RingTheory.MvPolynomial.Lazard.Map
+import TauCeti.Analysis.Polynomial.Puiseux.Lazard
+import TauCeti.Analysis.MvPolynomial.Lazard.RootFactorization
+import TauCeti.RingTheory.MvPolynomial.Lazard.Map
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Constructed Lazard root multisets

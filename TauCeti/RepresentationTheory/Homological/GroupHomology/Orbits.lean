@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.DirectSums
+import TauCeti.RepresentationTheory.Homological.GroupHomology.DirectSums
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
-public import TauCeti.RepresentationTheory.OfMulAction.Coinvariants
-public import TauCeti.RepresentationTheory.Rep.Permutation.Coproduct
+import TauCeti.RepresentationTheory.OfMulAction.Coinvariants
+import TauCeti.RepresentationTheory.Rep.Permutation.Coproduct
 import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homology of permutation representations

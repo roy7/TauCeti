@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Compactification
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Transverse
+import TauCeti.Geometry.Manifold.Morse.Gluing.Transverse
 import Mathlib.Topology.Order.IsLocallyClosed
 import TauCeti.Geometry.Manifold.Boundary.LocalModels
 import TauCeti.Geometry.Manifold.Morse.Bott.LevelCrossing
 import TauCeti.Topology.LocallyClosed
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Broken index-two trajectories are limits of unbroken ones

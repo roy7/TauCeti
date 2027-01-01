@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.Analysis.MellinTransform.Beta
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # Upper Mellin tails

@@ -8,6 +8,9 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.InteriorPenalty.Error
 public import TauCeti.NumericalAnalysis.Galerkin.DirichletProblem
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Duality for the symmetric interior penalty method

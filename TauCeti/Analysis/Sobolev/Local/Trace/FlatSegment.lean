@@ -8,10 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.Topology.Algebra.Module.ClosedSubmodule
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.FlatTrace
-public import TauCeti.Analysis.Sobolev.Local.HalfPlane
-public import TauCeti.Analysis.Sobolev.Local.W1p.HalfDisc
+import TauCeti.Analysis.Sobolev.Local.HalfPlane
+import TauCeti.Analysis.Sobolev.Local.W1p.HalfDisc
 public import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc
 import Mathlib.Analysis.LocallyConvex.Separation
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Complex
+public import TauCeti.Analysis.Sobolev.Local.Norm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary values on the real axis of local Sobolev maps on half-discs

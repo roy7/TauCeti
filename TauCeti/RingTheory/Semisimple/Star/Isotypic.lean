@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.Star.Orthogonal
-public import TauCeti.Algebra.Star.Basic
-public import TauCeti.RingTheory.Semisimple.CenterDimension
+import TauCeti.Algebra.Star.Basic
+import TauCeti.RingTheory.Semisimple.CenterDimension
+public import Mathlib.RingTheory.SimpleModule.Isotypic
 
 /-!
 # Proper involutions preserve the simple factors of a semisimple ring

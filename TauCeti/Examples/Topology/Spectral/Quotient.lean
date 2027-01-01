@@ -8,6 +8,12 @@ module
 import TauCeti.Topology.Spectral.Limits.Basic
 import TauCeti.Topology.Spectral.Quotient
 import Mathlib.Topology.Compactification.OnePoint.Basic
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Checks and sharpness examples for spectral and locally spectral quotients

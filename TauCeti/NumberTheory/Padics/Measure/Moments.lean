@@ -7,11 +7,12 @@ module
 
 public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
 public import Mathlib.RingTheory.PowerSeries.Binomial
-public import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
 public import TauCeti.NumberTheory.Padics.Measure.Weight
 public import TauCeti.RingTheory.PowerSeries.MahlerDerivation
 import Mathlib.RingTheory.Polynomial.Tower
 import TauCeti.Topology.ContinuousMap.Polynomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Moments of measures on `ℤ_p` and the Amice transform

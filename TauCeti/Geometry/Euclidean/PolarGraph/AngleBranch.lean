@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
-public import TauCeti.Analysis.Calculus.Gradient
-public import TauCeti.Analysis.Complex.Coordinates
-public import TauCeti.Analysis.SpecialFunctions.Complex.Log.Deriv
+import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Complex.Coordinates
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Deriv
 public import TauCeti.Geometry.Euclidean.PolarGraph.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A local logarithmic angle branch for the helicoid

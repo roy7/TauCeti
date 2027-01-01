@@ -10,13 +10,14 @@ public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.RingTheory.Filtration
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.Valuation.RamificationGroup
-public import TauCeti.Algebra.Group.Subgroup.FiniteFiltration
-public import TauCeti.Algebra.Ring.Action.End
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.RingTheory.Ideal.Inertia
+import TauCeti.Algebra.Group.Subgroup.FiniteFiltration
+import TauCeti.Algebra.Ring.Action.End
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.Ideal.Inertia
 public import TauCeti.RingTheory.Ideal.RamificationGroup
-public import TauCeti.RingTheory.LocalRing.Pointwise
+import TauCeti.RingTheory.LocalRing.Pointwise
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The ramification filtration of a group acting on a local ring

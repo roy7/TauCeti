@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
 import TauCeti.NumberTheory.NumberField.CMField.Extension
 import TauCeti.NumberTheory.NumberField.Cyclotomic.InfinitePlace.PrimitiveRoot
 import TauCeti.NumberTheory.NumberField.Cyclotomic.LocalDegree
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # CM extensions with divisible local degrees

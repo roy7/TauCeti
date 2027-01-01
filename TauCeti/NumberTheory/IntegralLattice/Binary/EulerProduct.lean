@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Prime.Basic
+import TauCeti.Data.Nat.Prime.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Binary.Character
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.DirichletEulerProduct
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.DirichletEulerProduct
 import TauCeti.NumberTheory.LSeries.Quadratic.Character
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # The ordered Euler product of a binary lattice at `s = 1`

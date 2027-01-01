@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.Lorentz
+import TauCeti.Analysis.Normed.Interpolation.Lorentz
+public import TauCeti.Analysis.Normed.Interpolation.Lebesgue
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
+public import TauCeti.MeasureTheory.Function.Lorentz
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The normed weak Lebesgue space

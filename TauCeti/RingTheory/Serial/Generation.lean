@@ -9,6 +9,11 @@ public import TauCeti.RingTheory.Jacobson.Semiperfect
 public import TauCeti.RingTheory.Serial.Basic
 import TauCeti.RingTheory.Idempotents.Semiperfect
 import TauCeti.RingTheory.Uniserial.Radical
+import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Local
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.Idempotents.Module
 
 /-!
 # Generation by uniserial submodules

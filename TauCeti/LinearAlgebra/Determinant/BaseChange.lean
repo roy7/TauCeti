@@ -8,6 +8,8 @@ module
 public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.Determinant.Line
 import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Extension of scalars of determinant lines

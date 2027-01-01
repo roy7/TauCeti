@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
-public import TauCeti.NumberTheory.LocalField.RootCount.Volume
+import TauCeti.NumberTheory.LocalField.RootCount.Volume
+import TauCeti.NumberTheory.LocalField.RootCount.Fibre
+public import TauCeti.MeasureTheory.Group.LocalFieldScaling
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 
 /-!
 # The local fibre count for counted subextensions

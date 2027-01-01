@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 public import Mathlib.FieldTheory.Relrank
-public import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 
 /-!
 # Degrees of composita of intermediate fields

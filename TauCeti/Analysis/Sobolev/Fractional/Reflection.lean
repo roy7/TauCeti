@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.Trace.Reflection.Lp
 
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.Measure.Prod
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Even reflection of fractional Sobolev functions across a hyperplane

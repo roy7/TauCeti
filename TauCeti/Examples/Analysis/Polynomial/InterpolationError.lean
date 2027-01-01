@@ -17,6 +17,8 @@ import TauCeti.Analysis.Polynomial.InterpolationError
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Interpolation
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Nodal
 import TauCeti.LinearAlgebra.Lagrange
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of the Lagrange interpolation error

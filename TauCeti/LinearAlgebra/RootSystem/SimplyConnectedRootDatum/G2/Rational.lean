@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Positive
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Positive roots of the rational G₂ system

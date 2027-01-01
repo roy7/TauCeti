@@ -7,14 +7,15 @@ module
 
 public import TauCeti.Algebra.Lie.Killing.Basic
 public import TauCeti.Algebra.Lie.Killing.SymmetricAlgebra
-public import TauCeti.Algebra.Lie.Weights.Borel
+import TauCeti.Algebra.Lie.Weights.Borel
 public import TauCeti.Algebra.Lie.Weights.InvariantForm
 public import TauCeti.Algebra.Lie.Weights.Projection
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 import TauCeti.Algebra.Lie.InvariantForm.Basic
 import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restricting polynomial functions on a Killing Lie algebra to a Cartan subalgebra

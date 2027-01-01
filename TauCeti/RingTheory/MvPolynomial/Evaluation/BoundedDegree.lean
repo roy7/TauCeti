@@ -8,8 +8,8 @@ module
 public import Mathlib.FieldTheory.Finite.Polynomial
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.LinearAlgebra.Matrix.Adjugate
-public import TauCeti.Algebra.MvPolynomial.Degrees
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.Algebra.MvPolynomial.Degrees
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
 
 /-!
 # Polynomial tests with a degree bound

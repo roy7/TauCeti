@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.UniversalEnveloping
-public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Geometry.Lie.Adjoint.Basic
+import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Geometry.Lie.Adjoint.Basic
 public import TauCeti.Geometry.Lie.Distribution.Basic
 public import TauCeti.Geometry.Lie.InvariantVectorField.Smooth
 import TauCeti.Algebra.Lie.UniversalEnveloping.Range
 import TauCeti.Geometry.Lie.InvariantVectorField.RightTranslationDeriv
-import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+public import TauCeti.Geometry.Lie.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # The enveloping algebra as distributions supported at the identity

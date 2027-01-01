@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Integral.Bochner.PeriodicStrip
 import TauCeti.MeasureTheory.Measure.BubblingSet
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # Compactness of Floer trajectories off finitely many bubbling points

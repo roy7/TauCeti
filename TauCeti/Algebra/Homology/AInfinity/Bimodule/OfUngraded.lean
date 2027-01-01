@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.ForgetGrading
-public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
+import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.OfUngraded
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer gradings of ungraded `A∞` bimodules in characteristic two

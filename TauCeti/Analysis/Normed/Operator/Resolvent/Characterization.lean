@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Characterization
+import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Characterization
+import TauCeti.LinearAlgebra.LinearPMap.SmulSub
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Topology.Algebra.Module.LinearPMap
 
 /-!
 # Resolvent points of partial linear maps on normed spaces

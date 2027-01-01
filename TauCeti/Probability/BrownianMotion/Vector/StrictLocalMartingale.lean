@@ -23,6 +23,7 @@ import TauCeti.Probability.Process.Exit.Exhaustion
 import TauCeti.Probability.Process.HittingTime
 import TauCeti.Probability.Process.LocalProperty
 import TauCeti.Probability.Process.TimeAverage
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Newtonian kernel along Brownian motion is a strict local martingale

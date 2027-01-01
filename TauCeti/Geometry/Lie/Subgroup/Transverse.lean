@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.TangentFrame
 import TauCeti.Analysis.Normed.Algebra.Exponential.Projection
 import TauCeti.Analysis.Normed.Algebra.Exponential.RightCorrection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transversality at the identity

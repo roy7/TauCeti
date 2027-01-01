@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.Category
 public import TauCeti.Algebra.Homology.DG.Bimodule.Hom.Complex
-public import TauCeti.Algebra.Module.GradedModule.KoszulTwist.Algebra
+import TauCeti.Algebra.Module.GradedModule.KoszulTwist.Algebra
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
 

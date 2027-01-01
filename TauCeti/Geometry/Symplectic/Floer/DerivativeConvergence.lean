@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Equicontinuity
-public import TauCeti.Analysis.Complex.Wirtinger.SecondDerivative
+import TauCeti.Analysis.Calculus.Equicontinuity
+import TauCeti.Analysis.Complex.Wirtinger.SecondDerivative
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.Topology.UniformSpace.Equicontinuity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Convergence of the derivatives of Floer solutions

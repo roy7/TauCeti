@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LevyProcesses.Jump.Poisson
-public import TauCeti.Probability.LevyProcesses.Poisson.Basic
+import TauCeti.Probability.LevyProcesses.Jump.Poisson
+import TauCeti.Probability.LevyProcesses.Poisson.Basic
 public import TauCeti.Probability.Process.SimpleCountingPath
 import TauCeti.Probability.InfinitelyDivisible.Uniqueness
 import TauCeti.Probability.LevyProcesses.Jump.CountingPath
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+public import TauCeti.Probability.Process.Poisson.Filtered
+public import TauCeti.MeasureTheory.Measure.NNReal
 
 /-!
 # Examples: the jump measure of a Lévy process

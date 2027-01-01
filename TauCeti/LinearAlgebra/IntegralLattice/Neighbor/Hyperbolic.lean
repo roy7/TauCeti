@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
 public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Isotropic
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Neighbors become isometric after adding a hyperbolic plane

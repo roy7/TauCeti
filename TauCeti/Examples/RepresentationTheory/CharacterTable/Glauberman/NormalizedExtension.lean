@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.NormalizedExtension
+import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.NormalizedExtension
+public import Mathlib.GroupTheory.SemidirectProduct
+public import Mathlib.RepresentationTheory.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Checks for Gallagher's normalized extension

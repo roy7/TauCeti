@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
-public import TauCeti.AlgebraicGeometry.SpecialFiber.LinearEquivalence
+import TauCeti.AlgebraicGeometry.SpecialFiber.LinearEquivalence
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Divisor
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+public import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The special fibre of a regular model is numerically trivial

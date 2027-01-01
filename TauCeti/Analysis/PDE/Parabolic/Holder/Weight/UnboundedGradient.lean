@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Coefficient
+import TauCeti.Analysis.Holder.Coefficient
 public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Basic
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
@@ -15,6 +15,12 @@ import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Matrix.Contraction
 import TauCeti.Analysis.Matrix.QuadraticBounds
 import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+public import TauCeti.Analysis.Holder.Normed
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Weights whose logarithm has unbounded gradient

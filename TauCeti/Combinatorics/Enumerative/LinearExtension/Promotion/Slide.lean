@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.LinearExtension.Promotion.Basic
-public import TauCeti.Order.Minimal
+import TauCeti.Order.Minimal
 import Mathlib.Data.Fintype.EquivFin
 
 /-!

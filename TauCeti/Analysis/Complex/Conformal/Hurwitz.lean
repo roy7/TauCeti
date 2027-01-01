@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
-public import TauCeti.Analysis.Complex.Conformal.Rouche
-public import TauCeti.Analysis.Complex.IsolatedZero
-public import TauCeti.Analysis.Analytic.ZeroCount
+import TauCeti.Analysis.Complex.Conformal.Rouche
+import TauCeti.Analysis.Complex.IsolatedZero
+import TauCeti.Analysis.Analytic.ZeroCount
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Analysis.Complex.ContinuousLog.Circle
 import Mathlib.Topology.Algebra.IsUniformGroup.Basic
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Hurwitz's theorem

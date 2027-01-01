@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.LinearlyReductive
 import TauCeti.Algebra.Coalgebra.Basic
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Scheme
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The additive group is not linearly reductive

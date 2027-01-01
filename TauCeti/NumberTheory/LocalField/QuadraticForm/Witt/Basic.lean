@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Clifford
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
 import TauCeti.NumberTheory.LocalField.SquareClass
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Discriminant
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Witt classes over a nonarchimedean local field

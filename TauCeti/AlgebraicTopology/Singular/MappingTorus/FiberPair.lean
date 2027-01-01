@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cylinder
-public import TauCeti.Topology.MappingTorus.LocalProduct
+import TauCeti.Topology.MappingTorus.LocalProduct
 import Mathlib.Algebra.Order.Round
 import Mathlib.Analysis.Normed.Group.AddCircle
 import Mathlib.Topology.Algebra.Order.Floor
+public import TauCeti.Topology.MappingTorus.Basic
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The relative homology of a mapping torus modulo a fibre

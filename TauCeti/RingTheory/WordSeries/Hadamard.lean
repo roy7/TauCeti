@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.WordSeries.Recognizable
 public import TauCeti.RingTheory.WordSeries.Support
 public import Mathlib.LinearAlgebra.BilinearMap
 import Mathlib.LinearAlgebra.Matrix.Kronecker
+import TauCeti.Computability.Language
 
 /-!
 # Hadamard products of word series

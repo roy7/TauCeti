@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.PeriodicConfiguration
-public import TauCeti.Dynamics.Billiard.PeriodicPolygon
+import TauCeti.Dynamics.Billiard.PeriodicPolygon
 import TauCeti.Data.ZMod.FinEquiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The perimeter of a configuration and its critical points

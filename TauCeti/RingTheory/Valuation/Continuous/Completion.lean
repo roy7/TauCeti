@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Valuation.Continuous.Basic
-public import TauCeti.Topology.Algebra.Ring.Completion
+import TauCeti.Topology.Algebra.Ring.Completion
+public import Mathlib.Topology.Algebra.UniformRing
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Proper ideals supplied by continuous valuations survive completion

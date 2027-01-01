@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.GroupScheme
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.MultiplicativeGroup
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
-public import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
+import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
 
 /-!
 # The Lang map of a commutative group scheme over a finite field

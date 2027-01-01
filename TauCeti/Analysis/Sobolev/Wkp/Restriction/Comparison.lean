@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparing Sobolev functions on different domains and exponents

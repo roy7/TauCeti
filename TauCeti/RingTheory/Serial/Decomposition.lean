@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Serial.Essential
-public import TauCeti.RingTheory.Serial.Generation
-public import TauCeti.RingTheory.Serial.Opposite
+import TauCeti.RingTheory.Serial.Essential
+import TauCeti.RingTheory.Serial.Generation
+import TauCeti.RingTheory.Serial.Opposite
 import TauCeti.Algebra.Module.Submodule.Splitting
 import TauCeti.RingTheory.KrullSchmidt.DirectSum
 import TauCeti.Order.CompactlyGenerated
 import TauCeti.RingTheory.Jacobson.MulOpposite
+public import TauCeti.RingTheory.Serial.Basic
+import TauCeti.RingTheory.Uniserial.Radical
+import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.Order.MaximalDisjoint
+public import Mathlib.RingTheory.Length
+import TauCeti.Order.SupIndep
 
 /-!
 # Arbitrary modules over Nakayama rings

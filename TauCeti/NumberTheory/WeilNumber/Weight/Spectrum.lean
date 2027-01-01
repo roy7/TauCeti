@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.WeilNumber.Embedding
+import TauCeti.NumberTheory.WeilNumber.Embedding
 public import TauCeti.NumberTheory.WeilNumber.Pure
 
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
@@ -14,6 +14,9 @@ import TauCeti.Algebra.Polynomial.Splits
 import TauCeti.LinearAlgebra.Charpoly.Degree
 import TauCeti.LinearAlgebra.Charpoly.Inverse
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
+public import TauCeti.NumberTheory.WeilNumber.IotaWeight
+import TauCeti.LinearAlgebra.Charpoly.Roots
+public import Mathlib.RingTheory.TensorProduct.Free
 
 /-!
 # Real weights of a linear endomorphism

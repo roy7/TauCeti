@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Perfect.Basic
-public import TauCeti.RingTheory.KoszulComplex.MappingCone
+import TauCeti.RingTheory.KoszulComplex.MappingCone
 public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.RingTheory.KoszulComplex.Regrade
@@ -19,6 +19,7 @@ import TauCeti.LinearAlgebra.Pi
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.Flat.Localization
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # The Koszul object in the derived category of modules

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Triangulated.Orthogonal
-public import TauCeti.CategoryTheory.Localization.EssSurj
+import TauCeti.CategoryTheory.Localization.EssSurj
 import Mathlib.CategoryTheory.Adjunction.Unique
 import Mathlib.CategoryTheory.Limits.FullSubcategory
 import TauCeti.CategoryTheory.Localization.Predicate

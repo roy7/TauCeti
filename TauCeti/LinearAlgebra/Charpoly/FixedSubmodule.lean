@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.BaseChange
-public import TauCeti.Algebra.Polynomial.Reverse
-public import TauCeti.LinearAlgebra.Eigenspace.Semisimple
-public import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+import TauCeti.LinearAlgebra.FixedSubmodule
+public import Mathlib.LinearAlgebra.Semisimple
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The characteristic polynomial and the fixed submodule

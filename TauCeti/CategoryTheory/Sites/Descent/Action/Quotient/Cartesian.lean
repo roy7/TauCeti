@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
 
 /-!
 # The 2-fibre product of the projection to a quotient with itself

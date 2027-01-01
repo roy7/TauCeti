@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Bochner
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Bochner
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
-public import TauCeti.Probability.Distributions.Gaussian.Complexification.Embedding
+import TauCeti.Probability.Distributions.Gaussian.Complexification.Embedding
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
 
 /-!
 # Real-sign randomized constants of Gaussian complexifications

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Basic
 public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.Group
 import Mathlib.Data.Int.NatAbs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Primitive Dirichlet characters from prime-discriminant products

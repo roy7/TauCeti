@@ -8,10 +8,15 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 public import Mathlib.CategoryTheory.Limits.ConcreteCategory.WithAlgebraicStructures
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.Sets.Compacts
 
 import Mathlib.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+public import Mathlib.Topology.Sets.BaseChangeNhds
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Singular cohomology with compact supports

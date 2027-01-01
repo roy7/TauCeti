@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.CentralPoint
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.CentralPoint
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.BaseChange
+public import TauCeti.Algebra.Bialgebra.SemilinearAut
+public import TauCeti.Algebra.Bialgebra.ScalarConjugation
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Conjugation by a point over an extension

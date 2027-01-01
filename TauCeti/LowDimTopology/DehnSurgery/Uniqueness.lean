@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.DehnSurgery.Filling
-public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Isotopy
-public import TauCeti.LowDimTopology.SolidTorusNeighborhood.MatrixAction
+import TauCeti.LowDimTopology.SolidTorusNeighborhood.Isotopy
+import TauCeti.LowDimTopology.SolidTorusNeighborhood.MatrixAction
+public import TauCeti.Topology.Circle.MatrixAction
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Coprime
 
 /-!
 # Dehn fillings with gluings isotopic to linear ones depend only on the slope

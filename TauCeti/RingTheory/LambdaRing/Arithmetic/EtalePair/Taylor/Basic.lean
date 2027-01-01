@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Reexpansion
 
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
+public import TauCeti.RingTheory.AdicCompletion.Algebra
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The two Taylor maps of an étale algebra over a `Λ`-ring

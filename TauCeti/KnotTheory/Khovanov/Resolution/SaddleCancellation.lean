@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.DisjointUnion
 public import TauCeti.KnotTheory.Khovanov.Resolution.Split
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Birth and death cancellation at a PD saddle

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.AdicCompletion.Functoriality
 public import TauCeti.Algebra.Module.LinearMap.CompHom
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.ModuleSections
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
 import TauCeti.AlgebraicGeometry.AdicThickeningSystem.InfinitesimalFiberSections
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange

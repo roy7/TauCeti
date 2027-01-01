@@ -13,6 +13,7 @@ import TauCeti.Probability.Distributions.Gaussian.PDF
 import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Normalization
 import TauCeti.Probability.GaussianMarkov.FullConditional
 import TauCeti.Probability.MarkovRandomField.Brook
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian conditional specifications

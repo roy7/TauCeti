@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Antipode
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Commutation
-public import TauCeti.Algebra.Ring.Subgroup
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Antipode
+import TauCeti.Algebra.Lie.UniversalEnveloping.Commutation
+import TauCeti.Algebra.Ring.Subgroup
 public import Mathlib.Algebra.Ring.Subring.MulOpposite
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
+import TauCeti.RingTheory.Binomial
 
 /-!
 # Integral root–Cartan collection

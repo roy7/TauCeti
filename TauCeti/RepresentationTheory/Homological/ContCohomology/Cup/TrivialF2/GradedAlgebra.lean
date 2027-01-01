@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.DirectSum.Algebra
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Ring
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The graded mod-two continuous cohomology algebra

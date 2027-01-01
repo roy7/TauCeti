@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Derivative
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Derivative
 import TauCeti.Analysis.Complex.Taylor.EulerTower
 import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Addition by shifting one hypergeometric parameter

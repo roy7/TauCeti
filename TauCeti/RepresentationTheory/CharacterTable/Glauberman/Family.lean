@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Correspondence
 import TauCeti.GroupTheory.Solvable.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Glauberman correspondence as the unique compatible family

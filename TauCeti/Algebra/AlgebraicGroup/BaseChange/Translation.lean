@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.LeftTranslation
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
 import TauCeti.Algebra.Coalgebra.BaseChange
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.LinearAlgebra.Dual.BaseChange

@@ -6,12 +6,16 @@ Authors: Giada Franz, The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Reproducing
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Harmonic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
-public import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Harmonic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Analysis.MvPolynomial.Sphere
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Degree-specific harmonic subspaces of the round sphere and their reproducing kernels

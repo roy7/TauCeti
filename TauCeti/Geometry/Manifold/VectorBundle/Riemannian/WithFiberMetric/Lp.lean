@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
-public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
+import TauCeti.MeasureTheory.Function.LpSection.Dense
+public import TauCeti.MeasureTheory.Function.LpSection.Basic
+public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # `Lᵖ` sections of a bundle carrying a chosen metric

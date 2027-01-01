@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Almost.BasicSetup
-public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.RootIdeal
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.RootIdeal
+import TauCeti.RingTheory.Huber.RootIdeal
+public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
+public import TauCeti.RingTheory.Huber.Pair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The almost setup of a perfectoid Tate ring

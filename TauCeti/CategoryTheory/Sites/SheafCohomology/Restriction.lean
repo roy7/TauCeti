@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Restricting cohomology classes of a site to its objects

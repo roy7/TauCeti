@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.RieszThorin
+import TauCeti.MeasureTheory.Integral.RieszThorin
 import TauCeti.Analysis.Normed.Interpolation.Lebesgue
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
 import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
 import TauCeti.MeasureTheory.Integral.RieszThorin.Intersection
+import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # The Riesz–Thorin operator between Bochner spaces

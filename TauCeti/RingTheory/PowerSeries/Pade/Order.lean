@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Pade.LowestTerms
+import TauCeti.RingTheory.PowerSeries.Pade.LowestTerms
 import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
 import TauCeti.RingTheory.PowerSeries.Order
+public import TauCeti.RingTheory.PowerSeries.Pade.Basic
+public import TauCeti.FieldTheory.RatFunc.Defect
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Padé approximant by its order of contact

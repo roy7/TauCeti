@@ -8,6 +8,8 @@ module
 public import Mathlib.GroupTheory.Index
 public import Mathlib.Topology.Compactness.Compact
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Basic
+import TauCeti.Geometry.Convex.Cone.Basic
 
 /-!
 # Arithmetic cone systems

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.FreeProbability.Law.MultiplicativeConvolution
-public import TauCeti.Probability.Moments.WeakConvergence
+import TauCeti.Probability.Moments.WeakConvergence
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak continuity of free cumulants and free convolutions

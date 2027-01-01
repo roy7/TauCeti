@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.Abelian.Maximal
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.Reciprocity
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Restriction
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Restriction
 public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.NormSubgroup
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ConjugateSubgroups
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.RingTheory.Norm.Equiv
+import TauCeti.FieldTheory.Galois.Abelian.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
 
 /-!
 # The absolute local Artin map

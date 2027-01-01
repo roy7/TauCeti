@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
-public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
-public import TauCeti.CategoryTheory.Sites.ExtensionByZero.FullyFaithful
-public import TauCeti.CategoryTheory.Sites.Point.Comap
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import TauCeti.CategoryTheory.Sites.ExtensionByZero.FullyFaithful
+import TauCeti.CategoryTheory.Sites.Point.Comap
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Extension by zero on the small étale site

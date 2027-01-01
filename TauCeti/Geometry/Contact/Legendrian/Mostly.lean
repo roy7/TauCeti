@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Contact.Isotropic
 public import TauCeti.Geometry.Manifold.MostlySubmanifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Mostly Legendrian subsets

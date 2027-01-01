@@ -11,6 +11,7 @@ import Mathlib.Topology.Algebra.Module.Compact
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Module.ModuleTopology
 import TauCeti.Topology.Algebra.Module.Quotient
+import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Lattices over the closed unit ball of a normed field

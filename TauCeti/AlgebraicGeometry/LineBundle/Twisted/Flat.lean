@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import Mathlib.RingTheory.Flat.EquationalCriterion
 
 /-!
 # Flatness of the sections over the nonvanishing locus of a section of a line bundle

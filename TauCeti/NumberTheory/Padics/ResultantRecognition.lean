@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.RingTheory.Polynomial.Resultant.Recognition
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RingTheory.Polynomial.Resultant.Recognition
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Integer resultant tests for `p`-adic polynomials

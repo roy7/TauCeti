@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.BallSymplecticHomology.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Matrix
-public import TauCeti.Geometry.Symplectic.Floer.OrbitDegree.Quadratic
+import TauCeti.Geometry.Symplectic.Floer.OrbitDegree.Quadratic
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Complex
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Monotone
 import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
 import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.Basic
 import Mathlib.Topology.Algebra.Module.Cardinality
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Floer continuation system of the ball, and `SH_*(D²ⁿ) = 0`

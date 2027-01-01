@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Measure.WithDensity.Mode
 public import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Statistics.Bayes.Posterior
 import Mathlib.Probability.Distributions.Gaussian.Fernique
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The posterior of a Gaussian prior in finite dimension and its modes

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Perron.Barrier
-public import TauCeti.Analysis.SpecialFunctions.Complex.Log.Reciprocal
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Reciprocal
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The logarithmic barrier at the end of a slit in the plane

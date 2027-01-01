@@ -5,10 +5,12 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.CanonicalProduct.Convergence
+import TauCeti.Analysis.Complex.CanonicalProduct.Convergence
 public import Mathlib.Analysis.Calculus.LogDerivUniformlyOn
 public import Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn
 import TauCeti.Topology.Algebra.InfiniteSum.UniformOn
+public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
+import TauCeti.Topology.Algebra.InfiniteSum.Real
 
 /-!
 # Paired logarithmic derivatives of genus-one products

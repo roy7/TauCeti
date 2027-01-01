@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Restricted.Flat
-public import TauCeti.RingTheory.Flat.QuotientRegular
+import TauCeti.RingTheory.Huber.Restricted.Flat
+import TauCeti.RingTheory.Flat.QuotientRegular
+public import TauCeti.RingTheory.Huber.Restricted.BaseChange
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The Laurent quotients `A⟨X⟩/(f - X)` and `A⟨X⟩/(1 - f X)` are flat

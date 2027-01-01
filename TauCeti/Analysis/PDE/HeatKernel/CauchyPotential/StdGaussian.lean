@@ -9,6 +9,8 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Probability.Distributions.Gaussian.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Cauchy heat potential as an average over the standard Gaussian law

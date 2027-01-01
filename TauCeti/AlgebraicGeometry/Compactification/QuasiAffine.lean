@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.QuasiAffine
-public import TauCeti.AlgebraicGeometry.Compactification.AffineSpace
+import TauCeti.AlgebraicGeometry.Compactification.AffineSpace
 public import TauCeti.AlgebraicGeometry.Compactification.Basic
 import TauCeti.AlgebraicGeometry.AffineSpace.Immersion
 import TauCeti.AlgebraicGeometry.Compactification.Immersion

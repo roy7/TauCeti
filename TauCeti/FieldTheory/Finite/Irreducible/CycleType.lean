@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import TauCeti.Combinatorics.Words.Lyndon.GesselReutenauer
 import TauCeti.FieldTheory.Finite.Irreducible.Lyndon
 import TauCeti.RingTheory.Polynomial.Monic.Factorization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cycle lengths of standardized words and degrees of polynomial factors

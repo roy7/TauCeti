@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Grading
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.Grading
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Integral.Form
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Localized
 
@@ -15,6 +15,7 @@ import TauCeti.QuantumGroups.HalfAlgebra.GramMatrix
 import TauCeti.QuantumGroups.HalfAlgebra.Serre.Comparison
 import TauCeti.RingTheory.GradedAlgebra.Generators.BaseChange
 import TauCeti.RingTheory.LocalProperties.Fiber
+import TauCeti.QuantumGroups.HalfAlgebra.Serre
 
 /-!
 # The quantum Serre presentation of the localized integral form

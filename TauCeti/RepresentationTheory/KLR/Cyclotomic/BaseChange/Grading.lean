@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
 import TauCeti.RepresentationTheory.KLR.Graded.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Scalar extension of cyclotomic word-degree pieces

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ArtinSchreier.Genus
+import TauCeti.FieldTheory.FunctionField.ArtinSchreier.Genus
 public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Basic
 -- Proof-only: a separable quadratic extension in characteristic two is Artin–Schreier.
 import TauCeti.FieldTheory.IntermediateField.Quadratic
@@ -13,6 +13,11 @@ import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.FieldTheory.FunctionField.Hyperelliptic.BranchPlaces
 -- Proof-only: a reduced Artin–Schreier pole forces the extension to have degree `p`.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hyperelliptic function fields in characteristic two

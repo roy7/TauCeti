@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.InnerProductSpace.NormPow
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 
 /-!
 # The Green kernel and the Poisson kernel of the Euclidean unit ball

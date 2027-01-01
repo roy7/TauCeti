@@ -13,6 +13,9 @@ import Mathlib.Tactic.NormNum.GCD
 import Mathlib.Tactic.NormNum.Prime
 import Mathlib.Tactic.Positivity
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Kraus's thresholds `F♯`, `G♯` and `H♯`

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Semisimple.CentralCharacter
+import TauCeti.RingTheory.Semisimple.CentralCharacter
 public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Integral
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Representation
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Integral
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Representation
 import TauCeti.RepresentationTheory.Character.Basic
+public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The central character of an irreducible representation

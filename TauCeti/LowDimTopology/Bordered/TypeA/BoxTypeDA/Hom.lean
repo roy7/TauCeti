@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.ConeH
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
 import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.TwistedDifferential
 import TauCeti.LinearAlgebra.Pi.Prod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of `M ⊠ P` in the type `A` module

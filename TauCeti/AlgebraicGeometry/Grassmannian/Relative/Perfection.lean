@@ -7,10 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Perfection.Limit
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Smooth
-public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Smooth
+import TauCeti.AlgebraicGeometry.LineBundle.Ample
 public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
-public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.BaseChange
+import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.BaseChange
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.LocallyConstantRank
 import TauCeti.AlgebraicGeometry.Frobenius.Perfection.LineBundle
 import TauCeti.AlgebraicGeometry.Frobenius.Perfection.VectorBundle
@@ -18,6 +18,7 @@ import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Basic
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Plucker.Ample
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Projective
 import TauCeti.AlgebraicGeometry.Morphisms.Projective.Composition
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
 
 /-!
 # Smooth projective models of perfected Grassmannian bundles

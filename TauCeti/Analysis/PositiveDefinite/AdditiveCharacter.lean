@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
 public import Mathlib.Topology.Algebra.PontryaginDual
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pontryagin characters are positive-definite atoms

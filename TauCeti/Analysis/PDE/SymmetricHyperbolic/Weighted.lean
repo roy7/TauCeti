@@ -13,6 +13,7 @@ import TauCeti.Analysis.ODE.Gronwall.Forcing
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Weighted energies of linear symmetric hyperbolic systems

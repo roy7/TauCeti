@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.SupportedOn
-public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Compact
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.Compact
 
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 import TauCeti.CategoryTheory.ObjectProperty.Map
 import TauCeti.CategoryTheory.ObjectProperty.Small
 import TauCeti.CategoryTheory.Triangulated.Triangle.Tensor
+public import TauCeti.CategoryTheory.Triangulated.ThickTensor.IdempotentTriangle
+public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Localizing
+import TauCeti.CategoryTheory.Preadditive.Compact.Dualizable
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Smashing ideals and idempotents of Thomason subsets

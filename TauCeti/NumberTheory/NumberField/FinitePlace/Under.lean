@@ -7,9 +7,11 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 public import TauCeti.RingTheory.IntegralClosure.Map
 import Mathlib.RingTheory.Ideal.GoingUp
+import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The place of a number field below a maximal ideal of the algebraic integers

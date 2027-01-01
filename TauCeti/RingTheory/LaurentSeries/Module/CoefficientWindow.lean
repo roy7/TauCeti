@@ -9,7 +9,7 @@ public import TauCeti.RingTheory.LaurentSeries.Module.Lattice
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Isomorphisms
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 

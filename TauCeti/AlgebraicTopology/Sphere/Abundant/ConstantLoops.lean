@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Sphere.Abundant.Basic
 public import TauCeti.Topology.MappingSpace.Sphere.Moore.Basic
-public import TauCeti.Topology.PathSpace.Moore.Truncate
+import TauCeti.Topology.PathSpace.Moore.Truncate
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Abundance classes killed by the constant loops

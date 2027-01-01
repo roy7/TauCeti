@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CartanCollection
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CartanLattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CartanCollection
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CartanLattice
 public import TauCeti.Algebra.Lie.Sl2.Kostant.Multiplication
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MixedBasis.Basic
-public import TauCeti.RingTheory.Binomial.IntegralSpan
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MixedBasis.Basic
+import TauCeti.RingTheory.Binomial.IntegralSpan
 import TauCeti.Algebra.Ring.Subgroup
+import TauCeti.Algebra.Lie.Sl2.Straightening
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
+import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Rank-one Kostant forms with a full toral lattice

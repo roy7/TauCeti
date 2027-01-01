@@ -10,6 +10,7 @@ public import Mathlib.GroupTheory.PGroup
 public import Mathlib.RingTheory.IntegralDomain
 import Mathlib.Data.Nat.Factorization.Basic
 import TauCeti.Algebra.Group.PowerClassGroup.Card
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The maximal `p`-quotient of a commutative group

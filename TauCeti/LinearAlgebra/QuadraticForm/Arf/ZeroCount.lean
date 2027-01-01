@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Arf.FiniteField
+import TauCeti.LinearAlgebra.QuadraticForm.Arf.FiniteField
 import Mathlib.Algebra.Algebra.ZMod
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.NumberTheory.AddCharacter.Trace
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Data.ZMod.Two
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
 
 /-!
 # Zeros of quadratic forms over a finite field of characteristic two

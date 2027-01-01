@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
+import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
 public import TauCeti.Combinatorics.Tiling.Lozenge.GoodTorusSizes
 public import TauCeti.Combinatorics.Tiling.Lozenge.KernelAngles
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.LocalLimit
@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
 import TauCeti.Probability.Gibbs.Dimer.Lozenge.Torus.Limit
 import TauCeti.Analysis.Normed.Module.AffineCombination
 import Mathlib.Topology.Instances.Matrix
+import TauCeti.Combinatorics.Tiling.Lozenge.Integrable
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The determinantal Gibbs measure of liquid weights

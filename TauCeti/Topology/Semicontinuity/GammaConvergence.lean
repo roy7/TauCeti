@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.EReal.Lemmas
-public import TauCeti.Order.Filter.AtTopBot
-public import TauCeti.Topology.Semicontinuity.Basic
+import TauCeti.Order.Filter.AtTopBot
+import TauCeti.Topology.Semicontinuity.Basic
 public import TauCeti.Topology.Semicontinuity.Sequences
 
 /-!

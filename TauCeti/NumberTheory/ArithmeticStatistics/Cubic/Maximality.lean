@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CubicAlgebra.Index.Form
+import TauCeti.Algebra.CubicAlgebra.Index.Form
 public import TauCeti.NumberTheory.ArithmeticStatistics.DavenportHeilbronn.Basic
 public import TauCeti.RingTheory.IntegralOrder.LocalMaximality
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
+public import TauCeti.RingTheory.CubicRing.IndexForm
+public import TauCeti.Algebra.CubicAlgebra.Basic
 
 /-!
 # Davenport–Heilbronn sets and local cubic maximality

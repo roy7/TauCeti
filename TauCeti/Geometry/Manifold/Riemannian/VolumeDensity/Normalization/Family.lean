@@ -10,6 +10,8 @@ import TauCeti.Analysis.Calculus.IntervalIntegral.Inverse
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Time and metric families for volume normalization

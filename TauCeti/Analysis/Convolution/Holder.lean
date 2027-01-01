@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Convolution
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
 public import Mathlib.Algebra.Group.EvenFunction
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Integrable kernels preserve bounded Hölder estimates

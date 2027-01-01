@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.KacMoody.RootSpace
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.RealRoot
-public import TauCeti.Algebra.Lie.InnerAutomorphism
+import TauCeti.Algebra.Lie.InnerAutomorphism
 public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
-public import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.Weights.Eigenvector
 
 /-!
 # Weyl symmetry of Kac–Moody root spaces

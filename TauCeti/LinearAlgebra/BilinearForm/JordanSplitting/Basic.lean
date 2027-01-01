@@ -25,6 +25,7 @@ import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import TauCeti.LinearAlgebra.SesquilinearForm.TorsionFree
 import TauCeti.LinearAlgebra.Submodule.Compl
 import TauCeti.Order.SupIndep
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # Jordan splittings over a discrete valuation ring

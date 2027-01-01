@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.FieldTheory.Galois.Complex
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Hyperbolic
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Jacobson
+import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Hyperbolic
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Jacobson
 import TauCeti.LinearAlgebra.QuadraticForm.TensorProduct
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Decomposition
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.ToQuadraticForm
+import TauCeti.FieldTheory.Galois.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Regression examples: signatures of Hermitian spaces over `ℂ/ℝ`

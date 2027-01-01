@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Optimal Fourier multiplier bounds

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Prime.Basic
-public import TauCeti.NumberTheory.ModularForms.Fricke.OldSpace
-public import TauCeti.NumberTheory.ModularForms.Petersson.AtkinLehner
-public import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+import TauCeti.Data.Nat.Prime.Basic
+import TauCeti.NumberTheory.ModularForms.Fricke.OldSpace
+import TauCeti.NumberTheory.ModularForms.Petersson.AtkinLehner
+import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+public import TauCeti.NumberTheory.ModularForms.Fricke.Operator
+public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
+import TauCeti.NumberTheory.ModularForms.Petersson.Trace
 
 /-!
 # The old and new subspaces at a prime

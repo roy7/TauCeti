@@ -11,6 +11,7 @@ public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.LinearAlgebra.TensorProduct.Quotient
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import Mathlib.RingTheory.TensorProduct.Free
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Scalar extension of cyclotomic quiver Hecke algebras

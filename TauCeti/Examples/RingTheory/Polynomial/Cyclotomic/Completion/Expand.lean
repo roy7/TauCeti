@@ -10,6 +10,16 @@ import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Taylor
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
+import TauCeti.Algebra.Polynomial.Module.Regular
+import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Module.Basic
+import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.Ring.Semireal
 
 /-!
 # Power maps of cyclotomic completions: reference values

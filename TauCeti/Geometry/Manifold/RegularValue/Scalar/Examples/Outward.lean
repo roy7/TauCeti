@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Examples.Sphere
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+public import TauCeti.Geometry.Manifold.Boundary.Orientation
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The outward criterion on the closed unit ball and on a half-space

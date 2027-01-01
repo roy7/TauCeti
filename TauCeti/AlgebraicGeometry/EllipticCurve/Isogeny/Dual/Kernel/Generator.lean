@@ -10,6 +10,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 import TauCeti.Algebra.Group.Equiv.Defs
 import TauCeti.Algebra.Module.ZMod.Val
 import TauCeti.RingTheory.RootsOfUnity.ZMod
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generators and multiplicative markings of dual isogeny kernels

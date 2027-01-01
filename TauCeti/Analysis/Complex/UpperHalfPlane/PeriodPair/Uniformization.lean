@@ -10,10 +10,11 @@ public import Mathlib.Topology.Algebra.Group.Units
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.Analysis.Normed.Field.ZPowers
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
-public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
 import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic.Manifold
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Holomorphic uniformization of the multiplicative elliptic quotient

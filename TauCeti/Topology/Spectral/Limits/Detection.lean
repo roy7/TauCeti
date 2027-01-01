@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Spectral.ProConstructible
-public import TauCeti.Topology.Category.TopCat.Limits.Compact
+import TauCeti.Topology.Category.TopCat.Limits.Compact
 import Mathlib.Topology.WithTopology
+import TauCeti.Topology.Spectral.ConstructibleTopology
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Filtered.Basic
 
 /-!
 # Finite-stage detection in spectral limits

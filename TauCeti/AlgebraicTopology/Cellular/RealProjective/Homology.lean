@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
-public import TauCeti.LinearAlgebra.LinearMap.Ker
-public import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.LinearAlgebra.LinearMap.Ker
+import TauCeti.LinearAlgebra.LinearMap.Range
 public import Mathlib.Data.ZMod.QuotientRing
 
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.AlgebraicTopology.Singular.Coefficients.PrimeField
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
+public import TauCeti.Topology.CWComplex.Classical.RealProjective.Basic
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.Algebra.Category.ModuleCat.Finrank
 
 /-!
 # The singular homology of real projective space

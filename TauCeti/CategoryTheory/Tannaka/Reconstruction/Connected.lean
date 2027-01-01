@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
-public import TauCeti.Algebra.Category.FGModuleCat.SumOfUnits
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+import TauCeti.Algebra.Category.FGModuleCat.SumOfUnits
 public import TauCeti.CategoryTheory.Monoidal.CartanFamily
-public import TauCeti.CategoryTheory.Tannaka.Connected
+import TauCeti.CategoryTheory.Tannaka.Connected
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.HopfAlgebra
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.CartanFamily
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Connectedness of the group of a rigid neutral Tannakian category

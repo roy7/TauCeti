@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse.FunctionSpaces
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse.FunctionSpaces
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Group
@@ -13,6 +13,14 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructu
 import TauCeti.Geometry.Manifold.VectorBundle.ModelFiber
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LittleBesov
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Order-reducing operators on vector bundles

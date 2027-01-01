@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.PointProcess
+import TauCeti.Probability.PointProcess.Poisson.PointProcess
 public import TauCeti.Probability.PointProcess.Temporal.Compensator
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Probability.PointProcess.Poisson.Mecke
 import TauCeti.Probability.Process.Predictable.Basic
+public import TauCeti.Probability.PointProcess.Poisson.Basic
 
 /-!
 # Compensators and stochastic intensities of Poisson processes

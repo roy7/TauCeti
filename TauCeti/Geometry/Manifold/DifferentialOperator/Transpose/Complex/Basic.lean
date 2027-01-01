@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
 public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Topology.Algebra.Support.Complex
+import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
 
 /-!
 # Formal adjoints of complexified operators

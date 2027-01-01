@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Lie.DirectSum
 public import Mathlib.Algebra.Lie.Quotient
 public import TauCeti.RepresentationTheory.GFinite
-public import TauCeti.RepresentationTheory.Isotypic
+import TauCeti.RepresentationTheory.Isotypic
 public import TauCeti.RepresentationTheory.LieHom
 import TauCeti.RepresentationTheory.Tensor.GFinite
-import Mathlib.Algebra.DirectSum.LinearMap
+public import Mathlib.Algebra.DirectSum.LinearMap
+public import TauCeti.RepresentationTheory.Admissible
 
 /-!
 # `(𝔤, K)`-modules

@@ -13,6 +13,8 @@ import TauCeti.Analysis.MellinTransform.WeightedReal
 import TauCeti.Analysis.Meromorphic.Basic
 import TauCeti.Analysis.Meromorphic.Order
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Conjugate
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Transforms and poles of weighted Dirichlet Riesz remainders

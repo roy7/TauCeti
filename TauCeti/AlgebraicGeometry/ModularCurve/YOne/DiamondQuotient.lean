@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Smooth
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.SurjectiveDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Reduced
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Smooth
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.OverBase
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.Basic
 
 /-!
 # The modular curves `Y_H` between `Y₁(N)` and `Y₀(N)`

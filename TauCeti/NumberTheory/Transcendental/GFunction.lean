@@ -10,6 +10,7 @@ import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.NumberTheory.LcmUpto
 import TauCeti.RingTheory.Algebraic.Basic
 import Mathlib.Order.Filter.AtTopBot.Floor
+import TauCeti.RingTheory.PowerSeries.DFinite.Borel
 
 /-!
 # Siegel's G-functions

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Triangular
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Triangular
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+public import TauCeti.LinearAlgebra.Matrix.Triangular
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 
 /-!
 # Building upper-unitriangular bases from fixed vectors

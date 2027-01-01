@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Ideal
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Ideal
 public import TauCeti.Algebra.TemperleyLieb.Category.Negligible
 import TauCeti.Algebra.TemperleyLieb.Category.MarkovTrace
 import TauCeti.Algebra.TemperleyLieb.QuantumDimension
+public import TauCeti.CategoryTheory.Monoidal.Ideal.Generated
+public import TauCeti.QuantumGroups.QuantumInteger.QuantumOrder
+public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
+import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Spherical
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The negligible ideal of the Temperley–Lieb category and the Jones–Wenzl projections

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.AfterBreak
+import TauCeti.NumberTheory.LocalField.Norm.AfterBreak
 import TauCeti.GroupTheory.QuotientGroup.Index
+public import TauCeti.NumberTheory.LocalField.Norm.Graded
 
 /-!
 # Norm indices around a prime-degree ramification break

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.ContinuedFractions.HirzebruchJung
+import TauCeti.Algebra.ContinuedFractions.HirzebruchJung
 public import TauCeti.LowDimTopology.Plumbing.String
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Seifert-fibered plumbings and their definiteness

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.MarkedEvaluation
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Naturality and augmentation of the continuation cocycle through path chains

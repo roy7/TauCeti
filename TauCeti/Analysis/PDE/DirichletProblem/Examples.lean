@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem.Interval
+import TauCeti.Analysis.PDE.DirichletProblem.Interval
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # The Dirichlet problem `-(c u')' = 1` on `(0, 1)`

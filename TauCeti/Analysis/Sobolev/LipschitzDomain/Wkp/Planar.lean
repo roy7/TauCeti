@@ -7,11 +7,18 @@ module
 
 public import TauCeti.Analysis.Complex.Euclidean.Plane
 public import TauCeti.Analysis.Complex.ReImTopology
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Complex
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.ContDiff
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Complex
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.ContDiff
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.RellichKondrachov
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Basic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Morrey
+public import TauCeti.Analysis.Holder.Normed
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Rellich–Kondrachov and Morrey on planar discs and half-discs

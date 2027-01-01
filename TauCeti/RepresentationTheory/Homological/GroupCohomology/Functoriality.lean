@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.Linear
 public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 public import TauCeti.RepresentationTheory.Rep.OfMulDistribMulAction
 import TauCeti.CategoryTheory.Linear.Endomorphism

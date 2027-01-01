@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Oscillatory asymptotic decay

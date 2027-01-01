@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
-public import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
 
 /-!
 # Trivializations from local frames, and trivial line bundles

@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Compactness.SigmaCompact
-public import TauCeti.Topology.Algebra.Group.Metrizable
+import TauCeti.Topology.Algebra.Group.Metrizable
 import Mathlib.Topology.UniformSpace.HeineCantor
 import Mathlib.Topology.UniformSpace.Separation
 import TauCeti.Topology.Algebra.Group.Basic
 import TauCeti.Topology.Algebra.Group.Pointwise
 import TauCeti.Topology.Algebra.Group.SigmaCompact
+public import Mathlib.Topology.Metrizable.Basic
 
 /-!
 # The Kakutani–Kodaira theorem for σ-compact locally compact groups

@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.Topology.Algebra.ConstMulAction
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Topology.Algebra.MulAction
-public import TauCeti.LinearAlgebra.Projection
+import TauCeti.LinearAlgebra.Projection
 
 /-!
 # Splitting a summand of fixed vectors off an orbit space

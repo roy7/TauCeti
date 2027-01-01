@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Spectral.Inertia
-public import TauCeti.Analysis.InnerProductSpace.Spectral.Projection
-public import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+import TauCeti.Analysis.InnerProductSpace.Spectral.Inertia
+import TauCeti.Analysis.InnerProductSpace.Spectral.Projection
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
 import TauCeti.Analysis.InnerProductSpace.Dual
+public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth spectral splitting of the normal Hessian

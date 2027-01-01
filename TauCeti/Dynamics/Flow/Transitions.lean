@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.Transitive
-public import TauCeti.Dynamics.Transitions
+import TauCeti.Dynamics.Transitions
 import Mathlib.Topology.UniformSpace.HeineCantor
+import TauCeti.Dynamics.Flow.Basic
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Bounded orbit transitions of flows

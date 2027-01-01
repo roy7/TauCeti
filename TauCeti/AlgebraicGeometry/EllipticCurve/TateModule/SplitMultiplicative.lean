@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.SplitMultiplicative
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Coinvariants
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.SplitMultiplicative
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Coinvariants
 public import TauCeti.NumberTheory.GaloisRepresentation.ResidualHypotheses
 import TauCeti.NumberTheory.LocalField.NatCastValuation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
+public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Inertia on the Tate module at split multiplicative reduction

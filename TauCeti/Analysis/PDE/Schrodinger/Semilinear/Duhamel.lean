@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.Semilinear.Forcing
+import TauCeti.Analysis.PDE.Schrodinger.Semilinear.Forcing
 public import TauCeti.Analysis.PDE.Schrodinger.DualForcing
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
+public import TauCeti.Analysis.PDE.Schrodinger.Semilinear.Solution
+public import TauCeti.Basic.Real.ConjExponents
 
 /-!
 # Duhamel's formula for the nonlinear Schrödinger equation

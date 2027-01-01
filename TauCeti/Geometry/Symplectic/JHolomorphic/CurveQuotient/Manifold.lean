@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Degree
-public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.LocalPower
+import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.LocalPower
 import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
 import TauCeti.Geometry.Manifold.Complex.Chart
 import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Regular
 import Mathlib.Analysis.Complex.OpenMapping
 import Mathlib.Analysis.Complex.RemovableSingularity
 import Mathlib.Data.Set.Card.Arithmetic
+public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Basic
 
 /-!
 # Branch charts on the quotient by coincident branches

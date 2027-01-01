@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Sites.InducedTopology
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
-public import TauCeti.CategoryTheory.Sites.DenseSubsite.InducedTopology
+import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
+import TauCeti.CategoryTheory.Sites.DenseSubsite.InducedTopology
 import TauCeti.CategoryTheory.Comma.Over.Post
 import TauCeti.CategoryTheory.Sites.CoverPreserving
 

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.RingTheory.FiniteType.EqualizerIdeal
+import TauCeti.RingTheory.FiniteType.EqualizerIdeal
 import TauCeti.SetTheory.Cardinal.Finite
 
 /-!

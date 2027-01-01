@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Map
 public import TauCeti.Algebra.Lie.Graded.Ray.Basic
+import TauCeti.Algebra.DirectSum.Supported
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Wall spaces on supported rays

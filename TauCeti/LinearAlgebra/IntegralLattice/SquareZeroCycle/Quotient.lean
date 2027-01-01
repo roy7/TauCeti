@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Quotien
 public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.EvenSublattice
 import TauCeti.LinearAlgebra.IntegralLattice.Gram
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Saturation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The ambient isotropic quotient of a square-zero cycle

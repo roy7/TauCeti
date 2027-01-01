@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
-public import TauCeti.GroupTheory.TitsSystem.Subgroup
+import TauCeti.GroupTheory.TitsSystem.Subgroup
 import TauCeti.GroupTheory.TitsSystem.Comap
 
 /-!

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.UnitSum
-public import TauCeti.Analysis.InnerProductSpace.Parseval
-public import TauCeti.Probability.IndependentSeries.RandomSigns
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.UnitSum
+import TauCeti.Analysis.InnerProductSpace.Parseval
+import TauCeti.Probability.IndependentSeries.RandomSigns
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Random signs along an orthonormal sequence

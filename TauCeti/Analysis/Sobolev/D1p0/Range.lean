@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.D1p0.W1p
-public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+import TauCeti.Analysis.Sobolev.D1p0.W1p
+import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Analysis.Calculus.BumpFunction.LipschitzCutoff
 import TauCeti.Analysis.Calculus.Gradient
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Sobolev.ShellCutoff
 import TauCeti.Analysis.Sobolev.W1p.Exponent
 import TauCeti.Analysis.Sobolev.WeakDeriv.Connected
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Sobolev.D1p0.Basic
 
 /-!
 # The range of the Sobolev embedding of `D^{1,p}_0(E)`

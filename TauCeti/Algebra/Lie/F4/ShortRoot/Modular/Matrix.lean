@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Action
 public import TauCeti.Algebra.Lie.F4.ShortRoot.AdmissibleLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The modular F4 short-root action matrix

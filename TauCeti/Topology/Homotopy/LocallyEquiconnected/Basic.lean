@@ -8,8 +8,8 @@ module
 public import Mathlib.Topology.Algebra.Affine
 public import Mathlib.Topology.Algebra.IsOpenUnits
 public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
-public import TauCeti.Topology.Compactness.Compact
-public import TauCeti.Topology.Homotopy.LocallyContractible
+import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.Homotopy.LocallyContractible
 
 /-!
 # Locally equiconnected spaces

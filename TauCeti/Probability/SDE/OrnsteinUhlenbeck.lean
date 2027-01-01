@@ -13,6 +13,7 @@ import TauCeti.Probability.BrownianMotion.Integral.Ito.Deterministic
 import TauCeti.Probability.BrownianMotion.Integral.Ito.Local
 import TauCeti.Probability.BrownianMotion.Regularity
 import TauCeti.Probability.Moments.Covariance.Basic
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
 
 /-!
 # The Ornstein–Uhlenbeck equation

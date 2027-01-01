@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.Bond.Basic
-public import TauCeti.Probability.Finance.SimpleStrategy.L1Approximation
+import TauCeti.Probability.Finance.SimpleStrategy.L1Approximation
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Predictable approximation in absolute bond variation

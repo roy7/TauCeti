@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Representable.Basic
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Representable.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # Group laws of universal rigidified line bundles

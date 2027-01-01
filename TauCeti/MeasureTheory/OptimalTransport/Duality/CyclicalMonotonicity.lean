@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
+import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
+import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
 
 /-!
 # Optimal plans of lower semicontinuous costs are cyclically monotone

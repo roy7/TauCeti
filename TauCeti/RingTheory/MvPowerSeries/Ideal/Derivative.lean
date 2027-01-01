@@ -8,12 +8,17 @@ module
 public import Mathlib.RingTheory.MvPowerSeries.Derivative
 public import Mathlib.RingTheory.Unramified.Basic
 public import TauCeti.RingTheory.Derivation.DerivationIdeal
-public import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 
 import TauCeti.RingTheory.Derivation.Order.Bound
 import TauCeti.RingTheory.Ideal.Order.Topology
 import TauCeti.RingTheory.MvPolynomial.Ideal.Derivative
 import TauCeti.RingTheory.MvPowerSeries.Derivation
+public import TauCeti.RingTheory.Ideal.Order.Basic
+import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
+import Mathlib.RingTheory.Etale.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Derivative ideals in formal coordinate rings

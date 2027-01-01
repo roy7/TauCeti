@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
-public import TauCeti.AlgebraicGeometry.Blowup.Point.Ramification
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal.Regular
+import TauCeti.AlgebraicGeometry.Blowup.Point.Ramification
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal.Regular
 public import TauCeti.RingTheory.RegularLocalRing.Basic
 
 import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
@@ -28,6 +28,9 @@ import TauCeti.RingTheory.Ideal.AffineBlowup.StrictTransform
 import TauCeti.RingTheory.Ideal.Order.RegularCentre
 import TauCeti.RingTheory.Regular.Cotangent
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
+import TauCeti.RingTheory.Regular.AssociatedGraded
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The dominating exceptional divisor of a blowup at a regular point

@@ -10,6 +10,8 @@ public import Mathlib.NumberTheory.PrimeCounting
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.NumberTheory.ArithmeticFunction.VonMangoldt.ShortIntervalTail
 import TauCeti.NumberTheory.SumPrimePow
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Large-prime tails of Frobenius Riesz sums

@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Polynomial.AdicDigit
 public import TauCeti.Algebra.Polynomial.Indecomposable
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Algebra.Polynomial.XPow.PowRoot
+import TauCeti.Algebra.Polynomial.Degree.Comp
 
 /-!
 # Normal decompositions of polynomials

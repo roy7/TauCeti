@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Groupoid.CoadjointOrbit
-public import TauCeti.Geometry.Symplectic.Groupoid.SpecialOrthogonal
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.SpecialOrthogonal
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Stabilizer
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Isotropy
+import TauCeti.Geometry.Symplectic.Groupoid.CoadjointOrbit
+import TauCeti.Geometry.Symplectic.Groupoid.SpecialOrthogonal
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.SpecialOrthogonal
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Stabilizer
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Isotropy
 
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.Geometry.Symplectic.Groupoid.Hamiltonian
+import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Basic
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Groupoid reduction of `T*ℝ³` by the rotations

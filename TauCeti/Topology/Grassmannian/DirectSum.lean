@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Grassmannian.Stabilization
+import TauCeti.Topology.Grassmannian.Orthonormal
+import TauCeti.Topology.Grassmannian.Plucker
+public import TauCeti.Topology.Grassmannian.Map
 
 /-!
 # Direct-sum maps of finite Grassmannians

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Energy
+import TauCeti.Analysis.PDE.Vortex.Energy
 public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
 public import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.Complex.OperatorNorm
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Covariant translations of a plane vortex

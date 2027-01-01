@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Basic
-public import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
+import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
 public import TauCeti.Geometry.Manifold.Flow.Complete
-public import TauCeti.Geometry.Manifold.Flow.Related
+import TauCeti.Geometry.Manifold.Flow.Related
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.Morse.GradientFlow
+public import TauCeti.Geometry.Manifold.Morse.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Negative gradient trajectories of a pullback along a Riemannian submersion

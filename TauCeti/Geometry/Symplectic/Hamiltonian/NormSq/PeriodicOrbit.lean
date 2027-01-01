@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.Deriv.PositivePart
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Geometry.Symplectic.CompatibleMetric
+import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Periodic orbits of Hamiltonians quadratic at infinity

@@ -6,12 +6,15 @@ Authors: Wentao Li
 module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Proper
-public import TauCeti.NumberTheory.QuadraticOrder.Ideal
+import TauCeti.NumberTheory.QuadraticOrder.Ideal
 public import Mathlib.RingTheory.ClassGroup.Basic
 import TauCeti.Algebra.Order.Group.ZMultiples
 import TauCeti.Data.Rat.PrimitiveDenominator
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Normalizing quadratic-order ideals to form ideals

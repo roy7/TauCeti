@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ChordDiagram
-public import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Pairing
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # Noncrossing perfect matchings as pair partitions

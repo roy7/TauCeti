@@ -9,15 +9,19 @@ public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.CategoryTheory.Abelian.CommSq
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
-public import TauCeti.Algebra.Homology.HomologySequenceBiprod
-public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
-public import TauCeti.CategoryTheory.Subfunctor.Basic
-public import TauCeti.Order.CompleteLattice.MulticoequalizerDiagram
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
+import TauCeti.Algebra.Homology.HomologySequenceBiprod
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
+import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.Order.CompleteLattice.MulticoequalizerDiagram
 public import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The Mayer–Vietoris sequence of a pushout of simplicial sets

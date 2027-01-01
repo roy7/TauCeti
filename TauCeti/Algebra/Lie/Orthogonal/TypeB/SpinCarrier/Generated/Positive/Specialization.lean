@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.Positive.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Specialization of the generated positive type-B spin subgroup

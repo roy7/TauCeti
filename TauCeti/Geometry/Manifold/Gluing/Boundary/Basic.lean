@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Pushout
-public import TauCeti.Geometry.Manifold.Gluing.Basic
+import TauCeti.Geometry.Manifold.Gluing.Basic
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 import TauCeti.Geometry.Manifold.Boundary.Collar.HalfOpenCylinder
 import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
@@ -18,6 +18,8 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
 import TauCeti.Geometry.Manifold.ModelTransport.EuclideanSpace
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 
 /-!
 # Gluing two manifolds with boundary along their boundaries

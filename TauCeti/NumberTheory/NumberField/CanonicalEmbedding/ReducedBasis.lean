@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IntegerLattice
+public import Mathlib.NumberTheory.NumberField.House
 
 /-!
 # An integral basis of bounded house

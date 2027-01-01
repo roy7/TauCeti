@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Statistics.Spatial.Kriging.Simple
+import TauCeti.MeasureTheory.Function.L2Space.RealQuadratic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Prediction under a misspecified second-order structure

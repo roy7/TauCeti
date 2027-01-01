@@ -9,6 +9,7 @@ public import Mathlib.Data.Nat.Factorization.Basic
 public import TauCeti.GroupTheory.Cusp.ObstructionPair
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.GroupTheory.PGroup.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Square subgroups from cusp automorphisms and the `ℓ`-adic bound on `m′_c`

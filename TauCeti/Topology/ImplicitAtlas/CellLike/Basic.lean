@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.ImplicitAtlas.Boundary.Basic
 public import TauCeti.Topology.Stratification.CellLike
+public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 /-!
 # Implicit atlases with cell-like stratification

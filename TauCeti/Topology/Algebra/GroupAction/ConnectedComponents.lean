@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Dynamics.Minimal
 public import TauCeti.Topology.Algebra.ConstMulAction
-public import TauCeti.Topology.Algebra.ConstMulAction.ComponentStabilizer
-public import TauCeti.Topology.Algebra.Group.Connected
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.ConstMulAction.ComponentStabilizer
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 public import TauCeti.Topology.ConnectedComponents
 import Mathlib.GroupTheory.GroupAction.Blocks
 import Mathlib.Order.Zorn
@@ -18,6 +18,9 @@ import TauCeti.Topology.Algebra.GroupAction.Transitive
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Homeomorph.Cast
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected components of orbit spaces

@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormSubgroup
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.ExistenceInduction
 import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
 import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.Kummer
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
 
 /-!
 # Global existence

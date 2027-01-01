@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Module.FinitePresentation
 public import Mathlib.RingTheory.LocalProperties.Exactness
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.LinearAlgebra.ExteriorPower.Localization
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.Localization
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # Duality of complementary exterior powers

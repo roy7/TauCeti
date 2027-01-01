@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass.Card
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass.Card
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
 
 /-!
 # The `w`-torsion of `(𝔸_f/Ô)ⁿ` is `(R/w)ⁿ`

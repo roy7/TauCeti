@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
+import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 public import TauCeti.NoncommutativeGeometry.FredholmModule.IndexPairing
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Direct sums of Fredholm modules

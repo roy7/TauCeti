@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.RiemannHurwitz
 
 /-!

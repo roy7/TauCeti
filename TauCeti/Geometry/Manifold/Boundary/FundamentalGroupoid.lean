@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Topology.Homotopy.Path
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 
 /-!
 # The fundamental groupoid of the interior of a manifold with corners

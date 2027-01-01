@@ -12,9 +12,10 @@ public import Mathlib.RingTheory.TensorProduct.Maps
 public import TauCeti.LinearAlgebra.PiTensorProduct.Assoc
 public import TauCeti.LinearAlgebra.PiTensorProduct.BaseChange
 public import TauCeti.LinearAlgebra.PiTensorProduct.Option
-public import TauCeti.LinearAlgebra.PiTensorProduct.Sigma
+import TauCeti.LinearAlgebra.PiTensorProduct.Sigma
 public import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
 import Mathlib.LinearAlgebra.PiTensorProduct.Finsupp
+public import TauCeti.RingTheory.PiTensorProduct.Basic
 
 /-!
 # Algebra equivalences for indexed tensor products

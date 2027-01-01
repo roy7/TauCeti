@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.Multiplication
-public import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
-public import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
-public import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
+import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
+import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
 import TauCeti.Topology.Sets.Opens
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Vector-valued local Rellich compactness

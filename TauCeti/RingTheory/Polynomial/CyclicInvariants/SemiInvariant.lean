@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.CyclicInvariants.Basic
+import TauCeti.RingTheory.Polynomial.CyclicInvariants.Basic
 import Mathlib.Algebra.Polynomial.Div
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.Algebra.Polynomial.Expand
 
 /-!
 # Semi-invariants in a cyclic normal coordinate

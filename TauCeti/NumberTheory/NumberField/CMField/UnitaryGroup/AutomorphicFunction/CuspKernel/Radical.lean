@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical
-public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Vanishing
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical
+import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Vanishing
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Radical
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.LogNorm
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Dilation
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulEqZero
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # Cusp kernels kill the functions invariant under a real unipotent radical

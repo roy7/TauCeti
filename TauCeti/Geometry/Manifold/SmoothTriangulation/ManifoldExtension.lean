@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Extension
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Extension
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.HalfSpace
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Refinement
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Glue
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Immersion
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Refinement
 
 /-!
 # Extending an embedded complex over a polyhedron in a chart of a manifold

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Naturality
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Naturality
 public import TauCeti.Topology.VectorBundle.Riemannian.MetricChange.Basic
+public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Composition
 
 /-!
 # Canonical transport between continuous Riemannian metrics

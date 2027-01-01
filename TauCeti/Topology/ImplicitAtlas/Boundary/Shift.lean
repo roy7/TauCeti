@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.ImplicitAtlas.Boundary.PartialComplex
 public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Absolute
+import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
 
 /-!
 # The boundary atlas and the quotient of the absolute partial complex

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Borel.Basic
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.SemidirectProduct
+public import Mathlib.GroupTheory.SemidirectProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Kostant torus--elementary subgroup as a semidirect product

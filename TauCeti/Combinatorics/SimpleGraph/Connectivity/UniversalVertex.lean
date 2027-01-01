@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Preservation
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Preservation
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+import Mathlib.Algebra.CharP.Defs
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Connectivity in the presence of a universal vertex

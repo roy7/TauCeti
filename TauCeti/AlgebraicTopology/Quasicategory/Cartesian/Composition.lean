@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
 
 import TauCeti.AlgebraicTopology.Quasicategory.Slice
 import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # Composition of Cartesian and coCartesian edges

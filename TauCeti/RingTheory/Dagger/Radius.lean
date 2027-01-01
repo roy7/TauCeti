@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.Dagger.GaussNorm
 
 import Mathlib.Data.Fintype.Lattice
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polyradii and value-group radii for overconvergent power series

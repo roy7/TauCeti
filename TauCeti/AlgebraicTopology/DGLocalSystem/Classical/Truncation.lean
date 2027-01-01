@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.Homology.DG.Module.Right.Derived.Basic
 public import TauCeti.Algebra.Homology.DG.Module.Right.Truncation
 public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Full
+import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Full
 public import TauCeti.AlgebraicTopology.DGLocalSystem.SecondPage
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Representation
+import TauCeti.AlgebraicTopology.LocalCoefficient.Representation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # DG local systems with homology in degree zero

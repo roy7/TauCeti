@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.PolynomialLaw.Determinant.Kernel
 import TauCeti.RepresentationTheory.BaseChange.OfGL
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Residual
 import TauCeti.RingTheory.PolynomialLaw.Determinant.MatrixKernel
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The image of a pair of residually distinct matrix representations

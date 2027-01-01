@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Basic
 import TauCeti.Analysis.Sobolev.GraphStep.ChangeOfVariables
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Affine changes of variables in the class `G^{k,p}_loc`

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.FieldTheory.Kummer.Extension
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # The degree of the radical extensions `y ^ n = c t ^ a (t - 1) ^ b` of `k(t)`

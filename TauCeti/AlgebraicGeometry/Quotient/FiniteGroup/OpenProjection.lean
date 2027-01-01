@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
 import TauCeti.RingTheory.Spectrum.Prime.Action
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.AlgebraicGeometry.Quotient.Affine
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Openness of the affine finite-group quotient

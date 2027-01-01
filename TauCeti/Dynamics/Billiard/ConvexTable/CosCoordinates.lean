@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.NegCosCoordinates
-public import TauCeti.Dynamics.TwistMap.OpenStrip.Deck
+import TauCeti.Dynamics.TwistMap.OpenStrip.Deck
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
+import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
+import TauCeti.Dynamics.TwistMap.FiberConj
+public import TauCeti.Topology.Instances.AddCircle.Annulus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard lift in the coordinates `(s, v)`, `v = cos δ`, is a negative twist map

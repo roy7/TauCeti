@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Closed
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Neck
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Closed
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Neck
 import TauCeti.Analysis.MarkCollision
 import TauCeti.Topology.Algebra.Order.Field
 import TauCeti.Topology.MetricSpace.Annulus
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Energy
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A bubble is attached at its bubbling point

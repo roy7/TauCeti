@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BrauerAlgebra.DiagramIdeal
-public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.Equivariance
+import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.Equivariance
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.TraceSplitting
-public import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RepresentationTheory.Subrepresentation.Quotient
 -- Non-public: the star-ordered ring structure on `ℚ`, for the two-strand check of the top graded
 -- piece.
 import Mathlib.Algebra.Order.Star.Rat
+public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.Action
+import TauCeti.Combinatorics.Brauer.Generation
 
 /-!
 # The trace filtration of the orthogonal tensor powers

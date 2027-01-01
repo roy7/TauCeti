@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Adic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restricting adic morphisms to analytic loci

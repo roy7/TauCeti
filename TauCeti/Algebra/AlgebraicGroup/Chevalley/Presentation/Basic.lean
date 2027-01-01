@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PresentedGroup
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.G2
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.G2
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Steinberg's relations for Chevalley groups

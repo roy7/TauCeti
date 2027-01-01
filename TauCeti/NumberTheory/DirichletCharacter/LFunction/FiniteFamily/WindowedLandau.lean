@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Analysis.Meromorphic.ZeroFree
 public import TauCeti.Analysis.SpecialFunctions.Pow.Windows
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.RieszMellin
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.RieszMellin
 import TauCeti.Analysis.LaplaceTransform.Mellin
 import TauCeti.Analysis.MellinTransform.WindowedLandau
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
+import TauCeti.Analysis.MellinTransform.Windows
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Windowed Landau for families of primitive Dirichlet characters

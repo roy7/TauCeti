@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
@@ -14,6 +14,11 @@ import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
 import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.NegOfRealMulI
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.Analysis.InnerProductSpace.Comass
+public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Module.Alternating.Basic
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Special Lagrangian linear algebra on complex Euclidean space

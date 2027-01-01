@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Algebra.Category.ModuleCat.Finrank
 public import TauCeti.Topology.VectorBundle.Thom.Attachment.Basic
 public import TauCeti.Topology.VectorBundle.Thom.PointBase
 public import TauCeti.Topology.VectorBundle.Thom.RankDegreeHomology
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # Dimensions, rank bounds and point-base specialization for disc-bundle attachments

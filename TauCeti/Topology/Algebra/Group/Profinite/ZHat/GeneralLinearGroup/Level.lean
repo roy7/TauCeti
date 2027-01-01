@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Data.PNat.Find
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.GeneralLinearGroup.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The level of an open subgroup of `GL ι ℤ̂`

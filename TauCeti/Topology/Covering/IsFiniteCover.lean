@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Covering.Comp
-public import TauCeti.Topology.Covering.Homeomorph
+import TauCeti.Topology.Covering.Comp
+import TauCeti.Topology.Covering.Homeomorph
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Finite covers

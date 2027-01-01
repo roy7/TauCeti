@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Factor
-public import TauCeti.AlgebraicGeometry.AbelianVariety.MorphismGroup
-public import TauCeti.AlgebraicGeometry.AbelianVariety.PointSubgroupClosure
+import TauCeti.AlgebraicGeometry.AbelianVariety.MorphismGroup
+import TauCeti.AlgebraicGeometry.AbelianVariety.PointSubgroupClosure
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
 public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
@@ -26,6 +26,9 @@ import TauCeti.AlgebraicGeometry.LineBundle.TrivialLocus
 import TauCeti.AlgebraicGeometry.RationalPoint.Finite.AlgClosed
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Slice
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+public import TauCeti.AlgebraicGeometry.RationalPoint.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 
 /-!
 # Poincaré reducibility

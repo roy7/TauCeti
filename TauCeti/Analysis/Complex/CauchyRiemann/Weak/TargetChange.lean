@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
-public import TauCeti.Analysis.Calculus.VectorField
+import TauCeti.Analysis.Calculus.VectorField
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Complex.RealDeriv
 import TauCeti.Analysis.Sobolev.Local.ChainRule
 import TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Analysis.Calculus.VectorField
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weak Cauchy–Riemann equation under changes of the target

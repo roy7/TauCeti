@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Adjoint
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Integral
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.Adjoint
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The formal adjoint along a pair of pants pre-glued to a Floer cylinder

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.ClosedOrbit.Basic
+import TauCeti.Geometry.Contact.ClosedOrbit.Basic
 public import Mathlib.Topology.GDelta.Basic
 import TauCeti.Geometry.Contact.Family
 import TauCeti.Geometry.Manifold.Flow.Persistence
+public import TauCeti.Geometry.Contact.StableHamiltonian.ClosedOrbit.Basic
+public import TauCeti.Geometry.Contact.Flow
+import TauCeti.Geometry.Manifold.Flow.Parametric
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Openness of bounded-action Reeb nondegeneracy

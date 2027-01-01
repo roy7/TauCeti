@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Order
+import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Order
 import Mathlib.RingTheory.Fintype
 import TauCeti.FieldTheory.Finite.Irreducible
 import TauCeti.RingTheory.AdjoinRoot.Card
 import TauCeti.RingTheory.Finite.Units
+public import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Basic
+import TauCeti.RingTheory.Polynomial.Order
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # Primitive polynomials and their constant term

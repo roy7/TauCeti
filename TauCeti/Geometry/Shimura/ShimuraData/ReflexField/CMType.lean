@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Shimura.ShimuraData.CMType
-public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Torus
+import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Torus
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
+public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reflex field of a CM torus datum

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.CriticalGroup
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Examples of critical groups

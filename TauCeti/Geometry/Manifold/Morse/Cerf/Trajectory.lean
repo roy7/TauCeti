@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
-public import TauCeti.Analysis.Calculus.Morse.Cerf.Trajectory
-public import TauCeti.Geometry.Manifold.Morse.Cerf.NormalForm
+import TauCeti.Analysis.Calculus.Morse.Cerf.Trajectory
+import TauCeti.Geometry.Manifold.Morse.Cerf.NormalForm
 public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 -- Private: used only inside proofs.
 import TauCeti.Analysis.Calculus.Gradient
@@ -20,6 +20,12 @@ import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.Morse.Cerf.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The trajectory joining the two critical points born at a birth, on a manifold

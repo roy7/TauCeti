@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Count
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Span
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Count
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Span
 import TauCeti.NumberTheory.ModularForms.CharacterDecomp
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Independence
 import TauCeti.NumberTheory.ModularForms.Cusps.Codimension
 import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm.Gamma1Four
 import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Projection
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Congruence
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Subspace
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Gamma1
+import TauCeti.NumberTheory.ModularForms.Parity
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
 
 /-!
 # The Eisenstein series with character span the Eisenstein space

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.Local.Tuple
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+public import Mathlib.NumberTheory.NumberField.AdeleRing
 
 /-!
 # The height of a tuple of adeles

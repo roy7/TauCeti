@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lorentzian metrics

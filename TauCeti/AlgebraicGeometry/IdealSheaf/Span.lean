@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 public import TauCeti.CategoryTheory.Bicategory.Span.Iterate
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-!
 # Inverse images of an ideal sheaf under composites of spans

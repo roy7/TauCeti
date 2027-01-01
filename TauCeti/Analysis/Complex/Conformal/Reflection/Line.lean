@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+public import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
 
 /-!
 # The Schwarz reflection principle across an affine line

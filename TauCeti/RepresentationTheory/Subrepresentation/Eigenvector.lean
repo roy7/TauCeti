@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 import TauCeti.RepresentationTheory.LinearCharacter.Extension
+public import Mathlib.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Common eigenvectors and semisimplicity

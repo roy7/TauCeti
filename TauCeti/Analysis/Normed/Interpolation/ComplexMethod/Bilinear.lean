@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.InterValued
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.InterValued
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 
 /-!
 # Bilinear complex interpolation

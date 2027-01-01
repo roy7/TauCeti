@@ -24,7 +24,7 @@ public import TauCeti.Algebra.CentralSimple.End
 -- well as the isomorphism `TauCeti.Algebra.tensorOpAlgEquivMatrix` that splits it.
 -- It also re-exports `TauCeti.LinearAlgebra.Matrix.ToLin`, and with it
 -- `TauCeti.Algebra.endAlgEquivMatrix`.
-public import TauCeti.Algebra.CentralSimple.Opposite
+import TauCeti.Algebra.CentralSimple.Opposite
 -- `TauCeti.Algebra.IsSplittingField` occurs in the statements below.
 public import TauCeti.Algebra.CentralSimple.Splitting
 -- Non-public: the prime field of the worked example is used only inside a proof, so downstream

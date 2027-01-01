@@ -14,6 +14,8 @@ import Mathlib.Algebra.Lie.Weights.Cartan
 import TauCeti.Algebra.Lie.Killing.BaseChange
 import TauCeti.Algebra.Lie.Weights.Rank
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.Lie.Killing.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cartan subalgebras under extension of scalars

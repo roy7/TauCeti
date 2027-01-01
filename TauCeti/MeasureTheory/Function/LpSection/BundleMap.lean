@@ -7,6 +7,8 @@ module
 
 public import TauCeti.MeasureTheory.Function.LpSection.Chart
 public import TauCeti.Topology.VectorBundle.BundleMap
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
 
 /-!
 # Transport of `Lᵖ` sections along bundle maps

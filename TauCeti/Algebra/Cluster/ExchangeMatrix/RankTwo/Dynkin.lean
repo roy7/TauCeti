@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.FiniteType
-public import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.FiniteType
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.Basic
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.CartanCompanion
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Basic
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+import TauCeti.SetTheory.Cardinal.Finite
 
 /-!
 # Dynkin types of rank-two exchange matrices

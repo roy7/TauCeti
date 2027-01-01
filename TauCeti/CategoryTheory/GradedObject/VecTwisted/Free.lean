@@ -9,6 +9,9 @@ public import Mathlib.RingTheory.LocalRing.Module
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Biproducts
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.CategoryTheory.GradedObject.Module
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The free objects of `Vec^ω_G`

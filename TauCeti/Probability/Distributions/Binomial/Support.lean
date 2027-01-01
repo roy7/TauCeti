@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import Mathlib.Probability.Distributions.Binomial
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Exact support of binomial laws

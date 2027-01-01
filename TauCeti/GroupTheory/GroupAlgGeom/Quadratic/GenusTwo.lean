@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Basic
-public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.SystemGroup
-public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Basic
+import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.SystemGroup
+import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Surface
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
 import TauCeti.GroupTheory.LimitGroup.FreeProduct
 import TauCeti.GroupTheory.LimitGroup.SurfaceGroup
+public import TauCeti.GroupTheory.GroupAlgGeom.Zariski
+public import TauCeti.GroupTheory.BigPowers
+public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
+public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The radical of the genus-two equation `[x₁, y₁][x₂, y₂] = 1`

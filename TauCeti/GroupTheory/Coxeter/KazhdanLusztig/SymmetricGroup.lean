@@ -10,6 +10,8 @@ public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RtPolynomial
 public import TauCeti.GroupTheory.Perm.Coxeter
 import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Recurrence
 import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # R- and Kazhdan–Lusztig polynomials in small symmetric groups

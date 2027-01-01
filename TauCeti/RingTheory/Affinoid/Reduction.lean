@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Huber.OpenIdeal
 public import TauCeti.RingTheory.Huber.Reduction
-public import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.Affinoid.PowerBounded
 public import TauCeti.RingTheory.Affinoid.Continuity
 public import TauCeti.RingTheory.Nagata
 public import Mathlib.RingTheory.Finiteness.Defs
@@ -32,6 +32,9 @@ import Mathlib.RingTheory.LocalProperties.Reduced
 import Mathlib.RingTheory.Localization.Finiteness
 import Mathlib.RingTheory.Localization.Module
 import Mathlib.Topology.Maps.Strict.Group
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+public import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.Analysis.Normed.Group.Quotient
 
 /-!
 # Canonical reduction maps of affinoid algebras and the Grauert–Remmert finiteness theorem

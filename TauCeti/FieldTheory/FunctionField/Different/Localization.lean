@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Different.Basic
-public import TauCeti.RingTheory.DedekindDomain.Different.Localization
+import TauCeti.RingTheory.DedekindDomain.Different.Localization
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Localizing an affine model to the local model of a place

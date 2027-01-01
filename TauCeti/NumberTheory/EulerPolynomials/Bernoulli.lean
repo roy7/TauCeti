@@ -6,9 +6,10 @@ Authors: Bastiaan J Braams
 module
 
 public import Mathlib.NumberTheory.BernoulliPolynomials
-public import TauCeti.NumberTheory.EulerPolynomials.Difference
+import TauCeti.NumberTheory.EulerPolynomials.Difference
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.NumberTheory.Bernoulli.Polynomials
+public import TauCeti.NumberTheory.EulerPolynomials.Basic
 
 /-!
 # Euler polynomials through Bernoulli polynomials

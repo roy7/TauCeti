@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.Order.Topology
+import TauCeti.RingTheory.Derivation.Order.Topology
 public import TauCeti.RingTheory.MarkedIdeal.Basic
+public import TauCeti.RingTheory.Derivation.DerivationIdeal
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Zariski closedness of marked ideal cosupports

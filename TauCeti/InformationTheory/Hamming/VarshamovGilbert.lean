@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.InformationTheory.Hamming
-public import TauCeti.InformationTheory.Hamming
+import TauCeti.InformationTheory.Hamming
 public import Mathlib.Topology.MetricSpace.CoveringNumbers
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series

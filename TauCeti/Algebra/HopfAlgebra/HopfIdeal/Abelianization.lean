@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.HopfAlgebra.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.Bialgebra.Quotient
+import TauCeti.Algebra.Bialgebra.Quotient
 public import TauCeti.RingTheory.Ideal.Commutator
 
 import Mathlib.RingTheory.HopfAlgebra.Convolution
-import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The abelianization of a Hopf algebra

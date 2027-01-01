@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Quotient
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.GroupTheory.GroupAction.Transitive
-public import TauCeti.RepresentationTheory.Induction.Clifford.Multiplicity
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.RepresentationTheory.Induction.Clifford.Multiplicity
 public import TauCeti.RepresentationTheory.Induction.Clifford.Orbit.Basic
 public import TauCeti.RepresentationTheory.Induction.Inertia
-public import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inertia cosets index the constituents in Clifford's theorem

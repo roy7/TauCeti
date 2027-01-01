@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.SingularLocus
+import TauCeti.AlgebraicGeometry.Curves.Node.SingularLocus
 public import TauCeti.RingTheory.Node.Branches
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
@@ -13,6 +13,9 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 import Mathlib.RingTheory.Etale.Pi
 import Mathlib.Algebra.Ring.Fin
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.AlgebraicGeometry.Curves.Node.Basic
+public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 
 /-!
 # The branch scheme of a split node

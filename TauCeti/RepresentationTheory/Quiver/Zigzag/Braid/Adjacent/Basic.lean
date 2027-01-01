@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Corner
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Corner
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Adjacent
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # The middle tensor factor at adjacent zigzag vertices

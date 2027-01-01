@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Module
-public import TauCeti.GroupTheory.Coxeter.Hecke.Basis
+import TauCeti.GroupTheory.Coxeter.Hecke.Basis
+public import TauCeti.GroupTheory.Coxeter.Hecke.Basic
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The group algebra at zero Hecke parameter

@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Borel.Subgroup
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Borel subgroups and the identity component

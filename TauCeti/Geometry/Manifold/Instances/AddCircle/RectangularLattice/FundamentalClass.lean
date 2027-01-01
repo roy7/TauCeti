@@ -9,11 +9,12 @@ public import TauCeti.AlgebraicTopology.Singular.AddCircle
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Manifold.Instances.AddCircle.RectangularLattice.Basic
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
-public import TauCeti.Geometry.Manifold.Orientation.Prod
+import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Prod
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
 import TauCeti.Geometry.Manifold.Degree.Homological
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The fundamental class of the Riemann surface `ℂ ⧸ (pℤ + qiℤ)`

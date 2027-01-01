@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Grassmannian.StiefelFibration.SpecialUnitary
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 
 /-!
 # The sphere bundle `SU(n) → SU(1 + n) → S^(2n+1)`

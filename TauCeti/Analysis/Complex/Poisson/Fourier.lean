@@ -6,12 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Complex.Poisson.Dilation
-public import TauCeti.Analysis.Complex.Poisson.Moments
+import TauCeti.Analysis.Complex.Poisson.Moments
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Fourier.AddCircle.Convolution
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Analysis.Complex.Poisson.Integral
 
 /-!
 # Fourier multipliers of Poisson dilation

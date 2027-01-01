@@ -12,6 +12,11 @@ import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Symmetrizer
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The alternant form of the Laplace–Beltrami operator

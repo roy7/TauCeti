@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.BesselPotential
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct.Integral
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct.Integral
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral.RiemannianVolume
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Energy
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The rough Laplacian on Sobolev sections and its energy

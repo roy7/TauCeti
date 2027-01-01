@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Ring.WithZero
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Hom
 public import TauCeti.Algebra.Group.WithOne.Units
+import Mathlib.Tactic.SetLike
 
 /-!
 # Adjoining zero to a coefficient semifield

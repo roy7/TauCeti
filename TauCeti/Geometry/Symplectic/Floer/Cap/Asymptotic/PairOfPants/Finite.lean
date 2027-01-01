@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
 import TauCeti.Geometry.Manifold.SmoothSingular.Sphere
 import TauCeti.Geometry.Symplectic.Floer.Cap.Finite
 import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pairs of pants with bounded integrals of closed two-forms represent finitely many cap classes

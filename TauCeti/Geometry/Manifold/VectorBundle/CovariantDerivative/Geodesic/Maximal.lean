@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Regularity
 public import TauCeti.Geometry.Manifold.IntegralCurve.Flow
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.IntegralCurve.Peano
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Spray
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Maximal geodesics and the geodesic flow of a connection

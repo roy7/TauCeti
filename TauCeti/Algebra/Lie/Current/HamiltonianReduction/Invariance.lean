@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Basic
 import TauCeti.Algebra.DualNumber.Polynomial
 import TauCeti.LinearAlgebra.PolynomialFamily
+public import TauCeti.Algebra.Lie.Derivation.Gauge.Basic
+import TauCeti.Algebra.Lie.Derivation.BaseChange
+import TauCeti.Algebra.Lie.BaseChange.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Gauge invariant functions on the level sets of the moment map

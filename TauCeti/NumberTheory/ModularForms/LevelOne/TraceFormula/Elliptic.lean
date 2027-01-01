@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.ConjugacyClass
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Trace
+import TauCeti.NumberTheory.BinaryQuadraticForm.ConjugacyClass
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Trace
+public import TauCeti.NumberTheory.HurwitzClassNumber
+public import TauCeti.NumberTheory.ModularForms.BinaryForms
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 
 /-!
 # The fixed-trace elliptic contribution

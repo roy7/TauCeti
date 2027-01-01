@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Module.LinearTopology.Tate.DiscreteDual
-public import TauCeti.Topology.Algebra.Module.LinearTopology.Tate.Lattice
+import TauCeti.Topology.Algebra.Module.LinearTopology.Tate.Lattice
 import Mathlib.Topology.Algebra.IsUniformGroup.Constructions
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
 import Mathlib.Topology.Algebra.Module.TransferInstance

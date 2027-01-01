@@ -5,9 +5,15 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.ChiSquared.Quantile
-public import TauCeti.Probability.Distributions.Wishart.LowDimension
-public import TauCeti.Probability.Distributions.Wishart.Marginal
+import TauCeti.Probability.Distributions.ChiSquared.Quantile
+import TauCeti.Probability.Distributions.Wishart.LowDimension
+import TauCeti.Probability.Distributions.Wishart.Marginal
+public import TauCeti.Probability.Distributions.Gamma.Quantile
+public import TauCeti.Probability.Distributions.Wishart.Basic
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.Congruence
 
 /-!
 # Diagonal entries of Wishart matrices

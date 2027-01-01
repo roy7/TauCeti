@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Splicing
+import TauCeti.Geometry.Symplectic.Floer.Splicing
 import TauCeti.Analysis.Calculus.ContDiff.Prod
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Adjoint
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The formal adjoint along the pre-glued map

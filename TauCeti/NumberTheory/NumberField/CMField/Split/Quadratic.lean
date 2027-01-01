@@ -7,14 +7,16 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
-public import TauCeti.RingTheory.Valuation.Ramification.Group
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.NumberTheory.NumberField.CMField.SimpleExtension
 import TauCeti.NumberTheory.WeilNumber.Basic
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import Mathlib.RingTheory.Valuation.RamificationGroup
 
 /-!
 # A quadratic CM extension in which a place splits

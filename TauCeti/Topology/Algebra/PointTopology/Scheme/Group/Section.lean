@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver.Sections
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver.Sections
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Group
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Points over the base ring as sections

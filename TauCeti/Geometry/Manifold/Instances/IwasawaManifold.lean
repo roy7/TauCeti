@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Quotient
-public import TauCeti.NumberTheory.Zsqrtd.GaussianInt
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.NumberTheory.Zsqrtd.GaussianInt
 public import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
+public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The Iwasawa manifold

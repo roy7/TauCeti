@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.Stepanov.Trace.Derivative
+import TauCeti.FieldTheory.Finite.Stepanov.Trace.Derivative
 import TauCeti.FieldTheory.Finite.Stepanov.Interpolation
+import TauCeti.FieldTheory.Finite.Polynomial
+public import Mathlib.Algebra.Polynomial.HasseDeriv
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Stepanov interpolation on a zero set

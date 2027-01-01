@@ -9,7 +9,7 @@ import TauCeti.RepresentationTheory.CharacterTable.CoefficientBounds
 public import TauCeti.RepresentationTheory.CharacterTable.Eigenrow
 import TauCeti.RepresentationTheory.CharacterTable.Values
 public import TauCeti.RingTheory.Cyclotomic.Bounds
-public import TauCeti.RingTheory.Cyclotomic.Integral
+import TauCeti.RingTheory.Cyclotomic.Integral
 
 /-!
 # Exact cyclotomic representatives of character-table entries

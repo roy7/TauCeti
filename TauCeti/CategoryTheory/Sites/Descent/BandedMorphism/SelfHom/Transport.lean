@@ -8,6 +8,8 @@ module
 public import Mathlib.CategoryTheory.Core
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Action
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.EndpointTransport
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Transport of the self-morphism sheaves along isomorphisms of objects

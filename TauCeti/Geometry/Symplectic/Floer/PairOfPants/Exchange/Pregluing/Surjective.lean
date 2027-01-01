@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Cokernel
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Cokernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The linearized operator along the input-exchange family pre-glued at its output end is onto

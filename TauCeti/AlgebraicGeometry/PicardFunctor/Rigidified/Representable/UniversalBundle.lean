@@ -5,7 +5,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Representable.Group
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Representable.Group
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.MonoidScheme.Represented
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel

@@ -5,13 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Binary.Golay.ParkerLoop
+import TauCeti.InformationTheory.Coding.Binary.Golay.ParkerLoop
 public import TauCeti.InformationTheory.Coding.DotProductDual
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Arf
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Arf
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Frame
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 public import Mathlib.GroupTheory.GroupExtension.Defs
 import TauCeti.GroupTheory.SpecificGroups.Heisenberg.CentralExtension
+public import TauCeti.LinearAlgebra.IntegralLattice.Quadratic
+public import TauCeti.LinearAlgebra.QuadraticForm.ModTwo
+public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
+import TauCeti.Data.ZMod.Two
+public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Algebra.Algebra.ZMod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.FieldTheory.Finite.Basic
 
 /-!
 # Conway's group `Q_x` and the Leech lattice modulo two

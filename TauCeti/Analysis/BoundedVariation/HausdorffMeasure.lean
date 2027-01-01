@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
-public import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.Analysis.BoundedVariation.BlowUp
 import TauCeti.Analysis.BoundedVariation.LowerDensityEstimates
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Hausdorff measure on the reduced boundary is at most the perimeter measure

@@ -7,6 +7,12 @@ module
 
 public import TauCeti.ModelTheory.Counting.EquivalenceRelation
 import Mathlib.SetTheory.Cardinal.Continuum
+public import TauCeti.Data.Setoid.Isolation
+import TauCeti.ModelTheory.BackAndForth.Graph
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Few classes below a limit level do not bound the classes at the limit

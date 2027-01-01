@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.BooleanCube.Noise.Stability
+import TauCeti.Analysis.Fourier.BooleanCube.DegreeOne
+import TauCeti.Algebra.BigOperators.Finset.Powerset
 
 /-!
 # Kalai's formula and Arrow's theorem on the Boolean cube

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.MittagLeffler
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Map
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Map
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch

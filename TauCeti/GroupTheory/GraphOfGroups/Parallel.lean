@@ -10,6 +10,10 @@ public import TauCeti.Combinatorics.Graph.Serre.Parallel
 public import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
 public import TauCeti.GroupTheory.GraphOfGroups.ChangeOfTree
 import TauCeti.GroupTheory.FreeGroup.Primitive
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Graphs of groups over graphs of parallel edges and the theta graph

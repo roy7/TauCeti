@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedAction.Rescaling
+import TauCeti.Geometry.RicciFlow.ReducedAction.Rescaling
 public import TauCeti.Geometry.RicciFlow.Spacetime.SurvivingPath
 import TauCeti.Geometry.Manifold.ContMDiff.AddSmul
 import Mathlib.Algebra.Order.Group.Pointwise.Interval
+public import TauCeti.Geometry.RicciFlow.ParabolicRescale
 
 /-!
 # Parabolic rescaling of surviving product paths

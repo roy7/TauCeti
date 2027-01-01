@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Sorted
 import TauCeti.Analysis.Matrix.PosDef
 import TauCeti.LinearAlgebra.Dimension.CardEqFinrank
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Continuity of the sorted eigenvalue vector relative to a varying form

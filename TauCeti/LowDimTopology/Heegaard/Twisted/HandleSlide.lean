@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.HandleSlide.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.HatDifferential
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Transport
+public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Opposite
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The twisted hat differential between old generators after a handle slide

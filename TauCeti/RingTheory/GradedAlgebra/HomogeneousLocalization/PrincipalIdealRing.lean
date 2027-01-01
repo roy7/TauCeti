@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
+import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 import Mathlib.RingTheory.PrincipalIdealDomainOfPrime
 import TauCeti.RingTheory.GradedAlgebra.Basic
+public import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
 
 /-!
 # Principal ideal rings among homogeneous localizations

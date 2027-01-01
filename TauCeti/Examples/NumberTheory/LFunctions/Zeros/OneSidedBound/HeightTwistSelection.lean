@@ -7,6 +7,15 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.ResidueClass
 import TauCeti.NumberTheory.LSeries.Quadratic.LegendreTwistSelection
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Reduction
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.LegendreTwist
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
+import TauCeti.NumberTheory.PrimeFactors.Bounds
+import TauCeti.NumberTheory.DirichletCharacter.Primitive
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.Data.Nat.ModEq
 
 /-!
 # Examples for choosing the auxiliary prime at the height of a zero

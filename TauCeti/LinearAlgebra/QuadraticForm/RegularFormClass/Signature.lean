@@ -7,9 +7,11 @@ module
 
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 import TauCeti.Algebra.Group.Units.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Semiring
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Semiring
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Signature of regular quadratic forms over ordered fields

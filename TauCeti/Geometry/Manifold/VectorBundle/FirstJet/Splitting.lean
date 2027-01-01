@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Connection
-public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Sequence
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Sequence
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Add
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The connection splitting of the first-jet bundle is smooth

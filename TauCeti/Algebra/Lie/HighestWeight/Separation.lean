@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Casimir
-public import TauCeti.Algebra.Lie.Weights.Positivity
+import TauCeti.Algebra.Lie.Weights.Positivity
 import TauCeti.Algebra.Lie.HighestWeight.Module
 import TauCeti.Algebra.Lie.HighestWeight.Weight.Lattice
 import TauCeti.Algebra.Lie.HighestWeight.Weight.Support

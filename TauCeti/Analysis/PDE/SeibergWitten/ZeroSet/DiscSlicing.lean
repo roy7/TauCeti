@@ -5,17 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.DBar
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
 import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Hurwitz
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.UnitFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.FrameCoord
 import TauCeti.Geometry.Manifold.VectorBundle.UnitSection.Contractible
 import TauCeti.Geometry.Symplectic.Manifold.UnitaryDarboux.Disc
+public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Slicing by nearly pseudoholomorphic discs

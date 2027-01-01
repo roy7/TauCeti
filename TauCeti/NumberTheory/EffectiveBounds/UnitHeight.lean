@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Counting
-public import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+import TauCeti.NumberTheory.Height.Counting
+import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.Units.Basic
 
 /-!
 # An explicit height gap for nontorsion units

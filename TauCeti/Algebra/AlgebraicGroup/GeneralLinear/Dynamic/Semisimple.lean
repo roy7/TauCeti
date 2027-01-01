@@ -7,12 +7,15 @@ module
 
 public import Mathlib.RepresentationTheory.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Conjugacy
 import TauCeti.LinearAlgebra.Basis.Submodule
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # Semisimple representations and the dynamic parabolic subgroups of `GL_n`

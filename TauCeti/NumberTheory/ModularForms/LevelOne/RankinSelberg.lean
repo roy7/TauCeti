@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.UnitaryCoefficients
-public import TauCeti.NumberTheory.ModularForms.Petersson.RankinSelberg
-public import TauCeti.NumberTheory.EulerProduct.RankinSelberg
+import TauCeti.NumberTheory.ModularForms.Petersson.RankinSelberg
+import TauCeti.NumberTheory.EulerProduct.RankinSelberg
 public import Mathlib.NumberTheory.LSeries.RiemannZeta
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.ModularForms.LFunction.Basic
 import TauCeti.NumberTheory.LSeries.EulerProduct
+public import TauCeti.NumberTheory.Modular.TranslationDomain
+public import TauCeti.NumberTheory.EulerProduct.SymPower
+import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
+public import TauCeti.NumberTheory.ModularForms.Petersson.FiniteIndex
 
 /-!
 # The Rankin–Selberg residue and Euler product at level one

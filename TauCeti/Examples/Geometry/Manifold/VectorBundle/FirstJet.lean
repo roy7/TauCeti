@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Jet.Basic
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Checks for first jets on the trivial real line

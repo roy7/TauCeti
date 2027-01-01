@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
+import TauCeti.Algebra.Order.GroupWithZero.Pi
+import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 
 /-!
 # The Perron–Frobenius theorem for nonnegative matrices

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
 
 import Mathlib.Algebra.BigOperators.Field
+import TauCeti.InformationTheory.Coding.Discriminant
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.CoordinatePower
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.ZMod.Standard
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The coordinate alphabet as the discriminant module of `m ℤ^ι`

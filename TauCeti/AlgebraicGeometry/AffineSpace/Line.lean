@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import TauCeti.AlgebraicGeometry.AffineSpace.BaseChange
-public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 public import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.Algebra.MvPolynomial.Polynomial
 import TauCeti.Algebra.MvPolynomial.Equiv
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.RingTheory.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 
 /-!
 # Polynomial coordinates on the affine line

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
 import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.Pushforward
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
 import TauCeti.AlgebraicGeometry.Modules.Derived.Locality
 import TauCeti.AlgebraicGeometry.Scheme.Induction
+public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
+import TauCeti.AlgebraicGeometry.Modules.Derived.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Derived.TotalDirectImage
 
 /-!
 # A uniform bound for the cohomological amplitude of total direct images

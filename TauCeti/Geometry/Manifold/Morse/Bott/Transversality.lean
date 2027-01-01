@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
-public import TauCeti.Geometry.Manifold.Morse.Bott.StableManifold
+import TauCeti.Geometry.Manifold.Morse.Bott.StableManifold
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Morse.Bott.LevelCrossing
+public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
+import TauCeti.Geometry.Manifold.LinearSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Transverse trajectory spaces between critical submanifolds of a Morse–Bott function

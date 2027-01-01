@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.Reidemeister.Three.Kauffman
+import TauCeti.KnotTheory.PDCode.Reidemeister.Three.Kauffman
+public import TauCeti.KnotTheory.PDCode.Reidemeister.Three.Basic
+public import TauCeti.KnotTheory.PDCode.Kauffman
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The third Reidemeister move on oriented PD-codes

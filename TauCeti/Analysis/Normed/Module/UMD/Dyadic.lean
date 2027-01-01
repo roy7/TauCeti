@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.Probability.Martingale.PaleyWalsh.Refinement
+import TauCeti.Probability.Martingale.PaleyWalsh.Refinement
 import TauCeti.Probability.Martingale.PaleyWalsh.FiniteModel
 import TauCeti.Probability.Independence.FairBits
+public import TauCeti.Probability.Martingale.BinaryModel
+public import TauCeti.Probability.Martingale.Transform.Basic
 
 /-!
 # Cube bounds on finite binary models and dyadic filtrations

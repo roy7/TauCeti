@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
 import TauCeti.AlgebraicGeometry.Morphisms.Immersion
 import TauCeti.Topology.LocallyClosed
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # The reduced subscheme on a locally closed subset

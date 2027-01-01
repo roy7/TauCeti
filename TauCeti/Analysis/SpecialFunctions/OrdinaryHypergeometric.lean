@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.Analytic.Basic
 public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 public import Mathlib.RingTheory.PowerSeries.Derivative
-public import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.Analysis.Analytic.OfScalars
 public import TauCeti.Analysis.Analytic.TaylorSeries
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
 import Mathlib.Analysis.Analytic.ChangeOrigin
 import Mathlib.Analysis.Analytic.Order
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
@@ -22,6 +22,10 @@ import TauCeti.Analysis.SpecialFunctions.Pochhammer
 import TauCeti.RingTheory.Polynomial.Pochhammer
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.Rescale
+public import Mathlib.RingTheory.Binomial
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Data.Nat.Choose.Central
 
 /-!
 # The ordinary hypergeometric function on the unit ball

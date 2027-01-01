@@ -7,13 +7,17 @@ module
 
 public import Mathlib.FieldTheory.Galois.Infinite
 public import TauCeti.FieldTheory.IntermediateField.ScalarTower
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.FieldTheory.Galois.AxSen
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+public import TauCeti.Topology.Algebra.UniformMulAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import Mathlib.Topology.Algebra.Nonarchimedean.Completion
 
 /-!
 # The Ax–Sen–Tate theorem

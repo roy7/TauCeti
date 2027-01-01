@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Section
 public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
-public import TauCeti.Geometry.Symplectic.Manifold.Volume
+import TauCeti.Geometry.Symplectic.Manifold.Volume
 import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Parametrization
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The local Duistermaat–Heckman formula for a free torus action

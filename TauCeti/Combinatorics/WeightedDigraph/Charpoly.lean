@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Polynomial.Splits
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-public import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
+import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
 import TauCeti.Combinatorics.WeightedDigraph.Balanced
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Derivative
+public import TauCeti.Combinatorics.WeightedDigraph.OutLaplacian
+public import TauCeti.Combinatorics.Digraph.Arborescence
 
 /-!
 # Arborescence sums and the characteristic polynomial of the Laplacian

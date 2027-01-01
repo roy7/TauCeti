@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.ClebschGordan
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.ClebschGordan
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 import TauCeti.CategoryTheory.Functor.RingEquivEnd
 import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Semisimple
+public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Basic
+public import Mathlib.CategoryTheory.Idempotents.Biproducts
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Semisimplicity of the Temperley–Lieb algebras at generic parameters

@@ -10,6 +10,10 @@ public import TauCeti.Topology.MetricSpace.Coarse.QuasiIsometry
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.Calculus.FDeriv.Antilipschitz
 import Mathlib.Tactic.Linarith
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A quasi-geodesic line requiring additive error

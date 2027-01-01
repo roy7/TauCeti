@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Cosemisimple
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Cosemisimple
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Biregular
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Coalgebra.Comodule.Schur
-import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.FiniteDimensional
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Simple
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
 
 /-!
 # The algebraic Peter–Weyl theorem

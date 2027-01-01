@@ -11,6 +11,9 @@ import TauCeti.Algebra.Exact.Split
 import TauCeti.RingTheory.Almost.Finiteness.Nakayama
 import TauCeti.RingTheory.Almost.Finiteness.Presentation
 import TauCeti.RingTheory.Almost.Projective.Presentation
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost isomorphisms modulo a tight ideal

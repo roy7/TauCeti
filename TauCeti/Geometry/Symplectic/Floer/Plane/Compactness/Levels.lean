@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Tree
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Breaking
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.BrokenLimit
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Tree
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Breaking
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.BrokenLimit
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Breaking PSS planes in a closed manifold converge to a chain of levels along their end

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.GaloisGroup
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.GaloisGroup
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Basic
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+public import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
+public import Mathlib.Algebra.CharP.IntermediateField
 
 /-!
 # Galois group of the candidate genus field

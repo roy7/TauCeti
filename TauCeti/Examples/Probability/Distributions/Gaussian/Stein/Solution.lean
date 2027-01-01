@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Solution
+import TauCeti.Probability.Distributions.Gaussian.Stein.Solution
 import Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Moments

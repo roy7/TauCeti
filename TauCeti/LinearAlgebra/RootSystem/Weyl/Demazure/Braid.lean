@@ -8,6 +8,9 @@ module
 public import TauCeti.GroupTheory.Coxeter.DemazureProduct
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.Basic
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Braid relations for the Demazure operators

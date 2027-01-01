@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Opposite
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Restriction.Ungraded
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Restriction.Ungraded
 public import TauCeti.LowDimTopology.Bordered.TypeAA.BoxTypeD
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of a type `D` structure with a type `AA` bimodule

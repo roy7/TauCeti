@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Pseudolocality
+import TauCeti.Analysis.Pseudodifferential.Pseudolocality
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Basic
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
 
 /-!
 # Uniform pseudolocality in the weakly parametric calculus

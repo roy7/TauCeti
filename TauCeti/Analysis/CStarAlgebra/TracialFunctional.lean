@@ -9,6 +9,8 @@ public import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 public import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 public import Mathlib.Algebra.Order.Star.Prod
 public import TauCeti.Analysis.CStarAlgebra.State.Tracial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Positive tracial functionals and tracial states

@@ -11,6 +11,7 @@ import TauCeti.Topology.ContinuousOn.Extension
 import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Geometry.Manifold.Boundary.Model
 import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dimensions of the strata of a cell-like stratification

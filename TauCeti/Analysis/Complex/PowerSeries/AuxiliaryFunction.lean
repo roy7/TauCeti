@@ -9,7 +9,7 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.RingTheory.MvPowerSeries.Equiv
 public import Mathlib.RingTheory.MvPowerSeries.Order
 public import TauCeti.Analysis.Analytic.Uniformizes
-public import TauCeti.RingTheory.MvPowerSeries.LinearIndependent
+import TauCeti.RingTheory.MvPowerSeries.LinearIndependent
 public import TauCeti.RingTheory.PowerSeries.ScaledIntegral
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import TauCeti.Analysis.Complex.PowerSeries.Uniformizes
@@ -18,6 +18,7 @@ import TauCeti.RingTheory.LaurentSeries.RatFunc
 import TauCeti.RingTheory.MvPowerSeries.LowestJet
 import TauCeti.RingTheory.MvPowerSeries.SiegelsLemma
 import TauCeti.RingTheory.PowerSeries.TangentCoordinate
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Auxiliary functions with small integer coefficients along a uniformization

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
-public import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
 
 /-!
 # Complete hereditary cotorsion pairs

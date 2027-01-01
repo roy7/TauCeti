@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Countable.Basic
+import TauCeti.Geometry.Lie.Subgroup.Countable.Basic
 public import TauCeti.Geometry.Manifold.Algebra.TypeTags
 public import Mathlib.Topology.Algebra.Group.Matrix
 
 import Mathlib.Data.Rat.Cast.CharZero
 import Mathlib.Data.Rat.Encodable
 import Mathlib.Basic.Countable.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rational and integral subgroup controls

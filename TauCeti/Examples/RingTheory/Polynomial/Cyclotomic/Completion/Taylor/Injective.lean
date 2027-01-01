@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Polynomial.Monic.Separation
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Checks for the Taylor rigidity of cyclotomic completions

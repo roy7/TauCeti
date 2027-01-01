@@ -5,16 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Convolution
-public import TauCeti.Analysis.Normed.Algebra.DividedPower
-public import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
-public import TauCeti.Analysis.Normed.Field.Basic
-public import TauCeti.Analysis.Normed.Field.NatCast
-public import TauCeti.Topology.Algebra.Valued.NormedValued
-public import TauCeti.Algebra.Coalgebra.Convolution.FiniteCoefficients
-public import TauCeti.RingTheory.IntegralClosure.AlgHom
+import TauCeti.Analysis.Normed.Algebra.Convolution
+import TauCeti.Analysis.Normed.Algebra.DividedPower
+import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
+import TauCeti.Analysis.Normed.Field.Basic
+import TauCeti.Analysis.Normed.Field.NatCast
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.Algebra.Coalgebra.Convolution.FiniteCoefficients
+import TauCeti.RingTheory.IntegralClosure.AlgHom
 public import Mathlib.RingTheory.Valuation.LocalSubring
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+import TauCeti.Analysis.Normed.Module.TensorProduct.Ultra
+public import TauCeti.Analysis.Normed.Module.Finite.Dual
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Bialgebra.Basic
+public import Mathlib.RingTheory.Coalgebra.Convolution
+public import Mathlib.RingTheory.Coalgebra.GroupLike
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Lie.OfAssociative
+import TauCeti.Algebra.WithConv
 
 /-!
 # Integral nearly primitive functionals

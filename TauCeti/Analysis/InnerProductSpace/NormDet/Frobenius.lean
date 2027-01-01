@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
 import TauCeti.Analysis.MeanInequalities
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # A Frobenius bound for the norm determinant

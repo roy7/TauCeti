@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.Galois.Basic
+import TauCeti.RingTheory.LaurentSeries.Puiseux.Galois.Basic
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Valuation
-public import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.RingTheory.Valuation.Ramification.Group
+public import TauCeti.RingTheory.LaurentSeries.Puiseux.Kummer
+public import Mathlib.RingTheory.Valuation.RamificationGroup
 
 /-!
 # The Galois group of the Puiseux field is inertia

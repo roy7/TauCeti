@@ -7,7 +7,13 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.WithLp
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Geometry.Manifold.Projectivization.Projector
+import TauCeti.Geometry.Manifold.Projectivization.Projector
+public import TauCeti.LinearAlgebra.Projectivization.Projector
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+import TauCeti.Geometry.Manifold.Immersion.Differential
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A smooth embedding of the real projective plane in four-space

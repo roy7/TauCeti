@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Planar.Perimeter
+import TauCeti.Probability.Distributions.Gaussian.Planar.Perimeter
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
 import TauCeti.Analysis.InnerProductSpace.Thickening
 import TauCeti.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Probability.Distributions.Gaussian.Planar.Deformation
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Comparing Gaussian neighborhood growth by parallel sections

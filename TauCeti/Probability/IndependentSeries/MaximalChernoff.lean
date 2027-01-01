@@ -10,6 +10,7 @@ public import TauCeti.Probability.IndependentSeries.PartialSum
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Martingale.MaximalInequality.Basic
 import TauCeti.Probability.Ruin.ExponentialMartingale
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The maximal Chernoff bound for independent sums

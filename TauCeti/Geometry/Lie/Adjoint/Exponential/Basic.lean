@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.Derivation
 public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 
 /-!
 # Naturality of the Lie-group exponential under conjugation

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.CatMap
-public import TauCeti.Dynamics.HyperbolicSet.Toral
+import TauCeti.Dynamics.HyperbolicSet.Toral
 import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.AddCircle
+public import TauCeti.Dynamics.HyperbolicSet.Basic
 
 /-!
 # Anosov and non-Anosov toral automorphisms

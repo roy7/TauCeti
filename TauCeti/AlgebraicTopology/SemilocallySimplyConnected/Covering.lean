@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On
-public import TauCeti.Topology.Homotopy.Covering
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On
+import TauCeti.Topology.Homotopy.Covering
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Semilocal simple connectivity and covering maps

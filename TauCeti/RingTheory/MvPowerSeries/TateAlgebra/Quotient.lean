@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.OpenMapping
+import TauCeti.Analysis.Normed.Group.OpenMapping
 public import TauCeti.Analysis.Normed.Group.Quotient
-public import TauCeti.Analysis.Normed.Ring.Quotient.Isometry
+import TauCeti.Analysis.Normed.Ring.Quotient.Isometry
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+public import TauCeti.Analysis.Normed.Ring.Quotient.Basic
 
 /-!
 # Quotient maps, bounded lifts, and isometric quotients of restricted power series

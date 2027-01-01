@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SingularMinor
+import TauCeti.RepresentationTheory.SingularMinor
 import TauCeti.Algebra.Order.BigOperators.Sum.Union
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Mass bounds for vanishing leading minors in the second moment

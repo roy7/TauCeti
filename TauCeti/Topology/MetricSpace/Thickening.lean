@@ -18,6 +18,8 @@ import Mathlib.Topology.Order.DenselyOrdered
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Thickenings

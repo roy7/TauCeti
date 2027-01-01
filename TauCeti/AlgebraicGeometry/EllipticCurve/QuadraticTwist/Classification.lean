@@ -7,11 +7,15 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.IsomOfJ
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Galois.FixedField
 
 import TauCeti.Data.Nat.Cast.Basic
 import TauCeti.FieldTheory.IntermediateField.Lift
 import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.AlgebraicGeometry.EllipticCurve.Aut
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The twists of an elliptic curve with `j ∉ {0, 1728}` are its quadratic twists

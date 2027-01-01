@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Summand
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Decomposition
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Summand
+import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Decomposition
 import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Refinement
+import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Classification
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Basic
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Splitting
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Cyclic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Pi
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nikulin's generators decompose every nondegenerate finite quadratic module and pairing

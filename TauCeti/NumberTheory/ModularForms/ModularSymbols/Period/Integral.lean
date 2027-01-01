@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 public import TauCeti.NumberTheory.ModularForms.BinaryForms
 public import TauCeti.NumberTheory.ModularForms.GeodesicIntegral.BetweenCusps
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import Mathlib.MeasureTheory.Integral.Asymptotics
 import Mathlib.MeasureTheory.Integral.ExpDecay
 import Mathlib.RingTheory.MvPolynomial.Tower
@@ -16,6 +16,10 @@ import TauCeti.Algebra.MvPolynomial.Conjugation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
 import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Integral
 import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.NumberTheory.ModularForms.ResToImagAxis
+import TauCeti.Analysis.Asymptotics.MvPolynomial
+public import Mathlib.NumberTheory.ModularForms.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The period integral of a cusp form against a binary form

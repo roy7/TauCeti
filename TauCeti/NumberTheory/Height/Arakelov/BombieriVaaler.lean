@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
+import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
 import TauCeti.LinearAlgebra.Matrix.Rank
 -- Proof-only: Minkowski's second theorem against Vaaler's slice of the cube.
 import TauCeti.NumberTheory.GeometryOfNumbers.SupNormMinima
 import TauCeti.NumberTheory.GeometryOfNumbers.CubeSlice
+import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
+public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
+public import TauCeti.Algebra.Module.ZLattice.RationalSubspace
+public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
 
 /-!
 # Integral solutions and kernel bases of bounded sup norm

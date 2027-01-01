@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
 public import TauCeti.NumberTheory.LocalField.Unramified.Coordinate
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Cyclic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Cyclic
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.UnitsLayer
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Finite unramified local reciprocity

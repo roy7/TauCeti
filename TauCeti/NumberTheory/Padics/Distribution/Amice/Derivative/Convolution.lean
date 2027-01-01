@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Convolution
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Derivative
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Convolution
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Derivative
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
+public import TauCeti.NumberTheory.Padics.Distribution.Derivative
+public import TauCeti.NumberTheory.Padics.Distribution.Convolution
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The transpose derivative and convolution

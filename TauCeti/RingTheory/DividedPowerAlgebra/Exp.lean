@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.DividedPowerAlgebra.Init
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.PowerSeries.DividedPowerSequence
+import TauCeti.RingTheory.PowerSeries.DividedPowerSequence
 import Mathlib.Data.Nat.Choose.Sum
 
 /-!

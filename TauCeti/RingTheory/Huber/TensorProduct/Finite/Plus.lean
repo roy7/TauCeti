@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.Unit
+import TauCeti.RingTheory.Huber.TensorProduct.Unit
 public import TauCeti.RingTheory.Huber.Pair.Finite.Basic
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
 
 /-!
 # Finiteness of the coprojection and the plus ring of the other factor

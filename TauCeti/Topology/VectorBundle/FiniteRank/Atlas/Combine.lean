@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateHom
-public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
-public import TauCeti.Topology.VectorBundle.Core.Congr
-public import TauCeti.Topology.VectorBundle.Core.LocallyConstant
+import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
+import TauCeti.Topology.VectorBundle.Core.Congr
+import TauCeti.Topology.VectorBundle.Core.LocallyConstant
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Combining variable-rank bundle atlases stratum by stratum

@@ -12,6 +12,8 @@ import Mathlib.Tactic.NormNum.RealSqrt
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Gradient
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.SpecificLimits.Normed
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples: the heavy-ball method on quadratic functions

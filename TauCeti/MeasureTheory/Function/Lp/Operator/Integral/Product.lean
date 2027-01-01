@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.L2.TensorProduct
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
+import TauCeti.Analysis.InnerProductSpace.L2.Product
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Tensor products of square-integrable kernels

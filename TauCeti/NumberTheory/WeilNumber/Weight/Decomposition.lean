@@ -19,6 +19,7 @@ import TauCeti.LinearAlgebra.Eigenspace.RootsFactor
 import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.RingTheory.Polynomial.Factors
 import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.LinearAlgebra.Charpoly.Roots
 
 /-!
 # Decomposition of a Frobenius module by weights

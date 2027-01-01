@@ -5,14 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
-public import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.FieldTheory.GaloisCohomology.TrivialFp
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
 import TauCeti.NumberTheory.LocalField.Kummer
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.NumberTheory.LocalField.Cohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+public import TauCeti.NumberTheory.LocalField.Henselian
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Local cohomology with trivial `ℤ/n` coefficients, by duality

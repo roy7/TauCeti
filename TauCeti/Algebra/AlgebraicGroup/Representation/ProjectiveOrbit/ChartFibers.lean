@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
+public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 
 /-!
 # Algebra-valued fibers of projective orbit maps on standard charts

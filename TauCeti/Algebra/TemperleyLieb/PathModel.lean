@@ -10,11 +10,12 @@ public import TauCeti.Algebra.TemperleyLieb.Trace.Basic
 public import TauCeti.Combinatorics.SimpleGraph.WalkFrom
 public import TauCeti.RingTheory.TraceFunctional.Radical
 public import TauCeti.LinearAlgebra.Matrix.ExtendLast
-public import TauCeti.LinearAlgebra.Matrix.Trace.Positive
+import TauCeti.LinearAlgebra.Matrix.Trace.Positive
 public import Mathlib.Combinatorics.SimpleGraph.Finite
 public import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Order.Star.Basic
 
 /-!
 # Path models of the Temperley–Lieb algebras

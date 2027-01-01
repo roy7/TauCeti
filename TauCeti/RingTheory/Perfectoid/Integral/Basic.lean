@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.AdicCompletion.Principal
 public import TauCeti.RingTheory.Ideal.Quotient.Frobenius
-public import TauCeti.RingTheory.Perfect.Basic
-public import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+public import Mathlib.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral perfectoid rings

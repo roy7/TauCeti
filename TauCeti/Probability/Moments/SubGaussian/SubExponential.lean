@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Moments.SubExponential
-public import TauCeti.Probability.Moments.SubGaussian.Basic
+import TauCeti.Probability.Moments.SubGaussian.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
 import TauCeti.Probability.Moments.SubGaussian.Gaussian.Real
+import TauCeti.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # Sub-Gaussian and sub-exponential moment bounds

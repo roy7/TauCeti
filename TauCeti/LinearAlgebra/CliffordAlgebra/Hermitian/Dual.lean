@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Dual
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Dual
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
 
 /-!
 # The positive metric on the reverse-dual Clifford module

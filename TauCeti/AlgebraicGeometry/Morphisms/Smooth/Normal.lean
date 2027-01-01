@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.RingTheory.Smooth.Normal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Schemes smooth over a normal scheme are normal

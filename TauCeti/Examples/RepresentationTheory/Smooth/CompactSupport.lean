@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RepresentationTheory.Smooth.CompactSupport.OpenClosed
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Examples of the translation representation on `C_c^∞(X, M)`

@@ -11,6 +11,7 @@ public import Mathlib.Topology.MetricSpace.Polish
 import TauCeti.MeasureTheory.Constructions.Polish.Units
 import TauCeti.Topology.MetricSpace.Polish.Matrix
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Measurability of the scaled Eichler map

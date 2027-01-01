@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sets.Compacts
-public import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
 import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Compact supports of singular homology

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Quantile
 public import TauCeti.Statistics.Experiments.Tests
+import TauCeti.Probability.Cdf
 
 /-!
 # Threshold tests of every size

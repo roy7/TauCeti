@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.Analysis.BoundedVariation.DeGiorgi
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Points of the reduced boundary lie in the support of `Hⁿ⁻¹ ⌊ ∂*s`

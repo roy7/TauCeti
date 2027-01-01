@@ -7,9 +7,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Split
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Base
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Over
-import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Root
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Root
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.WeylGroup.Scheme
-import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Reductive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The absolute root datum of the symplectic group

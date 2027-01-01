@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Filtered.Basic
-public import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Differential
+import TauCeti.LowDimTopology.Heegaard.Grid.Hat.Differential
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
 import TauCeti.Algebra.Module.Equiv.Basic
+public import TauCeti.LowDimTopology.Heegaard.Grid.Basic
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The filtered and unblocked grid differentials are Heegaard Floer domain counts

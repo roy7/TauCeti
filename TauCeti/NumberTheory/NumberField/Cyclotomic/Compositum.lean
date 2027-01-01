@@ -8,10 +8,11 @@ module
 public import Mathlib.NumberTheory.Cyclotomic.Gal
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
 import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.NumberTheory.Cyclotomic.Basic
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 
 /-!
 # The cyclotomic compositum `M = L(μ_m)` and its joint restriction isomorphism

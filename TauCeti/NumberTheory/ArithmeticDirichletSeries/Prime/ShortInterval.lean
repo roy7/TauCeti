@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.NormCoeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.NormCoeff
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
 public import TauCeti.NumberTheory.NumberField.ResidueDegree
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
+public import Mathlib.NumberTheory.Chebyshev
 
 /-!
 # Removing composite norms from smoothed prime-power sums

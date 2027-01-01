@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Cusp.Stabilizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Cusp.Stabilizer
 public import TauCeti.NumberTheory.Bianchi.Cohomology.Cuspidal
+public import TauCeti.NumberTheory.ModularForms.Cusps.DiagonalRatio
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rotating cusps carry no boundary cohomology

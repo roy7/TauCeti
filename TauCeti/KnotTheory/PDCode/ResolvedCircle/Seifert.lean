@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Basic
 import Mathlib.Algebra.Ring.Parity
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Seifert circles of an oriented PD-code

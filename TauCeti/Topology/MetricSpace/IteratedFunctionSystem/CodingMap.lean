@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Hutchinson
-public import TauCeti.Topology.Instances.CantorSpace
+import TauCeti.Topology.Instances.CantorSpace
 public import Mathlib.Topology.ContinuousMap.Compact
 
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.UniformSpace.CompactConvergence
+public import Mathlib.Data.Stream.Defs
+public import Mathlib.Topology.MetricSpace.PiNat
 
 /-!
 # The coding map of an iterated function system

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.Gram.Factor
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Gram.Factor
+import TauCeti.Analysis.Normed.Operator.Extend
+public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 
 /-!
 # Bounded weak right inverses from a lower bound on a formal adjoint

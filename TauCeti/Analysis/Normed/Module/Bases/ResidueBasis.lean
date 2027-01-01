@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Normed.Module.Bases.Orthonormal
 public import TauCeti.Analysis.Normed.Module.Residue
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Serre's theorem: orthonormal bases are lifts of residue bases

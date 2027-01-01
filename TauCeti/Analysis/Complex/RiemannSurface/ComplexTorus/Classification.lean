@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
-public import TauCeti.Geometry.Manifold.Algebra.Quotient.Dilation
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+import TauCeti.Geometry.Manifold.Algebra.Quotient.Dilation
 import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Biholomorphism classes of complex tori

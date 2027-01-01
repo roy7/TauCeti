@@ -7,8 +7,9 @@ module
 
 public import Mathlib.GroupTheory.DoubleCoset
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.WeakApproximation
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.WeakApproximation
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 
 /-!
 # Weak approximation into the levels at finitely many places

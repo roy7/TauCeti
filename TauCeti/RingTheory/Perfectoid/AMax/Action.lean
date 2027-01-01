@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.RingTheory.Perfectoid.AMax.Map
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RingTheory.Perfectoid.AMax.Map
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
 
 import TauCeti.Algebra.Ring.Action.End
 import TauCeti.RingTheory.Perfectoid.ACris.Basic
+import TauCeti.RingTheory.Perfectoid.AMax.Uniqueness
+public import TauCeti.RingTheory.Perfectoid.AMax
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Group actions on `A_max` and `B⁺_max`

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.ArcPairing
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Ceiling.Bridge
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.VerticalCancel
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.ArcPairing
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Ceiling.Bridge
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.VerticalCancel
 
 import TauCeti.Analysis.Calculus.PeriodicDeriv
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.CuspCircle
+import Mathlib.Data.Nat.Choose.Multinomial
 
 
 /-!

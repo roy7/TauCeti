@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schatten gauges in finite dimension

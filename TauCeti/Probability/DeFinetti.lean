@@ -5,22 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability
+import TauCeti.Probability.Exchangeability
 public import TauCeti.Probability.DeFinetti.Representation
 public import TauCeti.Probability.DeFinetti.ViaL2.Theorem
 public import TauCeti.Probability.DeFinetti.ViaKoopman.Theorem
 public import TauCeti.Probability.DeFinetti.CountableIndex
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.DirectingMap
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Unique
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
-public import TauCeti.Probability.Exchangeability.PathSpace.Law.Extreme
-public import TauCeti.Probability.Exchangeability.PathSpace.Law.ZeroOne
+import TauCeti.Probability.Exchangeability.ConditionallyIID.DirectingMap
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Unique
+import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
+import TauCeti.Probability.Exchangeability.PathSpace.Law.Extreme
+import TauCeti.Probability.Exchangeability.PathSpace.Law.ZeroOne
 public import TauCeti.Probability.DeFinetti.Correspondence
 public import TauCeti.Probability.DeFinetti.CanonicalMixture
 public import TauCeti.Probability.DeFinetti.WitnessAgreement
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
+import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
 public import TauCeti.Probability.DeFinetti.EmpiricalMeasure
 public import TauCeti.Probability.DeFinetti.Coding
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # De Finetti's theorem

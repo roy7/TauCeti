@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.MayerVietoris.Twisted
+import TauCeti.Topology.VectorBundle.MayerVietoris.Twisted
 public import TauCeti.Topology.VectorBundle.MayerVietoris.TwistedDirectedUnion
 public import TauCeti.Topology.VectorBundle.Thom.Sign.LocalSystem
 import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restrictions and local trivializations of the Thom-pair orientation system

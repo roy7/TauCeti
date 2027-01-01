@@ -11,6 +11,7 @@ public import TauCeti.Topology.Covering.IsFiniteCover
 import TauCeti.GroupTheory.DoubleCoset.Fiber
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Algebra.ProperAction.Covering
+import TauCeti.Topology.Algebra.ProperAction.Orbit
 
 /-!
 # The transition maps of a level tower are finite coverings

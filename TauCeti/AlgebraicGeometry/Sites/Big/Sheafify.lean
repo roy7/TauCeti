@@ -12,9 +12,9 @@ public import Mathlib.AlgebraicGeometry.Sites.Etale
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.Basic
 public import Mathlib.CategoryTheory.Sites.Abelian
-public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 public import TauCeti.CategoryTheory.Sites.CofinalSmallCovers
-public import TauCeti.CategoryTheory.Sites.Precoverage
+import TauCeti.CategoryTheory.Sites.Precoverage
 
 /-!
 # Sheafification on the big Zariski, étale and fppf sites

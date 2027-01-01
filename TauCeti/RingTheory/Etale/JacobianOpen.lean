@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
-public import TauCeti.RingTheory.Smooth.Jacobian
+import TauCeti.RingTheory.Smooth.Jacobian
 public import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 public import Mathlib.RingTheory.Unramified.Finite
 import TauCeti.FieldTheory.Separable.AlgHom
 import TauCeti.RingTheory.Etale.Field
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Jacobian-open algebra of a square polynomial system

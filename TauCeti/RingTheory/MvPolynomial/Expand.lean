@@ -14,8 +14,8 @@ public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.RingTheory.MvPolynomial.Expand
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.Data.Finsupp.DivMod
-public import TauCeti.RingTheory.RingHom.Basis
+import TauCeti.Data.Finsupp.DivMod
+import TauCeti.RingTheory.RingHom.Basis
 
 /-!
 # Finiteness and freeness of `MvPolynomial.expand`

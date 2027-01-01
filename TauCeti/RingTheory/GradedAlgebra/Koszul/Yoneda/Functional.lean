@@ -7,7 +7,12 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.Product
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.RightDual
-public import TauCeti.RingTheory.GradedAlgebra.RightInduced.Bottom
+import TauCeti.RingTheory.GradedAlgebra.RightInduced.Bottom
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Diagonal right Ext in syzygy coordinates

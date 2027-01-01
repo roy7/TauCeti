@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
-public import TauCeti.Topology.VectorBundle.ModelFiber
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Twist
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.UniversalCover
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Lift
-public import TauCeti.Topology.VectorBundle.Thom.QuotientCovering.LocalSystem
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.Topology.VectorBundle.ModelFiber
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Twist
+import TauCeti.Topology.VectorBundle.Orientation.Cover.UniversalCover
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Lift
+import TauCeti.Topology.VectorBundle.Thom.QuotientCovering.LocalSystem
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+public import TauCeti.Topology.VectorBundle.EulerClass
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # The Thom isomorphism with coefficients in an arbitrary local system

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
 import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Continuity
 import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Support.Local
 
 /-!
 # Local operators on bundle tests and their transposes

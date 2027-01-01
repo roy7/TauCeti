@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Degenerate
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Degenerate
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
 import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
 import TauCeti.Geometry.Lie.Subgroup.Torus.Stabilizer
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
+public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Critical orbits of heights on coadjoint orbits are Morse–Bott

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Contraction
-public import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Contraction
+import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+public import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Dirichlet density across a cyclic fixed field

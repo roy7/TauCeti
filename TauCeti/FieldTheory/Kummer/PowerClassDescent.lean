@@ -19,6 +19,7 @@ import TauCeti.FieldTheory.Kummer.Degree
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.RingTheory.Invariant.Units
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of power classes

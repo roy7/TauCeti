@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 public import Mathlib.Algebra.Module.Submodule.Bilinear
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
 import Mathlib.LinearAlgebra.BilinearForm.Hom
 public import Mathlib.RingTheory.Ideal.Operations
 import Mathlib.Tactic.Ring
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Scale and norm ideals of a bilinear form

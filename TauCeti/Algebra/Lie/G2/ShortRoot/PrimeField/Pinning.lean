@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Basic
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Reductive
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Trivialization
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Basic
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Reductive
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Trivialization
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # A pinning of the short-root G₂ carrier over 𝔽₃

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
 public import TauCeti.Analysis.Sobolev.W1p.Translation
-public import TauCeti.MeasureTheory.Function.Lp.Translation
-public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Sobolev.W1p.Density
+public import TauCeti.Analysis.Sobolev.W1p.Extension
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Difference quotients of `W^{1,p}(Ω)` functions

@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.AlexanderSpanier.Reverse
 
 import all TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Basic
 import TauCeti.Data.Nat.Choose.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Graded commutativity of the Alexander–Spanier cup product

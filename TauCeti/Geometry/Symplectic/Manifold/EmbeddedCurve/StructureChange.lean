@@ -9,6 +9,12 @@ public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TaubesCount
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence.AmbientMap
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Realization
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.FramedTorus
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedded pseudoholomorphic curves under a change of the almost complex structure

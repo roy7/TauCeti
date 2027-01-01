@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.AffineAction
+import TauCeti.Algebra.Module.ZLattice.Family.AffineAction
 public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.LinearAction
 public import TauCeti.Algebra.Module.ZLattice.Family.Stabilizer
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # Equivariant base change of affine actions on families of tori

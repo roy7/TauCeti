@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra.Reversal
 public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The augmentation of the twist by a rank-one local system

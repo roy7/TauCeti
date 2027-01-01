@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Matrix.Order
+import TauCeti.Analysis.CStarAlgebra.Matrix.Order
 import Mathlib.Tactic.NoncommRing
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.Lift
+public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 /-!
 # Lifting positive matrices over C⋆-algebras

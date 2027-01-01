@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Defs
 public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Unbiased
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Homomorphism densities of samples from an exchangeable graph law

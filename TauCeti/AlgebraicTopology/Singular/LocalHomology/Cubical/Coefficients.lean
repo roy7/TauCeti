@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fundamental classes under change of coefficients

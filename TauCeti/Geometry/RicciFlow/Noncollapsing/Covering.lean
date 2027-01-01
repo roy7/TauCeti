@@ -6,11 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
 import TauCeti.Geometry.RicciFlow.Noncollapsing.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Covering.Distance
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Covering
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # Parabolic noncollapse under finite Riemannian quotients

@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.CategoryTheory.CoarseSpace
-public import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
-public import TauCeti.Topology.CategoryTheory.Nerve.FullSubcategory
+import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
+import TauCeti.Topology.CategoryTheory.Nerve.FullSubcategory
+public import TauCeti.Topology.CategoryTheory.FullSubcategory
+import TauCeti.CategoryTheory.ComposableArrows.FullSubcategory
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Saturated open and closed restrictions of classifying spaces

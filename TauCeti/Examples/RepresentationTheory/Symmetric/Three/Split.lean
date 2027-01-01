@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.FDRep
-public import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
+import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Simple.Basic

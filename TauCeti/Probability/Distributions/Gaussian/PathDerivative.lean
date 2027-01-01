@@ -14,6 +14,7 @@ import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.Limit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Path derivatives of Gaussian processes

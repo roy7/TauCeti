@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Basic
 import TauCeti.Topology.Homotopy.Trans
+import TauCeti.AlgebraicTopology.Disk
 
 /-!
 # Composing fiberwise reattachment maps

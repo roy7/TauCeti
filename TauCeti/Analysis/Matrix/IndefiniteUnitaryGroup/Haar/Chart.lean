@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.LinearAlgebra.Matrix.Determinant.Pencil
 import Mathlib.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Change of variables for the Cayley measure along a parametrised piece

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Real.Irrational
-public import TauCeti.Analysis.Real.DiniDeriv.DenjoyYoungSaks
+import TauCeti.Analysis.Real.DiniDeriv.DenjoyYoungSaks
+public import TauCeti.Analysis.Real.DiniDeriv
 
 /-!
 # Checks for the Denjoy–Young–Saks theorem

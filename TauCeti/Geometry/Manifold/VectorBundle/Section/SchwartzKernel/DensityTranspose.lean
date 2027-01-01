@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
+import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.CompactSupport
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Restriction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Restriction
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.ProperSupport
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.DualDensityTest
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 
 /-!
 # The Schwartz kernel of a density transpose

@@ -5,14 +5,20 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Prod
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Prod
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Topology.Algebra.Order.Field
 import all TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 import all TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 import all TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The shrinking round cylinder

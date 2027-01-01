@@ -9,6 +9,7 @@ public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.BallVolume
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 
 /-!
 # Transport of parabolic curvature and noncollapse by isometries

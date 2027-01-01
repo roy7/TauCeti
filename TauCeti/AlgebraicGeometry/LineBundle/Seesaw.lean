@@ -9,9 +9,9 @@ public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
+import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
 public import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.TensorProduct
 import TauCeti.AlgebraicGeometry.BaseChangeSection
 import TauCeti.AlgebraicGeometry.LineBundle.AlongSection
@@ -29,6 +29,14 @@ import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 import TauCeti.RingTheory.LocalProperties.Fiber
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The seesaw principle

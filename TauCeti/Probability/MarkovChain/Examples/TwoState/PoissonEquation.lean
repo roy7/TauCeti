@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
 public import TauCeti.Probability.MarkovChain.PoissonEquation.FirstEntrance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Poisson equation of the two-state chain

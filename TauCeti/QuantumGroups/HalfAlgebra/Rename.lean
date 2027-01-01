@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.FreeAlgebra.KillCompl
 public import TauCeti.QuantumGroups.HalfAlgebra.Basic
 import TauCeti.Algebra.FreeAlgebra
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Half algebras and maps of index types

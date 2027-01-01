@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Factorization
-public import TauCeti.LinearAlgebra.Matrix.BilinearForm
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
 
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Mutation of compatible alternating forms

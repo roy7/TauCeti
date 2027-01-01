@@ -8,6 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import TauCeti.KnotTheory.Grid.Stabilization.PolynomialExtension
 public import TauCeti.KnotTheory.Grid.Stabilization.XHomotopy
+import TauCeti.Algebra.Homology.HomotopyCofiber
+public import Mathlib.Algebra.Homology.QuasiIso
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The chain map of an `X`-stabilization

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
 
 import TauCeti.Algebra.Module.PseudoCoherent.Descent
+public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Basic
+import TauCeti.Algebra.Homology.Single.Cokernel
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 
 /-!
 # Affine characterization of pseudo-coherent module sheaves

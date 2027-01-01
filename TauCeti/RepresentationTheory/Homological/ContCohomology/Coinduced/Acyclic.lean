@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Zero
+import TauCeti.Algebra.Category.ModuleCat.Topology.Zero
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Functor
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
-public import TauCeti.Topology.Algebra.GroupAction.FixedPoints
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.Topology.Algebra.GroupAction.FixedPoints
 public import TauCeti.Topology.Algebra.Monoid
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import Mathlib.GroupTheory.GroupAction.OfQuotient
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Metrizable.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Acyclicity of `Coind_1^G A` in every degree

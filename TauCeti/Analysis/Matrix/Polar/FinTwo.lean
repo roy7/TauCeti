@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Polar.SpecialLinear
-public import TauCeti.Analysis.Matrix.PosSemidef.FinTwo
+import TauCeti.Analysis.Matrix.PosSemidef.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+import TauCeti.Analysis.Matrix.Polar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The polar decomposition of `SL(2, 𝕜)` in closed form

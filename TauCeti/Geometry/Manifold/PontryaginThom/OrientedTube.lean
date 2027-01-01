@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
-public import TauCeti.Geometry.Manifold.Orientation.Sign
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
+import TauCeti.Geometry.Manifold.Orientation.Sign
 public import TauCeti.Geometry.Manifold.PontryaginThom.EulerClass
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.ShuffleCross
 import TauCeti.Geometry.Manifold.Degree.Homological
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Prod
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth orientations along framed tubes

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Orientation
-public import TauCeti.Topology.VectorBundle.Orientation.OfThomClass
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Orientation
+import TauCeti.Topology.VectorBundle.Orientation.OfThomClass
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Topology.VectorBundle.EulerClass
+public import Mathlib.Topology.VectorBundle.Hom
 
 /-!
 # Orientability and the integral Thom class of the cotangent bundle

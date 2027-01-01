@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.ScalarChange
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Patching
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Patching
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.SummandDense
 public import TauCeti.CategoryTheory.GrothendieckGroup.Relative.Boundary
 public import TauCeti.CategoryTheory.GrothendieckGroup.Relative.Conflation
-public import TauCeti.CategoryTheory.GrothendieckGroup.Relative.Exact
-public import TauCeti.CategoryTheory.GrothendieckGroup.Relative.KernelBoundary
+import TauCeti.CategoryTheory.GrothendieckGroup.Relative.Exact
+import TauCeti.CategoryTheory.GrothendieckGroup.Relative.KernelBoundary
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.ScalarChange
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1
+public import TauCeti.Algebra.Ring.Opposite
 
 /-!
 # The relative group of a ring homomorphism and its exact sequence

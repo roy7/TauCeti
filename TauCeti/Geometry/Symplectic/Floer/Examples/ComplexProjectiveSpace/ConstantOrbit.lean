@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplec
 public import TauCeti.Geometry.Manifold.Morse.ComplexProjectiveSpace
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ConstantOrbit
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The graded generators of a small Morse Hamiltonian on complex projective space

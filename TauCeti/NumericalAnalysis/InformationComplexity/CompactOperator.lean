@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.NumericalAnalysis.InformationComplexity.MinimalError
+import TauCeti.NumericalAnalysis.InformationComplexity.MinimalError
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Attainment
+public import TauCeti.NumericalAnalysis.InformationComplexity.Basic
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Optimal algorithms for compact operators

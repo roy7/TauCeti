@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.AsymptoticDomain
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Matrix
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
 import TauCeti.Analysis.CStarAlgebra.Projection.Commutator
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Isometry

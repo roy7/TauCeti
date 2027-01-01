@@ -11,6 +11,7 @@ import TauCeti.Algebra.Order.Ring.MulGrowth
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.LinearAlgebra.Matrix.Triangular.DiagonalCongruence
 import TauCeti.NumberTheory.GeometryOfNumbers.PosDefForm.LLL
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Reduced positive definite forms

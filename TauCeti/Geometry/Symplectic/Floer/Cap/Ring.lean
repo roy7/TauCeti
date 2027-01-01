@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.Homology.SquareZero.CohomologyRing
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Unit
 import TauCeti.Geometry.Symplectic.Floer.Grading
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Map
+import TauCeti.Geometry.Symplectic.Floer.Cap.Product
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cohomology ring of class-indexed counts

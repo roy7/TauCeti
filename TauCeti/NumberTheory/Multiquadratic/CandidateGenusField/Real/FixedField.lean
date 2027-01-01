@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.Basic
 import Mathlib.Analysis.Complex.Order
 import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.IntermediateField
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The real candidate genus field as a fixed field

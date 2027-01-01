@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.Probability.RandomPolynomial.PowerSeries
+import TauCeti.Probability.RandomPolynomial.PowerSeries
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.MeasureTheory.Function.Lp.InfiniteSum
 import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
@@ -16,6 +16,8 @@ import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.Probability.RandomField.Excursion.KacRice.IndependentLevel
 import TauCeti.Topology.Algebra.InfiniteSum.Ring
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The mean number of real zeros of a Gaussian random power series

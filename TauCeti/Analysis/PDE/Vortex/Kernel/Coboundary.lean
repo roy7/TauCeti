@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Gauge.Cohomology
+import TauCeti.Analysis.PDE.Vortex.Gauge.Cohomology
 public import TauCeti.Analysis.PDE.Vortex.WeakKernel
 public import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.Analysis.Sobolev.BesselPotential.Basic
+public import TauCeti.Analysis.PDE.Vortex.Gauge.ComplexStructure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel of the vortex operator is orthogonal to the gauge directions

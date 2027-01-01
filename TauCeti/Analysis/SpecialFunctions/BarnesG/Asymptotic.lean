@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.Periodic.Bernoulli
 import TauCeti.Analysis.SpecialFunctions.Pow.ParametricIntegral
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.NumberTheory.ZetaValues
+import TauCeti.Analysis.Complex.SlitPlane
+import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 
 /-!
 # The asymptotic expansion of the Barnes `G`-function on the slit plane

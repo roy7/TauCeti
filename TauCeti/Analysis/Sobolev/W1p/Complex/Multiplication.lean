@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.Complex
 public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Multiplication by a smooth function on the complex Sobolev space `W^{1,2}(Ω; ℂ)`

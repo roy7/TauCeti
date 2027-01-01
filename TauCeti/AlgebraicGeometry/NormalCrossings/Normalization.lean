@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 public import TauCeti.AlgebraicGeometry.NormalCrossings.NonCrossing
-public import TauCeti.AlgebraicGeometry.Normalization.Normal
+import TauCeti.AlgebraicGeometry.Normalization.Normal
+public import Mathlib.AlgebraicGeometry.Normalization
 
 /-!
 # Normalization of a strict normal crossings divisor

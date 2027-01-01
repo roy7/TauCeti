@@ -15,6 +15,8 @@ import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Ideal
 import TauCeti.Algebra.MonoidAlgebra.Saturation
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Integral closure of Rees algebras of monomial ideals

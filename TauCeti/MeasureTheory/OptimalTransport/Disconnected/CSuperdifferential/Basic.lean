@@ -12,6 +12,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.Monge
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Prod
 import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Support
 import TauCeti.Topology.Connected.Basic
+import TauCeti.Probability.HasLaw
 
 /-!
 # A disconnected `c`-superdifferential obstructs continuous optimal maps

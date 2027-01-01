@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.AEZeroOff
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.AEZeroOff
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Analysis.Sobolev.Wkp.HalfPlaneDensity
 import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sections smooth up to the boundary are dense in bordered Sobolev spaces

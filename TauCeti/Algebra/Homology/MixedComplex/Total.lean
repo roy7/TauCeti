@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ComplexShape.Signs
+import TauCeti.Algebra.Homology.ComplexShape.Signs
 public import TauCeti.Algebra.Homology.MixedComplex.Functor.Basic
 public import TauCeti.Algebra.Homology.TotalComplex.SingleRow
-import TauCeti.Algebra.Homology.TotalComplex.Basic
+public import TauCeti.Algebra.Homology.TotalComplex.Basic
 
 /-!
 # The total mixed complex of a mixed complex of chain complexes

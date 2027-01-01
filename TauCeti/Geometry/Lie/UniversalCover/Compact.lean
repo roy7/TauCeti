@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Solvable
-public import TauCeti.Geometry.Lie.UniversalCover
+import TauCeti.Geometry.Lie.UniversalCover
 
 import TauCeti.Algebra.Lie.Perfect
 import TauCeti.AlgebraicTopology.UniversalCover.Compact
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Lie.Perfect
 import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.MeasureTheory.Group.RealCharacter
+public import TauCeti.AlgebraicTopology.UniversalCover.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LeftInvariantDerivation
 
 /-!
 # Weyl's theorem on compact semisimple Lie groups

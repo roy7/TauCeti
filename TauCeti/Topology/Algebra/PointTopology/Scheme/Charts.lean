@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Localization
+import TauCeti.Topology.Algebra.PointTopology.Localization
 public import Mathlib.Topology.Algebra.IsOpenUnits
+import TauCeti.RingTheory.Localization.AlgHom
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
 
 /-!
 # Affine charts are open on scheme-valued points

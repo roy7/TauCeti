@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.OverScheme
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pointed Weierstrass charts read over a scheme

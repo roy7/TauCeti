@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Reduction
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.TamePart
+import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Reduction
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.TamePart
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.TameModulus
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal.MulChar
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers.Quotient
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers.Quotient
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue.MatrixLift
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.Basic
+public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Basic
 
 /-!
 # The local character of a tame character, read modulo the modulus

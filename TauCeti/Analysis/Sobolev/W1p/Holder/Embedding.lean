@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.W1p.Extension
 public import TauCeti.Analysis.Sobolev.W1p.Morrey
 
 import TauCeti.Analysis.Holder.Lp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morrey's embedding into the Hölder Banach space

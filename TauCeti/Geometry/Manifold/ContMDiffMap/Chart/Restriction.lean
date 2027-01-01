@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Strong
 public import TauCeti.Geometry.Manifold.ContMDiffMap.SubtypeVal
 import TauCeti.Analysis.Calculus.ContDiff.FaaDiBruno
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Topology.LocallyFinite.Basic
-public import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.ExtChartAt
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
 
 /-!
 # Restriction and locality in the manifold Whitney topologies

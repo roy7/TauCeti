@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.Basic
-public import TauCeti.Algebra.Module.ProjectiveLattice.AwayNatCast
-public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Minuscule
+import TauCeti.Algebra.Module.ProjectiveLattice.AwayNatCast
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.Minuscule
 import Mathlib.RingTheory.WittVector.Teichmuller
 import TauCeti.RingTheory.Grassmannian.BaseChange
 import TauCeti.RingTheory.Grassmannian.WittVector
+public import TauCeti.Algebra.Module.ProjectiveLattice.Minuscule
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Minuscule lattices over the Witt vectors

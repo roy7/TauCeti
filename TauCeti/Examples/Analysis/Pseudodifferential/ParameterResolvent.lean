@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Homogeneous
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Homogeneous
 public import TauCeti.Analysis.Sobolev.Circle.SpectralPower
-public import TauCeti.Order.Northcott.Basic
-public import TauCeti.Order.Northcott.Prod
+import TauCeti.Order.Northcott.Basic
+import TauCeti.Order.Northcott.Prod
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.ShiftedLaplacian
 
 /-!
 # Examples: the resolvent symbol of the Laplacian and the shifted Laplacian of a product

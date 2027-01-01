@@ -10,9 +10,9 @@ public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
-public import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # The Auslander–Bridger sequence

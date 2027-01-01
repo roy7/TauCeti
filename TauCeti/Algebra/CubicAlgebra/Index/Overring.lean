@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CubicAlgebra.Index.Form
+import TauCeti.Algebra.CubicAlgebra.Index.Form
 public import TauCeti.Algebra.Polynomial.Cubic.ProjectiveZeros.ModSq
-public import TauCeti.RingTheory.IntegralOrder.OverringIdeal
+import TauCeti.RingTheory.IntegralOrder.OverringIdeal
 import Mathlib.Data.Nat.Prime.Int
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Coprime
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
 import TauCeti.LinearAlgebra.Projectivization.ZMod
+public import TauCeti.RingTheory.CubicRing.IndexForm
+public import TauCeti.Algebra.CubicAlgebra.Basic
 
 /-!
 # Overrings of prime index of the cubic ring of a binary cubic form

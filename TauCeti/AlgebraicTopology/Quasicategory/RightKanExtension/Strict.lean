@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Basic
-public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.IdVertex
+import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.IdVertex
 import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration.Core
 import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.TerminalVertex
 import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
 import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Join.Cylinder
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 
 /-!
 # Strict right Kan extensions

@@ -12,6 +12,7 @@ import TauCeti.Probability.Distributions.Beta.Symmetric
 import TauCeti.MeasureTheory.Measure.PiWithDensity
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Topology.Constructions.Pi
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Laws of LKJ partial correlations

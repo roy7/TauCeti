@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.ScalarCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Volume
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Volume
 import TauCeti.Analysis.Normed.Module.Ball.Opens
 import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Decay
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Existence of the ADM mass of an asymptotically Euclidean end

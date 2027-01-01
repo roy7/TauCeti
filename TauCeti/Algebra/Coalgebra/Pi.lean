@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Pi
 public import Mathlib.RingTheory.Coalgebra.Hom
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.RingTheory.TensorProduct.Pi
+import TauCeti.RingTheory.TensorProduct.Pi
 
 /-!
 # Comultiplication and counit of a finite product of coalgebras

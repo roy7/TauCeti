@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Charpoly.BaseChange
 public import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.RepresentationTheory.Charpoly
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characteristic polynomials of base-changed representations

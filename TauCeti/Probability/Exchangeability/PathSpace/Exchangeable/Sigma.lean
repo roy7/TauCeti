@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.FiniteSupportPerm
+import TauCeti.Algebra.GroupAction.FiniteSupportPerm
 public import TauCeti.Probability.Process.PathLaw.Basic
-public import TauCeti.Probability.Process.Tail.ShiftInvariant
+import TauCeti.Probability.Process.Tail.ShiftInvariant
 public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
+public import TauCeti.Probability.Process.Tail.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Exchangeable σ-algebra on path space

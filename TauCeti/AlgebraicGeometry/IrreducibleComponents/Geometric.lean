@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 public import Mathlib.FieldTheory.SeparableClosure
-public import TauCeti.AlgebraicGeometry.IrreducibleComponents.Basic
-public import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
-public import TauCeti.RingTheory.Spectrum.Prime.ComponentDescent
+import TauCeti.AlgebraicGeometry.IrreducibleComponents.Basic
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.RingTheory.Spectrum.Prime.ComponentDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import TauCeti.Algebra.TensorProduct.CommonOverfield
 import TauCeti.AlgebraicGeometry.Scheme.Basic
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.Topology.Irreducible
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
+import TauCeti.Topology.Sober
 
 /-!
 # Geometric irreducible components over a finite separable extension

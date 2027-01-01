@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CountableSeminorms
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CountableSeminorms
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Countable compact frame seminorms

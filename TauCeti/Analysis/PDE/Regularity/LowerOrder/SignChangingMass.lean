@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.SignChangingMass
-public import TauCeti.Analysis.PDE.Regularity.LowerOrder
+import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.SignChangingMass
+import TauCeti.Analysis.PDE.Regularity.LowerOrder
 import TauCeti.Algebra.Order.Ring.MaxOneMul
 import TauCeti.MeasureTheory.Function.Gluing
+import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
+import TauCeti.Analysis.PDE.Regularity.NearSolution
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # De Giorgi's theorems with a right-hand side and a mass coefficient of either sign

@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 public import Mathlib.Analysis.LocallyConvex.Bounded
 public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.RadialContraction
+import Mathlib.Geometry.Manifold.Instances.Icc
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Shrinking smooth embeddings near their centre

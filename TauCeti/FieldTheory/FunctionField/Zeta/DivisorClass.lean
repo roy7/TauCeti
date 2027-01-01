@@ -11,6 +11,13 @@ public import TauCeti.FieldTheory.FunctionField.Zeta.Basic
 import Mathlib.Data.Set.Card.Arithmetic
 -- Proof-only: a divisor of degree one forces exact constants.
 import TauCeti.FieldTheory.FunctionField.Divisor.ConstantField
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Effective divisors counted by divisor class

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FreeGroup.Reduce
-public import TauCeti.Geometry.Group.WordMetric.Basic
+import TauCeti.Geometry.Group.WordMetric.Basic
 public import TauCeti.Geometry.Group.WordMetric.Growth
-public import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.LinearAlgebra.Basis.Basic
 import Mathlib.Analysis.Normed.Group.Int
 import TauCeti.Algebra.MonoidAlgebra.FreeGroup
 

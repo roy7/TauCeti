@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.ConjugateSelfDual.Basic
-public import TauCeti.RepresentationTheory.Semisimple.SemiprimeSpan
-public import TauCeti.RepresentationTheory.Semisimple.TraceForm
-import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+import TauCeti.RepresentationTheory.Semisimple.SemiprimeSpan
+import TauCeti.RepresentationTheory.Semisimple.TraceForm
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
 import TauCeti.LinearAlgebra.Matrix.Transpose
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugate self-duality as an isomorphism with the twisted contragredient

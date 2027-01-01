@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Euclidean.MinimalGraph.Equation.Catenoid
 import TauCeti.Topology.MetricSpace.Annulus
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # The catenoid as two graphs, and lower half-catenoid barriers

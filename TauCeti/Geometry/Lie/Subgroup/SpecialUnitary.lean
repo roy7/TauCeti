@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.Subgroup.SpecialLinear
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Geometry.Lie.Subgroup.SpecialLinear
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Star.Unitary
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialUnitary
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The special unitary group as a Lie group and its Lie algebra

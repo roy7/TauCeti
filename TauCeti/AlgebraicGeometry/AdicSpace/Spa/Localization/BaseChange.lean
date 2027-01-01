@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Pair
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Pair
+import TauCeti.RingTheory.Huber.AdicHom.Localization
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
 
 /-!
 # Geometric base change of rational-localisation Huber pairs

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.LinearEstimate
+import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.LinearEstimate
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.PhysicalScale
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.WindowBound
+public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.PhysicalSection
 
 /-!
 # The physical section at moving vortex families

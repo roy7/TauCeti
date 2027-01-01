@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.Blowup.Restriction
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.SchematicDensity
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import TauCeti.AlgebraicGeometry.Blowup.Exceptional
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
 
 /-!
 # The exceptional divisor of a blowup and its universal consequences

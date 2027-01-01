@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.CurvatureDimension.Dynamic
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.CurvatureDimension.Dynamic
 
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.CurvatureDimension.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.CurvatureDimension.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.DistortionCoefficient
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.RenyiEntropy
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
-public import TauCeti.Topology.MetricSpace.Length
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import TauCeti.Topology.MetricSpace.Length
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The curvature-dimension conditions `CD(K, N)` and `CD*(K, N)`

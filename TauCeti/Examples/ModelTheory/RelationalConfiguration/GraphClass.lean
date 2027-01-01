@@ -7,7 +7,13 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Operations
 public import Mathlib.ModelTheory.Order
-public import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
+import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
+public import Mathlib.ModelTheory.Graph
+public import TauCeti.ModelTheory.RelationalConfiguration.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples of codes of simple graphs

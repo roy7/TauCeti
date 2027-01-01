@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.AB
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Module
-public import TauCeti.Topology.Sheaves.Cohomology.Instances
+import TauCeti.Topology.Sheaves.Cohomology.Instances
 public import TauCeti.Topology.Sheaves.SupportedCohomology
 public import TauCeti.Topology.Sets.Closeds
 import TauCeti.Algebra.Homology.Ext.Basic

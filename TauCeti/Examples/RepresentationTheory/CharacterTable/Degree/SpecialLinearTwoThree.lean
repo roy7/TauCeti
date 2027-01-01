@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Degree.Center
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.SpecialLinearTwoThree
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Center
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.SpecialLinearTwoThree
+public import TauCeti.RepresentationTheory.CharacterTable.Table
 
 /-!
 # Degrees of `SL(2, 3)` and the index of its centre

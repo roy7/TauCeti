@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.DenseTorus
 public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
-public import TauCeti.Geometry.Toric.Analytic.Fan.ZeroCone
+import TauCeti.Geometry.Toric.Analytic.Fan.ZeroCone
+public import TauCeti.Geometry.Toric.Analytic.Fan.Affine.Basic
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The zero-cone fan and the algebraic–analytic toric comparison

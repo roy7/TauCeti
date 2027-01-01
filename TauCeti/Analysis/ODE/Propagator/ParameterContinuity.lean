@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.ODE.Propagator
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Joint continuity of the propagator in the times and a parameter

@@ -26,6 +26,7 @@ import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.Instances.Matrix.Transpose
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Dynamic subgroups of a real matrix

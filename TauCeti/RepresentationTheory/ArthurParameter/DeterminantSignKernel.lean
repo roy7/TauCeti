@@ -7,7 +7,8 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.Data.ZMod.IntUnitsPower
+public import Mathlib.Data.ZMod.IntUnitsPower
 
 /-!
 # The determinant constraint on sign vectors

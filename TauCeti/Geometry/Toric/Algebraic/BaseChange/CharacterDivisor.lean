@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Toric.Algebraic.BaseChange.FunctionField
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.InvariantDivisor
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Weights
 import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Algebra.MonoidAlgebra.Units
 
 /-!
 # Principal divisors of rational characters on toric schemes

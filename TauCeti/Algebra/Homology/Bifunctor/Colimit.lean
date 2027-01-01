@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Bifunctor
-public import TauCeti.Algebra.Homology.TotalComplex.Colimit
+import TauCeti.Algebra.Homology.TotalComplex.Colimit
 
 /-!
 # Totalization of a bifunctor and colimits in the left variable

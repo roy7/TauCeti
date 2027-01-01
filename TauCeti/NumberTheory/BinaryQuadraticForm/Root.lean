@@ -6,7 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
+import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Reflection
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 

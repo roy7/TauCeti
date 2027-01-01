@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Inner.HermiteBiehler
+import TauCeti.Analysis.Complex.UpperHalfPlane.Inner.HermiteBiehler
 import TauCeti.Examples.Analysis.Complex.BoundaryFunctionChecks
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Inner.Meromorphic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for inner functions of the upper half-plane

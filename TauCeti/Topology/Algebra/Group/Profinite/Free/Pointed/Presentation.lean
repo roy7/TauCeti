@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
 import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Rank
 import TauCeti.Topology.Compactification.OnePoint.Cofinite
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+public import TauCeti.Topology.Algebra.ContinuousZModDual
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Presentations of pro-`p` groups by free pro-`p` groups on pointed profinite spaces

@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.OverBaseChange
-public import TauCeti.CategoryTheory.Monoidal.Grp.Pullback
+import TauCeti.AlgebraicGeometry.Descent.OverBaseChange
+import TauCeti.CategoryTheory.Monoidal.Grp.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+import TauCeti.CategoryTheory.Monoidal.Grp.Subobject
+import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effective fpqc descent of closed subgroup schemes

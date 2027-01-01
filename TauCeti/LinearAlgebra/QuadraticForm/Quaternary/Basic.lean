@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
 
 /-!
 # Quaternary quadratic forms

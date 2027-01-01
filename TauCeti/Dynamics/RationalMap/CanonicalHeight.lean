@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.RationalMap.Height
+import TauCeti.Dynamics.RationalMap.Height
 public import TauCeti.NumberTheory.Height.TateLimit
+public import TauCeti.Dynamics.RationalMap.Action
+public import Mathlib.NumberTheory.Height.Projectivization
 
 /-!
 # The relative canonical height of a rational map

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.Finrank
+import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.Finrank
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.LinearAlgebra.End.OrderTwoThree
 import TauCeti.LinearAlgebra.Trace.Exchange
 import TauCeti.LinearAlgebra.Trace.Idempotent
 import TauCeti.LinearAlgebra.Trace.Submodule
+public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.Basic
+public import Mathlib.NumberTheory.ModularForms.Basic
+import TauCeti.RingTheory.Polynomial.Dickson
 
 /-!
 # The dimensions of the even and odd period-polynomial spaces

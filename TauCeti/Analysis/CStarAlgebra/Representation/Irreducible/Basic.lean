@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Representation.EssentialSubspace
+import TauCeti.Analysis.CStarAlgebra.Representation.EssentialSubspace
 public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 import TauCeti.Analysis.VonNeumannAlgebra.BorelCalculus
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.InvariantSubmodule
+public import TauCeti.Analysis.InnerProductSpace.EssentialSubspace
+public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
 
 /-!
 # Irreducible representations on Hilbert spaces

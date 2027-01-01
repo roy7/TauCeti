@@ -5,17 +5,33 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AlternatingConst
-public import TauCeti.Algebra.Homology.DerivedCategory.KProjective
+import TauCeti.Algebra.Homology.AlternatingConst
+import TauCeti.Algebra.Homology.DerivedCategory.KProjective
 public import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
-public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Coproducts
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Coproducts
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cech.QuasiIso
-public import TauCeti.AlgebraicTopology.Singular.Cech.UnorderedColumns
-public import TauCeti.AlgebraicTopology.Singular.Contractible
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.Singular.Cech.UnorderedColumns
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.Topology.Category.TopCat.Cech.OpenCoverNerve
+import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Topology.Metrizable.Uniformity
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The nerve theorem in singular homology and cohomology

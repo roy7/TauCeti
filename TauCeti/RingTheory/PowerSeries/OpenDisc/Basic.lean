@@ -7,9 +7,13 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Log
 public import TauCeti.RingTheory.PowerSeries.Entire.Basic
-public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.GaussNorm
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.Analysis.Normed.Field.NatCast
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
+public import TauCeti.RingTheory.PowerSeries.Restricted
+public import Mathlib.RingTheory.PowerSeries.GaussNorm
+public import Mathlib.Tactic.Bound
 
 /-!
 # Power series on an open disc

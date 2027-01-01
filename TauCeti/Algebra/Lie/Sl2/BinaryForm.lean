@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Sl2
-public import TauCeti.RingTheory.MvPolynomial.PolynomialOperator
+import TauCeti.RingTheory.MvPolynomial.PolynomialOperator
+public import TauCeti.Algebra.MvPolynomial.PolynomialOperator
+public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
 
 /-!
 # The `sl₂`-triple of binary forms

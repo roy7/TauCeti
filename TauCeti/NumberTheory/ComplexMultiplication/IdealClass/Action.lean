@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ComplexMultiplication.IdealClass.Picard
 import TauCeti.Algebra.Algebra.Operations
+import Mathlib.RingTheory.Radical.NatInt
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The action of the Picard group on lattices with complex multiplication

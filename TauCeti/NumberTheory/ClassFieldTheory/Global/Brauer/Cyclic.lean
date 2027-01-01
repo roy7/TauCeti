@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CentralSimple.Degree
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
 import Mathlib.Algebra.Field.Shrink
 import Mathlib.RingTheory.SimpleRing.Congr
 import TauCeti.Algebra.CentralSimple.Subfield
@@ -16,6 +16,12 @@ import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Index
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Splitting
 import TauCeti.NumberTheory.ClassFieldTheory.Global.CyclicLocalDegree
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Central simple algebras of prime degree over a number field are cyclic

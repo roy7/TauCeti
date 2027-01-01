@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Datum.Umkehr
 import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Direct maps between DG Morse data are maps of total spaces

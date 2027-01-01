@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import Mathlib.Analysis.Normed.Operator.Mul
 import TauCeti.MeasureTheory.Function.Lp.BilinOfAeEq
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Multiplication in `W^{k,p}(Ω)` from closure under products

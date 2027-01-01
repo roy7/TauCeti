@@ -12,6 +12,7 @@ import TauCeti.Order.Hom.Set
 import TauCeti.Order.KrullDimension
 import TauCeti.Order.ModularLattice.Basic
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The height of a valuation subring

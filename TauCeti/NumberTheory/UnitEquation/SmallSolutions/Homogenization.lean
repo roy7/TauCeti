@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.Height.ScalarSum
 public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # Homogenizing small-height unit equations

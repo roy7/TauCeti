@@ -10,8 +10,9 @@ public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Stalk
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.FinitePresentation
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.FinitePresentation
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Stalk
-public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
+import TauCeti.CategoryTheory.Monoidal.Closed.Functor
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 
 /-!
 # Pullback of internal Hom: stalks and flat base change

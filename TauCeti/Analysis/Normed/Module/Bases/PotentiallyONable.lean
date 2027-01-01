@@ -9,8 +9,10 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.Topology.Algebra.Module.Complement
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 public import TauCeti.Analysis.Normed.Module.Bases.Orthonormal
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.OpenMapping
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.OpenMapping
 import Mathlib.Topology.MetricSpace.Ultra.Pi
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Potentially orthonormalisable modules and property (Pr)

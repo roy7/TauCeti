@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
-public import TauCeti.Geometry.Symplectic.Floer.Untwisting.Basic
+import TauCeti.Geometry.Symplectic.Floer.Untwisting.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Tangent
+public import TauCeti.Geometry.Manifold.Flow.Complete
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized Floer operator under untwisting by the Hamiltonian flow

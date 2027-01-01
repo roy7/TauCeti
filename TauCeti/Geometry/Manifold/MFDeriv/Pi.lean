@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Pi
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
-public import TauCeti.Geometry.Manifold.ContMDiff.Pi
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.ContMDiff.Pi
+import TauCeti.Geometry.Manifold.IsManifold.Pi
 
 /-!
 # Coordinate maps of finite products of manifolds

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Condensed.Discrete.Characterization
 public import Mathlib.Condensed.Module
-public import TauCeti.Condensed.TopComparison
+import TauCeti.Condensed.TopComparison
+public import TauCeti.Condensed.Discrete.Module
 
 /-!
 # The condensed module of a topological module

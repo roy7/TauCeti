@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Transgression
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Span
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The functional on `gr_1(G)` of a Heisenberg cochain

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Asymptotic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Complex.RemovableSingularity
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import TauCeti.Analysis.Calculus.DSlope.Star
 import TauCeti.Analysis.Complex.Conformal.Reflection.Primitive
 import TauCeti.Analysis.Complex.HasPrimitives.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cpow
 
 /-!
 # Logarithmic Schwarz--Christoffel ends at finite prevertices

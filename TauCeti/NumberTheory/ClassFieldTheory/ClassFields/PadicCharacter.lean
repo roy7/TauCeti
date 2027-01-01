@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.PrincipalPartPow
 import TauCeti.Data.ZMod.Units
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Cyclotomic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.Padics.UnitsDecomposition.Quotient
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 
 /-!
 # `l`-adic characters of `Gal(ℚ^alg/ℚ)`

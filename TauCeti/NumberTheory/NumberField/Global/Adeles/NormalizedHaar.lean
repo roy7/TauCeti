@@ -12,13 +12,16 @@ public import TauCeti.NumberTheory.LocalField.Haar.AdicCompletion
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Haar
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Haar
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Borel
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FiniteIndexIdeal
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FiniteIndexIdeal
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.FiniteProduct
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+public import TauCeti.NumberTheory.NumberField.Countable
+public import TauCeti.RingTheory.DedekindDomain.Countable
 
 /-!
 # Normalized Haar measures on the adeles and the idele norm as a Haar character

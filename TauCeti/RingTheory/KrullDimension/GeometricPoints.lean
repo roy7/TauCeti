@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 public import Mathlib.RingTheory.KrullDimension.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Krull dimension and fields of definition of geometric points

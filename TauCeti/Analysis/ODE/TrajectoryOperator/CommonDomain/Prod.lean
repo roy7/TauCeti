@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
 public import TauCeti.Analysis.Sobolev.GraphStep.Map
-public import TauCeti.Analysis.Fredholm.Prod
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Direct sums of trajectory operators over a common domain

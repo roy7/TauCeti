@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
 import TauCeti.NumberTheory.RamificationInertia.Splitting
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Splitting of primes in ray class fields

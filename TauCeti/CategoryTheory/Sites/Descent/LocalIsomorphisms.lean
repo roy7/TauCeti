@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Subsheaf
 public import TauCeti.CategoryTheory.Sites.Descent.LocallyFullyFaithful
-public import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # The presheaf of local isomorphisms

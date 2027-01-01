@@ -6,9 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Difference
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Variation
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Difference
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Variation
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Variation
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Varying the connection along a fixed curve

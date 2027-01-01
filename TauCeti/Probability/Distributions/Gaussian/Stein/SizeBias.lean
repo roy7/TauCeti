@@ -8,13 +8,15 @@ module
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 public import Mathlib.Probability.Moments.Variance
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
+import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
 import TauCeti.Algebra.Order.Group.MinMax
 import TauCeti.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Topology.Algebra.Order.Group
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Normal approximation by size-bias couplings

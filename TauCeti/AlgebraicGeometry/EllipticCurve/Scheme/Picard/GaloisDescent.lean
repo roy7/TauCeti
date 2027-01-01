@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.BaseChange
 public import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
 import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints.RationalPoint
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Hom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois descent for line bundles on a Weierstrass curve

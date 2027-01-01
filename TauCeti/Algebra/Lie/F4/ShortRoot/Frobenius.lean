@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Group.End
-public import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
-public import TauCeti.Algebra.CharP.Frobenius.Basic
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PointsFunctor
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
+import TauCeti.Algebra.CharP.Frobenius.Basic
+import TauCeti.Algebra.Lie.F4.ShortRoot.PointsFunctor
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Frobenius
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The Frobenius of the short-root type-F4 carrier

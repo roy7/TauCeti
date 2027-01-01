@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Dioph.Partrec
+import TauCeti.NumberTheory.Dioph.Partrec
 import Mathlib.Computability.Halting
+public import Mathlib.NumberTheory.Dioph
+public import Mathlib.Computability.PartrecCode
 
 /-!
 # Examples of Diophantine computation graphs

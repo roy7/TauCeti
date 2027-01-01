@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Zero.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.SingularToCubical
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The comparison of cubical and simplicial chains in degree zero

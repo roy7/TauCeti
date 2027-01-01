@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Monodromy
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
 import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.EilenbergMacLane.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Homology and cohomology of an aspherical space with local coefficients

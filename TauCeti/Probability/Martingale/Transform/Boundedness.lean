@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.Maximal.Normalized
+import TauCeti.Probability.Martingale.Transform.Maximal.Normalized
 import TauCeti.Probability.Martingale.Transform.Maximal.WeakOne.TwoSided
 import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+import TauCeti.Probability.Martingale.Transform.Maximal.Lp
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Equivalent bounds for martingale transforms on finite tests

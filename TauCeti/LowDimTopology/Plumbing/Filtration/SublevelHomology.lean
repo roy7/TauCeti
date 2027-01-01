@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Shift
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.DirectSum.Shift
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Polynomial.Module.AEval
 public import TauCeti.LowDimTopology.Plumbing.Filtration.Cubical
+public import TauCeti.LowDimTopology.Plumbing.ChainComplex
+public import Mathlib.Algebra.Polynomial.Module.AEval
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lattice homology as the homology of the sublevel sets

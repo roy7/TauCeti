@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Affine.MazurUlam
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
-public import TauCeti.Analysis.Normed.Affine.Isometry.SemidirectProduct
+import TauCeti.Analysis.Normed.Affine.Isometry.SemidirectProduct
 import TauCeti.Analysis.Normed.Affine.Isometry.Basic
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Determinant
+public import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Group
+public import Mathlib.GroupTheory.SemidirectProduct
 
 /-!
 # The isometry group of Euclidean space

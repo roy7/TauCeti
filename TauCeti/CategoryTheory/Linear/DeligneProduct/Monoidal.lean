@@ -7,7 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Functor.Currying
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Linear
+import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Linear
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
+public import TauCeti.CategoryTheory.Monoidal.Linear
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The monoidal structure on the Deligne tensor product

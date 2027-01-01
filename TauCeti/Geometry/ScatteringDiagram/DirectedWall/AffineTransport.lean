@@ -9,6 +9,7 @@ public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.Basic
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.CoordinateChange
 -- The transport proofs use the definitions of incoming and outgoing walls.
 import all TauCeti.Geometry.ScatteringDiagram.DirectedWall.Basic
+public import TauCeti.Geometry.Toric.Algebraic.IntegralAffine
 
 /-!
 # Affine transport of directed walls

@@ -9,12 +9,17 @@ public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 public import TauCeti.Geometry.Manifold.Current.FormCurrent
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.TwistedDifferential
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.DBar
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Norm
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ByParts
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The cutoff current of a Hermitian line against test forms

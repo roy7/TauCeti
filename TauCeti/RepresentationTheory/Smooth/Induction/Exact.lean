@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
-public import TauCeti.RepresentationTheory.Smooth.Exact
+import TauCeti.RepresentationTheory.Smooth.Exact
 public import TauCeti.RepresentationTheory.Smooth.Induction
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
@@ -17,6 +17,7 @@ import TauCeti.RepresentationTheory.Smooth.Averaging
 import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
 import TauCeti.RepresentationTheory.Smooth.Induction.Invariants
 import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Exactness of smooth and compact induction

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+import TauCeti.LinearAlgebra.Eigenspace.Semisimple
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Lie.Prod
 import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # `ad X` is diagonalizable on `𝔭`

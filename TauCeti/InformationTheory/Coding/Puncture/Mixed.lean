@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Puncture.Basic
 public import TauCeti.InformationTheory.Coding.Additive.Equivalence
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Commuting puncturing and shortening

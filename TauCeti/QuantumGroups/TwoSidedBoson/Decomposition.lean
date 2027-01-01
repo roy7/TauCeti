@@ -9,6 +9,10 @@ public import Mathlib.GroupTheory.OrderOfElement
 public import TauCeti.QuantumGroups.TwoSidedBoson.Basic
 import TauCeti.Algebra.Field.GeomSum
 import TauCeti.QuantumGroups.QuantumInteger.FiniteOrder
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Algebra.NoZeroSMulDivisors.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Decomposing the kernel of the left removal operator into strings

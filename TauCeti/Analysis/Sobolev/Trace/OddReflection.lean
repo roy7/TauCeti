@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Trace.Reflection.Basic
-public import TauCeti.Analysis.Sobolev.W1p.Zero
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
+import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import Mathlib.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.Sobolev.W1p.Extension
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Sobolev.Wkp.Interpolation
 import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Odd reflection of second-order Sobolev functions across a hyperplane

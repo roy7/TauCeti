@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # The diagonal torus in the standard representation

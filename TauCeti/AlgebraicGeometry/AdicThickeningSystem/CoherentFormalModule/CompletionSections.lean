@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Spf
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 
 /-!
 # Sections of the completion of a finitely presented module on an affine scheme

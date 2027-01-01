@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Probability.Distributions.Gaussian.Basic
 public import TauCeti.Statistics.Bayes.LinearGaussian.MAP
-public import TauCeti.Statistics.Bayes.Stability
+import TauCeti.Statistics.Bayes.Stability
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.TwoVector
+public import TauCeti.InformationTheory.Hellinger.Basic
+public import TauCeti.Statistics.Bayes.Posterior
 
 /-!
 # Well-posedness for finite data with Gaussian noise

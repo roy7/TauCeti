@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Ramification.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Ramification.Basic
 public import TauCeti.RingTheory.Ideal.RamificationGroup
 import TauCeti.RingTheory.Ideal.Inertia
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Exponent
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Invariants
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The dyadic ramification groups of `ℚ(i)`

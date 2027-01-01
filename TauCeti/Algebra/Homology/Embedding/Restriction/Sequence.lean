@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+public import Mathlib.Algebra.Homology.Embedding.RestrictionHomology
+public import Mathlib.Algebra.Homology.HomologySequence
 
 /-!
 # The homology sequence of a restricted short exact sequence

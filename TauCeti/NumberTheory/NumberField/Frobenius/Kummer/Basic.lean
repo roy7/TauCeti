@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.RingTheory.Frobenius.PowerResidue
-public import TauCeti.FieldTheory.Kummer.Degree
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.RingTheory.Frobenius.PowerResidue
+import TauCeti.FieldTheory.Kummer.Degree
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Kummer generators and Frobenius elements

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConnectedLevel
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Free
-import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConnectedLevel
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Free
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
 import TauCeti.Geometry.Manifold.GroupAction.IdentityPrinciple
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Hessian
@@ -18,6 +18,18 @@ import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Analysis.Convex.Separation
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The torus acts freely over the interior of the moment polytope

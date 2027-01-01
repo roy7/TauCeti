@@ -5,11 +5,20 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Surjective
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Surjective
 import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.BaseChange
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+import TauCeti.AlgebraicGeometry.Limits.FiberPower
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+public import Mathlib.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Universally closed and geometrically irreducible degree-zero Picard schemes

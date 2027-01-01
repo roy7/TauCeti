@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
-public import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
 
 /-!
 # Self-adjoint operators on a common domain

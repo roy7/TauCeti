@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel
 public import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
-public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar.Radial
+import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar.Radial
 import TauCeti.Analysis.SpecialFunctions.Pow.LogSqWeight
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The real cone integral of a Fock vector

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsAlgebraHom
-public import TauCeti.RepresentationTheory.CharacterTable.Completeness
-import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+public import TauCeti.Algebra.MonoidAlgebra.Basic
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The Fourier transform of a finite group algebra

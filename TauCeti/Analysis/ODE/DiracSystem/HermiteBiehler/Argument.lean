@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
-public import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
+import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 import TauCeti.Analysis.Contour.Argument.Lift
 import TauCeti.Analysis.Contour.Argument.Variation
@@ -14,6 +14,8 @@ import TauCeti.Analysis.ODE.DiracSystem.RealPotential
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Modulus and argument of the Dirac Hermite–Biehler function on the real axis

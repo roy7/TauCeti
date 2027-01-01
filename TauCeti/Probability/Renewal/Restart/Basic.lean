@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Excess.Basic
+import TauCeti.MeasureTheory.MeasurableSpace.Eval
 
 /-!
 # Restarting a renewal path at an observation time

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.SimplicialComplex.Glue
-public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.Analysis.Convex.SimplicialComplex.Glue
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
 public import Mathlib.Analysis.Convex.Topology
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.SimplicialComplex.Frontier
@@ -24,6 +24,9 @@ public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 public import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import TauCeti.MeasureTheory.Function.L2Space.Integral
+public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
+public import TauCeti.Analysis.Normed.Affine.Simplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conforming simplicial meshes

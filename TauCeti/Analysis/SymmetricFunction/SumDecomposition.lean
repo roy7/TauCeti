@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SymmetricFunction.LatentDimension
-public import TauCeti.Analysis.SymmetricFunction.PowerSum
+import TauCeti.Analysis.SymmetricFunction.LatentDimension
+import TauCeti.Analysis.SymmetricFunction.PowerSum
 import TauCeti.Topology.Order.Lattice
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Topology.Algebra.MulAction
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The least latent dimension of continuous sum decompositions

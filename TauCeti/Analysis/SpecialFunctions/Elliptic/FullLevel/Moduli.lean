@@ -7,8 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Framed
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Moduli
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.WeilPairing
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.WeilPairing
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.RootsOfUnity.Complex
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The complex moduli of elliptic curves with a full level-`N` structure

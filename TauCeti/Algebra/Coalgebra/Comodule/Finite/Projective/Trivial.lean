@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.SumOfUnits
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Morphisms of finite projective comodules from trivial coactions

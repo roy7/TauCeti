@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gibbs.Basic
-public import TauCeti.Probability.Kernel.Matrix.AcceptReject
-public import TauCeti.Probability.Kernel.Reversibility
+import TauCeti.Probability.Kernel.Matrix.AcceptReject
+import TauCeti.Probability.Kernel.Reversibility
 public import TauCeti.Statistics.Bayes.MetropolisHastings
 import TauCeti.Basic.ENNReal.Real
+public import Mathlib.Probability.Kernel.Posterior
+import TauCeti.Probability.Kernel.Matrix.Invariance
 
 /-!
 # The Metropolis kernel of an energy

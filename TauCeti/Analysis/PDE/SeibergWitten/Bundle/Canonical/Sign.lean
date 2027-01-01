@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.CanonicalOrientation
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.AlmostComplex
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.NegativeHalfSpinor
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Taubes's canonical solution has sign `+1` in the canonical orientation

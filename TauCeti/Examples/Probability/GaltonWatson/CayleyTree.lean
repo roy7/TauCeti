@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.CayleyTree
+import TauCeti.Probability.GaltonWatson.CayleyTree
 import TauCeti.Examples.Combinatorics.Tree.Plane.Graph.Labelling
+public import TauCeti.Probability.GaltonWatson.ConditionedTree
+public import TauCeti.Combinatorics.Tree.Plane.SimplyGenerated.Labelling
 
 /-!
 # Examples: the uniform rooted labelled tree

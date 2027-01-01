@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Basic
+import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Basic
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Cholesky
-public import TauCeti.Probability.Distributions.Gamma.Sqrt
+import TauCeti.Probability.Distributions.Gamma.Sqrt
 public import TauCeti.Probability.Distributions.Wishart.Nonsingular
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Probability.HasLaw
@@ -17,6 +17,8 @@ import Mathlib.Algebra.Order.Star.Real
 import TauCeti.LinearAlgebra.Matrix.Cholesky.Coordinates
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.PiWithDensity
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
 
 /-!
 # The standard Wishart density in Cholesky coordinates

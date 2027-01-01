@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.EilenbergMacLane
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.EilenbergMacLane
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Topology.Instances.AddCircle.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Tori as Eilenberg--Mac Lane spaces

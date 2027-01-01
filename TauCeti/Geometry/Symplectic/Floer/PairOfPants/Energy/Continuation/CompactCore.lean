@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of core-perturbed pairs of pants with continuation necks at cap classes

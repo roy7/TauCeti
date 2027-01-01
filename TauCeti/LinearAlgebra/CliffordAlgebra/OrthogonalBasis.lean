@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.Algebra.BigOperators.Ring.Finset
 import TauCeti.Algebra.CharP.Invertible
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
 
 /-!
 # The ordered-product basis of an orthogonal basis, and the trace pairing

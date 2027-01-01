@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Uniserial.Basic
-public import TauCeti.Algebra.Module.Projective.Local
+import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.Algebra.Module.Projective.Local
 import TauCeti.Algebra.Module.Projective.Jacobson
+public import Mathlib.RingTheory.LocalRing.Defs
+public import Mathlib.RingTheory.Jacobson.Radical
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Uniserial submodules and projective radicals

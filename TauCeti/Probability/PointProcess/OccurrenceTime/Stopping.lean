@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.OccurrenceTime.Reconstruction
+import TauCeti.Probability.PointProcess.OccurrenceTime.Reconstruction
 public import Mathlib.Probability.Process.Stopping
+public import TauCeti.Probability.PointProcess.OccurrenceTime.Basic
+public import TauCeti.MeasureTheory.Measure.IntegerValued.Basic
 
 /-!
 # Occurrence times and the information in cumulative counts

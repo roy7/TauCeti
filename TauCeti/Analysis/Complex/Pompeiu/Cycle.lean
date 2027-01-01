@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Cycle
+import TauCeti.Analysis.Complex.Wirtinger.Cycle
 public import Mathlib.MeasureTheory.Integral.CircleIntegral
 public import Mathlib.Analysis.Analytic.IsolatedZeros
 public import Mathlib.Analysis.SpecialFunctions.NonIntegrable
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Complex.Pompeiu.Basic
 import TauCeti.Analysis.Contour.Cycle.Circle
 import TauCeti.MeasureTheory.Integral.Circle.Integral
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import TauCeti.Analysis.Contour.Cycle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy–Pompeiu formula on bounded domains with contour-cycle boundaries

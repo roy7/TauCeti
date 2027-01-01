@@ -12,6 +12,7 @@ import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.LinearAlgebra.Eigenspace.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unitary central characters at a complex embedding

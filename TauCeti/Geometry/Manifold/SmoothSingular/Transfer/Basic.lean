@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.SmoothSingular.Homotopy
 
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.Geometry.Manifold.SmoothSingular.ChainMap
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # Transfer of smooth singular chain homotopy equivalences

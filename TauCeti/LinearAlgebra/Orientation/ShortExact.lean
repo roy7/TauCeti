@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Prod
 public import Mathlib.Algebra.Exact.Basic
 import Mathlib.Algebra.Module.Projective
 import TauCeti.LinearAlgebra.Basis.Exact
@@ -13,6 +13,8 @@ public import TauCeti.Algebra.Module.LinearMap.Defs
 public import TauCeti.LinearAlgebra.Exact
 public import TauCeti.LinearAlgebra.Orientation.Exact.Basic
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.LinearAlgebra.Prod
 
 /-!
 # Orientations of short exact sequences

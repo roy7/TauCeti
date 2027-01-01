@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Summand
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Projected
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.VectorBundle.FiberNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The curvature of the connection induced on a direct summand

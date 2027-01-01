@@ -6,12 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.RadialFrame
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.NormDet
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.NormDet
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bianchi
 public import TauCeti.Analysis.InnerProductSpace.Compression
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial and transverse exponential Jacobi operators

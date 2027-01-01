@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.Real.Cardinality
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
 public import TauCeti.SetTheory.Descriptive.BorelReducibility
-public import TauCeti.SetTheory.Descriptive.GenericErgodicity
+import TauCeti.SetTheory.Descriptive.GenericErgodicity
 import Mathlib.Topology.Algebra.Module.PerfectSpace
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.SetTheory.Descriptive.Silver
 import TauCeti.Topology.Baire.Perfect
+public import Mathlib.Topology.Baire.BaireMeasurable
 
 /-!
 # The Vitali relation

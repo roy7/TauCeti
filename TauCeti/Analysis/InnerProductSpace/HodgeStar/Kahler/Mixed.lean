@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Esymm
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Esymm
 public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Prod
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.TopPower
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Basic
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mixed wedge products of (1,1)-forms with powers of the Kähler form

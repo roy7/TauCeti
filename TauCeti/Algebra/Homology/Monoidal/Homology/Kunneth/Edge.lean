@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.SpectralSequence
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Edge
 public import TauCeti.CategoryTheory.Monoidal.Tor.LowDegree
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
 
 /-!
 # The edge map of the Künneth spectral sequence

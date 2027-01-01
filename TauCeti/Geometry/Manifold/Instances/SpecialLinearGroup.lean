@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Geometry.Lie.RestrictScalars
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The analytic special linear group

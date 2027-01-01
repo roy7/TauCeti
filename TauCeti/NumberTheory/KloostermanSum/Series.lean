@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.KloostermanSum.SymmetricPowerMoment
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+public import Mathlib.RingTheory.PowerSeries.Log
 
 /-!
 # Generating series of symmetric-power Kloosterman moments

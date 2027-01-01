@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.PL.Map
-public import TauCeti.Analysis.Convex.Polyhedron.Simplex
-public import TauCeti.Analysis.Normed.Affine.Interpolation
+import TauCeti.Analysis.Convex.Polyhedron.Simplex
+import TauCeti.Analysis.Normed.Affine.Interpolation
+public import Mathlib.Analysis.Normed.Group.AddTorsor
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Analysis.Convex.Hull
 
 /-!
 # Inverses of simplicial piecewise-affine maps

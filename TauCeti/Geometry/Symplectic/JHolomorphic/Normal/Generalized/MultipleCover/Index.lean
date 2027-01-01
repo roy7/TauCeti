@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.ChernNumber
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Index
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Index
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
 import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.Naturality
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.MultipleCover
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Operator
+public import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the normal operator of a multiple cover

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Linearity
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Linearity
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
 
 /-!
 # Conjugation on a normal closed subgroup

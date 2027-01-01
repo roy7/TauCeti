@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import TauCeti.Algebra.Coalgebra.Comodule.ExternalTensor
 public import TauCeti.Algebra.Coalgebra.Comodule.Free.Basic
-public import TauCeti.Algebra.Coalgebra.Convolution.TensorProduct
+import TauCeti.Algebra.Coalgebra.Convolution.TensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # External tensor products of free comodules

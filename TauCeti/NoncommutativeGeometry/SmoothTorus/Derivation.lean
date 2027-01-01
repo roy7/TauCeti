@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NoncommutativeGeometry.SmoothTorus.Basic
 public import TauCeti.RingTheory.CyclicCohomology.Derivation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The derivations of the smooth noncommutative torus and its cyclic cocycles

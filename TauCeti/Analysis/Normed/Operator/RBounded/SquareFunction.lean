@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Probability.RandomSums.SquareFunction.MomentBound
-public import TauCeti.Probability.RandomSums.SquareFunction.Lp
+import TauCeti.Probability.RandomSums.SquareFunction.MomentBound
+import TauCeti.Probability.RandomSums.SquareFunction.Lp
 import TauCeti.Probability.RandomSums.MomentBound.Rademacher
 import TauCeti.Probability.RandomSums.MomentBound.Complex
+public import TauCeti.Probability.RandomSums.SquareFunction
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Square bounds and families between Lᵖ spaces

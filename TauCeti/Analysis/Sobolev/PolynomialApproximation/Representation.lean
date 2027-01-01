@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.Convex.Star
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # The Sobolev representation formula

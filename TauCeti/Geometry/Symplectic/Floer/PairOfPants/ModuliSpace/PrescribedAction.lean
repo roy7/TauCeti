@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.PrescribedAction
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The moduli space of Floer pairs of pants with prescribed actions

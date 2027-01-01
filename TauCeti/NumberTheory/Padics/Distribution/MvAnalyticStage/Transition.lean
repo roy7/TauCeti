@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage
 public import TauCeti.NumberTheory.Padics.Distribution.PolydiscStage.Reexpand
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transitions between the analytic stages of `ℤ_pⁿ`

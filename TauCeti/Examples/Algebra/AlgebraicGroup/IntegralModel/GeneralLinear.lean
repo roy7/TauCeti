@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Data.Rat.Cast.CharZero
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.GeneralLinear
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the standard integral model of `GL_n`

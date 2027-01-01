@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Rotation
+import TauCeti.Probability.Distributions.Uniform.Sphere.Rotation
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.InnerProductSpace.PiL2
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Normed.Module.Seminorm.Net
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Probability.Distributions.Uniform.Sphere.Concentration
 import TauCeti.Probability.Distributions.Uniform.Sphere.Norm
+public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Almost Euclidean subspaces from random rotations

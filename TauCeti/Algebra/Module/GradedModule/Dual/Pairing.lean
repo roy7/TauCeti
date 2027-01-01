@@ -7,7 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.Algebra.Module.GradedModule.EulerCharacteristic
+import TauCeti.Algebra.Module.GradedModule.EulerCharacteristic
+public import TauCeti.Algebra.Module.GradedModule.Homology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded complexes in duality

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quantizing a matrix-valued symbol in a chart and frames of vector bundles

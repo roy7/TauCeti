@@ -10,8 +10,8 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.RingTheory.Henselian.Basic
-public import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.Polynomial.DegreeLT
 public import TauCeti.RingTheory.PowerSeries.Swap
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.AdicCompletion.Completeness
@@ -23,6 +23,7 @@ import TauCeti.Algebra.Polynomial.RingDivision
 import TauCeti.RingTheory.Henselian.Factorization
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Ideal
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Hensel lifting of coprime factorizations over power series

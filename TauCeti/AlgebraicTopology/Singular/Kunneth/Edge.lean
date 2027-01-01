@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Edge
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.SpectralSequence
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The edge map of the singular Künneth spectral sequence

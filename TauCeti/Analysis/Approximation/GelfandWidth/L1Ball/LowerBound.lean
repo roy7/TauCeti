@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Approximation.GelfandWidth.L1Ball.Basic
-public import TauCeti.Statistics.HighDimensional.SparseRecovery.Nullspace
+import TauCeti.Analysis.Approximation.GelfandWidth.L1Ball.Basic
+import TauCeti.Statistics.HighDimensional.SparseRecovery.Nullspace
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.Statistics.HighDimensional.SparseRecovery.MeasurementBound
 import TauCeti.Statistics.HighDimensional.SparseRecovery.StableNullspace
+public import TauCeti.Analysis.Normed.Lp.PiLp.L1.Ball
+public import TauCeti.Analysis.Approximation.GelfandWidth.Basic
 
 /-!
 # A lower bound for the Gelfand widths of the ℓ¹ ball

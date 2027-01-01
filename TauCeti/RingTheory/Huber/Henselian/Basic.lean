@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
-public import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.RingTheory.Huber.RingOfDefinition
 import TauCeti.RingTheory.Henselian.Ideal
 import TauCeti.RingTheory.Huber.Henselian.Independence
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.RingTheory.Henselian.Radical
 
 /-!
 # Complete Huber rings are henselian

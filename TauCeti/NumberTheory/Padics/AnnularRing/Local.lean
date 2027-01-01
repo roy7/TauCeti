@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.LocalRing.RingHom.Basic
-public import TauCeti.NumberTheory.Padics.AnnularRing.Presentation
+import TauCeti.NumberTheory.Padics.AnnularRing.Presentation
 import Mathlib.RingTheory.MvPowerSeries.Inverse
+public import TauCeti.NumberTheory.Padics.AnnularRing.Basic
 
 /-!
 # The annular coefficient ring is local

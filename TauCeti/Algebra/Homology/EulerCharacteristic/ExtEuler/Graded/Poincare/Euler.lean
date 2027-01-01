@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Bigraded.PowerSeries
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.PowerSeries
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-!
 # Euler formal power series of unbounded bigraded Ext

@@ -8,10 +8,12 @@ module
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
 public import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
 public import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import TauCeti.GroupTheory.FreeGroup.Basis
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.Algebra.Group.End
 
 /-!
 # The abelianization representation of `Aut(F_n)`

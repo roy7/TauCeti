@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Lifting
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
+import TauCeti.GroupTheory.Commutator.Basic
 
 /-!
 # An explicit peripheral correction at odd exponents

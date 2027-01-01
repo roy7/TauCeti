@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.InertiaDegree
+import TauCeti.NumberTheory.LocalField.InertiaDegree
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
 
 /-!
 # Total ramification in towers, and units of totally ramified extensions

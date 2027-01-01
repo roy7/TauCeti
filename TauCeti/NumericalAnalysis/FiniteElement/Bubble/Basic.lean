@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Element
+import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Element
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interpolation
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.WeightBound
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The bubble function of a simplex

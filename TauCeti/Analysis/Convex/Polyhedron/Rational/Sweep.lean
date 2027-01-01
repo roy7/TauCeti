@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
-public import TauCeti.Analysis.Convex.Sweep.Basic
+import TauCeti.Analysis.Convex.Sweep.Basic
 public import TauCeti.Analysis.Convex.Polyhedron.Projection
 
 /-!

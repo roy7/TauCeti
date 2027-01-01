@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Module.ProjectiveCover.Existence
+import TauCeti.Algebra.Module.ProjectiveCover.Existence
 public import TauCeti.CategoryTheory.Projective.Cover
 
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Simple
 import Mathlib.Algebra.Module.ULift
 import TauCeti.CategoryTheory.Abelian.Projective.Cover
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import Mathlib.RingTheory.Artinian.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projective covers in `ModuleCat`

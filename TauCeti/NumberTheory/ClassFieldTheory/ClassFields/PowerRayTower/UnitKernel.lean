@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Basic
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.TransitionKernel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The unit kernel at each level of the ray class tower of `p^∞ 𝔣`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Nat.Bit.Field
-public import TauCeti.Data.Nat.Bitwise
+import TauCeti.Data.Nat.Bitwise
 
 /-!
 # Delta swaps: permuting the bits of a natural number

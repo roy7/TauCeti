@@ -7,6 +7,84 @@ module
 
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 public import TauCeti.NumberTheory.ModularForms.Order.Radial
+public import TauCeti.NumberTheory.ModularForms.Order.LeadingCoefficient
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.NumberTheory.ModularForms.MulDiscriminant
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
+import TauCeti.NumberTheory.ModularForms.LevelOne.ValenceFormula
+import TauCeti.NumberTheory.ModularForms.Order.OrbitReduction
+import TauCeti.NumberTheory.ModularForms.Norm.Order
+import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.NumberTheory.ModularForms.Norm.Trace
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.ModularForms.ProperlyDiscontinuous
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.QExpansion.PolynomialRelation
+import TauCeti.Analysis.Meromorphic.BivariatePolynomial
+import TauCeti.Analysis.Meromorphic.LaurentSeries.Algebraic
+import TauCeti.Analysis.Analytic.PowerSubstitution
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.RingTheory.LaurentSeries.BoundedDenominators
+import TauCeti.NumberTheory.ModularForms.QExpansion.Order
+import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
+import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.Analysis.Meromorphic.Order
+import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.Normed.Field.AtInfinity
+import TauCeti.RingTheory.HahnSeries.Twist
+import TauCeti.RingTheory.HahnSeries.EmbDomain
+import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.HahnSeries.EventualCoeff
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.Analysis.Analytic.ExtractZeros
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Topology.Algebra.Module.LocalFactorization
+import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Chart
+import TauCeti.Analysis.Calculus.ContDiff.Pi
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.Topology.Algebra.InfiniteSum.NatInt
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.RingTheory.Valuation.Discrete.Basic
+import TauCeti.Analysis.Normed.Ring.Basic
+import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Polynomial.BigOperators
+import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Algebra.Equiv
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Checks: normalised cusp orders, leading coefficients and radial growth

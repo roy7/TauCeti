@@ -12,6 +12,7 @@ import Mathlib.FieldTheory.RatFunc.Luroth
 import Mathlib.RingTheory.Polynomial.GaussLemma
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Mobius
 import TauCeti.FieldTheory.RatFunc.Basic
+import TauCeti.Algebra.Polynomial.Degree.Comp
 
 /-!
 # Lüroth's theorem for polynomials

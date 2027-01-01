@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Lie.SkewAdjoint
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
-public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 import TauCeti.Algebra.Lie.Symplectic.Transvection
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Symplectic.Generation
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
 
 /-!
 # Conjugation by a symplectic isometry is an inner automorphism

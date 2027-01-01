@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.Coxeter.Hecke.Basis
 import Mathlib.Algebra.BigOperators.Group.List.Lemmas
 import TauCeti.GroupTheory.Coxeter.Artin
 import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The reversal anti-involution of an Iwahori–Hecke algebra

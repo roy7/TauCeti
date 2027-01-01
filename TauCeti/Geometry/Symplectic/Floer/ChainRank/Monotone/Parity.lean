@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.ChainRank.Monotone
 import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import Mathlib.Data.Nat.Totient
 
 /-!
 # PSS comparisons whose generators have degrees of one parity or in a short window

@@ -9,10 +9,14 @@ public import Mathlib.CategoryTheory.SingleObj
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.Topology.Homotopy.Lifting
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.HomotopyGroup
-public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Edge.Loop
-public import TauCeti.Geometry.Convex.ConvexSpace.PrefixSum
-public import TauCeti.Order.Fin.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Edge.Loop
+import TauCeti.Geometry.Convex.ConvexSpace.PrefixSum
+import TauCeti.Order.Fin.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.FundamentalGroupAction
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Desc
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The fundamental groupoid of the classifying space of a category

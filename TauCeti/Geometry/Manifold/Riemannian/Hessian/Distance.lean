@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Eikonal
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Eikonal
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.SquaredDistance
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Hessian of the distance on a normal ball

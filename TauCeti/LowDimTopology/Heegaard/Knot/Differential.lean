@@ -9,6 +9,7 @@ public import TauCeti.LowDimTopology.Heegaard.AlexanderGrading
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
 
 import TauCeti.Algebra.MvPolynomial.AevalConstX
+public import Mathlib.Algebra.MvPolynomial.Rename
 
 /-!
 # The knot Floer differential of a doubly pointed Heegaard diagram

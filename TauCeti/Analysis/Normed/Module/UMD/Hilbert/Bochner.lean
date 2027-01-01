@@ -11,6 +11,11 @@ import TauCeti.Analysis.Normed.Module.UMD.FiniteRepresentability
 import TauCeti.Analysis.Normed.Module.UMD.Sequence
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.FiniteRepresentability
+import TauCeti.Analysis.Normed.Module.UMD.Burkholder.LowerBound
+import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sharp UMD constants of Hilbert-valued Bochner spaces

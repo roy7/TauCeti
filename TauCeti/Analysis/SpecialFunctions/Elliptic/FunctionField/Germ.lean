@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Germ
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Germ
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Meromorphic germs in the uniformizing coordinate of a complex torus

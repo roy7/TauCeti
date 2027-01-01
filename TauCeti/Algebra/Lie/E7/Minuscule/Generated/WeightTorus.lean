@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
+import TauCeti.Algebra.Lie.E7.Minuscule.ClosedGenerators
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Positive.Basic
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.RelativeBaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 import TauCeti.Algebra.Lie.E7.Minuscule.WeightTorus
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The closed weight torus of the generated E₇ subgroup

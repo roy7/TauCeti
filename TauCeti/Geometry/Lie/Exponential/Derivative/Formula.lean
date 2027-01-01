@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 public import TauCeti.Analysis.Normed.Algebra.OneSubExpNegDivSelf.Basic
-public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Lie.Exponential.BCH.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
@@ -15,6 +15,13 @@ import TauCeti.Analysis.Normed.Algebra.OneSubExpNegDivSelf.Integral
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Normed.Algebra.Basic
 import Mathlib.Analysis.Calculus.Deriv.Prod
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The differential of the Lie-group exponential

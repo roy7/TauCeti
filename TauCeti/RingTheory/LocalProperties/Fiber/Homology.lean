@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.LinearAlgebra.TensorProduct.Homology.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Homology.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Homology.Image
 
 import Mathlib.RingTheory.Flat.TorsionFree

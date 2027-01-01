@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Chebyshev
 public import Mathlib.RingTheory.RamificationInertia.Inertia
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NormCoeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.NormCoeff
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
 public import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import Mathlib.RingTheory.RamificationInertia.Basic

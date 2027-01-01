@@ -8,12 +8,14 @@ module
 public import TauCeti.Analysis.PDE.Vortex.Dilation.Basic
 public import TauCeti.Analysis.PDE.Vortex.Reconstruction
 public import TauCeti.Analysis.PDE.Vortex.Symmetry
-public import TauCeti.Analysis.PDE.Vortex.Uniqueness
+import TauCeti.Analysis.PDE.Vortex.Uniqueness
 public import TauCeti.Analysis.Complex.ZeroMultiplicity
 public import Mathlib.Data.Sym.Basic
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 public import TauCeti.Topology.Sym.Basic
 import TauCeti.Analysis.Complex.ContinuousLog.Rouche
+import TauCeti.Analysis.PDE.Vortex.Zeros
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The zero divisor of a framed plane vortex

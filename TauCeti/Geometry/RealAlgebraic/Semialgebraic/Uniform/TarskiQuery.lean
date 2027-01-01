@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.Basic
-public import TauCeti.RingTheory.Polynomial.Subresultant.TarskiQuery
+import TauCeti.RingTheory.Polynomial.Subresultant.TarskiQuery
 import TauCeti.Geometry.RealAlgebraic.SignDetermination.Specialization
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Uniform sign descriptions of Tarski queries

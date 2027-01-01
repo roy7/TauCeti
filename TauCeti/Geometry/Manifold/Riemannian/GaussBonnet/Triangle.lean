@@ -5,9 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Integral
+import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Integral
 import TauCeti.Analysis.InnerProductSpace.Complex.PairCoordinates
-public import TauCeti.Geometry.Manifold.Riemannian.GaussBonnet.CurvatureIntegral
+import TauCeti.Geometry.Manifold.Riemannian.GaussBonnet.CurvatureIntegral
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Frame.Chart
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Triangle
 import TauCeti.Analysis.Complex.TriangleTurning
@@ -17,6 +17,13 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Reg
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 public import Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.OrientedNormal
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gauss–Bonnet on a coordinate triangle

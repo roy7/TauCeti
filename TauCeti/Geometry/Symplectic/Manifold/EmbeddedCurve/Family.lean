@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
 public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
 import TauCeti.Analysis.Complex.RiemannSurface.Genus
 import TauCeti.Geometry.Manifold.LocallyEquiconnected
@@ -17,6 +17,13 @@ import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Family
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.NegativeCurve
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Regularity
 import TauCeti.Topology.Homotopy.LocallyEquiconnected.Nearby
+public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedded pseudoholomorphic spheres persist in families of almost complex structures

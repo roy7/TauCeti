@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.DualHull
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Analysis.Convex.DualHull
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
 -- Proof-only: closedness of fixed-point sets.
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The image of a torus moment map lies in the convex hull of the fixed-point images

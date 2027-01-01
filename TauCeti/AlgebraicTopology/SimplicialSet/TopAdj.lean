@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.Geometry.Convex.ConvexSpace.Topology
-public import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
 import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 
 /-!

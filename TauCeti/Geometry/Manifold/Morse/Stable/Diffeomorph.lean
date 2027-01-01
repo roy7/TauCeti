@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
 public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.TangentCone.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Morse–Smale conditions under diffeomorphisms

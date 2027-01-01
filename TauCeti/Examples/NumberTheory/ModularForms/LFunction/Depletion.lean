@@ -7,11 +7,17 @@ module
 
 public import TauCeti.Examples.NumberTheory.ModularForms.LFunction.Sign
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Depletion
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Depletion
 public import TauCeti.NumberTheory.ModularForms.Newforms.Satake
 import TauCeti.Examples.NumberTheory.ModularForms.Newforms.Nebentypus
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.ModularForms.LFunction.Depletion
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Classification
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Depletion
+public import TauCeti.NumberTheory.ModularForms.LFunction.Incomplete
+public import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Prime depletion at levels one, eleven and twenty-seven

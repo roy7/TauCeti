@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Reye.ParabolicLongest
-public import TauCeti.GroupTheory.Coxeter.Reye.SymplecticImage
+import TauCeti.GroupTheory.Coxeter.Reye.SymplecticImage
+public import TauCeti.GroupTheory.Coxeter.Reye.RadicalFixing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The image of the T246 reflection group modulo two

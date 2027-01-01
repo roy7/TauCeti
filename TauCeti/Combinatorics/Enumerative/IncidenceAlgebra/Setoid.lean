@@ -8,13 +8,14 @@ module
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Data.Set.Card
 public import Mathlib.Order.Setoid.Partition
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Pi
-public import TauCeti.Data.Setoid.Finite
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Pi
+import TauCeti.Data.Setoid.Finite
 import Mathlib.SetTheory.Cardinal.NatCard
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Setoid.Basic
 import TauCeti.Data.Setoid.Iic
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 
 /-!
 # The Möbius function of the lattice of set partitions

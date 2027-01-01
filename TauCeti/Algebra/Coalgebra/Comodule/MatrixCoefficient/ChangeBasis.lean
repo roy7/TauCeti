@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
 import Mathlib.LinearAlgebra.Determinant
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+public import Mathlib.LinearAlgebra.Matrix.Basis
 
 /-!
 # Change of basis for comodule coefficient matrices

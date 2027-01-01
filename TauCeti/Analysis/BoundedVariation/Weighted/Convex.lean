@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.ReducedBoundary
-public import TauCeti.Analysis.BoundedVariation.Convex
+import TauCeti.Analysis.BoundedVariation.Weighted.ReducedBoundary
+import TauCeti.Analysis.BoundedVariation.Convex
 import Mathlib.Analysis.Convex.Measure
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # The weighted perimeter of a convex set

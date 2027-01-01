@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
-public import TauCeti.AlgebraicTopology.NotSimplyConnected
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
+import TauCeti.AlgebraicTopology.NotSimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.Basic
 
 /-!

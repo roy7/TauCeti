@@ -9,6 +9,11 @@ public import TauCeti.NumberTheory.ModularForms.Integral.Diamond
 public import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
 import TauCeti.Algebra.Module.Lattice.Endomorphism
 import TauCeti.NumberTheory.ModularForms.FiniteDimensional
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.Algebra.Ring.Int.Finite
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral Hecke algebra of `S_k(Γ₁(N))` is finite in every weight

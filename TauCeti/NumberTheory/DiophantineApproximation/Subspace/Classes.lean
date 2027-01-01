@@ -15,6 +15,7 @@ import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.GeneralProd
 import TauCeti.NumberTheory.NumberField.Global.Places.Height
 import TauCeti.NumberTheory.NumberField.SUnits.AffineHeight
+import TauCeti.NumberTheory.Height.Primitive
 
 /-!
 # Finitely many classes of approximation domains

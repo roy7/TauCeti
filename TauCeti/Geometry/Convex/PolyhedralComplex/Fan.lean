@@ -6,8 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Cone
-public import TauCeti.Geometry.Convex.Cone.Face.Exposed
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Cone
+import TauCeti.Geometry.Convex.Cone.Face.Exposed
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Subdivision.Basic
 
 /-!

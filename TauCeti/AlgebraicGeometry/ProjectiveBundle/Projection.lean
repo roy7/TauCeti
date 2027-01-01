@@ -5,17 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Proper
-public import TauCeti.AlgebraicGeometry.Grassmannian.RankOne
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+import TauCeti.AlgebraicGeometry.Grassmannian.RankOne
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Sections
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
-public import TauCeti.AlgebraicGeometry.RelativeProj.Proper
-public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import TauCeti.AlgebraicGeometry.RelativeProj.Proper
+import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Frame
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # The projection of a projective bundle

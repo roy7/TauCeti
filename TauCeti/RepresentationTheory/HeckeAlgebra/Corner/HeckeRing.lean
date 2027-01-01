@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.HeckeAlgebra.Corner.Basic
 public import TauCeti.RepresentationTheory.HeckeAlgebra.HeckeRing
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The corner of the Hecke algebra and the double-coset Hecke ring

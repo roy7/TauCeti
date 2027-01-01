@@ -11,6 +11,7 @@ public import Mathlib.Basic.Finite.Sum
 import Mathlib.Logic.Equiv.Option
 import Mathlib.SetTheory.Cardinal.NatCard
 import Mathlib.Tactic.Ring
+import TauCeti.Logic.Equiv.Fin.Rotate
 
 /-!
 # Splitting a face of a polygonal complex

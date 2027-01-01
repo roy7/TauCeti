@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Hermitization
+import TauCeti.Analysis.Matrix.SpectralMeasure.Hermitization
 public import TauCeti.Probability.Distributions.CircularLaw
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
 
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.PDF
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Support
 import TauCeti.Probability.Distributions.Uniform.Ball.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples: logarithmic potentials and the circular law in small cases

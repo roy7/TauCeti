@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Reductive.Enveloping.Center
-public import TauCeti.Algebra.Lie.UniversalEnveloping.ComplementaryIdeals.Filtration
+import TauCeti.Algebra.Lie.UniversalEnveloping.ComplementaryIdeals.Filtration
+public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # PBW filtrations and the enveloping algebra of a reductive Lie algebra

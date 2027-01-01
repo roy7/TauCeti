@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Polar.Diffeomorph
-public import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.Sqrt
+public import TauCeti.Analysis.Matrix.Polar.Deformation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The polar decomposition of `[[0, -2], [1/2, 0]]`

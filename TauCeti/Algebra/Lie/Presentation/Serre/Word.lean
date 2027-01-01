@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
-public import TauCeti.Algebra.Lie.Presentation.Serre.Triangular
+import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
+import TauCeti.Algebra.Lie.Presentation.Serre.Triangular
+import TauCeti.Algebra.Lie.Presentation.Serre.Integrable
+public import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+public import TauCeti.Algebra.Lie.Presentation.Serre
+import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The positive weight spaces of a Serre system are spanned by bracket words

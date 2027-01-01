@@ -5,10 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
-public import TauCeti.Topology.VectorBundle.Orientation.TwistedHomology.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
+import TauCeti.Topology.VectorBundle.Orientation.TwistedHomology.Basic
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
+import TauCeti.Geometry.Manifold.Morse.Bott.Homology
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+public import TauCeti.Geometry.Manifold.Morse.Bott.Splitting
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+import TauCeti.Topology.VectorBundle.MayerVietoris.Basic
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Topology.VectorBundle.Orientation.Basic
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Topology.VectorBundle.Subbundle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The homology across a Morse–Bott level in the degree of the index

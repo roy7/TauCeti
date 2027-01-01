@@ -14,6 +14,9 @@ import TauCeti.GroupTheory.Perm.Partition
 import TauCeti.RepresentationTheory.Symmetric.Specht.Extremes
 import TauCeti.RepresentationTheory.Symmetric.Specht.MurnaghanNakayama
 import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Specht characters at a transposition

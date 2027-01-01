@@ -9,6 +9,7 @@ public import TauCeti.ModelTheory.Fraisse.DirectLimit
 public import TauCeti.ModelTheory.Graph.Fraisse
 import Mathlib.Combinatorics.SimpleGraph.Sum
 import TauCeti.Data.Fin.VecNotation
+import TauCeti.ModelTheory.Scott.RandomGraph
 
 /-!
 # Regression examples: direct limits and chains serving extension requests

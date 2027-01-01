@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Vertex.Zhu.Products
-public import TauCeti.Algebra.Vertex.Zhu.Borcherds
+import TauCeti.Algebra.Vertex.Zhu.Borcherds
 import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The ideal laws and associativity of Zhu's product

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Constructions.UnreducedSuspension.Basic
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
 import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.UnitInterval.Half

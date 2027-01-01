@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Pointed.Units
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Pointed
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Weight
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hecke sum over quotients of pointed elliptic curves

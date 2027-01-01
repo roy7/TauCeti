@@ -8,8 +8,8 @@ module
 public import Mathlib.RingTheory.PowerBasis
 import Mathlib.Algebra.Algebra.Hom.Rat
 public import TauCeti.NumberTheory.Enclosure.Padic.Basic
-public import TauCeti.NumberTheory.Padics.Hensel
-public import TauCeti.NumberTheory.Padics.NumberFieldEmbedding
+import TauCeti.NumberTheory.Padics.Hensel
+import TauCeti.NumberTheory.Padics.NumberFieldEmbedding
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 import Mathlib.FieldTheory.Separable
 import Mathlib.RingTheory.AdjoinRoot
@@ -18,6 +18,8 @@ import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `p`-adic embeddings of a number field pinned by Hensel data

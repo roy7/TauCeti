@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Preprojective
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.Combinatorics.SimpleGraph.Finite
 
 /-!
 # The preprojective algebra of `D₄` is Frobenius and self-injective

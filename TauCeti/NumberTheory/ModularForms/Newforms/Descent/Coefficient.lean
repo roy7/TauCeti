@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.Units
-public import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Descent
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CuspForm
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.LevelCommute
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.LevelRaise.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.LevelRaise.Commute
-public import TauCeti.NumberTheory.ModularForms.Newforms.SquarefreeDecomposition
+import TauCeti.Data.ZMod.Units
+import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Descent
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CuspForm
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.LevelCommute
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.LevelRaise.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.LevelRaise.Commute
+import TauCeti.NumberTheory.ModularForms.Newforms.SquarefreeDecomposition
 import Mathlib.RingTheory.Radical.NatInt
 import TauCeti.NumberTheory.ModularForms.QExpansion.Sum
+public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Sum
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # The coefficient formula of the descent

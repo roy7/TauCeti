@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.AdditiveGenerator
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveClosure
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveClosure
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Additive generators of Krull-Schmidt categories

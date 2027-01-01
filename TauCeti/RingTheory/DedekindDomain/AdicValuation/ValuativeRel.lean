@@ -7,15 +7,16 @@ module
 
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 public import TauCeti.NumberTheory.LocalField.Uniformizer
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 import TauCeti.Algebra.Group.Submonoid.Units
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
 import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
+public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 
 /-!
 # The valuative relation on an adic completion

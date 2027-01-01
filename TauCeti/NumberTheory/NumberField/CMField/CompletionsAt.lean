@@ -6,20 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.IsOpenUnits
-public import TauCeti.Algebra.Ring.Pi
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Idempotent
+import TauCeti.Algebra.Ring.Pi
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Idempotent
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.StrongApproximation
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
-public import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.StrongApproximation
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.Data.Set.Image
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # The completions of a CM field at finitely many conjugation-stable places

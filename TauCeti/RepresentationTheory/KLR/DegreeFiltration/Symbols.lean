@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.AssociatedGraded
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Spanning
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.AssociatedGraded
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Spanning
+public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Basic
+public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Straightening symbols in the degree associated graded algebra

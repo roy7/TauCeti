@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.Algebra.Lie.Coadjoint
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Symplectic.Coadjoint.Transversal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The momentum level of the local model

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Twist.Basic
+import TauCeti.NumberTheory.ModularForms.Twist.Basic
 import TauCeti.NumberTheory.DirichletCharacter.GaussSum.Imprimitive
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.DirichletCharacter.GaussSum
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.Analysis.Fourier.ZMod
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Vanishing twists of level-one cusp forms

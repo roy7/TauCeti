@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.NaturalExtension.Uniqueness
+import TauCeti.Dynamics.Ergodic.NaturalExtension.Uniqueness
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Basic
+public import TauCeti.Dynamics.Ergodic.NaturalExtension.HistoryLaw
+public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked examples: uniqueness of the natural extension

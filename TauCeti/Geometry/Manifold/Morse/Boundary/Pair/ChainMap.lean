@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Map.Compactification
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Commutation
 import TauCeti.Geometry.Manifold.Boundary.LocalModels
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The mod-two pair map is a chain map

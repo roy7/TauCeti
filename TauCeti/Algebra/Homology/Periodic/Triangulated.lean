@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Periodic.CommShift
-public import TauCeti.Algebra.Homology.Periodic.Connecting
+import TauCeti.Algebra.Homology.Periodic.Connecting
 public import TauCeti.CategoryTheory.Exact.Stable.Triangulated
 
 /-!

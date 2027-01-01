@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.GradedMesh
-public import TauCeti.MeasureTheory.Integral.RpowLaplace
+import TauCeti.MeasureTheory.Integral.RpowLaplace
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.MeasureTheory.Integral.Kernel.Volterra.WeaklySingular
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Error propagation for weakly singular Volterra collocation

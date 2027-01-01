@@ -9,6 +9,7 @@ public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Connecting
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Ends
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The moduli space of continuation cylinders between two orbits

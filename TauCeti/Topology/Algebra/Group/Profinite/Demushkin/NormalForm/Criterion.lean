@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
 
 /-!
 # Labute's normal forms modulo `λ_2` for the relator of a Demushkin group

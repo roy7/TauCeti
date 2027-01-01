@@ -13,6 +13,7 @@ import Mathlib.Data.List.NodupEquivFin
 import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.GroupTheory.Coxeter.Restriction
 import TauCeti.GroupTheory.Perm.Cycle.SameCycle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Twisted Coxeter elements

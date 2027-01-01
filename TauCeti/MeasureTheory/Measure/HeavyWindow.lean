@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Measure.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.MeasureTheory.Covering.PackingNumber
 import TauCeti.Order.Filter.AtTopBot.Cluster
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Heavy windows of finite measures on the line

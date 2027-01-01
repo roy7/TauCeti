@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Approach
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
-public import TauCeti.Algebra.Field.LinearFractional
+import TauCeti.Analysis.Complex.Conformal.Jordan.Approach
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Algebra.Field.LinearFractional
 import TauCeti.Analysis.Complex.Conformal.Caratheodory
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
 import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Uniqueness
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Basic
+import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Boundary correspondence of two conformal maps onto a Jordan domain

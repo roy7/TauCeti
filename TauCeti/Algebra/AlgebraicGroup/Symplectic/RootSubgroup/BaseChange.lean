@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Base change of symplectic root subgroups

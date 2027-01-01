@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Torus.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ConstantOrbit
 public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The graded generators of a small Morse Hamiltonian on the symplectic torus

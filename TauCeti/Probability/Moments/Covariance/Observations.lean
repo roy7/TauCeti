@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Moments.Covariance
-public import TauCeti.Analysis.Matrix.PosSemidef.Block
+import TauCeti.Analysis.Matrix.PosSemidef.Block
 public import TauCeti.Probability.RandomField.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The covariance matrix of finitely many observations

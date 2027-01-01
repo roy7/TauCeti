@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Data.ZMod.QuotientGroup
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # Conductors of groups of Dirichlet characters

@@ -5,13 +5,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Lipschitz.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Lipschitz.Basic
 public import TauCeti.Topology.MetricSpace.Busemann.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.SphereIncrement
 import TauCeti.Geometry.Manifold.Riemannian.LengthSpace
 import TauCeti.Topology.MetricSpace.Length.Proper
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Unit gradient of Busemann functions

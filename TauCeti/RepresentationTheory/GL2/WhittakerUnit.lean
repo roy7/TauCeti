@@ -7,14 +7,17 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.NumberTheory.LocalField.Topology
+import TauCeti.NumberTheory.LocalField.Topology
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction.TwistedCoinvariants
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.FinTwo
-public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperUnitriangular
 import TauCeti.Topology.Algebra.AddChar
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 
 /-!
 # The Whittaker unit for `GL₂`

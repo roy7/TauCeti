@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.APriori
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.APriori
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.APriori
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.Complex.RealChart
 
 /-!
 # Thin necks of PSS planes converging to a broken PSS plane

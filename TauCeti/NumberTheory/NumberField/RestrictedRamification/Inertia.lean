@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.SeparableClosure
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
-public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Restriction
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.NormalClosure
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.NormalClosure
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.GroupTheory.GroupAction.Effective
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
@@ -23,6 +23,10 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Inertia characterization and universal property of `G_{K,S}`

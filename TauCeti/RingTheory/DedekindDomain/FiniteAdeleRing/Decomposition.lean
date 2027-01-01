@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Topology.Algebra.Algebra.Equiv
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
-public import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
+import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.Topology.Algebra.RestrictedProduct.Away.Glue
 import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 /-!
 # The finite adele ring split along a finite set of places

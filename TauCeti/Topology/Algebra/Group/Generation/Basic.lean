@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Finiteness
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
-public import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Group.Subgroup
 import Mathlib.GroupTheory.Schreier
 import Mathlib.Topology.Algebra.Group.SubmonoidClosure
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.OpenSubgroup
+public import Mathlib.GroupTheory.OrderOfElement
 
 /-!
 # Topological generation of a topological group

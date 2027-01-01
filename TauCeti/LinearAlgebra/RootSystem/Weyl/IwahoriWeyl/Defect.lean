@@ -12,6 +12,10 @@ import TauCeti.LinearAlgebra.Determinant.FiniteOrder.Basic
 import TauCeti.LinearAlgebra.FixedSubmodule
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Weyl.FixedRank
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The defect of an element of the Iwahori–Weyl group

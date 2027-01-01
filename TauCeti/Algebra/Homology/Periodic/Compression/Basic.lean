@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.GradedObject
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 
 /-!
 # Compression of bounded complexes to periodic complexes

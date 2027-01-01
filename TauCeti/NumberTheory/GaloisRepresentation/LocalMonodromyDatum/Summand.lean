@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.LocalMonodromyDatum.Purity
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.LinearAlgebra.End.Prod
 import TauCeti.LinearAlgebra.Prod
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # Weight–monodromy purity of direct sums and stable direct summands

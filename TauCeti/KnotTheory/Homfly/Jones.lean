@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.Jones
+import TauCeti.KnotTheory.BraidWord.Jones
 public import TauCeti.KnotTheory.Homfly.Reduced
 import TauCeti.KnotTheory.Markov.Skein
+public import TauCeti.KnotTheory.BraidWord.PDCode
+public import TauCeti.KnotTheory.PDCode.Jones.Basic
+public import TauCeti.KnotTheory.TemperleyLieb
 
 /-!
 # The Jones specialization of the HOMFLY polynomial

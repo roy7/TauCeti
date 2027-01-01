@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Obstructions
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Obstructions
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.ZMod
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
+public import TauCeti.GroupTheory.Subgroup.IsSubnormal
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SignedQuotient
 
 /-!
 # Explicit fixed-level checks for principal modular quotients and obstructions

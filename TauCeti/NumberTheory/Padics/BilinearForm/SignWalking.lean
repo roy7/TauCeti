@@ -21,6 +21,9 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.SerreSigns -- for `TauCeti.isUnit_five_padicInt`
 import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # Sign walking on dyadic Jordan splittings

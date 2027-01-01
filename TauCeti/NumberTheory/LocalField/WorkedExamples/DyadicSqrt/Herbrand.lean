@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Two
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Upper ramification of `ℚ₂(√2)/ℚ₂`

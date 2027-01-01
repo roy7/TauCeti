@@ -5,7 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.RestrictScalars
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.RestrictScalars
+public import TauCeti.Algebra.Category.CommAlgCat.Fppf.RestrictScalars
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 
 /-!
 # Base change of represented homogeneous quotients

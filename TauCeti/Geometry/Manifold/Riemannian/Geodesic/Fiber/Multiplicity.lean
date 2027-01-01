@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Lifting
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Lifting
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Exponential fiber multiplicity from the center fiber

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
+import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
 public import TauCeti.Analysis.PDE.Parabolic.DirichletProblem.Garding
-public import TauCeti.Analysis.PDE.Parabolic.Existence
+import TauCeti.Analysis.PDE.Parabolic.Existence
 import TauCeti.Analysis.InnerProductSpace.Renorming
 import TauCeti.Analysis.PDE.Parabolic.EnergyEstimate.Basic
 import TauCeti.Analysis.PDE.Parabolic.Rothe
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Pettis
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
+import TauCeti.Analysis.Normed.Module.Dual.Separable
+import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Existence and uniqueness for the parabolic Dirichlet problem in divergence form

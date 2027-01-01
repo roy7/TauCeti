@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Algebra.LinearRecurrence.NatShift
+import TauCeti.Algebra.LinearRecurrence.NatShift
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import Mathlib.Algebra.Polynomial.Reverse
 
 /-!
 # Generating functions of sequences with a linear recurrence

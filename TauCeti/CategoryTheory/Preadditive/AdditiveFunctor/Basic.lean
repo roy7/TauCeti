@@ -20,7 +20,7 @@ public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 public import Mathlib.CategoryTheory.Simple
-public import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.CategoryTheory.Preadditive.Mono
 
 import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.FunctorCategory
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite

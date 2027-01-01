@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 public import TauCeti.LinearAlgebra.LinearPMap.PointSpectralSubspace
 import TauCeti.Analysis.Complex.NormSq
@@ -19,6 +19,10 @@ import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.MinMax
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Order.Northcott.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # The eigenvalue counting function of a self-adjoint operator

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Matrix.DesignCol
 import Mathlib.Data.Finset.CastCard
 import TauCeti.Analysis.InnerProductSpace.Gram.RowSum
 import TauCeti.Analysis.InnerProductSpace.Gram.SumNormInnerSq
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Coherence of a matrix and the Welch bound

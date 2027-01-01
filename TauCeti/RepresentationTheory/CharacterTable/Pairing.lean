@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The bilinear pairing of finite-group class functions

@@ -13,6 +13,8 @@ import TauCeti.RingTheory.LocalRing.DifferenceEquation
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.RingTheory.WittVector.ResidueField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Difference equations for the Witt vector Frobenius

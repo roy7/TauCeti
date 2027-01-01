@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Integral.Disjoint
+import TauCeti.MeasureTheory.Function.Lp.Integral.Disjoint
+import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Lattice power means of simple functions

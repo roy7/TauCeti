@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Regular.SMul
-public import TauCeti.Data.Set.Finite
+import TauCeti.Data.Set.Finite
 public import TauCeti.LinearAlgebra.PiTensorProduct.Restricted.ChangeReference
 import TauCeti.Algebra.Module.Projective.Regular
 import TauCeti.LinearAlgebra.PiTensorProduct.Slot.Basic

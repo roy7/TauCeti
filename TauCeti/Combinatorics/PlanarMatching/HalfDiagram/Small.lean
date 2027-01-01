@@ -14,6 +14,7 @@ import all TauCeti.Combinatorics.PlanarMatching.TLDiagram
 import all TauCeti.Combinatorics.PlanarMatching.Through
 import all TauCeti.Combinatorics.PlanarMatching.Glue
 import all TauCeti.Combinatorics.PlanarMatching.Compose
+import TauCeti.Combinatorics.PlanarMatching.Cut
 
 /-!
 # One-defect half-diagrams on three points

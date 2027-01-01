@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Unitriangular
 import TauCeti.Analysis.Matrix.Hermitian.IsotropicFrame
 import TauCeti.Data.Matrix.Mul
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gram–Schmidt on Bessel frames

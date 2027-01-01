@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Shimura.AnalyticPoints.Map
+import TauCeti.Geometry.Shimura.AnalyticPoints.Map
 public import TauCeti.Geometry.Shimura.Reciprocity.Torus
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reciprocity at the special points of a Shimura variety

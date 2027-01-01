@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
 import Mathlib.Topology.Algebra.GroupWithZero
 import Mathlib.Topology.Algebra.Ring.Real
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Open stars of full subcomplexes

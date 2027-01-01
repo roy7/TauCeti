@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Action.Monoidal
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Drinfeld
-public import TauCeti.CategoryTheory.Monoidal.Rigid.OfEquivalence
+import TauCeti.CategoryTheory.Monoidal.Rigid.OfEquivalence
 
 /-!
 # Duals of actions on underlying objects

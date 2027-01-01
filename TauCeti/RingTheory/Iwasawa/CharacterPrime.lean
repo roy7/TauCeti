@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.IntegralClosure
-public import TauCeti.RingTheory.Iwasawa.RootMultiplicity
+import TauCeti.NumberTheory.Cyclotomic.IntegralClosure
+import TauCeti.RingTheory.Iwasawa.RootMultiplicity
 
 import TauCeti.Algebra.CharZero.NatCast
 import TauCeti.RingTheory.Multiplicity
@@ -16,6 +16,9 @@ import TauCeti.RingTheory.Polynomial.Roots
 import TauCeti.RingTheory.PowerSeries.Evaluation
 import TauCeti.RingTheory.PowerSeries.Weierstrass.AevalRoot
 import TauCeti.RingTheory.PowerSeries.Weierstrass.AlgHom.Zeros
+public import TauCeti.RingTheory.Iwasawa.LambdaInvariant
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Minpoly
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # The prime of a finite character and specialisation at it

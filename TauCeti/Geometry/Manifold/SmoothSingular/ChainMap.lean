@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Naturality of smooth singular chain maps and subsingleton comparison

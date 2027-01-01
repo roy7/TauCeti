@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Reduction
+import TauCeti.NumberTheory.BinaryQuadraticForm.Reduction
+public import TauCeti.NumberTheory.HurwitzClassNumber
 
 /-!
 # Primitive reduced forms

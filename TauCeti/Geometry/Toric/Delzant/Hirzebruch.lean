@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Delzant.CornerChop
-public import TauCeti.Geometry.Toric.Delzant.Simplex
+import TauCeti.Geometry.Toric.Delzant.Simplex
 
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Toric.Delzant.Equiv

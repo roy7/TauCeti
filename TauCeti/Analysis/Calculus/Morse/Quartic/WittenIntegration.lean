@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Quartic.Faces
+import TauCeti.Analysis.Calculus.Morse.Quartic.Faces
 public import TauCeti.Analysis.Calculus.WittenLaplacian.Integration
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.Data.Finset.Update
 import TauCeti.LinearAlgebra.ExtendByZero
+public import TauCeti.Analysis.Calculus.Morse.Quartic.Basic
+import TauCeti.Data.SignType.Basic
 
 /-!
 # The Witten integration map of the Euclidean quartic

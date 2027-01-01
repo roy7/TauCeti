@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.CubeRootJ
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.JInvariant
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.JInvariant
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.NumberTheory.ModularForms.LevelOne.Invariant
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Eta
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The cube root `γ₂` of the modular invariant `j`

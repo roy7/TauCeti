@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.ProbabilityMeasure
+import TauCeti.Probability.Kernel.ProbabilityMeasure
 public import Mathlib.Probability.Kernel.Representation
 public import Mathlib.Probability.Kernel.Condexp
 public import Mathlib.Probability.ProductMeasure
@@ -13,6 +13,7 @@ public import Mathlib.Probability.HasLaw
 import Mathlib.Probability.Kernel.CondDistrib
 import Mathlib.Probability.Kernel.CompProdEqIff
 import TauCeti.MeasureTheory.Measure.Measurability
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Randomizing probability measures and kernels by uniform variables

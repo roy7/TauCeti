@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FDeriv.Clamp
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
 import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Analysis.Distribution.TestFunction.Divergence
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Calibrating the shells of a smooth defining function

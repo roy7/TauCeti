@@ -7,12 +7,20 @@ module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.GroupLieAlgebra
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
-public import TauCeti.Topology.Algebra.GroupAction.Prod
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Topology.Algebra.GroupAction.Prod
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Slice
 import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.Geometry.Manifold.Immersion.Differential
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Tactic.Measurability.Init
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Trivializations of the levels of a moment map

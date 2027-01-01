@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Divisor.Norm
-public import TauCeti.FieldTheory.FunctionField.Place.Approximation
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Localization.NormTrace
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Norm
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characteristic polynomials and the norm of divisors

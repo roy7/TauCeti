@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Polyhedron.Splitting
-public import TauCeti.RepresentationTheory.Automorphic.DeterminantSplitting
+import TauCeti.RepresentationTheory.Automorphic.DeterminantSplitting
+public import TauCeti.RepresentationTheory.Automorphic.PartialRegularization
 
 /-!
 # Splitting Arthur families by complementary normal spaces

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
-public import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Topology.Separation.Regular
 import TauCeti.Analysis.Sobolev.WeakDeriv.Iterated.Local
 import TauCeti.MeasureTheory.Function.Gluing
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.MeasureTheory.Function.LpSeminorm.Ball.Basic
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # Locality of weak derivatives

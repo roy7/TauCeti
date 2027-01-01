@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.GenusCharacter.PrimeDiscriminant
+import TauCeti.NumberTheory.BinaryQuadraticForm.GenusCharacter.PrimeDiscriminant
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Reflection
 public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Dirichlet
 import TauCeti.Data.Int.DivMod
 import TauCeti.Data.ZMod.Units
+public import TauCeti.NumberTheory.BinaryQuadraticForm.GenusCharacter.Basic
+import TauCeti.NumberTheory.BinaryQuadraticForm.CoprimeValue
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Genus characters attached to fundamental divisors

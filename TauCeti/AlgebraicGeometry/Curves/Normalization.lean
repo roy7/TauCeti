@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
-public import TauCeti.AlgebraicGeometry.Normalization.Modification
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
+import TauCeti.AlgebraicGeometry.Normalization.Modification
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.Birational.KrullDimension
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.Basic
@@ -19,6 +19,19 @@ import TauCeti.AlgebraicGeometry.Curves.Cohomology.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Finite
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Normalization.Regular
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cokernel
+import TauCeti.AlgebraicGeometry.Birational.Irreducible
+import TauCeti.AlgebraicGeometry.Normalization.Finite
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.AlgebraicGeometry.Normalization
+import TauCeti.AlgebraicGeometry.Noetherian
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.FinitePresentation
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The normalization exact sequence and genus comparison for curves

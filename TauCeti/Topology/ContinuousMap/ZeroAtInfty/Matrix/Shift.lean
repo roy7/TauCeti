@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Shift
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Matrices of the unilateral shifts

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
-public import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution.Homologous
+import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution.Homologous
 public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The path-loop fibration of the sphere in DG Morse homology

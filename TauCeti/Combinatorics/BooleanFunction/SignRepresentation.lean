@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.BooleanFunction.Threshold
 import Mathlib.Algebra.MvPolynomial.CommRing
 import TauCeti.Algebra.MvPolynomial.AffineMap
 import TauCeti.Data.Fintype.Lattice
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Sign-representation and threshold degree

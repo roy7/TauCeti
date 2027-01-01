@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.BinaryQuadraticForm.ComplexMultiplication
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ComplexLattice
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexFractionalIdeal
 import TauCeti.Algebra.Algebra.Operations
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Normalization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The ideal-class action on CM lattices

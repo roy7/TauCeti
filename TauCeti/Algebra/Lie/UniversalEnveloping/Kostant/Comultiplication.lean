@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
-public import TauCeti.Algebra.TensorProduct.Subring
+import TauCeti.Algebra.TensorProduct.Subring
 
 /-!
 # Comultiplication and counit of the Kostant integral form

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A CM lattice for the order of discriminant `-d` and its covolume

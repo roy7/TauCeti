@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Basic
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
-public import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.Topology.KrullDimension.Basic
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
 
 /-!
 # Cartier divisors on curves are differences of effective divisors

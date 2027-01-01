@@ -9,6 +9,14 @@ public import TauCeti.AlgebraicGeometry.Curves.Category
 public import TauCeti.AlgebraicGeometry.Curves.Projectivity
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Classification
 import TauCeti.CategoryTheory.Equivalence.Trans
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.AlgHom
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Curve
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Regular
+public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regular proper and projective curves are anti-equivalent to algebraic function fields

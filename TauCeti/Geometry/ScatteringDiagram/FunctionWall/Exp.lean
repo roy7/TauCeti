@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.Exp
+import TauCeti.RingTheory.Derivation.Exp
 public import TauCeti.RingTheory.GradedAlgebra.Derivation
 public import TauCeti.Geometry.ScatteringDiagram.FunctionWall.Basic
 public import TauCeti.RingTheory.Nilpotent.Log
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Function walls as finite exponentials

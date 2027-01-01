@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Field
-public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.PBW
-public import TauCeti.Algebra.Lie.Current.Vacuum.Center
-public import TauCeti.Algebra.Lie.Current.Vacuum.Grading
-public import TauCeti.Algebra.Lie.Killing.InvariantForm
+import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Field
+import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.PBW
+import TauCeti.Algebra.Lie.Current.Vacuum.Center
+import TauCeti.Algebra.Lie.Current.Vacuum.Grading
+import TauCeti.Algebra.Lie.Killing.InvariantForm
+public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
+public import TauCeti.Algebra.Vertex.Center
+public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Basic
+public import TauCeti.Algebra.Lie.Killing.Basic
 
 /-!
 # The center of the affine vertex algebra away from the critical level

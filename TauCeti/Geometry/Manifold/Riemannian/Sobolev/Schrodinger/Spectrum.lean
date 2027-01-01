@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger
 public import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Index
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger.Rayleigh
+import TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer
 
 /-!
 # The compact form pair of a Schrödinger operator on a closed manifold

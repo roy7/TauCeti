@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Counting.Scattered.SentenceSplits
-public import TauCeti.ModelTheory.Counting.Scattered.Vaught
+import TauCeti.ModelTheory.Counting.Scattered.SentenceSplits
+import TauCeti.ModelTheory.Counting.Scattered.Vaught
 import TauCeti.ModelTheory.Counting.Scattered.AnalyticSplits
 import TauCeti.ModelTheory.RelationalConfiguration.Saturation
 import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Spectrum
+import TauCeti.ModelTheory.RelationalConfiguration.LevelSentence
+public import TauCeti.ModelTheory.Counting.Scattered.Concentration
+import TauCeti.ModelTheory.RelationalConfiguration.Separation
+public import TauCeti.ModelTheory.Counting.Vaught
+import TauCeti.Data.Setoid.Smallness
+import TauCeti.Data.Setoid.Countable
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Minimally uncountable sentences and the Harnik–Makkai reduction

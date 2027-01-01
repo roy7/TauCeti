@@ -9,6 +9,7 @@ public import TauCeti.QuantumGroups.OqSL2.Basic
 public import Mathlib.RingTheory.HopfAlgebra.Convolution
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Module
+public import Mathlib.Tactic.FieldSimp.Lemmas
 
 /-!
 # The Hopf algebra structure on `O_q(SL₂)`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
 import TauCeti.RepresentationTheory.Induction.DimensionShift
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inner automorphisms act trivially on group homology

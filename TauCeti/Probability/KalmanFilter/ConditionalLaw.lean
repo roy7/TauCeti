@@ -8,6 +8,8 @@ module
 public import Mathlib.Probability.Kernel.CondDistrib
 public import TauCeti.Probability.KalmanFilter.Smoother
 import TauCeti.Probability.Distributions.Gaussian.Conditional.Residual
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Kalman filter and smoother compute the conditional laws of the state

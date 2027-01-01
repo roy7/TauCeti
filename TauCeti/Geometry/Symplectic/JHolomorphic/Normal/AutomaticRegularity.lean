@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.MovingDomain.ClosedCurve
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.MovingDomain.ClosedCurve
 import Mathlib.Algebra.FiveLemma
 import TauCeti.Algebra.Module.SnakeLemma
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
@@ -13,6 +13,15 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.RiemannRoch
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Sphere
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Vanishing
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.MovingDomain.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Automatic regularity of embedded pseudoholomorphic spheres

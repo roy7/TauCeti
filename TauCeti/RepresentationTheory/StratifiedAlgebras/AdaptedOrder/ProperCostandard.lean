@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Pseudocostandard
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Refinement
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Pseudocostandard
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Refinement
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Proper costandards under refinement of an adapted preorder

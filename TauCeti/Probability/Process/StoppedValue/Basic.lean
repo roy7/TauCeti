@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Defs
 public import Mathlib.Probability.Process.Stopping
 public import Mathlib.MeasureTheory.Function.Piecewise
-public import TauCeti.Data.Set.Countable
+import TauCeti.Data.Set.Countable
 import TauCeti.Data.Set.FiniteExhaustion
 import TauCeti.Probability.Process.Stopping
 

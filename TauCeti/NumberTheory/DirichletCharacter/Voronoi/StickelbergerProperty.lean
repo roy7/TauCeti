@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.Voronoi.Bernoulli
+import TauCeti.NumberTheory.DirichletCharacter.Voronoi.Bernoulli
 import Mathlib.NumberTheory.Chebyshev
 import TauCeti.NumberTheory.DirichletCharacter.BernoulliBounds
 import TauCeti.NumberTheory.MulChar.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # A bounded integer with the Stickelberger property

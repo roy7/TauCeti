@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # From simplicial to cubical chains with local coefficients

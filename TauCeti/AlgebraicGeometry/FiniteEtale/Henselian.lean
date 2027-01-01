@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.BaseChange
-public import TauCeti.RingTheory.Henselian.FiniteEtale
+import TauCeti.AlgebraicGeometry.FiniteEtale.BaseChange
+import TauCeti.RingTheory.Henselian.FiniteEtale
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Finite étale schemes over henselian pairs

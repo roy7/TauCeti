@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Continued.RiemannZeta
+import TauCeti.NumberTheory.LFunctions.Continued.RiemannZeta
 public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Continued.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The continued function of a primitive Dirichlet record

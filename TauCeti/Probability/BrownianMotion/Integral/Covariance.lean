@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Elementary
+import TauCeti.Probability.BrownianMotion.Integral.Elementary
 import TauCeti.Probability.Independence.Filtration
 import Mathlib.Probability.Independence.Integration
+public import TauCeti.Probability.BrownianMotion.Filtered
 
 /-!
 # Covariance of elementary Brownian integrals

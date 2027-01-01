@@ -7,16 +7,17 @@ module
 
 public import Mathlib.Algebra.Homology.Additive
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Pullback
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 public import TauCeti.RingTheory.DeRham.Pullback
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 
 /-!
 # The algebraic de Rham complex of a scheme

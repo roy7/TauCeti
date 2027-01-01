@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.TruncationMoments
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.TruncationMoments
 import TauCeti.Analysis.MeanInequalities.TwoPowerSum
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
@@ -14,6 +14,11 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.ContinuousOn
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteSupport
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.MeasureTheory.Function.Lorentz
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.Retraction
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 
 /-!
 # Marcinkiewicz interpolation with explicit constants

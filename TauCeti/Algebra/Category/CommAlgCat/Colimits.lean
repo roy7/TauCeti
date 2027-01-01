@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.Basic
+import TauCeti.Algebra.Category.CommAlgCat.Basic
 
 import TauCeti.Algebra.Category.AlgCat.Colimits
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Colimits of commutative algebras in algebras

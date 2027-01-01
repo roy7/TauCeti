@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.InfiniteDimensional
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.InfiniteDimensional
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Geometry.Manifold.VectorBundle.Section.InfiniteDimensional
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # `W^{k,p}` on the closed disc is infinite-dimensional

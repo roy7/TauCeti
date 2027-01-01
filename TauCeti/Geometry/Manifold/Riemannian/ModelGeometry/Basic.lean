@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import TauCeti.Analysis.Normed.Lp.WithLp
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The eight Thurston model geometries

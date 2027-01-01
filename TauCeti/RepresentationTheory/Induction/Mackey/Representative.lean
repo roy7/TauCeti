@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Mackey.Basic
-public import TauCeti.CategoryTheory.Action.Restriction
+import TauCeti.CategoryTheory.Action.Restriction
 import Mathlib.Tactic.Group
+public import TauCeti.CategoryTheory.Linear.FullyFaithful
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Changing representatives in Mackey intertwining spaces

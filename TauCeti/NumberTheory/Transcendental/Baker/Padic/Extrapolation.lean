@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.Transcendental.Baker.Padic.Arithmetic
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extrapolation in Baker's p-adic method

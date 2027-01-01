@@ -9,6 +9,7 @@ public import TauCeti.Computability.SingleOracle.Code
 import TauCeti.Computability.SingleOracle.Universal
 import TauCeti.Computability.RecursiveIn
 public import TauCeti.Computability.TuringDegree
+import Mathlib.Algebra.Order.Sub.Basic
 
 /-!
 # The Turing jump of a set

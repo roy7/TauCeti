@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
+import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
 import TauCeti.GroupTheory.ExponentPrime.Eigenvector
 import TauCeti.GroupTheory.GroupAction.ConjAct
+public import TauCeti.GroupTheory.NormalSubgroup.Lattice
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Minimal normal subgroups of prime order

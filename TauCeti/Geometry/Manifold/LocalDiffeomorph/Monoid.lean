@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Algebra.Monoid
+import TauCeti.Geometry.Manifold.Algebra.Monoid
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 
 /-!
 # Local diffeomorphisms and group homomorphisms

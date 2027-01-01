@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.RingTheory.GradedAlgebra.Localization.HomogeneousUnits
+import TauCeti.RingTheory.GradedAlgebra.Localization.HomogeneousUnits
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Generator
+public import TauCeti.RingTheory.GradedAlgebra.Localization.Away
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homogeneous units and shift classes of weighted polynomial rings

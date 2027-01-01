@@ -14,6 +14,9 @@ import TauCeti.Probability.Distributions.Uniform.Sphere.Rotation
 import TauCeti.Probability.Process.HittingTime
 import TauCeti.Probability.Process.PathLaw.Continuous
 import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The exit of Brownian motion from a ball about its starting point

@@ -9,7 +9,7 @@ public import Mathlib.Geometry.RingedSpace.LocallyRingedSpace
 public import Mathlib.Geometry.RingedSpace.OpenImmersion
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Ideal.Quotient
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Ideal.Stalk
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Stalks
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.Stalks
 public import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Basic
 
 /-!

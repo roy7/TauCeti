@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.Equidistribution
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Equidistribution
 public import TauCeti.LinearAlgebra.RootSystem.Coinvariants
+public import TauCeti.Algebra.Lie.Weights.Pushforward
+public import TauCeti.RepresentationTheory.Coinvariants.Quotient
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Uniform weight equidistribution on elliptic coinvariant kernels

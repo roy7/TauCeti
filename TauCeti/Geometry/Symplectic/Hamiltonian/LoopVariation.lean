@@ -12,6 +12,8 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.PeriodicBump
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Integral
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.Analysis.Calculus.BumpFunction.IntervalIntegral
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Variations of loops and the variational principle for periodic orbits

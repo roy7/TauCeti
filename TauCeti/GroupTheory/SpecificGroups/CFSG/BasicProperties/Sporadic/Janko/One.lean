@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coset.Enumeration
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Presentation.Hom
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Presentation.Hom
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 
 /-!
 # An element of order `19` in the presented group of `J₁`

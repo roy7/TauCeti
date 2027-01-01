@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.ReImTopology
 public import Mathlib.Analysis.Convex.PathConnected
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Characterization
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Unbounded
-public import TauCeti.Analysis.RCLike.Convex
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.Normed.Operator.Resolvent.Characterization
+import TauCeti.Analysis.Normed.Operator.Resolvent.Unbounded
+import TauCeti.Analysis.RCLike.Convex
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # The resolvent set of a symmetric operator

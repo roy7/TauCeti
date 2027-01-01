@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
 public import Mathlib.CategoryTheory.Abelian.Subcategory
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The abelian category of finite comodules

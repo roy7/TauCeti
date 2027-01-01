@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.CurvedBoundary
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Interior
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.LowerOrder
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.CurvedBoundary
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Interior
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.LowerOrder
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Holder.BoundaryInterpolation
 import TauCeti.Analysis.Holder.LipschitzDomain
@@ -17,6 +17,13 @@ import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
 import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.VariableCoefficient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The global Schauder estimate on a bounded domain with `C^{2,α}` boundary

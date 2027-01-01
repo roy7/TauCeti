@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Poisson.Integral
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DistributionalLaplacian
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DistributionalLaplacian
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 public import TauCeti.Analysis.PDE.GreenFunction.Disk
 public import TauCeti.Analysis.PDE.PoissonIntegral.Ball
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Riesz representation formula for fundamental solutions

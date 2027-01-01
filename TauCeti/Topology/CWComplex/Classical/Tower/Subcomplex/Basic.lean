@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.OfSequence
-public import TauCeti.Logic.Equiv.Sigma
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Logic.Equiv.Sigma
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 public import Mathlib.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Limits.IsLimit
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Sequential towers of CW subcomplex inclusions

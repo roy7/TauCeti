@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
 
 /-!
 # The deficiency of a pro-`p` group

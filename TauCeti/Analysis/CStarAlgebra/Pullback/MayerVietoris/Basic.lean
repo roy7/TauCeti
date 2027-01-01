@@ -15,6 +15,7 @@ import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.ExponentialMap.Exact
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Exact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Mayer–Vietoris sequence of a pullback of C⋆-algebras

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
 public import TauCeti.Topology.Algebra.Module.LinearPMap.CommutatorDomain
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommutatorDomain
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # Spectral triples

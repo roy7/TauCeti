@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.Probability.Martingale.PaleyWalsh.Randomized
+import TauCeti.Probability.Martingale.PaleyWalsh.Randomized
 import TauCeti.MeasureTheory.Function.LpSeminorm.Norm
+public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Optimal randomized bounds on finite sign cubes

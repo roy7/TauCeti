@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.ScalarChange
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.Transfer
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.ScalarChange
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Transfer.Basic
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.TensorAction

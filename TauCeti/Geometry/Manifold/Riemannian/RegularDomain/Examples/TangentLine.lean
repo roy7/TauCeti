@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.CentredBall.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.CentredExterior
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.GraphEpigraph.Geodesic
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Geodesic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.GraphEpigraph.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Geodesic.Basic
 import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.GraphEpigraph.Basic
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.ZPow
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Contact of tangent lines with balls, exteriors of balls and regions above graphs

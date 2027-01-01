@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.RepresentationTheory.Continuous.Hom
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.RepresentationTheory.Continuous.Hom
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
-public import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Topology.Algebra.Star.Unitary
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Group homomorphisms induced by unitary continuous representations

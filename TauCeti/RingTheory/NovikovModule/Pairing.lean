@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RingTheory.NovikovModule.Grading
 public import TauCeti.RingTheory.NovikovModule.Topology
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 
 /-!
 # Pairings of completed combinations into the Novikov ring

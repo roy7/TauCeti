@@ -11,6 +11,9 @@ public import TauCeti.QuantumGroups.QuantumPlane.Basic
 
 import Mathlib.LinearAlgebra.Basis.Bilinear
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The operators `E`, `F` and `K` on the quantum plane

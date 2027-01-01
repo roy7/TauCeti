@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Submodule
-public import TauCeti.Algebra.DirectSum.Component
-public import TauCeti.Algebra.DirectSum.Supported
+import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Supported
 
 /-!
 # Truncations of graded modules

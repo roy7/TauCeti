@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.GradedMatrix
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.HomotopyEquiv
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.HomotopyEquiv
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Basic
 public import TauCeti.RingTheory.NovikovSeries.TorsionClass
 import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Rescale
+import TauCeti.Algebra.Homology.Periodic.ModuleCat
 
 /-!
 # The torsion of the finite parity complex of an index-graded Novikov matrix

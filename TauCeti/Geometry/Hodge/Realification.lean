@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.Geometry.Hodge.BilinearForm
+import TauCeti.Geometry.Hodge.BilinearForm
 public import TauCeti.Geometry.Hodge.Conjugation
+public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 
 /-!
 # Realification of an integral module

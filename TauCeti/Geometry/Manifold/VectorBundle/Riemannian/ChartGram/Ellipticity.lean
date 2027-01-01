@@ -5,8 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.PDE.Ellipticity.PosDef
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.Family
+import TauCeti.Analysis.PDE.Ellipticity.PosDef
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.Family
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compact ellipticity of inverse chart Gram matrices

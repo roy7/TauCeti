@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Subresultant.Bezout
-public import TauCeti.RingTheory.Polynomial.Subresultant.GCD
+import TauCeti.RingTheory.Polynomial.Subresultant.Bezout
+import TauCeti.RingTheory.Polynomial.Subresultant.GCD
+public import TauCeti.RingTheory.Polynomial.Subresultant.Polynomial
 
 /-!
 # The first nonzero subresultant polynomial

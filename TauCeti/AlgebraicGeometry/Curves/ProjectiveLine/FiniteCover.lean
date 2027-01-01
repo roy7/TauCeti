@@ -7,6 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Dominant
+import TauCeti.AlgebraicGeometry.Curves.Morphism
+import TauCeti.AlgebraicGeometry.Birational.AlgHom
+public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite covers of the projective line from rational functions

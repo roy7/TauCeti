@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.LevyProcesses.Basic
-public import TauCeti.Probability.Process.SkorokhodSpace.Unit.WeakConvergence
+import TauCeti.Probability.Process.SkorokhodSpace.Unit.WeakConvergence
+public import TauCeti.Probability.Process.SkorokhodSpace.Unit.Restriction
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 
 /-!
 # Convergence to a Lévy process on bounded intervals

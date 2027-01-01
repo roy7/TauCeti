@@ -12,6 +12,8 @@ import TauCeti.Analysis.Complex.Taylor.Basic
 import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.QuadraticCubic
 import TauCeti.Data.Nat.Choose.Cast
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.Analytic.OfScalars
 
 /-!
 # Nørlund's expansion of the generalized hypergeometric function

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.ObjectProperty.Approximation
-public import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
 import Mathlib.Algebra.Homology.ShortComplex.Pushout
 import TauCeti.Algebra.Homology.Ext.Efface
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Opposite
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Wakamatsu's lemma and special approximations

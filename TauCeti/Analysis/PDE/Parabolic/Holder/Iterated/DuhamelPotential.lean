@@ -12,6 +12,11 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Contraction
 import TauCeti.Analysis.Normed.Module.Multilinear.Curry
 import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Derivative
 import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Inclusion
+import TauCeti.Analysis.Normed.Operator.Holder
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Duhamel heat potential in the parabolic Hölder spaces of every order

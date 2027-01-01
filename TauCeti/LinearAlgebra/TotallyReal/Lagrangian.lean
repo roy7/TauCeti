@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar.Deformation
+import TauCeti.Analysis.Matrix.Polar.Deformation
 public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.LinearAlgebra.Matrix.OfReal
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Deforming closed frames of totally real subspaces to unitary frames

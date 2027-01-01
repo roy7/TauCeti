@@ -6,10 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.BirthDeath
-public import TauCeti.Analysis.Calculus.Morse.Fredholm
+import TauCeti.Analysis.Calculus.Morse.Fredholm
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+import TauCeti.Analysis.Calculus.Morse.Energy
+import TauCeti.Analysis.ODE.EnergyEstimate.Index
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+import TauCeti.Analysis.Calculus.Morse.OneDimensional
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fredholm regularity of linearized trajectory operators in the birth–death model

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.Lindelof
-public import TauCeti.Analysis.Complex.RiemannSurface.Descent
-public import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
-public import TauCeti.Geometry.Symplectic.JHolomorphic.BranchDegree
+import TauCeti.Analysis.Complex.RiemannSurface.Descent
+import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
+import TauCeti.Geometry.Symplectic.JHolomorphic.BranchDegree
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
 import TauCeti.Analysis.Complex.RiemannSurface.Ramification
@@ -17,6 +17,11 @@ import TauCeti.Geometry.Manifold.Immersion.Family
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.SimpleSphere
+public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Somewhere injective closed pseudoholomorphic curves

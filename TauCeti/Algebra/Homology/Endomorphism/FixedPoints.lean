@@ -8,9 +8,9 @@ module
 import Mathlib.Algebra.Homology.SingleHomology
 public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 public import Mathlib.CategoryTheory.Endofunctor.Algebra
-public import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
+import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
-public import TauCeti.CategoryTheory.Triangulated.HomologyShortExactSequence
+import TauCeti.CategoryTheory.Triangulated.HomologyShortExactSequence
 import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 
 /-!

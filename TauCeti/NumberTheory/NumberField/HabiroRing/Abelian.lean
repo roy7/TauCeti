@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HabiroRing
-public import TauCeti.NumberTheory.NumberField.Unramified.AbelianLambdaStructure
-public import TauCeti.RingTheory.Etale.HabiroRing.ScalarMap
+import TauCeti.NumberTheory.NumberField.Unramified.AbelianLambdaStructure
+import TauCeti.RingTheory.Etale.HabiroRing.ScalarMap
+public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap.PNat
+public import TauCeti.NumberTheory.NumberField.Unramified.LocalizationAway.Aut
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Habiro ring of an abelian number field as an algebra over its coefficients

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Analysis.Matrix.Resolvent.SampleCovariance
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.Resolvent.SampleCovariance
 import TauCeti.Analysis.Matrix.Resolvent.RankBound
+import TauCeti.Analysis.Matrix.Trace.Rank
+import TauCeti.Analysis.Matrix.Resolvent.RankOne
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 /-!
 # Self-consistency of the sample covariance resolvent

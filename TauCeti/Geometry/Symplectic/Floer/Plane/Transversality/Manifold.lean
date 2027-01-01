@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.Linearization.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.Linearization.Fredholm
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian variations make the operator of a PSS plane in a manifold onto

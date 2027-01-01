@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Garding
-public import TauCeti.Analysis.Sobolev.W1p.Basic
+import TauCeti.Analysis.PDE.Vortex.Garding
+import TauCeti.Analysis.Sobolev.W1p.Basic
 public import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Sobolev.W1p.Density
-public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
-import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Analysis.Normed.Operator.Compact.Pi
 import TauCeti.MeasureTheory.Function.Lp.Norm
@@ -23,6 +23,10 @@ import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import TauCeti.Analysis.Fredholm.OrthogonalSplitting
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The gauge-fixed vortex operator on `H¹`: kernel, range and orthogonal splittings

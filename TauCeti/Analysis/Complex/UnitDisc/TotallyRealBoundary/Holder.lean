@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.Complex.UnitDisc.TotallyRealBoundary.Basic
+import TauCeti.Analysis.Complex.UnitDisc.TotallyRealBoundary.Basic
 public import TauCeti.Analysis.Holder.OpenSet.ConjWirtinger
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Fredholm
 import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.LinearAlgebra.TotallyReal.Complex
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The disc with a maximal totally real boundary condition in Hölder spaces

@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Analysis.Matrix.HoffmanWielandt
-public import TauCeti.Analysis.Matrix.SingularValues
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
+import TauCeti.Analysis.Matrix.HoffmanWielandt
+import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
 
 import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Algebra.Order.Chebyshev
 
 /-!
 # Empirical singular-value measures

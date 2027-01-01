@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.Eisenstein
-public import TauCeti.RingTheory.WittVector.ModP.Basis
+import TauCeti.RingTheory.WittVector.Eisenstein
+import TauCeti.RingTheory.WittVector.ModP.Basis
+public import TauCeti.RingTheory.WittVector.ModP.ModifiedVerschiebung
+public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Witt vectors modulo `p` of a discrete valuation ring of mixed characteristic

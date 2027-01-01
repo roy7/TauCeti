@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.FiniteIndex
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.FiniteIndex
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Identity components of closed subgroups of `GLₙ` on matrices

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Stiefel.SpecialOrthogonal
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Stiefel.SpecialOrthogonal
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Topology.VectorBundle.DiscSphere
+public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Frame
+public import TauCeti.Geometry.Manifold.Instances.Stiefel
+import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 
 /-!
 # The unit tangent bundle of the round sphere

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.CupLength
 import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Ring
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+public import Mathlib.Topology.Algebra.Projectivization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cup length of real projective space

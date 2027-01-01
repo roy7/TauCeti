@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Prod
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Cauchy–Riemann linearization of a map into a product

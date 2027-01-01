@@ -9,7 +9,7 @@ public import Mathlib.Data.Nat.Prime.Defs
 public import Mathlib.Data.Set.Card
 public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+import TauCeti.GroupTheory.QuotientGroup.ThirdIso
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 
 /-!

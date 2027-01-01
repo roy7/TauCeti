@@ -14,6 +14,8 @@ import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Module.Finite.Dual
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Basic instances for the `p`-adic numbers

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Dimension
-public import TauCeti.AlgebraicTopology.Cellular.Lacunary
+import TauCeti.AlgebraicTopology.Cellular.Dimension
+import TauCeti.AlgebraicTopology.Cellular.Lacunary
 public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The singular homology of complex projective space

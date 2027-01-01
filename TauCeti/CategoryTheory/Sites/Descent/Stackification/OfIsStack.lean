@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.StrongTrans
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Unit
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Unit
 
 /-!
 # The stackification of a stack

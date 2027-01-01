@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Semisimple.Multiplicity
 -- Private: `dualTensorHom_bijective` supplies the finite family `∑ᵢ φᵢ(t) vᵢ = t` used only inside
 -- the proof of bijectivity.
 import Mathlib.LinearAlgebra.Contraction
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Modules over an algebra acting on `S` as all of `End S`

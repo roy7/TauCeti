@@ -8,9 +8,12 @@ module
 public import Mathlib.CategoryTheory.RepresentedBy
 public import TauCeti.Algebra.Category.Grp.Limits
 public import TauCeti.CategoryTheory.Comma.Over.Pullback
-public import TauCeti.CategoryTheory.Sites.CoversTop
+import TauCeti.CategoryTheory.Sites.CoversTop
 
 import TauCeti.CategoryTheory.Sites.Hypercover.One
+public import Mathlib.CategoryTheory.Sites.Over
+import TauCeti.CategoryTheory.Comma.Over
+public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
 
 /-!
 # Sheaves on `Over S` as sheaves on `C`

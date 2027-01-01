@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GradedMonoid
+import TauCeti.Algebra.GradedMonoid
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.GradedAlgebra
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cup products of finite families of mod-two classes

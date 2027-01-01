@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
-public import TauCeti.MeasureTheory.Group.Action.Overlap
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.LocallyClosed
-public import TauCeti.MeasureTheory.Measure.Support.Projected
+import TauCeti.MeasureTheory.Group.Action.Overlap
+import TauCeti.MeasureTheory.Constructions.BorelSpace.LocallyClosed
+import TauCeti.MeasureTheory.Measure.Support.Projected
 import TauCeti.Topology.Algebra.GroupAction.Covering
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicSet
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Measure.Regular
 
 /-!
 # Left invariance of minimal supports

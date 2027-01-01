@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.IntegralGram
+import TauCeti.NumberTheory.Height.LatticeOverPairs.IntegralGram
 public import TauCeti.RepresentationTheory.LevelForms.InnerProduct
 import Mathlib.Analysis.Matrix.Order
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+public import TauCeti.RepresentationTheory.LevelForms.ClassSum
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.Basic
 
 /-!
 # Twisted lattices of level forms

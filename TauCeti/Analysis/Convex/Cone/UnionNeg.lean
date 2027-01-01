@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Convex.Cone.Basic
-public import TauCeti.LinearAlgebra.Dimension.SubspaceRank
+import TauCeti.LinearAlgebra.Dimension.SubspaceRank
 public import TauCeti.Topology.Algebra.Module.SolidComplemented
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import TauCeti.Analysis.Convex.Cone.Salient

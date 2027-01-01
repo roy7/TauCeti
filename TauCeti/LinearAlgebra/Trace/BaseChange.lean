@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Trace
 import TauCeti.LinearAlgebra.Trace.Basic
-import TauCeti.LinearAlgebra.Trace.Projective
+public import TauCeti.LinearAlgebra.Trace.Projective
 import TauCeti.RingTheory.TensorProduct.Finite
 
 /-!

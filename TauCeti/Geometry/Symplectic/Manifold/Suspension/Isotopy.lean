@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Isotopy
-public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.MappingTorus
+import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Isotopy
+import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.MappingTorus
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Basic
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
+public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Symplectic suspensions of isotopic symplectomorphisms

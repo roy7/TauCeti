@@ -20,6 +20,10 @@ import TauCeti.Geometry.Manifold.Morse.Boundary.Sign
 import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
 import TauCeti.Geometry.Manifold.Morse.Stable.LocalModel
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Stokes' theorem for the unstable manifolds of a Morse–Smale pseudo-gradient

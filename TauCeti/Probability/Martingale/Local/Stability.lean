@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.ContinuousStopping
+import TauCeti.Probability.Martingale.ContinuousStopping
 public import TauCeti.Probability.Martingale.Local.Basic
-public import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.LocalProperty
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.Probability.Process.LocalProperty.Path
+import TauCeti.Probability.Process.Progressive
+public import TauCeti.Probability.Process.StopIndicator
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Stopping and iterated localization of right-continuous local martingales

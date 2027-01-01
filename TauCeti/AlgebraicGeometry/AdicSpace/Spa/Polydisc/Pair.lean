@@ -8,9 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
 
-import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Homeomorph
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Homeomorph
 import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
+public import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Adic spectrum of the relative closed unit polydisc over a nonarchimedean field

@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Multilinear.Family
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Moving strict units through the inputs of an `A∞` module

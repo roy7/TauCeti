@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.IndefiniteReduction.Root
+import TauCeti.NumberTheory.BinaryQuadraticForm.IndefiniteReduction.Root
 import Mathlib.Tactic.LinearCombination
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.NumberTheory.BinaryQuadraticForm.IndefiniteReduction.Basic
 
 /-!
 # Gauss's theorem on cycles of reduced indefinite binary quadratic forms

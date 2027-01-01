@@ -7,7 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Minimal.Basic
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.ProjectiveLine
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.SpecialFiber
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.SpecialFiber
+import TauCeti.AlgebraicGeometry.SpecialFiber.Irreducible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regular models with irreducible special fibre are relatively minimal

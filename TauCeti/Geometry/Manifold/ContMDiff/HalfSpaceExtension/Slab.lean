@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 public import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley.Slab
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # One-sided time extension on manifolds

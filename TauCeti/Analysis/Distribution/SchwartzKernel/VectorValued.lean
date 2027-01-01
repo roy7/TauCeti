@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzKernel.Basic
+import TauCeti.Analysis.Distribution.SchwartzKernel.Basic
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.Analysis.Distribution.TestFunction.TensorDensity
+public import TauCeti.Analysis.Distribution.TestFunction.Prod
+public import Mathlib.Analysis.Distribution.Distribution
 
 /-!
 # The Schwartz kernel theorem with finite-rank coefficients

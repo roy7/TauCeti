@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.DifferenceQuotient
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Integral.SegmentTranslation
 import Mathlib.MeasureTheory.Function.Holder
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.Prod
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # Weak derivatives of periodic functions

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
+public import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
 
 /-!
 # The two-chart kernel and cokernel description of cohomology

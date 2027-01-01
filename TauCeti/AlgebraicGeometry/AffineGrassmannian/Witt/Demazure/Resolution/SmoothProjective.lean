@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
 import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Resolution.GrassmannianBundle
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Perfection
 import TauCeti.AlgebraicGeometry.Scheme.Characteristic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Smooth projective models of the Witt vector Demazure resolutions

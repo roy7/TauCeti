@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Normalizer
+import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Normalizer
 import TauCeti.MeasureTheory.Function.Lusin
 import TauCeti.Probability.Kernel.ProbabilityMeasure
 import Mathlib.MeasureTheory.Measure.RegularityCompacts
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
+import TauCeti.Dynamics.Ergodic.Action.Decomposition
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact sets of regular components

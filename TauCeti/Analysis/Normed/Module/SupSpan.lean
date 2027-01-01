@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Submodule.InfDist
+import TauCeti.Analysis.Normed.Module.Submodule.InfDist
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Distances to a subspace enlarged by one vector

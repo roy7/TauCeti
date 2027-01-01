@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.CompactOpen
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.LowRank
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.LowRank
 public import TauCeti.NumberTheory.Padics.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Isometry
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Isometry
 import Mathlib.NumberTheory.Padics.LocalField
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Spinor-norm images of compact-open subgroups

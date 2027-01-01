@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import Mathlib.Data.Fin.Tuple.Reflection
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Algebra.Module.ZLattice.Rank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Upper half-plane parameters of lattice bases

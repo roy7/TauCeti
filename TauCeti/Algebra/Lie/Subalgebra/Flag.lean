@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.NilpotentExtension
-public import TauCeti.Algebra.Lie.Subalgebra.Normalizer
+import TauCeti.Algebra.Lie.NilpotentExtension
+import TauCeti.Algebra.Lie.Subalgebra.Normalizer
+public import Mathlib.Algebra.Lie.Nilpotent
 
 /-!
 # Flags of Lie subalgebras by codimension-one steps

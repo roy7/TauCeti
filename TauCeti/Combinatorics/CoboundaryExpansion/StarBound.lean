@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
 import TauCeti.Combinatorics.Hypergraph.Complex.TwoComplex.Link
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Invariance
 
 /-!
 # The star bound on the complete two-complex

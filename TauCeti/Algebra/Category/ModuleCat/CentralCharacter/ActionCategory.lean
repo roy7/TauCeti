@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Ring.Action.End
 public import Mathlib.CategoryTheory.Bicategory.Functor.Cat.ObjectProperty
 public import Mathlib.CategoryTheory.Bicategory.Strict.Pseudofunctor
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Action
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
 
 /-!
 # Strict character fibers over an action category

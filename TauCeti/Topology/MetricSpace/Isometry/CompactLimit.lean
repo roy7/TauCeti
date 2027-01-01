@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.UniformSpace.UniformConvergence.Range
+import TauCeti.Topology.UniformSpace.UniformConvergence.Range
 public import Mathlib.Topology.MetricSpace.Isometry
 public import Mathlib.Topology.Compactness.Compact
 

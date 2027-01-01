@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.GroupWithZero.Action.End
 public import Mathlib.GroupTheory.Abelianization.Defs
-public import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.GroupTheory.Abelianization.Basic
+public import Mathlib.GroupTheory.GroupAction.ConjAct
+public import Mathlib.GroupTheory.GroupAction.Hom
 
 /-!
 # Conjugation on the abelianization of a normal subgroup

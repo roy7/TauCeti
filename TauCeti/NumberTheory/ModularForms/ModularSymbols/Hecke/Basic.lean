@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.UpperTriCosets
 public import TauCeti.NumberTheory.HeckeRing.Representation
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.Basic
+import TauCeti.RepresentationTheory.Coset
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Hecke operators on modular symbols

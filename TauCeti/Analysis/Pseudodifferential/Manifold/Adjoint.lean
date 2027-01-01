@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Weighted
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Geometry.Manifold.Measure.CutoffPullback
 import TauCeti.Analysis.Pseudodifferential.Manifold.FormalAdjoint
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.PatchedQuantization
 import TauCeti.Analysis.Distribution.TestFunction.Inner
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Formal adjoints of classical pseudodifferential operators on a manifold

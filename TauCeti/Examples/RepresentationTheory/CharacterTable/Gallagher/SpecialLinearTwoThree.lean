@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Automorphism
+import TauCeti.RepresentationTheory.CharacterTable.Automorphism
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.SpecialLinearTwoThree
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.QuaternionEight
-public import TauCeti.RepresentationTheory.CharacterTable.Gallagher
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.QuaternionEight
+import TauCeti.RepresentationTheory.CharacterTable.Gallagher
+import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 
 /-!
 # Gallagher's correspondence for `SL(2, 3)` over the character of degree two of `Q₈`

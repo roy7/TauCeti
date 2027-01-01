@@ -7,9 +7,11 @@ module
 
 public import Mathlib.NumberTheory.NumberField.DirichletDensity
 import Mathlib.NumberTheory.LSeries.PrimesInAP
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Boundary
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
 
 /-!
 # Primes in an arithmetic progression have Dirichlet density `1 / φ(m)`

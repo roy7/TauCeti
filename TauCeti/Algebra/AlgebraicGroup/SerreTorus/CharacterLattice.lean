@@ -9,10 +9,10 @@ public import Mathlib.NumberTheory.NumberField.CMField
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Embeddings
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ComplexConjugation
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Dual
 public import TauCeti.RepresentationTheory.GaloisLattice.Basic
-public import TauCeti.RepresentationTheory.Smooth.Basic
-import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RepresentationTheory.Smooth.Basic
+public import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # The character lattice of the Serre torus of a CM field

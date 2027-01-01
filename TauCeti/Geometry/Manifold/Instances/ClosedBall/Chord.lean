@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Smooth chord coordinates on a closed ball

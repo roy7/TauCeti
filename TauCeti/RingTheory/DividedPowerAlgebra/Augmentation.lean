@@ -8,7 +8,8 @@ module
 public import Mathlib.RingTheory.DividedPowerAlgebra.Init
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.RingTheory.Ideal.IsAugmentation
+import TauCeti.RingTheory.Ideal.IsAugmentation
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # The augmentation of a divided power algebra

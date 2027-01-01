@@ -11,6 +11,7 @@ public import TauCeti.MeasureTheory.Constructions.Pi.SolvedMeasure
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Plancherel
 import TauCeti.MeasureTheory.Measure.HermitianPlace.Fourier.Kernel
 import TauCeti.MeasureTheory.Measure.HermitianPlace.SolvedQuadric
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Volumes on the floors of a gauge

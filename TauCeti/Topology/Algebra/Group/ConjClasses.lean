@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj
-public import TauCeti.Topology.Algebra.Group.Conjugacy
+import TauCeti.Algebra.Group.Conj
+import TauCeti.Topology.Algebra.Group.Conjugacy
 
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import Mathlib.Topology.Algebra.Group.Defs
+public import Mathlib.Topology.Separation.Hausdorff
+import Mathlib.Data.Nat.Totient
+public import Mathlib.GroupTheory.GroupAction.ConjAct
 
 /-!
 # The quotient topology on conjugacy classes

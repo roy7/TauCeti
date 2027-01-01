@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.NegativeBinomial.Quantile
-public import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
-public import TauCeti.Probability.Distributions.Zero.Truncation
+import TauCeti.Probability.Distributions.NegativeBinomial.Quantile
+import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
+import TauCeti.Probability.Distributions.Zero.Truncation
+import TauCeti.Probability.Distributions.NegativeBinomial.Cdf
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # The zero-truncated negative-binomial distribution

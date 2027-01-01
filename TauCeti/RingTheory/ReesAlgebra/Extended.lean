@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.RingTheory.ReesAlgebra
 public import TauCeti.RingTheory.Ideal.AssociatedGraded
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The extended Rees algebra of an ideal

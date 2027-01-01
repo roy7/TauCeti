@@ -7,7 +7,9 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Stable
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Shift
-public import TauCeti.CategoryTheory.Exact.Stable.Loop
+import TauCeti.CategoryTheory.Exact.Stable.Loop
+import TauCeti.CategoryTheory.Exact.Stable.ProjectivePresentation
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 
 /-!
 # Parity shift and syzygy of matrix-factorization cokernels

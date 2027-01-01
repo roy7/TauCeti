@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
-public import TauCeti.Geometry.Manifold.Measure.SmoothDensity.Prod
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
+import TauCeti.Geometry.Manifold.Measure.SmoothDensity.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
-public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
+import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.MeasureTheory.Function.LpSection.Dense
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Truncated amplifications on external tensor products have order `-∞`

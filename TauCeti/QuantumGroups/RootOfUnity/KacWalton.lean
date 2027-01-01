@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.RootSystem.BaseChange.Symmetrizer
 import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction.BaseChange
 import TauCeti.QuantumGroups.RootOfUnity.DotOrbit
 import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.BaseChange
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Kac–Walton formula at level `ℓ`

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.LevelSlice
+import TauCeti.Analysis.Calculus.Morse.LevelSlice
 import TauCeti.Order.Interval.Set.Basic
+public import TauCeti.Analysis.Calculus.Morse.GradientFlow
+public import TauCeti.Dynamics.Flow.Stable
 
 /-!
 # Connecting orbits and intermediate level sets

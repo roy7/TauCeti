@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TitsSystem.Split
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.NormalCore
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.NormalCore
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Transvection
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.TitsSystem
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.UpperTriangular
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.UpperTriangular
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 
 /-!
 # The standard split Tits systems of the special linear groups

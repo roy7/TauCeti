@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.ChangeOfRings
-public import TauCeti.Algebra.Category.ModuleCat.SymmetricPower.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.SymmetricPower.RestrictScalars
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The symmetric-power pullback comparison for module presheaves

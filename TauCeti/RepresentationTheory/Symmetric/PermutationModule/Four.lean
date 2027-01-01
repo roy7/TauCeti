@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
-public import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.Character
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.SymmetricFour.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Character
 import TauCeti.RepresentationTheory.Induction.Permutation
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Young permutation characters on four letters

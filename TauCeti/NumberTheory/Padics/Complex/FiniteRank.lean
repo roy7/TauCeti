@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.OrbitSum
+import TauCeti.NumberTheory.Padics.Complex.OrbitSum
 public import TauCeti.RepresentationTheory.Continuous.SemilinearRep.Basic
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import Mathlib.Analysis.Normed.Operator.Banach
@@ -15,6 +15,11 @@ import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
 import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.NumberTheory.Padics.Module
+import TauCeti.FieldTheory.Galois.IsometricAction
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+public import TauCeti.Topology.Algebra.UniformMulAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+public import Mathlib.FieldTheory.KrullTopology
 
 /-!
 # Finite-rank maps on extensions of semilinear representations

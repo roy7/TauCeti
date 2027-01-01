@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.PL.Map
-public import TauCeti.Analysis.Convex.Polyhedron.Pi.Neighborhood
+import TauCeti.Analysis.Convex.Polyhedron.Pi.Neighborhood
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Compactness.Compact
 

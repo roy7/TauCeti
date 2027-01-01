@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
-public import TauCeti.RingTheory.Invariant.Free
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
+import TauCeti.RingTheory.Invariant.Free
+public import TauCeti.AlgebraicGeometry.Quotient.Affine
+import TauCeti.RingTheory.Invariant.Basic
 
 /-!
 # Affine quotients by free actions of finite groups

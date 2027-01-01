@@ -16,6 +16,11 @@ import TauCeti.Algebra.Polynomial.Eval.OneSided
 import TauCeti.Algebra.Polynomial.RealClosed.Quadratic
 import TauCeti.Algebra.Polynomial.RealClosed.SumTwoSquares
 import TauCeti.FieldTheory.RealClosure.Complexification
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.RingTheory.Polynomial.UniqueFactorization
+import Mathlib.Algebra.Ring.Identities
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The norm form `η² + q ξ²` and the quartic decomposition over a real closed field

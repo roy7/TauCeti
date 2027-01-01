@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.SectionZeroCharge
-public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge.Square
+import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge.Square
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
 import TauCeti.Topology.VectorBundle.Contractible
 import TauCeti.Topology.VectorBundle.Smul
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Topology.Circle.Degree.Square.Direction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The clutching number of a line over a torus counts the zeros of a section

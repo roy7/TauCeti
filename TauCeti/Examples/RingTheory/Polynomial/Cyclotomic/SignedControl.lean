@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Basic
 import Mathlib.RingTheory.RootsOfUnity.Complex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of the signed control polynomials

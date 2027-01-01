@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.BigOperators.Finprod
 public import TauCeti.RingTheory.NovikovSeries.Basic
+import Mathlib.Basic.Finite.Sigma
 
 /-!
 # Generating series of weighted counts

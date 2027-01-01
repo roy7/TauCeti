@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.LeftDerived
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import TauCeti.Algebra.Homology.ShortComplex.Resolution
-public import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.CategoryTheory.ObjectProperty.Homology
+public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 
 /-!
 # Left derived functors on a projective presentation of length one

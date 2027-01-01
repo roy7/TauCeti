@@ -10,6 +10,9 @@ public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.ModularInvariant
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YOne.Holomorphic
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Separation
+import TauCeti.Topology.Algebra.PointTopology.Scheme.SectionValue
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # The uniformisation of `Y₁(N)` is a homeomorphism

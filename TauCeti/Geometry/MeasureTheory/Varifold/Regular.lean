@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Basic
 public import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
+import TauCeti.MeasureTheory.Measure.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Regular and singular sets of a varifold on an open subset of a Euclidean space

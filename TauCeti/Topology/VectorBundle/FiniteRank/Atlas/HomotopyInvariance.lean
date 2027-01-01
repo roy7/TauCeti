@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateHom
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateHom
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
-public import TauCeti.Topology.VectorBundle.FiniteRank.HomotopyInvariance
-public import TauCeti.Topology.Homotopy.Homotopic.PathComponent
-public import TauCeti.Topology.PathComponent
+import TauCeti.Topology.VectorBundle.FiniteRank.HomotopyInvariance
+import TauCeti.Topology.Homotopy.Homotopic.PathComponent
+import TauCeti.Topology.PathComponent
 import Mathlib.RingTheory.Nilpotent.Basic
 import TauCeti.Analysis.Normed.Algebra.RealField
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Homotopy invariance of pullbacks of variable-rank bundle atlases

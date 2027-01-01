@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Isomorphism
-public import TauCeti.Geometry.Toric.Delzant.Quotient.ToricOrbifold
+import TauCeti.Geometry.Toric.Delzant.Quotient.ToricOrbifold
 
 import TauCeti.Geometry.Toric.Delzant.Irredundant
 import TauCeti.Geometry.Toric.Delzant.Quotient.Naturality
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Basic
+public import TauCeti.Geometry.Manifold.Algebra.TypeTags
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isomorphic toric orbifolds of labeled polytopes have the same labeled polytope

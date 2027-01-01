@@ -14,11 +14,14 @@ public import Mathlib.CategoryTheory.Limits.Preserves.Opposites
 public import Mathlib.CategoryTheory.Preadditive.Yoneda.Injective
 public import Mathlib.CategoryTheory.Preadditive.Yoneda.Limits
 public import Mathlib.CategoryTheory.Sites.Abelian
-public import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
-public import TauCeti.CategoryTheory.Preadditive.FreeYoneda
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DegreeZero
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.CategoryTheory.Preadditive.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DegreeZero
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+public import Mathlib.Algebra.Category.Grp.Adjunctions
+public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
 
 /-!
 # Čech complexes of injective sheaves

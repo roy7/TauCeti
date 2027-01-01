@@ -13,6 +13,7 @@ import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Dynamics.TwistMap.OpenStrip.OfClosed
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map in the coordinates `(s, v)` is a negative twist map

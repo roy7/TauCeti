@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.Lifting
+import TauCeti.RingTheory.Etale.Lifting
 public import TauCeti.RingTheory.Extension.SquareZero.Basic
+public import Mathlib.RingTheory.Etale.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Unique natural lifts of formally étale algebras along square-zero extensions

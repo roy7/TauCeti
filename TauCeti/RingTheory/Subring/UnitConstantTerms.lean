@@ -5,10 +5,11 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Subring.Basic
+import TauCeti.RingTheory.Subring.Basic
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Algebra.Ring.Action.ConjAct
 import Mathlib.Tactic.NoncommRing
+public import Mathlib.Algebra.Ring.Subring.Basic
 
 /-!
 # Unit constant terms in an embedded skew polynomial ring

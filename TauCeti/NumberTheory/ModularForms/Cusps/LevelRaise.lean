@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 public import TauCeti.NumberTheory.ModularForms.Degeneracy
 import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Constant terms under level raising

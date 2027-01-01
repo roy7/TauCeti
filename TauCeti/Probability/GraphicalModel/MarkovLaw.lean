@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GraphicalModel.MeasureLaw
+import TauCeti.Probability.GraphicalModel.MeasureLaw
 public import TauCeti.Probability.GraphicalModel.UndirectedMarkov
-public import TauCeti.Probability.Independence.Conditional
-public import TauCeti.Probability.Independence.CylinderEvents
+import TauCeti.Probability.Independence.Conditional
+import TauCeti.Probability.Independence.CylinderEvents
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+public import Mathlib.Probability.Independence.Conditional
 
 /-!
 # The Markov properties of a law on a product space

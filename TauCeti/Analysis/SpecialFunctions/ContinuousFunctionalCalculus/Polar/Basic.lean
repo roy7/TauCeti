@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
-public import TauCeti.Algebra.Algebra.StrictPositivity
+import TauCeti.Algebra.Algebra.StrictPositivity
 
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic

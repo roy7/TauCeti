@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Order
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Primitive
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Primitive
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Basic
+public import Mathlib.GroupTheory.Subgroup.Simple
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Simplicity of the permutation model of the second Conway group

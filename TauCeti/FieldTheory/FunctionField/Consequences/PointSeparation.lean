@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
+import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
 
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separation of rational places in positive genus

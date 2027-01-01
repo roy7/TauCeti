@@ -7,6 +7,7 @@ module
 
 import TauCeti.NumberTheory.FiniteChainRing
 import Mathlib.Tactic.NormNum
+import TauCeti.Algebra.Order.Floor.Div
 
 /-!
 # Checks for the even-vanishing threshold

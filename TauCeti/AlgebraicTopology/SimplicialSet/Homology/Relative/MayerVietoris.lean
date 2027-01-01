@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MayerVietoris
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MayerVietoris
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative
+import TauCeti.Algebra.Homology.HomologySequenceBiprod
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The relative Mayer–Vietoris sequence of a square of pairs of simplicial sets

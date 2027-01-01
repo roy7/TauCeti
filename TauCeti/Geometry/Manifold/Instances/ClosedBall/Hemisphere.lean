@@ -8,6 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import TauCeti.Geometry.Manifold.Immersion.Basic
 
 /-!
 # Closed balls as hemispheres of great spheres

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.Automorphism
-public import TauCeti.FieldTheory.FunctionField.Differential.Independence
-public import TauCeti.RingTheory.Algebraic.Basic
+import TauCeti.FieldTheory.FunctionField.Differential.Independence
+import TauCeti.RingTheory.Algebraic.Basic
 public import TauCeti.RingTheory.Kaehler.MapSemilinear
 import TauCeti.FieldTheory.IntermediateField.Map
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms and the Kähler–Weil comparison

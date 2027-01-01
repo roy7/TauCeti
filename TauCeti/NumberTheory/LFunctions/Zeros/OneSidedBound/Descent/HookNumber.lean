@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Descent.ColumnCount
-public import TauCeti.Combinatorics.Young.OfColCounts
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Descent.ColumnCount
+import TauCeti.Combinatorics.Young.OfColCounts
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Row.Budget
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Row.Budget
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Fock
-public import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Descent.Pair
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The hook number of the diagram `μ⁻` of a descent pair

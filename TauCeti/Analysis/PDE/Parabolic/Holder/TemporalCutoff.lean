@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
-public import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Temporal cutoffs in the order-two parabolic Hölder space

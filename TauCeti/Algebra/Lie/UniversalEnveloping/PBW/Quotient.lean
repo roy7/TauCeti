@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Quotient
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
+public import Mathlib.Algebra.Lie.Quotient
 
 /-!
 # PBW filtrations for Lie quotients

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.CartanMap
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Kronecker.CartanMap
+import TauCeti.RepresentationTheory.Quiver.Kronecker.EulerForm
 public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.ExtEuler
 public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
+import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.Matrix
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.CartanMap.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.SimpleBasis
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Projective
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
 
 /-!
 # The Cartan and Euler matrices of the `A₂` quiver

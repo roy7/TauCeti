@@ -11,6 +11,10 @@ public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Poin
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.Family
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Relative.Pullback
 public import TauCeti.RingTheory.Deformation.NilpotencyOrder
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Lifts of the affine character fibers over Artinian coefficients

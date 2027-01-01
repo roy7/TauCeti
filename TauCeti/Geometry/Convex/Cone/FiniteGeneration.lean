@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Convex.Cone.DualFinite
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Geometry.Convex.Cone.Relations
+import TauCeti.Geometry.Convex.Cone.Relations
 import Mathlib.Data.Finset.Card
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Ring

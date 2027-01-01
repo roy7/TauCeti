@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
-public import TauCeti.Analysis.Fredholm.Regularity
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.Regularity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 import TauCeti.Analysis.Fredholm.OrthogonalSplitting
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Smooth
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic operators between vector bundles on a compact manifold are Fredholm

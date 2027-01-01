@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
 
 /-!
 # The Weyl lattice as the normalized-Fischer dual of the dual Weyl lattice

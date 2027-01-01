@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Roots
+import TauCeti.NumberTheory.NumberField.RestrictedRamification.Roots
 public import TauCeti.Topology.Algebra.Group.Profinite.Order
 import Mathlib.FieldTheory.Galois.Profinite
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
+public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 
 /-!
 # Cyclotomic extensions inside `K_S` and the primes dividing `[K_S : K]`

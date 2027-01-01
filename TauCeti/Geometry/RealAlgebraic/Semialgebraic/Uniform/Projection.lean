@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.TarskiQuery
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.TarskiQuery
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.Geometry.RealAlgebraic.SignDetermination.WholeLine
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Uniform projection over real closed fields

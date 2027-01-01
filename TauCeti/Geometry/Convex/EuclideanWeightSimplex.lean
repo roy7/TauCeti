@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.FullSimplex
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Geometry.Convex.FullSimplex
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Euclidean barycentric simplex

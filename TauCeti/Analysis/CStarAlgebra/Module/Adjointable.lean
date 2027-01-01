@@ -9,6 +9,7 @@ public import TauCeti.Analysis.CStarAlgebra.Module.AdjointPair
 import Mathlib.Algebra.Order.Star.Projection
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
 import TauCeti.Analysis.CStarAlgebra.Compression
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 
 /-!
 # Adjointable operators on Hilbert C⋆-modules

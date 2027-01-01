@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.LocalCoefficients
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.GroupHomology
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.GroupHomology
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The singular homology of a classifying space is group homology

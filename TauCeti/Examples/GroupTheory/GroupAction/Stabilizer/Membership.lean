@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Membership
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Membership
 public import Mathlib.GroupTheory.Perm.Fin
 
 /-!

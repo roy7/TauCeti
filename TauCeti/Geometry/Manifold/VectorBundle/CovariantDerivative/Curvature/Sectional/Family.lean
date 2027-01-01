@@ -20,6 +20,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet.Family
 import TauCeti.LinearAlgebra.Multilinear.Basis
 import Mathlib.Data.Fin.Tuple.Reflection
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Coordinates
 
 /-!
 # Joint continuity of the sectional extrema in a metric family

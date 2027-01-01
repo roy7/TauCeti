@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.PointCycle
+import TauCeti.AlgebraicGeometry.Chow.PointCycle
 public import TauCeti.AlgebraicGeometry.Curves.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.Degree
+public import TauCeti.AlgebraicGeometry.Chow.Pushforward
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
+public import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import Mathlib.AlgebraicGeometry.Artinian
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Degree on the Chow group of zero-cycles

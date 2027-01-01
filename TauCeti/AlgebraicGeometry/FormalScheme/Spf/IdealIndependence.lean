@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.StructureSheaf
+import TauCeti.RingTheory.AdicCompletion.Limit
 
 /-!
 # Independence of the formal spectrum from the ideal of definition

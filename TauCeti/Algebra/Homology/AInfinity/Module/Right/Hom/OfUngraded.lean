@@ -11,6 +11,9 @@ import TauCeti.Algebra.BigOperators.Fin.SplitAt
 import TauCeti.Algebra.CharP.NegOnePow
 import TauCeti.Algebra.CharP.Two
 import TauCeti.LinearAlgebra.Multilinear.Flip
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Equation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer gradings of morphisms and homotopies of ungraded `A∞` modules in characteristic two

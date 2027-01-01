@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 public import TauCeti.Analysis.Sobolev.EvolutionSpace.Basic
 import TauCeti.Analysis.Normed.Operator.EssentialLimit
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Initial values outside `V` force blow-up

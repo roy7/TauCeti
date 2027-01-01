@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Monodromy
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Monodromy
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Equivalence
-public import TauCeti.CategoryTheory.Galois.ContAction
+import TauCeti.CategoryTheory.Galois.ContAction
+public import Mathlib.CategoryTheory.Galois.Topology
 
 /-!
 # Monodromy of finite locally constant sheaves of sets

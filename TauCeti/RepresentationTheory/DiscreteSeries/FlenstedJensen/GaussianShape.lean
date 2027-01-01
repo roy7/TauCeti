@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Logarithm
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen
 
 import TauCeti.Analysis.Matrix.Exponential.Unitary.GroupOf

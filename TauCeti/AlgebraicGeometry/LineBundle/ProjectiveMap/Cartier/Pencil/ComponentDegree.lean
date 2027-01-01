@@ -5,8 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ComponentDegree
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Cartier.Pencil
+import TauCeti.AlgebraicGeometry.LineBundle.ComponentDegree
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Cartier.Pencil
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Pencil
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Point
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.LinearSystem
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pencils from component degrees

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
-public import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Interval Sobolev functions vanishing on a set

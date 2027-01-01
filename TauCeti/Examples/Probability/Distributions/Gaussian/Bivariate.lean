@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Bivariate.Plackett
+import TauCeti.Probability.Distributions.Gaussian.Bivariate.Plackett
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+public import TauCeti.Probability.Distributions.Gaussian.Bivariate.Basic
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Checks for the bivariate normal distribution function

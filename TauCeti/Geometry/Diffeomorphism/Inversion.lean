@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.GroupTopology
-public import TauCeti.Geometry.Diffeomorphism.InverseJet
-public import TauCeti.Geometry.Diffeomorphism.Composition
-public import TauCeti.Analysis.Calculus.ContDiff.TaylorInverse
+import TauCeti.Geometry.Diffeomorphism.InverseJet
+import TauCeti.Geometry.Diffeomorphism.Composition
+import TauCeti.Analysis.Calculus.ContDiff.TaylorInverse
+public import TauCeti.Geometry.Diffeomorphism.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+public import TauCeti.Geometry.Diffeomorphism.Group
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuity of inversion in the weak Whitney topology

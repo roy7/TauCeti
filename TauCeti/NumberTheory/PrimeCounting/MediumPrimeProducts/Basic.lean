@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 public import Mathlib.NumberTheory.Bertrand
-public import TauCeti.Data.Nat.Squarefree
+import TauCeti.Data.Nat.Squarefree
 public import Mathlib.NumberTheory.PrimeCounting
 
 /-!

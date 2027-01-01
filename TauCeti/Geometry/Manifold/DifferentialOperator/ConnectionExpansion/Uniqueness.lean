@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.HigherOrder
+import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.HigherOrder
 public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.LeadingCoefficient
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.IteratedCovariantDerivative
 
 /-!
 # Uniqueness of the symmetric coefficients in `∑ A_j ∘ ∇ʲ`

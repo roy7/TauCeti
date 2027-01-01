@@ -5,8 +5,10 @@ Authors: Bastiaan Braams, Claude
 -/
 module
 
-public import TauCeti.Analysis.Matrix.JacobiSOR.Kahan
-public import TauCeti.Analysis.Matrix.JacobiSOR.YoungFormula
+import TauCeti.Analysis.Matrix.JacobiSOR.Kahan
+import TauCeti.Analysis.Matrix.JacobiSOR.YoungFormula
+public import TauCeti.Analysis.Matrix.JacobiSOR.ConsistentlyOrdered
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
 
 /-!
 # The optimal relaxation parameter of SOR

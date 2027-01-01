@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RealChart
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The plane in the Riemann sphere, read in the inverted real chart

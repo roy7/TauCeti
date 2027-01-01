@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroCount
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroCount
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Regularity
 import Mathlib.SetTheory.Cardinal.Embedding
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Evaluating the kernel of a real Cauchy–Riemann operator at points

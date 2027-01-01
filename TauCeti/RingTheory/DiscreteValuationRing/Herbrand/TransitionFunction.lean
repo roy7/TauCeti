@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.IntegralClosure
-public import TauCeti.RingTheory.LocalRing.Herbrand.TransitionFunction
+import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.IntegralClosure
+import TauCeti.RingTheory.LocalRing.Herbrand.TransitionFunction
 import TauCeti.RingTheory.IntegralClosure.Action.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.Basic
+public import TauCeti.RingTheory.LocalRing.Herbrand.Basic
+public import TauCeti.RingTheory.LocalRing.FixedPoints.Basic
+public import Mathlib.RingTheory.Invariant.Basic
+public import Mathlib.FieldTheory.Galois.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The transition function `ψ_{L/K}` does not depend on the Galois level

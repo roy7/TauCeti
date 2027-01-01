@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.ClosedRange
 public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 
 /-!
 # The polar decomposition of a Fredholm operator

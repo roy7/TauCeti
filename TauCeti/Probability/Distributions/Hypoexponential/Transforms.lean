@@ -8,6 +8,10 @@ module
 public import TauCeti.Probability.Distributions.Hypoexponential.Basic
 import TauCeti.Probability.Moments.Pi
 import Mathlib.Probability.Independence.CharacteristicFunction
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Transforms and moments of hypoexponential laws

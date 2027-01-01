@@ -13,6 +13,7 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.Normed.Module.QuadraticMap
 import TauCeti.GroupTheory.Coxeter.Geometric.Transport
 import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+import TauCeti.GroupTheory.Coxeter.Geometric.Sign
 
 /-!
 # Finite Coxeter groups and positive definite forms

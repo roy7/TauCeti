@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.StripAction.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.StripAction.Asymptotic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.HoferNorm
 import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+public import TauCeti.Geometry.Symplectic.Floer.StripAction
+import TauCeti.Topology.Semicontinuity.CompactInfimum
 
 /-!
 # Energy bounds for continuation strips between exact Lagrangians

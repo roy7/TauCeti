@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CyclicCohomology.ExactSequence
+import TauCeti.RingTheory.CyclicCohomology.ExactSequence
 public import TauCeti.RingTheory.CyclicCohomology.GroundRing
 public import Mathlib.Algebra.Colimit.Module
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.Data.Nat.Factorial.Basic
+import TauCeti.RingTheory.CyclicCohomology.Periodicity.Comparison
+public import TauCeti.RingTheory.CyclicCohomology.Periodicity.Basic
 
 /-!
 # Periodic cyclic cohomology

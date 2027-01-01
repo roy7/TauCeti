@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Derivation.DualNumber
 public import Mathlib.Algebra.Group.Commutator
 public import Mathlib.RingTheory.Derivation.Lie
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # First-order automorphisms with a parameter in the algebra

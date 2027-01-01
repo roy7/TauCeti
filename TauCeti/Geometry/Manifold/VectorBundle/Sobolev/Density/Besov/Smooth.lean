@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Besov.DyadicPartition
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.LittleBesov
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.LittleBesov
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Besov
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density of smooth sections in the Besov spaces of a compact manifold

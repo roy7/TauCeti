@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.Complex.Pullback
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a pulled-back complex structure

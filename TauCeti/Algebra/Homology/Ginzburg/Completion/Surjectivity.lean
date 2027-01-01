@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Ginzburg.Completion.Basic
 import TauCeti.Combinatorics.Quiver.Path.Power
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # When the Ginzburg completion adds elements

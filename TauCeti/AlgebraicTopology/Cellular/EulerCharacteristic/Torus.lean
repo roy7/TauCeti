@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 public import TauCeti.Topology.CWComplex.Classical.Circle
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Topology.CWComplex.Classical.Product
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # The Euler characteristic of a torus

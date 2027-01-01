@@ -8,7 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Action
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ProperDescent
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ProperDescent
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Functoriality and properness descent for projective orbit quotients

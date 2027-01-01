@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.NormalRefinement
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.NormalRefinement
 import TauCeti.AlgebraicGeometry.Blowup.Tower.Domination
 import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Modification
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 
 /-!
 # Common resolutions of models

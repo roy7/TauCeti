@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Flat
-public import TauCeti.RingTheory.IsGaloisGroup.BaseChange
-public import TauCeti.RingTheory.LocalRing.RamificationGroup.BaseChange
-public import TauCeti.RingTheory.TensorProduct.LocalRing
-public import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.DiscreteValuationRing.Flat
+import TauCeti.RingTheory.IsGaloisGroup.BaseChange
+import TauCeti.RingTheory.LocalRing.RamificationGroup.BaseChange
+import TauCeti.RingTheory.TensorProduct.LocalRing
+import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 import Mathlib.RingTheory.Flat.Stability
 import Mathlib.RingTheory.Invariant.Basic
 import Mathlib.RingTheory.IsTensorProduct
@@ -17,6 +17,11 @@ import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.Invariant.Finite
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.Flat
+public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Extending the base of a totally ramified extension

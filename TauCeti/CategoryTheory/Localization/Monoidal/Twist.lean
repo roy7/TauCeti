@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Localization.CalculusOfFractions
-public import TauCeti.CategoryTheory.Localization.Monoidal.Basic
+import TauCeti.CategoryTheory.Localization.Monoidal.Basic
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 import TauCeti.CategoryTheory.Monoidal.Category
+public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
 
 /-!
 # Localization at the twists of morphisms from the unit

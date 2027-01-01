@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Surface.Paraboloid.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.Surface.Paraboloid.Geodesic
 public import Mathlib.Analysis.Calculus.Deriv.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Surface.Paraboloid.Polar
+public import TauCeti.Geometry.Manifold.Riemannian.Surface.Paraboloid.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.EnergyMomentumMap
+import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Domain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: the paraboloid metric and radial equation in polar coordinates

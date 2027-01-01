@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.GoodReduction
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.RiemannRelation
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.GoodReduction
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.RiemannRelation
+public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.AnalyticFamily
+public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Sizes
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # Theta constants of largest valuation

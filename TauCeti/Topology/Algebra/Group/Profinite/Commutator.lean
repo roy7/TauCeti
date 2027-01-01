@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Commutator.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Closed commutator subgroups in profinite groups

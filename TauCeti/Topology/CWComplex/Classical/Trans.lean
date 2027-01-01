@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Composing relative CW complexes

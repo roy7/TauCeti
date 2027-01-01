@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Topology.EMetricSpace.Weak
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
-public import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 import TauCeti.Data.ENNReal.Operations
 import TauCeti.Topology.EMetricSpace.Continuity
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Metric couplings of two extended pseudometric spaces

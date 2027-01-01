@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Hom
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.UniqueScale
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Stabilizer
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CorootForm
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
 
 /-!
 # Reduction of extended affine Weyl group elements to minimal displacement

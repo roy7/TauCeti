@@ -12,6 +12,9 @@ import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.Affinoid.FiniteQuotient
 import TauCeti.RingTheory.Affinoid.Subdomain.Completion
 import TauCeti.RingTheory.RegularLocalRing.RingEquiv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regularity at classical points under affinoid restriction

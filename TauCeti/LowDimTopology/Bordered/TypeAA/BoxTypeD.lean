@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Twisted
 public import TauCeti.LowDimTopology.Bordered.TypeA.Basic
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Opposite
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of a type `AA` bimodule with a type `D` structure

@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import TauCeti.RingTheory.StableRange
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NoncommRing
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Relative unimodular vectors and relative stable range

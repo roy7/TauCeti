@@ -10,6 +10,7 @@ public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
 import TauCeti.Analysis.Normed.Order.PrincipalIdeal.ContinuousMap
 import TauCeti.Topology.ContinuousMap.PiLp
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Representing a lattice power sum by continuous functions

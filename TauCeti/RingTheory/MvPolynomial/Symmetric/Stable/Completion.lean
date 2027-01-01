@@ -7,10 +7,13 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.Completion
 public import TauCeti.RingTheory.GradedAlgebra.DirectSum
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.GeneratingSeries
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.GeneratingSeries
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MvPowerSeries
 public import TauCeti.RingTheory.MvPowerSeries.HomogeneousComponentSeries
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The completion of the ring of symmetric functions

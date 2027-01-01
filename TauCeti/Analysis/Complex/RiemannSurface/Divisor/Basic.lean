@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 public import TauCeti.Analysis.Complex.RiemannSurface.Degree
-import TauCeti.LinearAlgebra.Finsupp.WeightedPullback
+public import TauCeti.LinearAlgebra.Finsupp.WeightedPullback
+import TauCeti.Order.Filter.TendstoCofinite
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pullback of divisors on Riemann surfaces

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegerGrading
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.WordLength
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous

@@ -9,6 +9,12 @@ public import Mathlib.CategoryTheory.Triangulated.Adjunction
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Stable.Equivalence
 public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Triangulated
 public import TauCeti.CategoryTheory.Exact.Stable.Triangulated
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Extension
+public import TauCeti.CategoryTheory.Quotient.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Triangulated equivalence by stable cycles

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PresentedGroup
-public import TauCeti.AlgebraicTopology.FundamentalGroup.TwoCellAttachment
+import TauCeti.AlgebraicTopology.FundamentalGroup.TwoCellAttachment
 public import TauCeti.AlgebraicTopology.FundamentalGroup.WedgeSum
 public import TauCeti.Topology.CWComplex.Abstract.TwoCellAttachment
 public import TauCeti.Topology.CWComplex.Classical.WedgeSum.Circles

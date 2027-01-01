@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.EquivariantMap
 import TauCeti.Topology.FiberBundle.Trivialization
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Pushing connection forms forward along morphisms of principal bundles

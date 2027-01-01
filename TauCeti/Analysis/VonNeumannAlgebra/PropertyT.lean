@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Topology.MetricSpace.Equicontinuity
 import TauCeti.Topology.MetricSpace.SimultaneousApproximation
 import TauCeti.Topology.UniformSpace.Cauchy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Relative property (T) for tracial inclusions

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.Algebra.Lie.Subalgebra
-public import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.Derivation.Localization
 public import TauCeti.RingTheory.LaurentSeries.Derivative
 public import TauCeti.RingTheory.PowerSeries.Coordinate.Infinitesimal
 

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
-public import TauCeti.LinearAlgebra.PerfectPairing.TrilinearProduct
-public import TauCeti.RingTheory.NovikovSeries.Multiplication
+import TauCeti.LinearAlgebra.PerfectPairing.TrilinearProduct
+import TauCeti.RingTheory.NovikovSeries.Multiplication
 public import TauCeti.RingTheory.NovikovSeries.TrilinearProduct
 import TauCeti.Data.Fin.Basic
 

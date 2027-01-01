@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Continuation.Manifold
 public import TauCeti.Geometry.Symplectic.Hamiltonian.HoferNorm
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import TauCeti.Topology.Semicontinuity.CompactInfimum
 
 /-!
 # The action shift of continuation cylinders and the Hofer norm

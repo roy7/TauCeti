@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.MaxOne
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.NumberTheory.LocalField.NatCastValuation
 
 /-!
 # The valuation of `x ^ n - 1` in a local field

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Determination by signed simple root subgroups

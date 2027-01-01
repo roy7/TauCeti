@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Cofinite
-public import TauCeti.MeasureTheory.Function.Lp.Dual
+import TauCeti.MeasureTheory.Function.Lp.Dual
 import TauCeti.Analysis.Normed.Module.Annihilator
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Convex.Uniform.Space
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Spanning `Lᵖ` by duality

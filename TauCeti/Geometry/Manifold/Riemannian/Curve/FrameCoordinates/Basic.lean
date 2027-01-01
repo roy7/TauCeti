@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Orthonormal
 public import TauCeti.Analysis.InnerProductSpace.Complex.PairCoordinates
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # Inner products of curve velocities with tangent fields

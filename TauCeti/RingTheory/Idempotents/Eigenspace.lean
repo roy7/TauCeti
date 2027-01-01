@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Eigenspace.JointEigenspace
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
 import TauCeti.Algebra.Algebra.Pi
 
 /-!

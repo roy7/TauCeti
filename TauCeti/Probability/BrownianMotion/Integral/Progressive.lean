@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Integral.Integrable
-public import TauCeti.Probability.Process.TimeAverage
-public import TauCeti.MeasureTheory.Measure.NNReal
+import TauCeti.Probability.Process.TimeAverage
+import TauCeti.MeasureTheory.Measure.NNReal
 import TauCeti.Probability.Process.Progressive
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Progressive inputs for local Brownian integration

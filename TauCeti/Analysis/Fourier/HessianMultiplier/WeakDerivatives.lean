@@ -15,6 +15,8 @@ import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
 import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 import TauCeti.Analysis.Distribution.TestFunction.Lp
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak second derivatives from bounded Hessian multipliers

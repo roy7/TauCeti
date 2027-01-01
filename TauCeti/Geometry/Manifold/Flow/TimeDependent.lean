@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Translation
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.Extension
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Time-dependent flows on manifolds

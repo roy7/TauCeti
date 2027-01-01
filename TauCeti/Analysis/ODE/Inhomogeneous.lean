@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Exponential
+import TauCeti.Analysis.Normed.Operator.Exponential
 import Mathlib.Analysis.ODE.ExistUnique
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Inhomogeneous equations for bounded linear operators

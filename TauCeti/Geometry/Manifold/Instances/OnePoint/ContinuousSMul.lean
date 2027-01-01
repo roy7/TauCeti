@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
-public import TauCeti.Topology.Algebra.Projectivization.Action
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Topology.Algebra.Projectivization.Action
 public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 
 import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.Cocompact
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Topology.MetricSpace.ProperSpace
 
 /-!
 # The Möbius action on the projective line is jointly continuous

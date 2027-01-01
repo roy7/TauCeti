@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.MixedMoments
+import TauCeti.Probability.Distributions.Dirichlet.MixedMoments
 import TauCeti.Probability.Distributions.Dirichlet.Aggregation
 import TauCeti.Probability.Distributions.Dirichlet.StickBreaking.Basic
 import TauCeti.Probability.Distributions.Beta.Basic
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Sharp integrability of Dirichlet mixed powers

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
-public import TauCeti.RingTheory.IntegralOrder.Etale
+import TauCeti.RingTheory.IntegralOrder.Etale
 import TauCeti.RingTheory.Discriminant.Equiv
 import TauCeti.RingTheory.Discriminant.Pi
 import TauCeti.RingTheory.Etale.Field
 import TauCeti.RingTheory.IntegralClosure.Pi
+public import TauCeti.RingTheory.IntegralOrder.Index
+public import TauCeti.RingTheory.IntegralOrder.Basic
+import TauCeti.RingTheory.Localization.Module.Basis
 
 /-!
 # Discriminants of orders in finite étale rational algebras

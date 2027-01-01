@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Big.FaithfullyFlat
-public import TauCeti.AlgebraicGeometry.Sites.Big.Zariski.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
+import TauCeti.AlgebraicGeometry.Sites.Big.FaithfullyFlat
+import TauCeti.AlgebraicGeometry.Sites.Big.Zariski.Basic
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.Sites.Big.Module
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The big fpqc sheaf of a quasi-coherent module

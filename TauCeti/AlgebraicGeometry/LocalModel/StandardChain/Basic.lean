@@ -8,6 +8,7 @@ module
 public import Mathlib.Logic.Equiv.Fin.Rotate
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # The incidence scheme of a standard periodic lattice chain

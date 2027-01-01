@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.FirstDifferential
+import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.FirstDifferential
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Naturality
-public import TauCeti.Algebra.Homology.SpectralSequence.SecondPage
+import TauCeti.Algebra.Homology.SpectralSequence.SecondPage
 
 /-!
 # The second page of the column-filtration spectral sequence of a bicomplex

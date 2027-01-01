@@ -12,7 +12,7 @@ public import TauCeti.MeasureTheory.Function.Lp.Operator.Multiplication
 public import TauCeti.RepresentationTheory.Continuous.LeftRegular.Basic
 import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
 import TauCeti.MeasureTheory.Function.L2Space.TranslationKernel
-import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import TauCeti.MeasureTheory.Function.Lp.Indicator
 
 /-!
 # Regular covariant representations

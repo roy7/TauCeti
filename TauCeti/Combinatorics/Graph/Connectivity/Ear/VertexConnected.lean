@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Basic
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
+import TauCeti.Combinatorics.Graph.Delete
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Vertex connectivity from open ear decompositions

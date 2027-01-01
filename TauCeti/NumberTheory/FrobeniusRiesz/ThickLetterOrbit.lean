@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.OrderOfElement.OrbitMarks
 import TauCeti.Data.ZMod.Two
+import TauCeti.GroupTheory.OrderOfElement.NoRelation
 
 /-!
 # Thick letters in Frobenius order

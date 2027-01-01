@@ -15,6 +15,8 @@ import TauCeti.Data.Set.Function
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.ClosedExtension
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.IdempotentComplete
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Patching
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Excision for relative `K⁰` and the reduced group of `X/Y`

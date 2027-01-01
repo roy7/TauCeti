@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.GroupTheory.Abelianization.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Naturality of the Hurewicz map in degree one

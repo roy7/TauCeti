@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-!
 # Cochain and chain complexes matched in complementary degrees

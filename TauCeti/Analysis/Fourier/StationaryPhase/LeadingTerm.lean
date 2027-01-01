@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.StationaryPhase.Basic
+import TauCeti.Analysis.Fourier.StationaryPhase.Basic
 import Mathlib.Analysis.Complex.OperatorNorm
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
@@ -20,6 +20,11 @@ import TauCeti.Analysis.Complex.AmplitudeTransport
 import TauCeti.Analysis.Matrix.ComplexSymmetricCongruence
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.MeasureTheory.Integral.CompactlySupported
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Stationary phase for holomorphic phases

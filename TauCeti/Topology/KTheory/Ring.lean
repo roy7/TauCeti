@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
 public import TauCeti.Topology.KTheory.Pullback
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
 import TauCeti.Topology.LocallyConstant.Algebra
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The ring structure on topological `K⁰`

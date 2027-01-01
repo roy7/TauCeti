@@ -7,9 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.Functor.Category
 public import TauCeti.CategoryTheory.Category.QuiverTotal
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 public import TauCeti.Geometry.Manifold.DeRham.Subcomplex
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # Invariant forms on smooth presentations

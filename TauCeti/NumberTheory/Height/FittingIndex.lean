@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.ColengthIndex
-public import TauCeti.RingTheory.FittingIdeal.ColengthDvd
+import TauCeti.NumberTheory.Height.ColengthIndex
+import TauCeti.RingTheory.FittingIdeal.ColengthDvd
+public import TauCeti.NumberTheory.Height.IndexOverPairs
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # Index bounds from Fitting ideals

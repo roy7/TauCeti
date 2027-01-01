@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Cube.OpenBox
+import TauCeti.Topology.Homotopy.Cube.OpenBox
+public import TauCeti.Topology.Homotopy.Cube.Radius
 
 /-!
 # Transporting a generalized loop along a path

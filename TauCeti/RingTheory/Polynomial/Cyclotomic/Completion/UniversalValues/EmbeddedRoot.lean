@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Minpoly
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The universal residue modulo `Φ_n` and the embedded ring `R[ζ]`

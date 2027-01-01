@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unipotent Bessel elements with a fixed frame translate

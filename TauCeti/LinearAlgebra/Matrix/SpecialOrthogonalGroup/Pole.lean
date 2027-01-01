@@ -7,11 +7,14 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
 public import Mathlib.LinearAlgebra.Matrix.Action
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Axis
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Stabilizer
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Axis
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Stabilizer
 
 import TauCeti.GroupTheory.GroupAction.Orbit.TwoFixedPoints
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.Basic.Real.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The poles of a finite group of rotations

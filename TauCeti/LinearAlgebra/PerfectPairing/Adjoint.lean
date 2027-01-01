@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Subalgebra.MulOpposite
 public import Mathlib.LinearAlgebra.PerfectPairing.Restrict
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
-public import TauCeti.LinearAlgebra.Dual.End
+import TauCeti.LinearAlgebra.Dual.End
 import Mathlib.LinearAlgebra.Projection
 
 /-!

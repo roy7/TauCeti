@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction
 public import TauCeti.Algebra.AlgebraicGroup.NormTorus.Basic
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
+import TauCeti.RingTheory.TotallySplit
 
 /-!
 # The relative norm between Weil restrictions of the multiplicative group

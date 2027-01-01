@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
-public import TauCeti.Statistics.ExponentialFamily.Mean.Basic
+import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
+import TauCeti.Statistics.ExponentialFamily.Mean.Basic
 
 import TauCeti.Analysis.Analytic.Inverse
+public import TauCeti.Statistics.ExponentialFamily.Basic
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # The mean parametrization of a natural exponential family

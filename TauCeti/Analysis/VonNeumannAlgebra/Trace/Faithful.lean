@@ -9,6 +9,12 @@ public import TauCeti.Analysis.VonNeumannAlgebra.Trace
 public import TauCeti.Analysis.VonNeumannAlgebra.Projection.Equivalence
 import TauCeti.Analysis.InnerProductSpace.Projection.Alternating
 import TauCeti.Analysis.VonNeumannAlgebra.Projection.StrongConvergence
+import TauCeti.Analysis.VonNeumannAlgebra.Polar
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 
 /-!
 # Null projections of normal traces and faithfulness on factors

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import TauCeti.Analysis.CStarAlgebra.OperatorSpace.OperatorAlgebra
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.DiscAlgebra.Boundary
+import TauCeti.Analysis.Complex.HolomorphicFunctions.DiscAlgebra.Boundary
 import TauCeti.Algebra.Star.NonUnitalSubalgebra.SelfAdjoint
 import TauCeti.Analysis.CStarAlgebra.Representation.GNS
 

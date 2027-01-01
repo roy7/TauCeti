@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
 public import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.FiniteEtale.MorphismProperty
@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.Scheme.Depth
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.RingTheory.Depth.Finite
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.Depth.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Restricting finite étale schemes to an open whose complement has depth two

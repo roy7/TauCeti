@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.TableRow.A1TwentyFour
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.CodeAutomorphism
 
 import TauCeti.LinearAlgebra.IntegralLattice.Rank24.TableRow.Symmetry.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Binary Golay permutations on the table lattice `A₁²⁴`

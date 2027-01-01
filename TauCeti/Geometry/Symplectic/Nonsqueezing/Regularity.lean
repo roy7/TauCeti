@@ -9,9 +9,11 @@ public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.AlmostComplex
+import TauCeti.Geometry.Symplectic.Manifold.Torus.AlmostComplex
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.Regularity
 import TauCeti.Geometry.Symplectic.Nonsqueezing.ProductCurve
+public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regularity of the product structure on `S² × T`

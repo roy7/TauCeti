@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
 
 /-!
 # The exchange rule for quantum integers

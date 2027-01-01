@@ -11,6 +11,8 @@ public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Compact
 import TauCeti.Analysis.Normed.Module.QuadraticMap
+import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The negative index of a quadratic form and contractions of a bilinear form

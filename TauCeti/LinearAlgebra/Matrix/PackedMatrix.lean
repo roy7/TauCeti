@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Data.Nat.Bit.Field
+import TauCeti.Data.Nat.Bit.Field
 public import TauCeti.Data.Nat.Bit.Pack
-public import TauCeti.Data.Nat.SumRange
+import TauCeti.Data.Nat.SumRange
 import TauCeti.Data.Nat.Digits
 
 /-!

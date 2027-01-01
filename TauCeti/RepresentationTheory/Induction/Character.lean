@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Basic
-public import TauCeti.LinearAlgebra.Trace.Pi
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.LinearAlgebra.Trace.Pi
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 public import Mathlib.CategoryTheory.Simple
@@ -17,6 +17,8 @@ import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.Induction.InnerConjugation
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Characters of induced representations

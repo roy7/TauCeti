@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Basic
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Conjugation
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
 
 import Mathlib.LinearAlgebra.CliffordAlgebra.Inversion
 import Mathlib.Tactic.Module

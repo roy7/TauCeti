@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.Saturated.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
 import TauCeti.LinearAlgebra.Quotient.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Subquotients of a vector bundle on a normal curve

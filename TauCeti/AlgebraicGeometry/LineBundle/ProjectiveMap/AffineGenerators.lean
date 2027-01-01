@@ -6,8 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Finite affine generators extended as sections of a tensor power

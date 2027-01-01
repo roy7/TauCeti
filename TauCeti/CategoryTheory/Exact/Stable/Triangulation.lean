@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Exact.Stable.Shift
 public import TauCeti.CategoryTheory.Exact.Stable.Cone
 public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # Standard triangles in the stable category

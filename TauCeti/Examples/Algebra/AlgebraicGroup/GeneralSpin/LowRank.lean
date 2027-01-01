@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralSpin.Scalar
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.LowRank
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.LinearAlgebra.Span.Pi
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples: `GSpin(q)` and `Spin(q)` in rank one

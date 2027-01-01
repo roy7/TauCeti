@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Restricting a diffeomorphism to embedded submanifolds

@@ -7,9 +7,9 @@ module
 
 public import TauCeti.KnotTheory.BraidWord.FreeCancellation.Basic
 public import TauCeti.KnotTheory.BraidWord.SeifertMatrix.Basic
-public import TauCeti.KnotTheory.SeifertMatrix.Enlargement
-public import TauCeti.KnotTheory.TristramLevine.Enlargement
-public import TauCeti.LinearAlgebra.Matrix.Congruence
+import TauCeti.KnotTheory.SeifertMatrix.Enlargement
+import TauCeti.KnotTheory.TristramLevine.Enlargement
+import TauCeti.LinearAlgebra.Matrix.Congruence
 
 /-!
 # Free cancellation and the Seifert matrix of a closed braid

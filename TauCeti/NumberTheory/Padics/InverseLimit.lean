@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.NumberTheory.Padics.ProperSpace
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.Topology.Instances.ZMod
 
 /-!
 # The p-adic integers as an inverse limit

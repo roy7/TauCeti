@@ -19,6 +19,7 @@ import TauCeti.Analysis.Calculus.MeanValue.Infinity
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Bilinear.Basic
 
 /-!
 # Symbol classes at infinity

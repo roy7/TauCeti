@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Germ
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Germ
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Stalk
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.Topology.Sheaves.Functors
 
 /-!
 # The functor `M ↦ i^* M~` on a formal spectrum is monoidal

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Closed.InternalCurrying
-public import TauCeti.AlgebraicTopology.Spectra.Free
-public import TauCeti.AlgebraicTopology.Spectra.StructureMap
+import TauCeti.AlgebraicTopology.Spectra.Free
+import TauCeti.AlgebraicTopology.Spectra.StructureMap
 public import TauCeti.AlgebraicTopology.Spectra.Tensor
 
 import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+import TauCeti.CategoryTheory.Adjunction.Parametrized
+public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Suspension
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Stabilization maps between free symmetric spectra

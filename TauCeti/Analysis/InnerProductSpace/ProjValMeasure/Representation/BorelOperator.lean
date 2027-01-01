@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Representation.P
 public import TauCeti.MeasureTheory.Function.BoundedBorel.Basic
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.MeasureTheory.Function.ContinuousApproximation
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 
 /-!
 # Bounded Borel symbols acting through a continuous-function representation

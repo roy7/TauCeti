@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Acyclic
 public import TauCeti.Algebra.Homology.Curved.Module.Right.ZeroCurvature
 public import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
 
 /-!
 # Ordinary cohomology of totalizations at zero curvature

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.KernelSpan
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Tail
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.KernelSpan
+import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Tail
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ExponentSumKernel
+import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Prescription
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Successive approximation for the dyadic relators of even rank

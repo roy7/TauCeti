@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.Module.Filtration.HodgeNumber
 public import TauCeti.Algebra.Module.Lattice.RationalFiltration
-public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Lattice
+import TauCeti.LinearAlgebra.TensorProduct.Filtration.Lattice
 import TauCeti.Algebra.Module.Lattice.GaloisStable.Filtration
 import TauCeti.Algebra.Module.Lattice.GaloisStable.TraceFiltration
 import TauCeti.Data.Multiset.Count.LE
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois-stable lattices correspond to filtrations

@@ -8,6 +8,9 @@ module
 public import TauCeti.MeasureTheory.Covering.DyadicCubes.Ancestors
 import TauCeti.Analysis.SpecificLimits.ZPow
 import TauCeti.Data.Set.Infinite
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Preliminary closed cubes in a net tree

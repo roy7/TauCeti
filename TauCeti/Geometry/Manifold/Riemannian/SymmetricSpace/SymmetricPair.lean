@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.SymmetricPair
-public import TauCeti.Geometry.Manifold.Riemannian.LieGroup.ReductiveComplement
+import TauCeti.Geometry.Manifold.Riemannian.LieGroup.ReductiveComplement
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Riemannian symmetric space of a symmetric pair

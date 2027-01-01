@@ -13,6 +13,12 @@ import TauCeti.Analysis.Contour.Winding.Number.Segment.Bounds
 import TauCeti.Analysis.Contour.Winding.Number.Concat
 import Mathlib.Analysis.Convex.Measure
 import TauCeti.Analysis.Contour.Winding.Continuity
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
+import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The winding number of an oriented triangle

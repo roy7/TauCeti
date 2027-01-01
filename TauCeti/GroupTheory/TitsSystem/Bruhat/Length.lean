@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TitsSystem.Length
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
 
 /-!
 # Bruhat cell multiplication and the length function

@@ -14,6 +14,7 @@ import TauCeti.Data.Fintype.Card.Embedding
 import TauCeti.Data.Nat.Factorial.Basic
 import TauCeti.MeasureTheory.Function.Lp.Pi
 import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # The Hájek projection of a U-statistic

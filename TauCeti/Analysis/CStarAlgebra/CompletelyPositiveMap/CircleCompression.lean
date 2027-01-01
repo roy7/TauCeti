@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Star.NonUnitalSubalgebra
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.AsymptoticDomain
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 public import TauCeti.Analysis.Fourier.FourierEmbedding
 
 import TauCeti.Analysis.Fourier.Monomial
+public import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
+import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # Compressions of `C(𝕋)` to polynomials in `z` of degree `< n`

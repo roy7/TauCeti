@@ -8,10 +8,13 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Matrix.VectorState
 public import TauCeti.Analysis.CStarAlgebra.State.VectorState
 public import TauCeti.Examples.Analysis.CStarAlgebra.TracialState
-import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
+public import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
 import TauCeti.Analysis.CStarAlgebra.State.Norming
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples of norming sets of states

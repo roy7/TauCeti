@@ -15,6 +15,9 @@ import TauCeti.Algebra.Lie.Orthogonal.Basic
 import TauCeti.Algebra.Lie.SkewAdjoint.BaseChange
 import TauCeti.Algebra.Lie.SkewAdjoint.Killing
 import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
+import TauCeti.Algebra.Lie.Solvable.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Killing form of the orthogonal Lie algebras

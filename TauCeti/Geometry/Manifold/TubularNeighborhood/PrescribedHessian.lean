@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Riemannian
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Fiber
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Fiber
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Functions with a prescribed Hessian along an embedded submanifold

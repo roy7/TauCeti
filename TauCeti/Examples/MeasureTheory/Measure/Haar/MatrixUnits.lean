@@ -7,9 +7,15 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.NumberTheory.Padics.RingHoms
-public import TauCeti.MeasureTheory.Measure.Haar.Matrix.Units
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.Units
 
 import Mathlib.Topology.Algebra.Ring.Compact
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Haar measure of the invertible matrices: the boundary cases

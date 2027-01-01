@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Units.Haar.Filtration
+import TauCeti.NumberTheory.LocalField.Units.Haar.Filtration
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.Haar.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.UnitFiltration
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Haar mass of the finite ideles congruent to one at a place

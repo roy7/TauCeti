@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Isogeny
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Isogeny
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
-public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+public import TauCeti.AlgebraicGeometry.GroupScheme.Degree
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The kernel of a homomorphism of elliptic curves as a closed subscheme

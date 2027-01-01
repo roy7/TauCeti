@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 public import Mathlib.Topology.KrullDimension
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Stalk
 import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Schemes regular of a given dimension, and étale morphisms

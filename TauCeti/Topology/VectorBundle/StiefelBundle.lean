@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.Stiefel.Projection
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
-public import TauCeti.Topology.VectorBundle.SphereBundle.Fiber
+import TauCeti.Topology.VectorBundle.SphereBundle.Fiber
 public import TauCeti.Topology.VectorBundle.SphereBundle.Stiefel
 import TauCeti.Topology.FiberBundle.FiberMap
 import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.Geometry.Manifold.Instances.Stiefel.LinearIsometry
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
+import TauCeti.Topology.FiberBundle.Proper
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Local triviality of the Stiefel bundle of a Riemannian vector bundle

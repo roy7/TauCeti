@@ -5,12 +5,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.Affine.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.Hilbert.Affine.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 public import TauCeti.AlgebraicGeometry.Hilbert.AffineSpace.BasisChart
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Span
-public import TauCeti.RingTheory.MvPolynomial.Quotient.FiniteLocallyFree
+import TauCeti.RingTheory.MvPolynomial.Quotient.Span
+import TauCeti.RingTheory.MvPolynomial.Quotient.FiniteLocallyFree
 public import TauCeti.AlgebraicGeometry.AffineSpace.BaseChange
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+import TauCeti.RingTheory.Flat.Generators
+public import TauCeti.RingTheory.RingHom.FiniteLocallyFree
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Affine basis charts of the Hilbert functor

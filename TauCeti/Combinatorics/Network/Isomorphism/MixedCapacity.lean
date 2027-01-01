@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Isomorphism.PathFamily
+import TauCeti.Combinatorics.Network.Isomorphism.PathFamily
+public import TauCeti.Combinatorics.Network.Isomorphism.Basic
+public import TauCeti.Combinatorics.Network.MixedCapacity
 
 /-!
 # Mixed capacities under network isomorphisms

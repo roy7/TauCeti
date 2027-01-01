@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Basic
-public import TauCeti.RingTheory.LaurentSeries.Multiplication
+import TauCeti.RingTheory.LaurentSeries.Multiplication
 
 /-!
 # Coefficients and finite cutoffs of current brackets

@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Symmetric.Stable.WeightedCauchy
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Cauchy.DiagonalSeries
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Cauchy.Kernel
 import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy kernels in the power sums

@@ -6,6 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Gauge
+import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Obstructions to removing the higher operations of a minimal `A∞` algebra

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.AttachingCurve.CurveHomology
 public import TauCeti.LowDimTopology.Heegaard.CurveSystem.RegionDecomposition
+import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Periodic domains and the homology of a closed three-manifold

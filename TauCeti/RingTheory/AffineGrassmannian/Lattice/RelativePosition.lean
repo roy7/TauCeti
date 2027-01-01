@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Monotone.Monovary
-public import TauCeti.Algebra.Order.BigOperators.Majorization
-public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
+import TauCeti.Algebra.Order.BigOperators.Majorization
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.QuotientType
-public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors.Chain
+import TauCeti.Algebra.Module.Lattice.ElementaryDivisors.Chain
 import Mathlib.Algebra.Order.Monovary
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Algebra.Group.Pi.Lemmas
@@ -22,6 +22,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Composition
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.Algebra.Order.BigOperators.Majorization.Monotone
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.DiscreteValuationRing
 
 /-!
 # The relative position of two lattices

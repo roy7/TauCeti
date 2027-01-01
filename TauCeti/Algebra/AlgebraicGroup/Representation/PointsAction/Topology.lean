@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ClosedImmersion
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Coordinate
 import TauCeti.LinearAlgebra.Dual.FiniteProjective
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Continuity of the action of points on a representation

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Localization.BaseChange
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import Mathlib.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.RingTheory.Flat.Localization
 import TauCeti.Algebra.Algebra.IsUnit
@@ -16,6 +16,7 @@ import TauCeti.Algebra.Module.LocalizedModule.Basic
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Torsion modules are those killed by localization

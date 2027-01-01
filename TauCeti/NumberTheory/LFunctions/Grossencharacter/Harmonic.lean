@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Basic
 public import TauCeti.NumberTheory.LFunctions.Theta.Harmonic
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.RealParity
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Harmonic polynomials and Hecke's Fourier lemma for Grossencharacters

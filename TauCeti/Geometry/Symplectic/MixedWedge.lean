@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Segment
-public import TauCeti.Geometry.Symplectic.Volume
-public import TauCeti.LinearAlgebra.Orientation.Basis
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.TwoForm
+import TauCeti.Geometry.Symplectic.Volume
+import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.TwoForm
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # The four-dimensional mixed-wedge lemma

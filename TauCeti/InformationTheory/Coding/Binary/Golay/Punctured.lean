@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.Golay.Basic
-public import TauCeti.InformationTheory.Coding.MinimumDistance.Operations
+import TauCeti.InformationTheory.Coding.MinimumDistance.Operations
 public import TauCeti.InformationTheory.Coding.ParityExtension
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The binary Golay code of length twenty-three

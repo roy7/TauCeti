@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Integral
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
-public import TauCeti.Geometry.Manifold.Sard.EqualDimension
+import TauCeti.Geometry.Manifold.Degree.Integral
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
+import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.Sard.EqualDimension
 import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import Mathlib.Geometry.Manifold.Instances.Real
 
 /-!
 # The mapping degree

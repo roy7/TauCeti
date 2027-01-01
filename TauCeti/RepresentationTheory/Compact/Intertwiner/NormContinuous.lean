@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
 public import TauCeti.RepresentationTheory.Continuous.ContinuousVectors
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import Mathlib.MeasureTheory.Group.Integral
 
 /-!
 # Operators whose conjugates are continuous in the operator norm

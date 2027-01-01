@@ -9,7 +9,7 @@ public import Mathlib.NumberTheory.LegendreSymbol.Basic
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
 public import TauCeti.NumberTheory.BinaryQuadraticForm.ProjectiveZeros.Basic
-import Mathlib.Algebra.GroupWithZero.Units.Equiv
+public import Mathlib.Algebra.GroupWithZero.Units.Equiv
 import Mathlib.LinearAlgebra.Projectivization.Cardinality
 import Mathlib.Tactic.LinearCombination
 

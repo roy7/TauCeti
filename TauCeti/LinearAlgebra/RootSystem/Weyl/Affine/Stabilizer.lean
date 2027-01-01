@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Descent
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.SimpleFactor
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CorootForm
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Points of an affine Weyl group orbit near a point of the closure of an alcove

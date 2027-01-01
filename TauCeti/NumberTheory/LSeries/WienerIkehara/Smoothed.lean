@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.SharpCutoff
+import TauCeti.NumberTheory.LSeries.WienerIkehara.SharpCutoff
 public import TauCeti.Order.Northcott.Basic
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.NumberTheory.Harmonic.ZetaAsymp
@@ -15,6 +15,10 @@ import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Analysis.Distribution.TestFunction.Approximation
 import TauCeti.NumberTheory.LSeries.CoefficientGrowth
 import TauCeti.NumberTheory.LSeries.Conjugate
+import TauCeti.Analysis.Asymptotics.Sum.Window
+public import Mathlib.NumberTheory.LSeries.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Smoothed and interval forms of the Wiener--Ikehara theorem for complex coefficients

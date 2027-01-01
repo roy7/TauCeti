@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.SelfAdjoint
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor.Density
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExternalTensor
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The rough Laplacian of an external tensor product is a tensor sum

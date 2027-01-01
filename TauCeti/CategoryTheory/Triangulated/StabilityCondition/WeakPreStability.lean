@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Slicing.Shift
+import TauCeti.CategoryTheory.Triangulated.Slicing.Shift
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.PreStability
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Algebra.Order.Field.Basic

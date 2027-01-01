@@ -8,6 +8,11 @@ module
 public import TauCeti.RingTheory.Isocrystal.PhiNGModule
 import Mathlib.GroupTheory.GroupAction.FixedPoints
 import TauCeti.Algebra.Group.Action.Pow
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integer powers of the Frobenius of a `(φ, N, G)`-module

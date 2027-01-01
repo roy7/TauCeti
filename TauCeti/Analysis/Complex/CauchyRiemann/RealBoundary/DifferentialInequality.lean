@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RealBoundary.Similarity
+import TauCeti.Analysis.Complex.CauchyRiemann.RealBoundary.Similarity
 import TauCeti.MeasureTheory.Function.RankOne
+public import TauCeti.Analysis.Complex.Wirtinger.RealBoundary.Reflection
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The similarity principle up to a real boundary for a weak Cauchy–Riemann inequality

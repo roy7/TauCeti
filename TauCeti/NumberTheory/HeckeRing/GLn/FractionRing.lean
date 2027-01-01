@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
-public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.NumberTheory.HeckeRing.Associativity
 
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.Commensurable
@@ -18,6 +18,7 @@ import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.RingTheory.Localization.IntegerMultiple
+public import Mathlib.NumberTheory.HeckeRing.Defs
 
 /-!
 # The Hecke pair `(GL_n(K), GL_n(R))` for the fraction field `K` of `R`

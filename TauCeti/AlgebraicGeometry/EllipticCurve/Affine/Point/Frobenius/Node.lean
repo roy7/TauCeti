@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Finite.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Singular
-public import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Singular
+import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Frobenius.Fixed
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `q`-power map on the nonsingular points of a nodal cubic

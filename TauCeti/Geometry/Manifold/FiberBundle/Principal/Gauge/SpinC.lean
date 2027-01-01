@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The central gauge transformations of a principal `Spinᶜ` bundle

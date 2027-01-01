@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Sign
-public import TauCeti.Probability.Bandit.PrefixSum
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Bandit.PrefixSum
+import TauCeti.Probability.Distributions.Exponential.Basic
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.Basic.Real.Sign
 import TauCeti.MeasureTheory.Function.Sign
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.Distributions.Exponential.SubExponential
 import TauCeti.Probability.Moments.SubGaussian.Basic
+public import TauCeti.Probability.Bandit.Stochastic
+import TauCeti.Probability.Bandit.WeightedNoise
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # Checks of the concentration bounds for adaptively sampled rewards

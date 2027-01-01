@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.Semilinear.Contraction
-public import TauCeti.RingTheory.KoszulComplex.Basis
+import TauCeti.RingTheory.KoszulComplex.Basis
 public import TauCeti.RingTheory.DeRham.Logarithmic.Basic
 
 import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.RingTheory.KoszulComplex.Basic
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+public import TauCeti.Data.Set.PowersetCard
 
 /-!
 # Branch residues on affine logarithmic differential forms

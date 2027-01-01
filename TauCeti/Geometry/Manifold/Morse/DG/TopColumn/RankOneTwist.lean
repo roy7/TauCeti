@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.DG.RankOneTwist
 public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
 import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The component at the maximum and rank-one twists

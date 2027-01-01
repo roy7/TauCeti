@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.MvPolynomial.Laurent.InvVars
 public import TauCeti.Combinatorics.Enumerative.PPartition.ComplLabel
 public import TauCeti.Combinatorics.Enumerative.PPartition.MvGeneratingFunction
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reciprocity for the generating function of P-partitions

@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Valuation.ValuationSubring
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralAfter
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FinitePointIntegrality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Standard data and their stability

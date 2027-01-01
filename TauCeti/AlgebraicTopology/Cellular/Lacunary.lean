@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import TauCeti.AlgebraicTopology.Cellular.Comparison
 public import TauCeti.AlgebraicTopology.Cellular.Coproduct
-public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import TauCeti.AlgebraicTopology.Singular.BettiNumber
 public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import Mathlib.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Category.ModuleCat.Products
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Homology of a CW complex in a degree without neighbouring cells

@@ -11,6 +11,12 @@ module
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Word.Lift
 import TauCeti.Algebra.DirectSum.HomogeneousExtend
 import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Criterion
+import TauCeti.RingTheory.GradedAlgebra.Koszul.Generators
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A nonnegatively graded right Koszul algebra is quadratic

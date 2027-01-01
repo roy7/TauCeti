@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Polynomial.Degree.Lemmas
 import TauCeti.Algebra.Polynomial.Decomposition.Basic
 import TauCeti.Algebra.Polynomial.Degree.Comp
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Polynomials commuting under composition

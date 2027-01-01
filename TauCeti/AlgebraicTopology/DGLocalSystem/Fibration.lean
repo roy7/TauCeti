@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.TrivialAction
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.TrivialAction
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
 
 /-!

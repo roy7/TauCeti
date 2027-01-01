@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
 
 import TauCeti.NumberTheory.LocalField.Squares
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
 
 /-!
 # Realization of local invariants of quadratic forms

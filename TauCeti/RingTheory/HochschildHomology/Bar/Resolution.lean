@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.HochschildHomology.Bar.ChangeOfRings
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.AlgebraicTopology.SimplicialObject.ExtraDegeneracy
 import TauCeti.LinearAlgebra.PiTensorProduct.Projective
+import TauCeti.Algebra.TensorProduct.Module
 
 /-!
 # The bar resolution of an algebra

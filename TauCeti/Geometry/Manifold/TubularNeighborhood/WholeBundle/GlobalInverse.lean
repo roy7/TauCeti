@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Shrinking
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Radial.Variable
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Shrinking
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Radial.Variable
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.VectorBundle
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Assembling smooth tubular inverses

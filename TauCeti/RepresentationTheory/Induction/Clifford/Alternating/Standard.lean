@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Symmetric.Standard
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Four
 import Mathlib.RepresentationTheory.FinGroupCharZero
 import TauCeti.RepresentationTheory.Induction.Permutation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The three-dimensional constituent for `A₄ ◁ S₄`

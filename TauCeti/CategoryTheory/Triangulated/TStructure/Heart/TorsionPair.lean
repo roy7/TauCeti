@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.TorsionPair
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
+import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
+import TauCeti.CategoryTheory.Triangulated.Triangle.Iso
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+public import Mathlib.CategoryTheory.Triangulated.TStructure.Heart
 
 /-!
 # The torsion pair of a heart defined by a second t-structure

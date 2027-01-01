@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.QuadraticAlgebra.FiniteField
-public import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
+import TauCeti.Algebra.QuadraticAlgebra.FiniteField
+import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
 import Mathlib.NumberTheory.LegendreSymbol.Basic
 import TauCeti.FieldTheory.Finite.EulerCriterion
+import TauCeti.NumberTheory.QuadraticOrder.Reduction
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Field.ZMod
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The integral Frobenius congruence in `ℤ[√r]`

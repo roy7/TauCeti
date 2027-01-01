@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.GenusField
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.NarrowNorm
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.GenusField
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.NarrowNorm
 public import TauCeti.NumberTheory.Multiquadratic.Three.GenusField
 import TauCeti.FieldTheory.IntermediateField.Isomorphic
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Quadratic
 import TauCeti.NumberTheory.Multiquadratic.Three.TwoRank
+import TauCeti.NumberTheory.Multiquadratic.Three.ClassNumber
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.RelNorm
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # The Hilbert and narrow Hilbert class fields of `ℚ(√3)`

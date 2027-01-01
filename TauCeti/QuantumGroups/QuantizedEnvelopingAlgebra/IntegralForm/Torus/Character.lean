@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Basic
 
 import TauCeti.Algebra.Algebra.Subalgebra.CodRestrictBase
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Characters and functoriality of the toral part of Lusztig's integral form

@@ -9,6 +9,7 @@ public import TauCeti.Probability.GaltonWatson.OffspringSum.Donsker
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples: the Łukasiewicz path of independent offspring numbers

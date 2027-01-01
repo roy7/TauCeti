@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Basic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Power
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Power
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Compactification
+import TauCeti.Analysis.Complex.UpperHalfPlane.Compactification
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Topology.Compactification.OnePoint.Map
+import TauCeti.Topology.Compactification.OnePoint.Nhds
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sphere-valued Schwarz--Christoffel boundary extension

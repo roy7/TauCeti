@@ -11,13 +11,16 @@ public import TauCeti.Algebra.AlgebraicGroup.Torus.AbsoluteRoot.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.BaseChange
 public import TauCeti.LinearAlgebra.RootSystem.DualAction
-public import TauCeti.LinearAlgebra.RootSystem.WeightAction
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
+import TauCeti.LinearAlgebra.RootSystem.WeightAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
 import Mathlib.FieldTheory.Galois.Profinite
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Rational
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Splitting
 import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
 import TauCeti.Algebra.Group.Subgroup.Finite
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The absolute root datum of a reductive group, with its Galois action

@@ -7,14 +7,15 @@ module
 
 public import TauCeti.RepresentationTheory.Inflation
 public import TauCeti.RepresentationTheory.Smooth.Averaging
-public import TauCeti.RepresentationTheory.Smooth.Invariants
+import TauCeti.RepresentationTheory.Smooth.Invariants
 public import TauCeti.RepresentationTheory.Smooth.Res
-public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import TauCeti.CategoryTheory.Adjunction.Restrict
 import TauCeti.CategoryTheory.ConcreteCategory.Basic
 import TauCeti.CategoryTheory.Linear.LinearFunctor
 import TauCeti.RepresentationTheory.Smooth.Invariants.Exact
 import TauCeti.Topology.Algebra.Group.OpenQuotient
+import TauCeti.RepresentationTheory.Smooth.Abelian
 
 /-!
 # Inflation of smooth representations and invariants under the kernel

@@ -13,6 +13,8 @@ import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+import TauCeti.NumberTheory.LocalField.Teichmuller
 
 /-!
 # The tame formula for the norm-residue symbol

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Defs
 public import TauCeti.Analysis.Complex.PolynomialHull.Basic
-public import TauCeti.Analysis.Normed.Module.Exhaustion
+import TauCeti.Analysis.Normed.Module.Exhaustion
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Complex.AbsMax
@@ -17,6 +17,9 @@ import TauCeti.Algebra.MvPolynomial.AevalConstX
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.MetricSpace.Frontier
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+public import TauCeti.Topology.FilledIn
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Holomorphic hulls in the complex plane

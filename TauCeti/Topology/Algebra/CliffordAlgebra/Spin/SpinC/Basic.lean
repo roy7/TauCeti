@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 public import Mathlib.Topology.Covering.Quotient
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Proper
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.SpinorNorm
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+public import TauCeti.Topology.Algebra.QuadraticForm.SpecialOrthogonal
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The two topological double covers of `Spinᶜ`

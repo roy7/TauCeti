@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.KrullDimension
-public import TauCeti.Algebra.Module.ProjectiveCover.Ext
+import TauCeti.Algebra.Module.ProjectiveCover.Ext
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Comparison
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Chains
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Projective dimensions of simples from projective dimensions of standards

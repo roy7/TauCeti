@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.Gibbs.Dimer.Basic
+import TauCeti.Examples.Probability.Gibbs.Dimer.Basic
 import TauCeti.Dynamics.Ergodic.Action.TimeMap
+public import TauCeti.Probability.Gibbs.Dimer.Specification
+public import TauCeti.Examples.Combinatorics.SimpleGraph.Matching.Dimer
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # Checks for invariant, non-invariant and ergodic dimer Gibbs measures

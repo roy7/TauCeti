@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.ChainRule
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Grid
-public import TauCeti.RingTheory.MvPolynomial.MultiHomogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.ChainRule
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Grid
+import TauCeti.RingTheory.MvPolynomial.MultiHomogeneous.Basic
 
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Rat.Floor
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.RingTheory.MvPolynomial.Block.Subst
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Order.Floor.Defs
 
 /-!
 # Nonzero Hasse jets on bounded integer grids in linear subspaces

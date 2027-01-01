@@ -6,10 +6,20 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Zero
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Zero
 public import Mathlib.Algebra.Lie.Semisimple.Defs
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Lie algebra of a solvable-radical candidate

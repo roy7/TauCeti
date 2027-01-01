@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Pentagon
 public import Mathlib.CategoryTheory.Monoidal.Linear
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linearity of the monoidal F-symbol model

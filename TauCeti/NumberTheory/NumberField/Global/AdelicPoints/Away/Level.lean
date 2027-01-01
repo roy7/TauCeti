@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Away.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.GlobalPoints
 import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Topology
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The adelic level of an integral model away from a set of places

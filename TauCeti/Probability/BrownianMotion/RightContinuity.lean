@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.BrownianMotion.Basic
-public import TauCeti.Probability.Process.Filtration.Natural
+import TauCeti.Probability.Process.Filtration.Natural
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Completion
 import TauCeti.Probability.BrownianMotion.Regularity
 import TauCeti.Probability.BrownianMotion.UsualFiltration
+public import TauCeti.Probability.Process.Filtration.NullAugmentation
 
 /-!
 # Right continuity of the augmented natural Brownian filtration

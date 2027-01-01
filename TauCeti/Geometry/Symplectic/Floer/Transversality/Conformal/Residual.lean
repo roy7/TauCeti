@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Uniform.Space
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Universal
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Fredholm.LevelSet.GlobalParametric
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.MeasureTheory.Measure.SeparableMeasure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generic regularity of conformal Floer solutions

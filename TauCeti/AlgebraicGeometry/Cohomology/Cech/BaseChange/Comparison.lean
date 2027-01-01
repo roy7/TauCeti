@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.ScalarExtensionUnit
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Pullback
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.Pullback
 public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Linear
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The scalar extension map on Čech complexes and cohomology

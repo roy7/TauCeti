@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Newman.Transform
+import TauCeti.NumberTheory.LSeries.Newman.Transform
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.Analysis.LaplaceTransform.Truncated
+import TauCeti.Analysis.Complex.NormSq
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The semicircle contributions in Newman's argument

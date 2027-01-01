@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedConj
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Cyclic.Shapiro
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Cyclic.Shapiro
 public import TauCeti.Algebra.HopfAlgebra.WeilRestriction
-public import TauCeti.RingTheory.Etale.Torsor.GaloisMap
+import TauCeti.RingTheory.Etale.Torsor.GaloisMap
+public import TauCeti.RingTheory.Etale.Torsor.Basic
 
 /-!
 # Twisted conjugacy on the points of a Weil restriction

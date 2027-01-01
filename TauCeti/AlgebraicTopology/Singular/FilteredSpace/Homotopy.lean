@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
-public import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
+import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Homotopy
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homotopies of maps of filtered spaces

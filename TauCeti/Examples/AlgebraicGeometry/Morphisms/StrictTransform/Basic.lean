@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.AlgebraicGeometry.Blowup.Restriction
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.StrictTransform.Properties
+import TauCeti.AlgebraicGeometry.Blowup.Restriction
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.StrictTransform.Properties
 public import Mathlib.Algebra.DualNumber
 import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.StrictTransform.Basic
+import Mathlib.AlgebraicGeometry.Artinian
+import TauCeti.AlgebraicGeometry.Restrict
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Strict transforms of the origin of `𝔸¹`, along blowups away from `X`, and of the dual numbers

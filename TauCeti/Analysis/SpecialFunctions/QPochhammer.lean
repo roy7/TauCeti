@@ -10,10 +10,10 @@ public import Mathlib.Analysis.Complex.Periodic
 public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 public import Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.Algebra.Ring.Parity
+import TauCeti.Algebra.Ring.Parity
 public import TauCeti.Algebra.Ring.QPochhammer.Basic
-public import TauCeti.Analysis.Normed.Ring.InfiniteProd.Basic
-public import TauCeti.Analysis.Normed.Ring.Basic
+import TauCeti.Analysis.Normed.Ring.InfiniteProd.Basic
+import TauCeti.Analysis.Normed.Ring.Basic
 import Mathlib.Analysis.Normed.Field.Instances
 import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.RingTheory.RootsOfUnity.Lemmas

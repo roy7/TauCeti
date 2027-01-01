@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.AlgebraicGeometry.Scheme.NormalBaseChange
-public import TauCeti.FieldTheory.Separable.GeometricallyReduced
-public import TauCeti.RingTheory.Normal.TranscendentalSeparable
-public import TauCeti.RingTheory.TensorProduct.IsDomain
-public import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.Examples.AlgebraicGeometry.Scheme.NormalBaseChange
+import TauCeti.FieldTheory.Separable.GeometricallyReduced
+import TauCeti.RingTheory.Normal.TranscendentalSeparable
+import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.FieldTheory.Separable.FractionRing.Polynomial
+public import TauCeti.RingTheory.Normal.GeometricallyNormal
+public import Mathlib.Algebra.CharP.IntermediateField
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Checks for geometrically normal algebras

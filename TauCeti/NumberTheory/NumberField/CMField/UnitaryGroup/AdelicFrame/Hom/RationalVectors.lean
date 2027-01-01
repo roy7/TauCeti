@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.Transport
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Kronecker
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rational maps in the adelic points of a space of maps

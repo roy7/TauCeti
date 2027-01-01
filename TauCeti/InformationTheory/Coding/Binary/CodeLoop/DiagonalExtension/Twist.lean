@@ -9,6 +9,9 @@ public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension
 public import TauCeti.RepresentationTheory.Normalizer
 import TauCeti.RepresentationTheory.InvariantForm
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Independence
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Twists of the monomial representation of a diagonal extension by automorphisms

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ExponentialSum.NearIntegerCount
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Data.Int.Interval
+import Mathlib.Order.Interval.Finset.Floor
 
 /-!
 # First-derivative test for near-integer points

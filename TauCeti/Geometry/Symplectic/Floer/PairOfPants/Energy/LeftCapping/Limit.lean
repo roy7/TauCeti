@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy of the input-exchange family capped at `0` from the limits of its end terms

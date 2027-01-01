@@ -7,9 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Finite
-public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
+import TauCeti.RingTheory.MvPolynomial.Groebner.Finite
+import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.Data.Finsupp.Weight
 
 /-!
 # Gröbner bases of homogeneous ideals

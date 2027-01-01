@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.FinitePlace.InfinitePlace
-public import TauCeti.NumberTheory.NumberField.PlacesOver.FinitePlace
-public import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.FinitePlace.InfinitePlace
+import TauCeti.NumberTheory.NumberField.PlacesOver.FinitePlace
+import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
 
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Fibres of absolute values above a place of a number field

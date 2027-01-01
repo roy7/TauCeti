@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Limits.FieldExtension.DirectedUnion
-public import TauCeti.AlgebraicGeometry.Limits.Finite.Descent
+import TauCeti.AlgebraicGeometry.Limits.Finite.Descent
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 import TauCeti.CategoryTheory.MorphismProperty.Limits
 import TauCeti.FieldTheory.IntermediateField.FG
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 
 /-!
 # Finite covers over a field descend to a finitely generated subfield

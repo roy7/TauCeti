@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Finite.Basic
+import TauCeti.AlgebraicGeometry.Descent.Finite.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Descent.Projective.Basic
 import TauCeti.AlgebraicGeometry.Descent.Representable
+import TauCeti.CategoryTheory.Adjunction.Representable
+import TauCeti.CategoryTheory.EffectiveEpi.Representable
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.CategoryTheory.Sites.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Representability by descent along finite locally free covers

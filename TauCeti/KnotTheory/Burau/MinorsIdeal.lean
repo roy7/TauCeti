@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Burau.Alexander
-public import TauCeti.RingTheory.FittingIdeal.Corner
+import TauCeti.RingTheory.FittingIdeal.Corner
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The Burau presentation ideal

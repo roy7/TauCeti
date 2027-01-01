@@ -11,6 +11,7 @@ module
 -- It re-exports `Mathlib.LinearAlgebra.RootSystem.CartanMatrix`, hence that theorem.
 public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 public import TauCeti.LinearAlgebra.RootSystem.CoefficientReflection
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 
 /-!
 # Root systems of the same Dynkin type are isomorphic

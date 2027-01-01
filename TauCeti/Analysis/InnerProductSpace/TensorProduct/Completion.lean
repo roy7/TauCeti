@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.TensorProduct
 public import Mathlib.Topology.Algebra.LinearMapCompletion
-public import TauCeti.Analysis.InnerProductSpace.Completion
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import TauCeti.Analysis.InnerProductSpace.Completion
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
 public import TauCeti.Analysis.Normed.Operator.Completion
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Topology.Algebra.Module.Span
 import TauCeti.Topology.UniformSpace.Completion.Basic
+public import Mathlib.Analysis.InnerProductSpace.Completion
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Completed tensor products of Hilbert spaces and amplified operators

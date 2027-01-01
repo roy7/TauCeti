@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Retra
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
 
 import TauCeti.Order.Chain
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Injective
 
 /-!
 # Open simplicial neighbourhoods of subcomplexes

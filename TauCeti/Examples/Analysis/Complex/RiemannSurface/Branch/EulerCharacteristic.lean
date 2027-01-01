@@ -9,6 +9,8 @@ import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
 import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks of the branched-cover formula on the squaring map of the Riemann sphere

@@ -10,7 +10,12 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.FirstPresentation
 public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Basic
-public import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Component
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homogeneous reduction of the first-letter syzygies

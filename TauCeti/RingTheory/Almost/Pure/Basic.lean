@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.Almost.BasicSetup
 public import TauCeti.RingTheory.Pure.Basic
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost pure linear maps

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.Compatibility
+import TauCeti.Analysis.InnerProductSpace.Variational.Compatibility
 public import TauCeti.Analysis.PDE.MixedProblem
 import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Fredholm alternative for the mixed problem

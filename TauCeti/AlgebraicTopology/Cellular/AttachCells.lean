@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 public import TauCeti.AlgebraicTopology.Cellular.Chains
-public import TauCeti.AlgebraicTopology.Singular.DiskSphere
+import TauCeti.AlgebraicTopology.Singular.DiskSphere
 public import TauCeti.Topology.CWComplex.Abstract.AttachCells
 import TauCeti.AlgebraicTopology.Cellular.Boundary
 import TauCeti.AlgebraicTopology.Cellular.Homology

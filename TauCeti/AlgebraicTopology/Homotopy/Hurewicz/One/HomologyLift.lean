@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 public import Mathlib.Algebra.Exact.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import TauCeti.GroupTheory.Abelianization.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homomorphisms out of first integral homology

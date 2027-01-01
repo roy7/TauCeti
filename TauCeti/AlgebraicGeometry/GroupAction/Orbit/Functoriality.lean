@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # Functoriality of locally closed orbit schemes

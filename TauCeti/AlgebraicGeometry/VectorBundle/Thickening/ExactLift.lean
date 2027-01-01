@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.ClosedImmersion
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.ClosedImmersion
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Pullback
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparate
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 import TauCeti.AlgebraicGeometry.VectorBundle.Thickening.Affine
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Product
 
 /-!
 # Exact lifts of vector bundles along a square-zero thickening

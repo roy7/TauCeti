@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Complex
+import TauCeti.Analysis.Analytic.Submanifold.Complex
 public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic
-public import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Complex.Analytic
 public import TauCeti.Geometry.Manifold.Complex.Euclidean
-public import TauCeti.Geometry.Manifold.ExtChartAt
-public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Chart
+import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Chart
 public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
+public import TauCeti.Geometry.Manifold.ExtChartAt.ExtendTrans
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex analytic submanifolds and realification on complex manifolds

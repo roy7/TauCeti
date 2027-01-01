@@ -7,10 +7,13 @@ module
 
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.Topology.Sheaves.LocallySurjective
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
-public import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 public import TauCeti.Topology.Sheaves.LocallyConstant.Basic
 import TauCeti.CategoryTheory.Sites.LocallyConstant.Module
+public import Mathlib.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.Topology.LocallyConstant.Fiber
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The constant sheaf of a ring is the sheaf of locally constant functions

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.ChangeOfVariables
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.AlmostDiagonal
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic

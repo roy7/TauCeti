@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Dominance
 public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Basic
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Hom
 import TauCeti.LinearAlgebra.RootSystem.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 
 /-!
 # Fixed vectors of the positive root monoid and of the root lattice

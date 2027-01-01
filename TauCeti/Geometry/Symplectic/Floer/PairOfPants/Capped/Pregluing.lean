@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Error
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.FloerOperator
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Gluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.MeasureTheory.Function.Lp.FiniteFamily
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Pre-gluing PSS planes into the ends of a pair of pants

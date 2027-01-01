@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.RamificationInertia.Ramification
 public import TauCeti.RingTheory.Kaehler.Logarithmic.Basic
 import TauCeti.RingTheory.Derivation.LogDeriv
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
-import TauCeti.RingTheory.DiscreteValuationRing.UnitPart
+public import TauCeti.RingTheory.DiscreteValuationRing.UnitPart
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 
 /-!

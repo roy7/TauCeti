@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.Perfection
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
-public import TauCeti.RingTheory.WittVector.AdicLift
+import TauCeti.RingTheory.WittVector.AdicLift
 
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reduction modulo `p` of an algebra over the Witt vectors

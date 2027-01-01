@@ -7,13 +7,21 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Support
-public import TauCeti.AlgebraicGeometry.Normalization.GenericPoints
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.AlgebraicGeometry.Normalization.GenericPoints
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.RelativelyAmple
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Normalization.Regular
 import TauCeti.Topology.KrullDimension.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.PAlteration
+public import TauCeti.RingTheory.Nagata
+public import Mathlib.AlgebraicGeometry.Normalization
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Resolution of one-dimensional schemes by normalization

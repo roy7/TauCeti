@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Derivative
-public import TauCeti.FieldTheory.FunctionField.Different.Tame
-public import TauCeti.FieldTheory.FunctionField.Different.Tower
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.LocalRamificationGroup
-public import TauCeti.FieldTheory.Galois.Minpoly
+import TauCeti.FieldTheory.FunctionField.Different.Derivative
+import TauCeti.FieldTheory.FunctionField.Different.Tame
+import TauCeti.FieldTheory.FunctionField.Different.Tower
+import TauCeti.FieldTheory.FunctionField.Place.Extension.LocalRamificationGroup
+import TauCeti.FieldTheory.Galois.Minpoly
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.RamificationGroup
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.TotallyRamified
+public import TauCeti.FieldTheory.FunctionField.Different.Basic
+import TauCeti.Algebra.Ring.Action.End
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert's different formula

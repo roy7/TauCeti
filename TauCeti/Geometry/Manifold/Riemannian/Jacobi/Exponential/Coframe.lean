@@ -5,12 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Metric
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Metric
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Parallel.Joint
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.RadialFrame
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Pullback.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The radial parallel coframe in exponential coordinates

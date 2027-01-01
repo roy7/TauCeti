@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
-public import TauCeti.RepresentationTheory.Compact.CoefficientReconstruction
+import TauCeti.RepresentationTheory.Compact.CoefficientReconstruction
 import TauCeti.RepresentationTheory.Continuous.Basic
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import TauCeti.RepresentationTheory.Coinduced
 
 /-!
 # Reconstructing algebraic modular forms from their scalar coefficients

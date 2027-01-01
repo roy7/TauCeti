@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cutoff
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.RankTwo
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cutoff
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Integral
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.RankTwo
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
-import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Total curvature against a cutoff in an orthonormal frame

@@ -23,6 +23,9 @@ import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.GroupTheory.OrderOfElement.Commute
 -- Proof-only: opposite transvections commute exactly when their coefficients multiply to zero.
 import TauCeti.LinearAlgebra.Matrix.Transvection.Pow
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complex multiplication and the Galois action on torsion

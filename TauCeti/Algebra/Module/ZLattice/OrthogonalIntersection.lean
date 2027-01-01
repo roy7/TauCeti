@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Determinant
-public import TauCeti.Algebra.Module.ZLattice.Projection
+import TauCeti.Algebra.Module.ZLattice.Determinant
+import TauCeti.Algebra.Module.ZLattice.Projection
+import TauCeti.Algebra.Module.ZLattice.Covolume
+public import TauCeti.Algebra.Module.ZLattice.Integral
+public import TauCeti.Algebra.Module.ZLattice.Basic
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Intersecting a lattice with the orthogonal complement of a rational subspace

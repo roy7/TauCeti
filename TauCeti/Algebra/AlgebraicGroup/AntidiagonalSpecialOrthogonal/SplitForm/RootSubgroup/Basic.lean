@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.SplitForm.RootMatrix
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.SplitForm.Torus
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel.Split
+public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.TorusAction
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 
 /-!
 # Integral root subgroups of `ker(det) ⊆ O(q_l)`

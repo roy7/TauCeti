@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Generator
-public import TauCeti.RingTheory.Morita.Bimodule
-public import TauCeti.RingTheory.Morita.FiniteProjective.Basic
-public import TauCeti.RingTheory.Morita.ModCat
-public import TauCeti.RingTheory.Morita.Progenerator
+import TauCeti.Algebra.Category.ModuleCat.Generator
+import TauCeti.RingTheory.Morita.Bimodule
+import TauCeti.RingTheory.Morita.FiniteProjective.Basic
+import TauCeti.RingTheory.Morita.ModCat
+import TauCeti.RingTheory.Morita.Progenerator
+public import Mathlib.RingTheory.Morita.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import Mathlib.CategoryTheory.Generator.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Characterizations of Morita equivalence of algebras

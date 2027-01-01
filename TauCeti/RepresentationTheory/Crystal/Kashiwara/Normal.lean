@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Int.WithBot
+import TauCeti.Data.Int.WithBot
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.BaseEquiv
 public import TauCeti.RepresentationTheory.Crystal.Component
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Component
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Dual
 public import TauCeti.RepresentationTheory.Crystal.Tensor
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Seminormal Kashiwara crystals and normal crystals

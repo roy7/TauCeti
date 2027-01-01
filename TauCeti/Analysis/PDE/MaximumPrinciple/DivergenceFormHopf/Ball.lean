@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.DivergenceFormHopf
+import TauCeti.Analysis.PDE.MaximumPrinciple.DivergenceFormHopf
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.MeasureTheory.Function.Morrey
+import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hopf's boundary-point lemma for divergence-form equations with Hölder coefficients

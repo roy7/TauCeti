@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
 
 /-!
 # Isotropy over a quadratic extension

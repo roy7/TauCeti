@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.CategoryTheory.Linear.Free
+import TauCeti.CategoryTheory.Linear.Free
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bass
 
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.CountablyPresented
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # Bass modules over the linearization of a preorder

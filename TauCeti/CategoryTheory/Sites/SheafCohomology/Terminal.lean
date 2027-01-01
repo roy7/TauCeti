@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Module
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
 import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Sheaf cohomology at a terminal object

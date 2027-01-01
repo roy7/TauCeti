@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.ChartDistance.Transition
+import TauCeti.Topology.MetricSpace.ChartDistance.Transition
 public import TauCeti.Geometry.Manifold.Gluing.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Compactness
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth atlases from limits of chart distances

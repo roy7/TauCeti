@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.DominatedVertex
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.DominatedVertex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Map
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Product
 import Mathlib.Data.Finset.Max
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Basic
 
 /-!
 # A finite ordered cylinder collapses onto its terminal endpoint

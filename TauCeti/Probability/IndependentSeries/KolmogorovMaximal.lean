@@ -10,6 +10,7 @@ public import TauCeti.Probability.IndependentSeries.PartialSum
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Martingale.Difference.Independent
 import TauCeti.Probability.Martingale.MaximalInequality.Basic
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Kolmogorov's maximal inequality

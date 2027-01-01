@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Operations
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.MapGrading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.MapGrading
 import Mathlib.Tactic.NoncommRing
 import TauCeti.RepresentationTheory.KLR.Symmetries.Grading
 import TauCeti.RingTheory.TwoSidedIdeal.Span
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Differential
+public import TauCeti.RepresentationTheory.KLR.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Cyclotomic relations after adding one strand

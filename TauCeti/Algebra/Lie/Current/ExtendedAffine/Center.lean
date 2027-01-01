@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Choose.Sum
-public import TauCeti.Algebra.Lie.Current.Center
+import TauCeti.Algebra.Lie.Current.Center
 public import TauCeti.Algebra.Lie.Current.ExtendedAffine.Completion
 public import TauCeti.RingTheory.PowerSeries.LinearTopology
+import TauCeti.Topology.Algebra.Algebra.Center
+import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
 
 /-!
 # The center of the completed extended enveloping algebra and center reduction

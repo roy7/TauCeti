@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.IsIso
-public import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+import TauCeti.AlgebraicGeometry.Grassmannian.Proper
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 
 /-!
 # Global properties of the relative Grassmannian

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Koebe
-public import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Uniqueness
+import TauCeti.Analysis.Complex.Conformal.Koebe
+import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Uniqueness
 public import Mathlib.Analysis.Complex.Order
 import Mathlib.Analysis.Complex.Isometry
+public import TauCeti.Analysis.Complex.Conformal.ExtremalFamily
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The normalized Riemann map

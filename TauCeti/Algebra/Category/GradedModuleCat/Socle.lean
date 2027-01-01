@@ -5,7 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
+import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import Mathlib.CategoryTheory.Simple
+public import TauCeti.Algebra.Module.GradedModule.Quotient
 
 /-!
 # Socles of graded modules

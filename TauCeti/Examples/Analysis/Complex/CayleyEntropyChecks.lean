@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Entropy
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for the entropy of arc length relative to a measure on the real line

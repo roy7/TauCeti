@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Cohomology
 public import TauCeti.CategoryTheory.AInfinity.Cohomology
 public import TauCeti.CategoryTheory.AInfinity.Transfer.Functor
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The minimal A-infinity category on Hom cohomology

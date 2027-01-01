@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 public import TauCeti.Geometry.Symplectic.Floer.Continuation
 public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Neck
 import TauCeti.Analysis.InnerProductSpace.Calculus
@@ -14,6 +14,11 @@ import TauCeti.Analysis.Normed.Operator.Rotation.Loop
 import TauCeti.Analysis.Sobolev.Cylinder.Frame
 import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.MorseIndex
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the Floer operator between quadratic Hamiltonians at every rate

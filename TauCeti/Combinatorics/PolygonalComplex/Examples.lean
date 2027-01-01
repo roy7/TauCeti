@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.PolygonalComplex.Boundary
 public import TauCeti.Combinatorics.PolygonalComplex.SingleFace
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
+import TauCeti.Combinatorics.Quiver.StronglyConnectedComponent
 
 /-!
 # Basic polygonal surface models

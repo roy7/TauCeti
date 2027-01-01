@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CombinatorialMap.IsTree
-public import TauCeti.Combinatorics.Tree.Plane.DepthFirstWalk
+import TauCeti.Combinatorics.Tree.Plane.DepthFirstWalk
 public import TauCeti.Combinatorics.TreeWalk.Pairing
 public import TauCeti.Combinatorics.TreeWalk.PlaneTree
 public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 import TauCeti.Combinatorics.Tree.Plane.Enumeration
 import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Plane trees as combinatorial maps

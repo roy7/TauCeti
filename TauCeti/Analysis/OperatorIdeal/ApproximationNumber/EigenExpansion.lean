@@ -12,6 +12,13 @@ import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Schmidt
 import TauCeti.Topology.Algebra.InfiniteSum.Constructions
 import TauCeti.Topology.Order.DecreasingRearrangement.Basic
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Analysis.InnerProductSpace.Schmidt
+import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+public import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Eigen-expansions of compact positive operators

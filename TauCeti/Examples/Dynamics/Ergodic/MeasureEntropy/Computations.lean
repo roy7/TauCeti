@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Bernoulli
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Markov
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Bernoulli
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Markov
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Basic
 public import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
+import TauCeti.InformationTheory.PartitionEntropy.Finite
+public import Mathlib.Probability.ProductMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Worked examples: entropy of Bernoulli and Markov shifts

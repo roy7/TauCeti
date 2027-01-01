@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.ZeroFree
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.CyclicFamily.Basic
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Zero-free half-planes and cyclic families of Dirichlet characters

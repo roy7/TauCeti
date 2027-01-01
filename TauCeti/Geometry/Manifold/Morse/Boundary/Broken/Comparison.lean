@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Sign
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Frame
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Frame
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Crossing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparison maps near a broken trajectory

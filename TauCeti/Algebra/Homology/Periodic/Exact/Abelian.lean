@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.Periodic.Exact.DerivedCategory
 public import TauCeti.Algebra.Homology.Periodic.Derived
+public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Localization.Triangulated
 
 /-!
 # The periodic derived category of an abelian category as an exact category

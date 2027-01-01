@@ -6,19 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.OrdinarySteinberg
+import TauCeti.GroupTheory.SpecificGroups.CFSG.OrdinarySteinberg
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeA.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.CharacterMap
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeC.CharacterMap
+import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeC.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeD.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE6.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE7.CharacterMap
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.TwistedE6.CharacterMap
+import TauCeti.GroupTheory.SpecificGroups.CFSG.TwistedE6.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TrialityD4.CharacterMap
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.CharacterMap
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.CharacterMap
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.CharacterMap
+import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Tits.CharacterMap
+public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullback of the represented Lie-type Steinberg maps

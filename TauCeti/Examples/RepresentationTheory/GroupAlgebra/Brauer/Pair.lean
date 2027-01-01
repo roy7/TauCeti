@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Cyclic
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Cyclic
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Symmetric
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Induction
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Induction
 public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Pair.PGroup
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.PGroup
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Pair.Maximal
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+public import TauCeti.GroupTheory.Perm.FinThree.Complement
+public import Mathlib.RingTheory.Henselian
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Brauer pairs of `S₃` and `C_p`

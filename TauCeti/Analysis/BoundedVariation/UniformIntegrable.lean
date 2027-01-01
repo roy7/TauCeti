@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.WeakDerivative
+import TauCeti.Analysis.BoundedVariation.WeakDerivative
 public import Mathlib.MeasureTheory.Function.UniformIntegrable
 import TauCeti.MeasureTheory.Function.DeLaValleePoussin
+public import TauCeti.Analysis.BoundedVariation.VariationMeasure
 
 /-!
 # Uniform integrability excludes singular variation in limits

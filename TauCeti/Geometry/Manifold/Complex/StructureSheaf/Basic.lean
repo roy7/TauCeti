@@ -15,10 +15,10 @@ public import Mathlib.Geometry.Manifold.Complex
 public import Mathlib.Algebra.Category.ModuleCat.Limits
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.Topology.Sheaves.Functors
-public import TauCeti.Geometry.Manifold.Sheaf.ContMDiff
+import TauCeti.Geometry.Manifold.Sheaf.ContMDiff
 public import TauCeti.Geometry.Manifold.Complex.Analytic
-public import TauCeti.Geometry.Manifold.Complex.Chart
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.ContMDiff.Analytic
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 -- Supplies `exists_germ_eq` for stalks of ring-valued presheaves.

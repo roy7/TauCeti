@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.LogDeriv
-public import TauCeti.Analysis.Contour.Curve.ExcisedIntegrability
+import TauCeti.Analysis.Calculus.LogDeriv
+import TauCeti.Analysis.Contour.Curve.ExcisedIntegrability
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Basic
+public import Mathlib.Analysis.Calculus.LogDeriv
 
 /-!
 # The excised boundary integrand is integrable

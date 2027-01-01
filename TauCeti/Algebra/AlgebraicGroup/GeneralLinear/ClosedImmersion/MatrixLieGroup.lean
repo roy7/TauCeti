@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Lie.Subgroup.Transport
 import TauCeti.Geometry.Lie.AutomaticSmoothness
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Real Lie groups of points of affine algebraic groups

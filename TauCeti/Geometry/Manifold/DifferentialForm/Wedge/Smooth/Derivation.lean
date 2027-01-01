@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Derivation
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Derivation
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Wedging smooth forms along a derivation pairing

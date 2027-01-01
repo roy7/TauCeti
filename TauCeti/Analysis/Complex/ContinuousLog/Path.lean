@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.ContinuousLog.Basic
 public import Mathlib.Topology.Path
 import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.UnitInterval.PathConnected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Continuous logarithms on simple arcs

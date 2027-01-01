@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.MFDeriv.Basic
-public import TauCeti.Analysis.Normed.Algebra.CayleyChart
+import TauCeti.Analysis.Normed.Algebra.CayleyChart
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Geometry.Manifold.ContMDiff.Submodule
+public import TauCeti.Algebra.Ring.CayleyChart
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Algebra.Ring.Units
 
 /-!
 # Banach manifolds of square roots of `-1`

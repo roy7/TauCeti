@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Invariants
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
 
 /-!
 # Invariants of a normal subgroup with linearly reductive quotient

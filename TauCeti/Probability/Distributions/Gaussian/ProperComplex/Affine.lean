@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 import TauCeti.Analysis.Complex.Euclidean.Matrix
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Affine images of proper complex Gaussians

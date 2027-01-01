@@ -10,6 +10,7 @@ import Mathlib.Algebra.Order.GroupWithZero.Finset
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.Distributions.Gaussian.Maximum
 import TauCeti.Probability.Distributions.Gaussian.SudakovFernique
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sudakov's minoration

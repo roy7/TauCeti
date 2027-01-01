@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Admissibility
+import TauCeti.LowDimTopology.Heegaard.Admissibility
 public import TauCeti.LowDimTopology.Heegaard.MaslovIndex
+import TauCeti.Algebra.Group.AddSubgroup.PositiveWeights
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
 
 /-!
 # Weak admissibility for a fixed spin^c structure

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Galilean
+import TauCeti.Analysis.Calculus.FDeriv.Galilean
 public import TauCeti.Analysis.PDE.CompressibleEuler.Solution
 import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.InnerProductSpace.Trace.EuclideanSpace
 import TauCeti.Topology.Algebra.ContinuousAffineEquiv
+public import TauCeti.Analysis.Normed.Affine.Galilean
 
 /-!
 # Galilean invariance of the compressible Euler equations

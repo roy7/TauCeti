@@ -17,6 +17,14 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.RingTheory.LocalProperties.Semilocal
 import TauCeti.RingTheory.Norm.FullSetOfSections.SectionKernel
 import TauCeti.RingTheory.Norm.Quotient
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Section
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Full sets of sections on smooth curves and sums of section divisors

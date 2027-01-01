@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Integral
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Integral
 public import TauCeti.Algebra.Bialgebra.GeometricallyReductive
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Action
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.QuotientMap
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
 import TauCeti.AlgebraicGeometry.Morphisms.UnderlyingMap
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.GeometricallyReductive
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The affine quotient `X // G` of an affine scheme by an affine group action

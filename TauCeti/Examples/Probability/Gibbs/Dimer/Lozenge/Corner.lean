@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Corner
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Corner
 public import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for the corners of the slope triangle

@@ -9,7 +9,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Posi
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.SpecializedGrading
 
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Grading
-import TauCeti.RingTheory.GradedAlgebra.Basic
+public import TauCeti.RingTheory.GradedAlgebra.Basic
 
 /-!
 # The weight gradings of the halves of the specialized integral form

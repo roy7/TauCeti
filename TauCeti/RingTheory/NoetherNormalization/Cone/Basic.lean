@@ -14,6 +14,9 @@ import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 import TauCeti.RingTheory.NoetherNormalization
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 import Mathlib.RingTheory.MvPolynomial.Tower
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity
 
 /-!
 # Noether normalization of a cone by linear forms

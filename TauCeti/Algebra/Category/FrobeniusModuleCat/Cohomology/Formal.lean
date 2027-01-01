@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SemilinearEquiv
-public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Formal
+import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Formal
+public import TauCeti.RingTheory.LaurentSeries.Rescale
+public import TauCeti.RingTheory.LaurentSeries.Lattice
 
 /-!
 # Vanishing of formal difference cohomology

@@ -9,6 +9,87 @@ public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Congr
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.SplitForm.RootSubgroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.SplitForm.UpperTriangular.Basic
 public import TauCeti.Examples.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.ShortRootSubgroup
+public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.SplitForm.RootMatrix
+import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Congruence.SplitForm.Basic
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel.Split
+import TauCeti.LinearAlgebra.Matrix.Exponential.CubeZero
+import TauCeti.RingTheory.Nilpotent.Exp.CubeZero
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Solvable
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.CharacterLattice
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Continuous
+import TauCeti.Algebra.HopfAlgebra.GroupLike.FiniteGeneration
+import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.Algebra.AlgebraicGroup.ConstantForm.BaseChange
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.TensorIdeal
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
+import TauCeti.RingTheory.Flat.Projective
+import TauCeti.CategoryTheory.Monoidal.Grp.Basic
+import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.CategoryTheory.Monoidal.Grp.OfMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
+import TauCeti.Algebra.HopfAlgebra.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Composition
+import TauCeti.CategoryTheory.Endomorphism.Power.Basic
+import TauCeti.RingTheory.Flat.Localization
+import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.PointAction
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.LinearAlgebra.Basis.Diagonal
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.Polynomial.Laurent.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
+import TauCeti.RingTheory.TensorProduct.AlgEquiv
+import TauCeti.Algebra.Group.Subgroup.FiniteRange
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
+import TauCeti.Algebra.Coalgebra.Subcomodule.Projection
+import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.OfInjective
+import TauCeti.Algebra.Module.LocalizedModule.BaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.RingTheory.Nilpotent.Units
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Topology.Algebra.MvPolynomial.Aeval
+import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.RingTheory.TensorProduct.LiftEquiv
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Examples of `ker(det) ⊆ O(q_l)` for the split form `q_l`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
 public import TauCeti.FieldTheory.FunctionField.Place.TameValue
 import Mathlib.RingTheory.Localization.NormTrace
 import TauCeti.Algebra.BigOperators.WithZero
@@ -14,6 +14,13 @@ import TauCeti.RingTheory.DedekindDomain.IntegralClosure
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.Length.Norm.Basic
 import TauCeti.RingTheory.Norm.Fiber
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.RingTheory.KrullDimension.PID
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The order and the residue of a norm at a place

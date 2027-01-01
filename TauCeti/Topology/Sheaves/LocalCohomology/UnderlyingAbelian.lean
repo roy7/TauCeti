@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.LocalCohomology.Basic
+import TauCeti.Topology.Sheaves.LocalCohomology.Basic
 public import TauCeti.Topology.Sheaves.LocalCohomology.Module
 public import TauCeti.Topology.Sheaves.SupportedCohomology.UnderlyingAbelian
 import TauCeti.Topology.Sheaves.Stalks
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Local cohomology sheaves of modules and of the underlying abelian sheaf

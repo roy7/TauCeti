@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Examples.BlownUpPlane.Morse
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
 public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The invariant height on the blown-up plane has no invariant Morse–Smale metric

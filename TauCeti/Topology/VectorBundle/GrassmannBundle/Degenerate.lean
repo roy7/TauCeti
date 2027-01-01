@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.Basic
 import Mathlib.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Grassmann bundles of `0`-planes and of full planes

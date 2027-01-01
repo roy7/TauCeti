@@ -7,6 +7,9 @@ module
 
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.RealComplex
 import TauCeti.RingTheory.TensorProduct.Complex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extending function-field constants can introduce zero divisors

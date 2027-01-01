@@ -12,12 +12,14 @@ import TauCeti.Analysis.ODE.Gronwall.Integrable
 import TauCeti.Analysis.ODE.DiracSystem.Scattering.FirstOrder.Decay
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Decay
-public import TauCeti.Analysis.ODE.Propagator
+import TauCeti.Analysis.ODE.Propagator
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Comp
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Norm bounds for the scattering functions

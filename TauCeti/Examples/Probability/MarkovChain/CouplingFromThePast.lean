@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Bernoulli
 public import TauCeti.Probability.MarkovChain.CouplingFromThePast.Coalescence
-public import TauCeti.Probability.MarkovChain.Mixing
+import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.Kernel.Invariance
 import TauCeti.Probability.MarkovChain.CouplingFromThePast.Monotone

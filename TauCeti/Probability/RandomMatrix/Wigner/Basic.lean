@@ -11,14 +11,15 @@ public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 public import Mathlib.Probability.IdentDistribIndep
 public import Mathlib.Probability.Independence.InfinitePi
-public import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
-public import TauCeti.LinearAlgebra.Matrix.Trace.Hermitian
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.LinearAlgebra.Matrix.Trace.Hermitian
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.SpecialFunctions.Complex
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Wigner matrices

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SemidirectProduct
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.GroupExtension.Splitting
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Complements of a vector group with linear action are conjugate

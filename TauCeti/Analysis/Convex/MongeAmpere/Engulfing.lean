@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Section
+import TauCeti.Analysis.Convex.MongeAmpere.Section
 import TauCeti.Analysis.Convex.Section.Dilation
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.MeasureTheory.Measure.Smul
+public import TauCeti.Analysis.Convex.Section.Basic
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import Mathlib.Analysis.Convex.Continuous
 
 /-!
 # The engulfing property of sections of Monge–Ampère solutions

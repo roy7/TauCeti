@@ -20,6 +20,7 @@ import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.Geometry.Symplectic.Duality
 
 /-!
 # The Hamiltonian action and the energy of cylindrical Floer solutions

@@ -8,6 +8,11 @@ module
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Primitive
 public import TauCeti.NumberTheory.ModularForms.CuspComplementDescent
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Span
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight-two cusp–Eisenstein decomposition for congruence subgroups

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.UniformlyContinuousData
 public import TauCeti.Analysis.PDE.Parabolic.Holder.UniformlyContinuousData.Terminal.Regularity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The solution with uniformly continuous data at a fixed time

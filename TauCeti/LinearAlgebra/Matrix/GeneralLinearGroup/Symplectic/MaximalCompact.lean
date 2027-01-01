@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar.Symplectic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
-public import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.Analysis.Matrix.Polar.Symplectic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
+import TauCeti.Topology.Algebra.SymplecticGroup
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Maximal compact subgroups of the real and complex symplectic groups

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Triple.Grading
-public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.SmallTriangle
-public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.TriangleMap
+import TauCeti.LowDimTopology.Heegaard.Triple.Grading
+import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.SmallTriangle
+import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.TriangleMap
 import Mathlib.Tactic.Linarith
+import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Admissibility
+public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Basic
+public import TauCeti.LowDimTopology.Heegaard.Triple.TriangleMap
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The triangle map of the push-off triple at `Θ` is a graded isomorphism

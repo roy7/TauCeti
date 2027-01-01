@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Contractability
-public import TauCeti.Probability.Exchangeability.FullyExchangeable
+import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.FullyExchangeable
 public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
 public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Process-level ↔ path-law bridges for exchangeability

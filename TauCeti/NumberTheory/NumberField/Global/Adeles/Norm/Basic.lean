@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
 public import TauCeti.RingTheory.Ideal.PrimesOver
 public import TauCeti.RingTheory.Norm.Units
 
@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import Mathlib.RingTheory.Norm.Transitivity
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # The norm map of adeles

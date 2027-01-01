@@ -5,14 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Image
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Derived.Image
+import TauCeti.Algebra.AlgebraicGroup.Derived.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Dimension
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Dimension
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.Image
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.Finite
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Derived
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Dimension
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Dimension
+import TauCeti.Algebra.AlgebraicGroup.Reductive.Image
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.Finite
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Derived
+import TauCeti.Algebra.AlgebraicGroup.Derived.Reductive
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Derived subgroups through central quotients

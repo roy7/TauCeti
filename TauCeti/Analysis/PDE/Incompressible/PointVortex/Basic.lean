@@ -14,6 +14,7 @@ import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Algebra.BigOperators.Finset.Transpose
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.InnerProductSpace.NormPow
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The point-vortex system

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 public import Mathlib.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Prime-adic integrality under monoid-algebra actions

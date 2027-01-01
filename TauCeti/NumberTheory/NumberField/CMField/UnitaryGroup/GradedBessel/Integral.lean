@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Eichler
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Unimodular
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Unimodular
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.Mean
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Integrals over the rational quotient of the adelic Bessel group

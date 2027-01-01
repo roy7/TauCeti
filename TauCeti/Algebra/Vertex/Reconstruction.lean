@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Vertex.StateFieldProduct
+import TauCeti.Algebra.Vertex.StateFieldProduct
+import TauCeti.Algebra.Vertex.Dong
+public import TauCeti.Algebra.Vertex.Axioms
+public import TauCeti.Algebra.Vertex.NthProduct
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reconstruction theorem for formal vertex algebras

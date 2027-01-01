@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Commutator
+import TauCeti.Algebra.Ring.Commutator
 import Mathlib.GroupTheory.GroupAction.Ring
+import TauCeti.Algebra.Ring.Commute
+public import Mathlib.Data.Nat.Factorial.Basic
+public import Mathlib.Algebra.Ring.Defs
+public import Mathlib.Algebra.Regular.SMul
 
 /-!
 # Ring identities for G₂ root strings

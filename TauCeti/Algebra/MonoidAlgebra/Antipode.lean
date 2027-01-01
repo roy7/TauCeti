@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Antipode
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
-public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
+import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Augmentation
 
 /-!

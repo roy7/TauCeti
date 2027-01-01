@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.Ergodic.InducedMap
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.FixedPointMixture
 import TauCeti.MeasureTheory.Measure.Restrict.Singleton
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Abramov's formula for induced maps needs the covering hypothesis

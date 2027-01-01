@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Stalk.GlobalSections
-public import TauCeti.Topology.Algebra.Valued.CompletionDense
+import TauCeti.Topology.Algebra.Valued.CompletionDense
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Stalk.LocalRing
+public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Valued
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The completed residue field of a stalk of `Spa A`

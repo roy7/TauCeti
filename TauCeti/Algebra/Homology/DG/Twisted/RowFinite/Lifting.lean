@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Equivalence
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.Order.WellFounded.Basic
 

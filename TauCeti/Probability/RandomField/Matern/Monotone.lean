@@ -7,11 +7,15 @@ module
 
 public import Mathlib.Probability.Distributions.Beta
 public import TauCeti.Analysis.PositiveDefinite.Isotropic.Basic
-public import TauCeti.Probability.RandomField.Matern.Spectral
+import TauCeti.Probability.RandomField.Matern.Spectral
 import Mathlib.Analysis.Convex.Deriv
 import TauCeti.Analysis.Convex.Integral
 import TauCeti.Analysis.CompletelyMonotone.Laplace.Representation
 import TauCeti.Probability.Distributions.Gamma.Beta
+public import TauCeti.Analysis.SpecialFunctions.Matern
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Complete monotonicity of the Matérn correlation

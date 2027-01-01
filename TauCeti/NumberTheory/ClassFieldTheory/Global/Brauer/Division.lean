@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Index
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Index
 import Mathlib.Algebra.Field.Shrink
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Exactness
@@ -13,6 +13,15 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Splitting
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.LocalGlobal.FullLocalDegree
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Period
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalInvariant
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Algebra.TensorProduct.BaseChange
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Division algebras split at infinity

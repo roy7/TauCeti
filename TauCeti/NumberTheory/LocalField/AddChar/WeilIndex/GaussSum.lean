@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.Norm
+import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.Norm
 import TauCeti.MeasureTheory.Group.Coset.Average
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex
+import TauCeti.Analysis.Fourier.QuadraticCharacter
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
 
 /-!
 # The Weil index as a normalized Gauss sum

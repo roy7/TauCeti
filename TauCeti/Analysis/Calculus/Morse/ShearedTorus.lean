@@ -17,7 +17,7 @@ import Mathlib.Analysis.ODE.ExistUnique
 import Mathlib.Topology.Order.MonotoneConvergence
 import TauCeti.Analysis.Calculus.Deriv.Growth
 import TauCeti.Analysis.Calculus.PeriodicDeriv
-import TauCeti.Analysis.ODE.GlobalSolution
+public import TauCeti.Analysis.ODE.GlobalSolution
 
 /-!
 # The Morse–Bott function `cos θ` on a torus with a sheared metric

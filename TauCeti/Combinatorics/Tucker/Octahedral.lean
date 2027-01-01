@@ -16,6 +16,7 @@ import Mathlib.Data.Fintype.Powerset
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Finset.Piecewise
 import Mathlib.Order.Preorder.Chain
+import TauCeti.Data.Finset.Chain
 
 /-!
 # The octahedral Tucker lemma

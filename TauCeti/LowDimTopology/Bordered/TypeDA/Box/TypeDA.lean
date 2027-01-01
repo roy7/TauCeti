@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
+import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
 import TauCeti.Data.Fin.Crossing
 import TauCeti.LinearAlgebra.Pi.Prod
 import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Level
 import TauCeti.LowDimTopology.Bordered.TypeDA.Box.Bounded
+public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of two type `DA` bimodules

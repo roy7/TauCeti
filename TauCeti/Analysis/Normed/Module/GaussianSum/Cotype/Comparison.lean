@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.LogarithmicComparison
+import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.LogarithmicComparison
 
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Probability.Distributions.Gaussian.Moments
+public import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.Basic
 
 /-!
 # Gaussian-to-Rademacher comparison in cotype-2 spaces

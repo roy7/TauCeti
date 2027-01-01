@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CyclicCover.Norm
+import TauCeti.AlgebraicGeometry.CyclicCover.Norm
 public import TauCeti.AlgebraicGeometry.CyclicCover.Point
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 public import TauCeti.RingTheory.Norm.Units
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.RelNorm
 import TauCeti.RingTheory.ClassGroup.Basic
 import TauCeti.RingTheory.Ideal.Norm.FittingIdeal
 import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+public import Mathlib.RingTheory.Ideal.Norm.RelNorm
 
 /-!
 # The x − T map for a cyclic cover

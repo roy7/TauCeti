@@ -10,6 +10,7 @@ public import TauCeti.Topology.MetricSpace.RealTree.Basic
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Hyperbolic
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Length
 import TauCeti.Topology.MetricSpace.RealTree.FourPoint
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
 
 /-!
 # Gromov–Hausdorff limits of real trees

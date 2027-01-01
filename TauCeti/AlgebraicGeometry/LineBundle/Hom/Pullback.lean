@@ -5,10 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Hom.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Hom.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 import Mathlib.CategoryTheory.Adjunction.Additive
 import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Adjuncts of morphisms of line bundles

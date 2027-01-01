@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.IsoCat
 public import TauCeti.AlgebraicTopology.SimplexCategory.Augmented
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving
-public import TauCeti.AlgebraicTopology.SimplicialObject.II
+import TauCeti.AlgebraicTopology.SimplicialObject.II
 import Mathlib.Data.Fintype.Fin
-import TauCeti.Order.Hom.Adjoint
+public import TauCeti.Order.Hom.Adjoint
+public import Mathlib.AlgebraicTopology.SimplicialObject.II
 
 /-!
 # The duality between finite ordinals and their chains of cuts

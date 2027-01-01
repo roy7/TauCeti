@@ -7,12 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Action.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.Iwahori.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Dual
+import TauCeti.AlgebraicGeometry.LineBundle.Dual
 public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 public import TauCeti.CategoryTheory.Shift.Translation
 import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 import TauCeti.CategoryTheory.Monoidal.Action.Basic
 import TauCeti.CategoryTheory.Thin
+public import Mathlib.CategoryTheory.Shift.CommShift
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fractional twists of Iwahori bundles

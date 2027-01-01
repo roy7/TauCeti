@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.Analysis.Normed.Operator.Bilinear
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.ProdLp
-public import TauCeti.LinearAlgebra.LinearPMap.Conj
+import TauCeti.LinearAlgebra.LinearPMap.Conj
 
 /-!
 # Transport of the operator represented by a form

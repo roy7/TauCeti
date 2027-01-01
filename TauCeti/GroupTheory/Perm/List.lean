@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Group.End
 public import Mathlib.Data.List.FinRange
 import TauCeti.Data.List.OfFn
+public import Mathlib.Data.List.NodupEquivFin
 
 /-!
 # Permutations as lists

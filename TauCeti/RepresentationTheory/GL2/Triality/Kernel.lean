@@ -16,6 +16,12 @@ import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.Topology.Algebra.AddChar
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Instances.Matrix.Transpose
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The triality kernel: its outer actions and its middle mirabolic action

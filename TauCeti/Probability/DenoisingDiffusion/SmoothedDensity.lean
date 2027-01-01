@@ -11,7 +11,7 @@ public import Mathlib.Analysis.Calculus.ParametricIntegral
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
 public import TauCeti.Probability.Distributions.Gaussian.Conditional.BayesUpdate
-public import TauCeti.Probability.Distributions.Gaussian.HeatKernel
+import TauCeti.Probability.Distributions.Gaussian.HeatKernel
 
 import TauCeti.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
@@ -29,6 +29,11 @@ import TauCeti.MeasureTheory.Measure.Mixture.Basic
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
 import TauCeti.Statistics.Bayes.LinearGaussian.Evidence
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
+public import TauCeti.Probability.Distributions.Gaussian.Density
+public import TauCeti.Analysis.PDE.HeatKernel.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The density and score of a law observed through Gaussian noise

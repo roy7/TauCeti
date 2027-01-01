@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Field.CompletedAlgClosure.Galois
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Completion
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Completion
 
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map

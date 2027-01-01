@@ -6,6 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.ModelTheory.BackAndForth.WellOrder
+import TauCeti.ModelTheory.BackAndForth.Interval
+import TauCeti.ModelTheory.BackAndForth.LinearOrder
+import TauCeti.SetTheory.Ordinal.Principal
+import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Regression examples: back-and-forth equivalence of ordinal multiples

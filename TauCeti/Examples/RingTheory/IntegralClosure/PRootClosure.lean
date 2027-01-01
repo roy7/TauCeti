@@ -10,6 +10,7 @@ import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Examples of `p`-root closures and complete integral closures away from an element

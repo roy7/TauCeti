@@ -5,12 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Sum
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Sum
-public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Diagonal
-public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Reduction
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Sum
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Sum
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Diagonal
+import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Reduction
 import Mathlib.RingTheory.MvPolynomial.Basic
 import TauCeti.Algebra.CharP.Two
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Initial.Sum
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.LeftRight.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Cross.Sum
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Initial.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.RightLeft.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Mixed.LeftRight.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Terminal.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.TurnCut
+public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Basic
+import TauCeti.KnotTheory.Grid.Commutation.ChainMap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Removing the recut partners from the commutation equation

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Pinned
 import TauCeti.RepresentationTheory.Spin.Polarization.Faithful
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The full spin Chevalley datum of type `Dₙ`

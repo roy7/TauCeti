@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
+import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
 
 /-!
 # Cartier divisors with trivial line bundle

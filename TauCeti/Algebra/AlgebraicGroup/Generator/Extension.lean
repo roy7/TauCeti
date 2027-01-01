@@ -13,6 +13,7 @@ import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.GroupTheory.Coset.Fiber
 import TauCeti.RingTheory.Norm.Projective
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.NormTrace.BaseChange
 
 /-!
 # Generators of an extension of finite flat group schemes

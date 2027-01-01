@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Topology.Sequences
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import TauCeti.Analysis.Normed.Operator.DunfordPettis.Basic
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Compact operators on bounded sets in the weak topology

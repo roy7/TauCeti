@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.MeasureTheory.Integral.DyadicMaximalFunction.StrongType
 import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Carleson
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # The dyadic Carleson embedding theorem

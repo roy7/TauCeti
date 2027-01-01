@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Module.GradedModule.BaseChange
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Grading
 public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+import TauCeti.Algebra.GradedFunLike
 
 /-!
 # Scalar extension of signed symmetric algebras

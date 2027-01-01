@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.ScaledTree
+import TauCeti.Combinatorics.Tree.Plane.ScaledTree
+public import TauCeti.Combinatorics.Tree.Plane.Address
 
 /-!
 # Examples of plane trees as metric spaces

@@ -8,8 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Compact.LocallyConvex.IsotypicProjector.Basic
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Complete
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.JointContinuity
-public import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
-public import TauCeti.RepresentationTheory.Compact.LocallyConvex.Integrated.Basic
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.Compact.LocallyConvex.Integrated.Basic
+import TauCeti.RepresentationTheory.Continuous.Intertwining
 
 /-!
 # Isotypic projectors on the smooth vectors

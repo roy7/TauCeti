@@ -11,8 +11,9 @@ public import Mathlib.Algebra.Polynomial.Monic
 public import Mathlib.Algebra.Polynomial.Taylor
 public import Mathlib.Algebra.Star.Basic
 public import Mathlib.Data.Set.Card
-public import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.RingTheory.Polynomial.DegreeLT
 import Mathlib.Algebra.Star.BigOperators
+public import Mathlib.RingTheory.Polynomial.DegreeLT
 
 /-!
 # The monic polynomial with prescribed lower coefficients

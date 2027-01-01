@@ -6,12 +6,13 @@ Authors: Claude
 module
 
 public import Mathlib.Topology.Separation.Connected
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Acyclic
+import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Acyclic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Acyclicity of `Coind_1^G` and dimension shifting

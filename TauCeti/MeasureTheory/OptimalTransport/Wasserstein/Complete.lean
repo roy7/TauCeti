@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Complete
-public import TauCeti.MeasureTheory.OptimalTransport.Chain
+import TauCeti.MeasureTheory.Function.Lp.Complete
+import TauCeti.MeasureTheory.OptimalTransport.Chain
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 
 /-!

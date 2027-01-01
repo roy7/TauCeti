@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.PrescribedAction
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.EnergyBound
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The moduli space of Floer pairs of pants in a symplectic vector space

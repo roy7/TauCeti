@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import TauCeti.Algebra.HopfAlgebra.DirectLimit
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Inverse limits of affine groups

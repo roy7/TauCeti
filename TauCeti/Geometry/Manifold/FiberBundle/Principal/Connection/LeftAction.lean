@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Connection forms pulled back from a left action

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure
 import TauCeti.MeasureTheory.Integral.LocalHomeomorph
 import TauCeti.Geometry.Manifold.ChartedSpace
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Fibre sums and the measure of a pulled-back top form

@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.MarkedEquivalence
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.EssentiallySmall
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.HopfAlgebra
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The points of the reconstructed Hopf algebra and its uniqueness

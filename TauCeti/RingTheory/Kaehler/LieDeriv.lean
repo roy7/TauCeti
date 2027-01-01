@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.Algebra.LieRinehartAlgebra.Defs
 public import Mathlib.RingTheory.Derivation.Lie
 public import TauCeti.RingTheory.Derivation.PPow
-public import TauCeti.RingTheory.Kaehler.Basic
+import TauCeti.RingTheory.Kaehler.Basic
 public import TauCeti.RingTheory.Kaehler.MapSemilinear
 
 /-!

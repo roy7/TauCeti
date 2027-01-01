@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.Algebra.Module.Lattice.BaseChange
 import TauCeti.NumberTheory.LocalField.Lattice
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Lattices at the completions of a Dedekind domain

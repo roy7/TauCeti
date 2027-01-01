@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.Etale
-public import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
+import TauCeti.RingTheory.StrictHenselization.Etale
+import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
 public import Mathlib.FieldTheory.IsSepClosed
+public import TauCeti.RingTheory.StrictHenselization.Algebra
 
 /-!
 # Strict henselization of a field

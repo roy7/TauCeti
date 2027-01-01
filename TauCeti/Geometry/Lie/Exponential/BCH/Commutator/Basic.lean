@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.BCH.Bracket
+import TauCeti.Geometry.Lie.Exponential.BCH.Bracket
 import TauCeti.Topology.Algebra.Lie.Bracket
+public import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Interior
 
 /-!
 # The group commutator in exponential coordinates

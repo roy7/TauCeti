@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous
-public import TauCeti.RepresentationTheory.FDRep.Continuous.Prod
+import TauCeti.RepresentationTheory.FDRep.Continuous.Prod
+public import TauCeti.RepresentationTheory.Continuous.Prod
 
 /-!
 # Product classes in the continuous representation ring

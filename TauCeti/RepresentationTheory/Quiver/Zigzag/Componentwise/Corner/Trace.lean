@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Grading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Grading
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Trace
 import TauCeti.LinearAlgebra.PerfectPairing.Span
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Adjacent
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Perfect trace pairings between signed graded corners

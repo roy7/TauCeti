@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Limits.GeometricPushout
-public import TauCeti.AlgebraicGeometry.LineBundle.Cocycle.Comparison
+import TauCeti.AlgebraicGeometry.LineBundle.Cocycle.Comparison
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.LineBundle.Gluing.Unit
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.CompatibleGluing
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import TauCeti.Algebra.Category.Ring.Pullback.Units
 
 /-!
 # Uniqueness of line-bundle descent on geometric pushouts

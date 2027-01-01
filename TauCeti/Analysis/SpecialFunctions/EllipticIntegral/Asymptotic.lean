@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ModulusDerivative
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ModulusDerivative
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.Trigonometric.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.HalfAngle
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Elementary
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
 
 /-!
 # The complete elliptic integrals near modulus one

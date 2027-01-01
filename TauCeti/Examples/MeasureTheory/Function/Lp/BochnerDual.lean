@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.BochnerDual
+import TauCeti.MeasureTheory.Function.Lp.BochnerDual
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.MeasureTheory.Function.Lp.Linfty.Sigma
+public import TauCeti.MeasureTheory.Function.Holder
 
 /-!
 # Worked checks: the integral pairing of Bochner spaces at its endpoints

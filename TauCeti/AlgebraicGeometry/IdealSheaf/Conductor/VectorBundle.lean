@@ -5,11 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
-public import TauCeti.AlgebraicGeometry.VectorBundle.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
+import TauCeti.AlgebraicGeometry.VectorBundle.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Affine
 import Mathlib.CategoryTheory.Monoidal.Preadditive
 import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cokernel
+import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
+import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
+public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Vector bundles along a finite modification in dimension at most one

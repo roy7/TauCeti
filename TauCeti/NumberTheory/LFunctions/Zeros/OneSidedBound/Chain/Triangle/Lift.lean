@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
+import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Triangle.Forms
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Triangle.Modulus
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.PointDatum.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.OrbitCutoff
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVolume
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.OrbitCutoff
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVolume
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Arrow
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The lifts of the triangles of the theta chain

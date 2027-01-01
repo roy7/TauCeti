@@ -8,6 +8,9 @@ module
 public import TauCeti.LowDimTopology.Bordered.PointedMatchedCircle
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Occupancy
 public import TauCeti.LowDimTopology.Bordered.TypeD
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Type `D` structures over the torus algebra

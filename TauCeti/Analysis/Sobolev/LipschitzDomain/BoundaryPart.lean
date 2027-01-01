@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.AdmissibleBoundaryPart
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Frontier
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Frontier
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
-public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 import TauCeti.Analysis.InnerProductSpace.OfLinearIsometry
 import TauCeti.Analysis.Normed.Module.DiamFrontier
 import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
@@ -19,6 +19,9 @@ import TauCeti.Analysis.Sobolev.W1p.BoundaryPart.Localization
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Compactness
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Boundary parts of a Lipschitz domain: trace characterization and Poincaré–Friedrichs

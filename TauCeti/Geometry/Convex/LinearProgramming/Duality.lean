@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Order.Filter.Extr
-public import TauCeti.Geometry.Convex.Cone.Farkas
+import TauCeti.Geometry.Convex.Cone.Farkas
 import Mathlib.LinearAlgebra.Matrix.DotProduct
 import Mathlib.Tactic.Linarith
+import Mathlib.Algebra.Order.Pi
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Strong duality for standard-form linear programs

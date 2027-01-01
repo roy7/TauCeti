@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Bounded.BaseChange
 public import TauCeti.RingTheory.LaurentSeries.Module.CoefficientWindow
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 import TauCeti.RingTheory.Grassmannian.BaseChange
+public import Mathlib.RingTheory.Grassmannian
 
 /-!
 # Bounded lattices as stable kernels in a scalar-extended coefficient window

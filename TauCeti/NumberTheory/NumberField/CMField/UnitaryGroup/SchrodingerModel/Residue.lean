@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SchrodingerM
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue
 import Mathlib.Analysis.Normed.Ring.Finite
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ModEq
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Residue expansion of a Schrödinger vacuum

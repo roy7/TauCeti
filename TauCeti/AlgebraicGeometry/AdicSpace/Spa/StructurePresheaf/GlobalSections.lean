@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.BaseChange
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Trivial
+import TauCeti.RingTheory.Huber.LocalizationTopology.Trivial
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
 
 /-!
 # Global sections of the presentation limit are `A`

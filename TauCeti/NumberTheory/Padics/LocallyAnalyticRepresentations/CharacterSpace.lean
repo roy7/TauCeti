@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Pi.BlockTuple
-public import TauCeti.LinearAlgebra.Pi.FunLeft
+import TauCeti.LinearAlgebra.Pi.FunLeft
 public import TauCeti.NumberTheory.LocalField.SigmaAnalyticCharacter
 import TauCeti.LinearAlgebra.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dimensions of the Levi-block character spaces of the diagonal torus

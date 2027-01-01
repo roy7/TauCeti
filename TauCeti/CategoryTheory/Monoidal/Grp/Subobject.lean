@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
-public import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.CategoryTheory.Monoidal.Mon
 
 /-!
 # Group structures on subobjects

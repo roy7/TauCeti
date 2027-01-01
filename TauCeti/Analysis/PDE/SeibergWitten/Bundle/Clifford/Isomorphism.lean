@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation
 
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Clifford isomorphism on the self-dual two-forms of a `Spinᶜ` structure

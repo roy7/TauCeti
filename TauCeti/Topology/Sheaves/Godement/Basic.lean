@@ -8,10 +8,13 @@ module
 public import Mathlib.CategoryTheory.Sites.Abelian
 public import Mathlib.Topology.Sheaves.Abelian
 public import TauCeti.CategoryTheory.Abelian.FunctorialResolution
-public import TauCeti.CategoryTheory.Adjunction.Additive
-public import TauCeti.Topology.Sheaves.Skyscraper
-public import TauCeti.Topology.Sheaves.Flasque.Products
+import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.Topology.Sheaves.Skyscraper
+import TauCeti.Topology.Sheaves.Flasque.Products
 import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.Sheaves.Flasque.Locality
+public import Mathlib.Topology.Sheaves.Flasque
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Godement sheaf and the canonical flasque embedding

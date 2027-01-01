@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.RingTheory.MvPolynomial.Cartier
+import TauCeti.RingTheory.MvPolynomial.Cartier
 public import TauCeti.RingTheory.MvPolynomial.Quotient.NormalCrossing
-import TauCeti.RingTheory.MvPolynomial.Quotient.Polystable
+public import TauCeti.RingTheory.MvPolynomial.Quotient.Polystable
+import TauCeti.Data.Finsupp.DivMod
 
 /-!
 # Projection traces for normal-crossing hypersurfaces

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.UniversalCoefficients.FrozenOrder
-public import TauCeti.Algebra.Cluster.Seed.UniversalCoefficients.WordSpecialization
+import TauCeti.Algebra.Cluster.Seed.UniversalCoefficients.FrozenOrder
+import TauCeti.Algebra.Cluster.Seed.UniversalCoefficients.WordSpecialization
+public import TauCeti.Algebra.Cluster.ExchangeData.UniversalCoefficients
+import TauCeti.Algebra.Cluster.Seed.Gauge
+public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
+public import TauCeti.Algebra.Cluster.Seed.Laurent.Chart
 
 /-!
 # Classical polynomial Laurent phenomenon over commutative rings

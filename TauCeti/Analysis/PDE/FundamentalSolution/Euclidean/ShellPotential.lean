@@ -11,6 +11,7 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 
 /-!
 # Newton's theorem for a spherical shell

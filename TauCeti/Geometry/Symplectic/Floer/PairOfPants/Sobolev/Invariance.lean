@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Invariance
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Family
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Invariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Family
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 
 /-!
 # The Fredholm property and index of the pair-of-pants operator do not depend on the core data

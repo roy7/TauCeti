@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.LeafDistribution
+import TauCeti.Probability.Martingale.LeafDistribution
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # The jump factor two in the Davis decomposition is sharp

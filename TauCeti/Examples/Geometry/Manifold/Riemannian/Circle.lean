@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Circle.Spectrum
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Checks for the Laplacian of the circle and of its cyclic quotients

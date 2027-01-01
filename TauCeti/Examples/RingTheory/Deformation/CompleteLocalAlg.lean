@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.RingHoms
-public import TauCeti.RingTheory.Deformation.CompleteLocalAlg
+import TauCeti.RingTheory.Deformation.CompleteLocalAlg
 
 /-!
 # Checks for the complete local coefficient category

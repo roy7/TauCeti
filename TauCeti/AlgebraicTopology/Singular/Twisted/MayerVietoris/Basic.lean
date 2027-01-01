@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.MayerVietoris
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
-public import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
+import TauCeti.Topology.Category.TopCat.Subspace
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The Mayer–Vietoris sequence in singular homology with local coefficients

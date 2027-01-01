@@ -8,7 +8,8 @@ module
 public import Mathlib.FieldTheory.Galois.NormalBasis
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.NumberTheory.LocalField.GaloisAction
-public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Action
 
 /-!
 # Galois-stable lattices from normal bases of local fields

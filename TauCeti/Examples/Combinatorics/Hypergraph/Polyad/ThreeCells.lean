@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.PairColor.Const
+import TauCeti.Combinatorics.Hypergraph.PairColor.Const
 public import TauCeti.Combinatorics.Hypergraph.Polyad.TopRegular
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

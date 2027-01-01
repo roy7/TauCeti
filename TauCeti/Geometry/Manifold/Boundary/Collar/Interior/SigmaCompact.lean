@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Metrizable
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Existence
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
+import TauCeti.Geometry.Manifold.Boundary.Collar.Existence
+import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import Mathlib.Geometry.Manifold.Instances.Real
+public import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The interior inclusion of a sigma-compact smooth manifold

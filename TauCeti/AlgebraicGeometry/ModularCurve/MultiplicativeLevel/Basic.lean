@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
 public import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The multiplicative level problem

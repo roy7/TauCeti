@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Gauge
-public import TauCeti.Analysis.LocallyConvex.Bounded
-public import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Analysis.LocallyConvex.Bounded
+import TauCeti.Topology.Algebra.Group.Neighborhood
 
 /-!
 # The gauge centred at a point

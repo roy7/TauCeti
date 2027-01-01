@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.Coinvariants.Quotient
+import TauCeti.RepresentationTheory.Coinvariants
 
 /-!
 # Coinvariants in stages

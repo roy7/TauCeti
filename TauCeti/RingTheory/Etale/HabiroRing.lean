@@ -9,12 +9,16 @@ public import TauCeti.RingTheory.Etale.FrobeniusLift.Basic
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.PadicHabiroRing
 import TauCeti.Algebra.Algebra.Hom
-import TauCeti.RingTheory.AdicCompletion.Algebra
+public import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.LocalDetection
 import TauCeti.RingTheory.Smooth.Epi
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+import Mathlib.Algebra.Order.Floor.Semifield
+public import TauCeti.Algebra.Algebra.Epi
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The arithmetic Habiro ring of an étale `ℤ`-algebra

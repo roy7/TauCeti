@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.BackAndForth.ExtensionSpectrum
-public import TauCeti.ModelTheory.RelationalConfiguration.ScottHeight
-public import TauCeti.SetTheory.Cardinal.AlephOne
+import TauCeti.ModelTheory.RelationalConfiguration.ScottHeight
+import TauCeti.SetTheory.Cardinal.AlephOne
+public import TauCeti.ModelTheory.Scott.Height
+public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Isolating ranks and the stratification of isomorphism classes

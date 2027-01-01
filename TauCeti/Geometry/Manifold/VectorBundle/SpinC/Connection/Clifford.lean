@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Associated.Principal
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection.Associated
+import TauCeti.Geometry.Manifold.FiberBundle.Associated.Principal
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection.Associated
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
+public import TauCeti.Topology.FiberBundle.Associated.Principal
 
 /-!
 # `Spinᶜ` connections are compatible with the frame connection and Clifford multiplication

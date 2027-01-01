@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Coercive
+import TauCeti.Analysis.InnerProductSpace.Coercive
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # Weight independence of the compactness property

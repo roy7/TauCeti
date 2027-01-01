@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Norm.Endpoints
-public import TauCeti.Probability.RandomSums.CoefficientLaw.Ball
+import TauCeti.Probability.RandomSums.Norm.Endpoints
+import TauCeti.Probability.RandomSums.CoefficientLaw.Ball
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Probability.Moments.Variance
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Localization estimates for random sums

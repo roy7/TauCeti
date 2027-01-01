@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Circle
-public import TauCeti.KnotTheory.PDCode.Planar
+import TauCeti.KnotTheory.PDCode.Planar
 import TauCeti.GroupTheory.Perm.SumCongr
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 import TauCeti.Data.Fin.Basic
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The second Reidemeister move between a circle and an arc

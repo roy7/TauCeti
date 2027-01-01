@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.RepresentationTheory.Continuous.Irreducible
+import TauCeti.RepresentationTheory.Continuous.Irreducible
 public import TauCeti.RepresentationTheory.Continuous.Unitary.UnitarilyEquivalent
-public import TauCeti.RepresentationTheory.Continuous.Unitary.VonNeumann
+import TauCeti.RepresentationTheory.Continuous.Unitary.VonNeumann
 import Mathlib.Algebra.DirectSum.LinearMap
 import Mathlib.Algebra.Module.FunLike
 import Mathlib.Analysis.InnerProductSpace.Spectrum
@@ -19,6 +19,7 @@ import TauCeti.Analysis.VonNeumannAlgebra.Integral
 import TauCeti.RepresentationTheory.Continuous.InvariantComplement
 import TauCeti.RepresentationTheory.Continuous.Unitary.Schur.Basic
 import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
 
 /-!
 # Discrete decomposition of unitary representations with enough compact operators

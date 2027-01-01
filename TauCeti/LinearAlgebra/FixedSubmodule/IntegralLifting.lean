@@ -14,6 +14,7 @@ import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import Mathlib.RingTheory.Flat.Basic
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Flat.Localization
+import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Integral lifting of weak semisimplicity

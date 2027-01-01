@@ -10,6 +10,12 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 -- Proof-only: the examples use Kummer irreducibility and the degree of a rational function.
 import Mathlib.FieldTheory.KummerPolynomial
 import Mathlib.FieldTheory.RatFunc.Degree
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.Algebra.Polynomial.Degree.Operations
 
 /-!
 # Smooth hyperelliptic models

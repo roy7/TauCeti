@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Mihlin.FaceExpansion
+import TauCeti.Analysis.Fourier.Multiplier.Mihlin.FaceExpansion
 import TauCeti.Topology.Instances.Real.CountableCompl
+import TauCeti.MeasureTheory.Integral.FaceExpansion
+public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
+public import Mathlib.Topology.ExtendFrom
 
 /-!
 # Rademacher bounds for dyadic Mihlin traces

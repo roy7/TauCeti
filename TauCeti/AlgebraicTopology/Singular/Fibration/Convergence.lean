@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Skeleton
+public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Exhaustive
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Convergence of the Serre spectral sequence over a CW complex

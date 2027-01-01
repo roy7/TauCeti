@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Complex.Pompeiu.Weak
+import TauCeti.Analysis.Complex.Pompeiu.Weak
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Holder.Localization
 import TauCeti.MeasureTheory.Function.Gluing
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Interior Hölder regularity for the distributional `\bar∂` equation

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
-public import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
+import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The block matrix of the identity type `DA` bimodule

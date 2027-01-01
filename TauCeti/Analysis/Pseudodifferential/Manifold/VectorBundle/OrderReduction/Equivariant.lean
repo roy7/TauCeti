@@ -15,6 +15,9 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Adjoint.
 import TauCeti.Geometry.Lie.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Invariant
 import TauCeti.MeasureTheory.Function.LpSection.Action
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Equivariant order-reducing operators

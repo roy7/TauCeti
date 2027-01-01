@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Basic.Sign.Basic
 public import Mathlib.ModelTheory.Order
-public import TauCeti.ModelTheory.Algebra.Ring.MvPolynomial
-public import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Algebra.Ring.MvPolynomial
+import TauCeti.ModelTheory.Complexity
+public import Mathlib.ModelTheory.Algebra.Ring.Basic
+public import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!
 # Quantifier-free formulas of ordered rings as sign conditions

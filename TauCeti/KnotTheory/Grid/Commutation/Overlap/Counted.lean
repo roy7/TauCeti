@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Marking
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.RectangleMarking
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Marking
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.RectangleMarking
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Marking
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.RectangleMarking
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Marking
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.RectangleMarking
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Right
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Counted overlap recuts for grid commutation

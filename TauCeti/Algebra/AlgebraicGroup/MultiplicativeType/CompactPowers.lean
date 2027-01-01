@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Module.Basic
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Analysis.Normed.Field.ZPowers
 import TauCeti.Topology.Algebra.PointTopology.Bounded
 

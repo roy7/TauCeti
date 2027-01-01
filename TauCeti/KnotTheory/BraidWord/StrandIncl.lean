@@ -7,9 +7,11 @@ module
 
 public import TauCeti.KnotTheory.BraidWord.PDCode
 public import TauCeti.KnotTheory.PDCode.Circle
-public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 import TauCeti.Data.List.Rotate
 import TauCeti.KnotTheory.BraidWord.Components
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The closure of a braid word with an added uncrossed strand

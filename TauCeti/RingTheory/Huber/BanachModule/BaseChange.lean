@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.RingTheory.Huber.BanachModule.SplitExact
+import TauCeti.RingTheory.Huber.BanachModule.SplitExact
+public import TauCeti.RingTheory.Huber.BanachModule.CompletedTensor
+public import Mathlib.Algebra.Exact.Basic
 
 /-!
 # Symmetry and scalar extension for completed tensor products

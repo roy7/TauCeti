@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import TauCeti.Algebra.Lie.DirectSum
+import TauCeti.Algebra.Lie.DirectSum
 public import TauCeti.LinearAlgebra.Projection
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.DirectSum
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # An internal direct sum of Lie submodules is an external one

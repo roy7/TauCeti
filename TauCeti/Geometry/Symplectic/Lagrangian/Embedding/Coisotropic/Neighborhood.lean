@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.PrescribedDerivative
-public import TauCeti.Geometry.Symplectic.Lagrangian.Presymplectic
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal
+import TauCeti.Geometry.Symplectic.Manifold.PrescribedDerivative
+import TauCeti.Geometry.Symplectic.Lagrangian.Presymplectic
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Riemannian
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Topology.Algebra.Module.BilinearForm
@@ -17,6 +17,10 @@ import TauCeti.Geometry.Manifold.TubularNeighborhood.PrescribedDifferential
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coisotropic embedding theorem

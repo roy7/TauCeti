@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteLocal
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.InfiniteLocal
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteLocal
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.InfiniteLocal
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.ArtinMap
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ComplexConjugation
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.Factorization
+import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.Factorization
 public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
 
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Kernel
@@ -18,6 +18,11 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.Tower.Absolute
 import TauCeti.NumberTheory.LocalField.Unramified.Character
 import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.GeometricArtinMap
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Idele class characters attached to continuous Galois characters

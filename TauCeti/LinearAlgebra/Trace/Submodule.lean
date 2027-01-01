@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Trace.Exact
+import TauCeti.LinearAlgebra.Trace.Exact
 import Mathlib.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.Submodule.InfSup
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Traces on spanning and complementary invariant submodules

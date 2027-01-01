@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.RingTheory.LaurentSeries.Level.Kummer
-public import TauCeti.RingTheory.LaurentSeries.Level.Trace
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.AlgClosure
+import TauCeti.RingTheory.LaurentSeries.Level.Kummer
+import TauCeti.RingTheory.LaurentSeries.Level.Trace
+import TauCeti.RingTheory.LaurentSeries.Puiseux.AlgClosure
+public import TauCeti.RingTheory.LaurentSeries.Level.Basis
 
 /-!
 # Finite extensions of the Laurent-series field

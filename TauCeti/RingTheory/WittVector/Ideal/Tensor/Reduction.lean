@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.Ideal.Reduction
-public import TauCeti.RingTheory.WittVector.BaseChange
+import TauCeti.RingTheory.WittVector.BaseChange
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Algebra.Regular.ReductionMod
 import TauCeti.LinearAlgebra.TensorProduct.Rearrange

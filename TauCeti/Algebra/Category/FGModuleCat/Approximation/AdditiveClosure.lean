@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Approximation
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Approximation
+import TauCeti.Algebra.Category.FGModuleCat.Approximation
+import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Approximation
 import TauCeti.RingTheory.Artinian.FiniteLength
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Functorial finiteness of additive closures of finite modules

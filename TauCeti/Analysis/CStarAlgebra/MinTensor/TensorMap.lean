@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Unital
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Tensor products of star homomorphisms from star algebras into C*-algebras

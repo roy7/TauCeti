@@ -13,6 +13,7 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.ODE.Wronskian
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy–Euler equation in normal form

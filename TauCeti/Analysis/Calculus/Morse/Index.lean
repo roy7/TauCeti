@@ -10,12 +10,15 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.QuadraticForm.Real
 public import TauCeti.Analysis.Calculus.Morse.Basic
 public import TauCeti.LinearAlgebra.Matrix.Signature
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.Analysis.Calculus.FDeriv.QuadraticMap
 import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.LinearAlgebra.QuadraticForm.Real
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.QuadraticForm.Prod
 
 /-!
 # The Morse index

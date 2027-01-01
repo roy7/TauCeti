@@ -11,6 +11,8 @@ public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelC
 import TauCeti.Algebra.Polynomial.Splits
 import TauCeti.NumberTheory.MulChar.ThetaChar.MulEquiv
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Twist
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Linear-factor decomposition for Green's `labelChar`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
+import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
 public import TauCeti.Analysis.Matrix.Scatter
 
 import TauCeti.Analysis.Matrix.EuclideanLin

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.RankTwo
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.RankTwo
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame.Orthonormal
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Connection forms of two positively oriented frames of a surface

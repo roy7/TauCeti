@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.StalkDifferentials
-public import TauCeti.AlgebraicGeometry.VectorBundle.Reduced
+import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.StalkDifferentials
+import TauCeti.AlgebraicGeometry.VectorBundle.Reduced
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Stalk
+public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Uniqueness of locally free quotients of the differentials

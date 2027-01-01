@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.OperatorSpace.Concrete
+import TauCeti.Analysis.CStarAlgebra.OperatorSpace.Concrete
 import TauCeti.Analysis.CStarAlgebra.Matrix.Rectangular
+public import TauCeti.Analysis.CStarAlgebra.OperatorSpace.Basic
 
 /-!
 # Entrywise supremum norms are not an operator space structure

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Conductor
-public import TauCeti.RingTheory.Ideal.Conductor
+import TauCeti.RingTheory.Ideal.Conductor
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Primes and residue rings away from the conductor of an order

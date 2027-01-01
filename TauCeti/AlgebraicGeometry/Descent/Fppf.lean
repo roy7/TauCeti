@@ -8,11 +8,12 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.MorphismProperty.Representable
-public import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.Cover.Sigma
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.MorphismProperty.Local
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Finite locally free morphisms satisfy fppf descent

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Basic
-public import TauCeti.RingTheory.Polynomial.ScaleRoots
-public import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import TauCeti.RingTheory.Polynomial.ScaleRoots
+import TauCeti.FieldTheory.Finite.Minpoly.Orbit
 
 /-!
 # Roots of primitive polynomials

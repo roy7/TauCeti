@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Convex.PolyhedralCochain.Boundary
 import TauCeti.Analysis.Convex.Exposed
 import TauCeti.Analysis.Convex.Polyhedron.Face.Ridge
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import TauCeti.LinearAlgebra.Alternating.Curry
 
 /-!
 # Cancellation at polyhedral ridges

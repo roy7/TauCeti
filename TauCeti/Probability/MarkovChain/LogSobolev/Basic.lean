@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
 public import TauCeti.Probability.MarkovChain.DirichletForm
 
 import Mathlib.Basic.Real.Pointwise
 import TauCeti.MeasureTheory.Integral.Entropy.Perturbation
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
 
 /-!
 # The finite-chain logarithmic Sobolev constant

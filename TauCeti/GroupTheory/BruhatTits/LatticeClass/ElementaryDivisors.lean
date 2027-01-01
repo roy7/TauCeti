@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors
 public import TauCeti.GroupTheory.BruhatTits.LatticeClass
 import TauCeti.GroupTheory.BruhatTits.LatticeClass.Tree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elementary divisors of representatives of lattice classes

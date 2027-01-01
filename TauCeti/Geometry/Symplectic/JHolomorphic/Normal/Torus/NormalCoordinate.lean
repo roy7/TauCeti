@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Tube
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.PontryaginThom.TubeCoord
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Chart
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal coordinate of a framed pseudoholomorphic torus

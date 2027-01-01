@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.NormTwoShell.FixedBasis
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Bracket coordinates of signed root orbits

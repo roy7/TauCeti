@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import Mathlib.LinearAlgebra.Matrix.Action
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Submodule.CardFinrank
+import TauCeti.LinearAlgebra.Submodule.CardFinrank
 
 import Mathlib.GroupTheory.Index
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
@@ -16,6 +16,10 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.GeneralLinearGroup.SubmoduleOrbit
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 import TauCeti.LinearAlgebra.Pi.Coordinates
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The action of `GL_n(k)` on the subspaces of `kⁿ`

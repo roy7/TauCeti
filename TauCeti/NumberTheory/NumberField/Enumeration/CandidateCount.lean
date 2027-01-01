@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Enumeration.CoeffBound
+import TauCeti.NumberTheory.NumberField.Enumeration.CoeffBound
 import Mathlib.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Polynomial.Card.BoundedCoeff
 import TauCeti.Data.Int.Interval
+public import TauCeti.NumberTheory.NumberField.Enumeration.T2
 
 /-!
 # Counting monic integer polynomials of bounded T₂

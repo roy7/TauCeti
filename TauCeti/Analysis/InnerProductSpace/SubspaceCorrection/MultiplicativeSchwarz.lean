@@ -9,6 +9,10 @@ public import TauCeti.Analysis.InnerProductSpace.SubspaceCorrection.AbstractSchw
 public import TauCeti.Analysis.InnerProductSpace.SubspaceCorrection.Sweep
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The multiplicative Schwarz method

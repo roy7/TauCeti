@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Basic
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Presentation
-public import TauCeti.RepresentationTheory.LeftRegular
+import TauCeti.RepresentationTheory.LeftRegular
 public import TauCeti.RepresentationTheory.RestrictScalars
 
 /-!

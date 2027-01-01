@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Gauge
-public import TauCeti.Topology.PL.FiniteInf
+import TauCeti.Analysis.Convex.Polyhedron.Gauge
+import TauCeti.Topology.PL.FiniteInf
 import Mathlib.Tactic.TypeStar
 import TauCeti.Topology.Algebra.ContinuousAffineEquiv
 import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Analysis.Convex.Gauge.Finite
+public import TauCeti.Topology.PL.Map
+public import Mathlib.Analysis.Convex.Gauge
 
 /-!
 # Piecewise-linear gauges of convex polyhedra

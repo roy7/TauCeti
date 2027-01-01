@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Parameters
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.DifferentSize
+import TauCeti.NumberTheory.NumberField.Cyclotomic.DifferentSize
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Archimedean different bounds in the quadratic cyclotomic tower

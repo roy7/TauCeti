@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.Metric
+import TauCeti.Analysis.SierpinskiGasket.Metric
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.SierpinskiGasket.Energy.Limit
 
 /-!
 # Continuous representatives of functions of finite energy on the Sierpiński gasket

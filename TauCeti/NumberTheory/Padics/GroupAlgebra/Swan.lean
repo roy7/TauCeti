@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.GroupAlgebra.Rational
+import TauCeti.NumberTheory.Padics.GroupAlgebra.Rational
 import Mathlib.Algebra.Module.Projective
 import Mathlib.NumberTheory.Padics.RingHoms
 import Mathlib.RepresentationTheory.Basic
@@ -22,6 +22,10 @@ import TauCeti.RepresentationTheory.OfModule
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Jacobson.Semiprimary
 import TauCeti.RingTheory.Semisimple.Multiplicity
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+public import Mathlib.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Swan's theorem for `ℤ_p[G]`

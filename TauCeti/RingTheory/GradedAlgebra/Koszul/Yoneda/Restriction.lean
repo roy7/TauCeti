@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Relations
-public import TauCeti.RingTheory.GradedAlgebra.Koszul.HomogeneousRelations
+import TauCeti.RingTheory.GradedAlgebra.Koszul.HomogeneousRelations
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.Quadratic
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.RightDual
 import TauCeti.Algebra.Module.GradedModule.Bottom
+public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restriction to quadratic relations

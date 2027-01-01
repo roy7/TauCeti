@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.Flat.Equalizer
 public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.RingTheory.Flat.TensorProduct
+import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.RingTheory.Flat.Jacobson
 import TauCeti.RingTheory.Flat.LocalCriterion

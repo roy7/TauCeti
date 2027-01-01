@@ -5,12 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.SpecialFiber
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
-public import TauCeti.LinearAlgebra.Matrix.NegSemidef
+import TauCeti.AlgebraicGeometry.IntersectionNumber.SpecialFiber
+import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
+import TauCeti.LinearAlgebra.Matrix.NegSemidef
 import TauCeti.AlgebraicGeometry.SpecialFiber.Weight
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.Topology.Connected.Basic
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Divisor
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+public import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The intersection matrix of the special fibre of a regular model

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.InducedMap.Kac
+import TauCeti.Dynamics.Ergodic.InducedMap.Kac
+public import TauCeti.Dynamics.Ergodic.ReturnTime
 
 /-!
 # Return depth

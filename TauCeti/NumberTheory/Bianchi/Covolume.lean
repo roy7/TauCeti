@@ -7,12 +7,18 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume
-public import TauCeti.NumberTheory.Bianchi.Component
+import TauCeti.NumberTheory.Bianchi.Component
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.CatalanConstant
 import TauCeti.NumberTheory.Bianchi.GaussianDomain
 import TauCeti.NumberTheory.Bianchi.Discrete
 import TauCeti.NumberTheory.Bianchi.Index
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+public import TauCeti.NumberTheory.Bianchi.GeneralLinear
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Distance
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Hyperbolic covolumes of Bianchi components

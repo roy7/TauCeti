@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.LocalRing.TangentCone
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.RingTheory.Ideal.Cotangent.Span
 import TauCeti.RingTheory.ReesAlgebra.FiberCone
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Reductions of the maximal ideal and the tangent cone

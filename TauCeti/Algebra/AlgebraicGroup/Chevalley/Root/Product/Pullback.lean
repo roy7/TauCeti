@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Product.ClosedImmersion
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Pullback of functions along an ordered root product

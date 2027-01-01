@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Surface.Orientation.MappingClass
-public import TauCeti.GroupTheory.Index.Two
+import TauCeti.GroupTheory.Index.Two
 
 /-!
 # Orientation-preserving mapping classes have index at most two

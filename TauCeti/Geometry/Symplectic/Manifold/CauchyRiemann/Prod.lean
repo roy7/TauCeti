@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Naturality
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Geometry.Manifold.ExtChartAt.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Prod
 import TauCeti.Geometry.Symplectic.JHolomorphic.Prod.Linearization
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod.Chart
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator of a curve in a product

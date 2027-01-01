@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.Basic
 public import Mathlib.RingTheory.PowerSeries.Trunc
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-!
 # Unbounded bigraded Ext Poincaré power series

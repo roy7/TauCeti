@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Basic
-public import TauCeti.RingTheory.PowerSeries.Exp.Transcendental
+import TauCeti.RingTheory.PowerSeries.Exp.Transcendental
 import TauCeti.RingTheory.Kaehler.Transcendental
 import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.RingTheory.LaurentSeries.ContinuousDerivation
+public import Mathlib.RingTheory.PowerSeries.Exp
 
 /-!
 # A nonzero algebraic differential killed by passage to continuous one-forms

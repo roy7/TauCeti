@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Comparison
+import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Comparison
 public import TauCeti.CategoryTheory.Bicategory.Adj.Functor
+public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Pseudofunctor
 
 /-!
 # Equivalence of categories of represented adjunctions

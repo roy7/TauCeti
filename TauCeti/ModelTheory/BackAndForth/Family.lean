@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.ModelTheory.ElementaryMaps
-public import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.ModelTheory.PartialEquiv
+public import Mathlib.ModelTheory.PartialEquiv
 
 /-!
 # Back-and-forth families

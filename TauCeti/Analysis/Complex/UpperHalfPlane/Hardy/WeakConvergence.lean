@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
 import TauCeti.Analysis.Complex.Conformal.Vitali
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.LocallyBounded
 import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Function.Holder
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Weak convergence in Hardy spaces of the upper half-plane

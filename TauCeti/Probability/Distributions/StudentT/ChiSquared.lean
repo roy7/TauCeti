@@ -5,12 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Real
-public import TauCeti.Probability.Distributions.FisherSnedecor.ChiSquared
-public import TauCeti.Probability.Distributions.Gaussian.ChiSquared
-public import TauCeti.Probability.Distributions.StudentT.Cdf
+import TauCeti.MeasureTheory.Measure.Real
+import TauCeti.Probability.Distributions.FisherSnedecor.ChiSquared
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+import TauCeti.Probability.Distributions.StudentT.Cdf
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Probability.Distributions.FisherSnedecor.Cdf
+public import TauCeti.Probability.Distributions.FisherSnedecor.Basic
+public import TauCeti.Probability.Distributions.StudentT.Basic
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import TauCeti.Probability.Cdf
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Student t laws as Gaussian--chi-squared ratios

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GraphOfGroups.Britton
+import TauCeti.GroupTheory.GraphOfGroups.Britton
 public import TauCeti.GroupTheory.GraphOfGroups.Cyclic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 

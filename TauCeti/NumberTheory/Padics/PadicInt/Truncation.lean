@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.Topology.ContinuousMap.Compact
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # Truncations of `p`-adic integers as continuous maps

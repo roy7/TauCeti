@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
-public import TauCeti.Geometry.Lie.Tangent.Differential
+import TauCeti.Geometry.Lie.Tangent.Differential
 public import TauCeti.Geometry.Manifold.Instances.Unitary
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
 import TauCeti.Geometry.Lie.Covering
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The special orthogonal carrier as an open Lie subgroup of `O(n)`

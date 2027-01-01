@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.GFinite
 
 import TauCeti.Geometry.Lie.Representation
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+public import TauCeti.RepresentationTheory.Continuous.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # `G`-finite vectors are smooth

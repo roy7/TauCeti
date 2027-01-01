@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Filter.AtTopBot.Basic
-public import TauCeti.Algebra.BigOperators.Expect
-public import TauCeti.Algebra.Order.BigOperators.Expect
+import TauCeti.Algebra.BigOperators.Expect
+import TauCeti.Algebra.Order.BigOperators.Expect
 import Mathlib.Algebra.Module.Basic
+public import Mathlib.Algebra.BigOperators.Expect
+public import Mathlib.Algebra.Order.Module.Defs
 
 /-!
 # Block averages of a process

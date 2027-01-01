@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.UniversalCoefficient.Dual
 public import TauCeti.LowDimTopology.Instanton.ReducedHomology
+public import TauCeti.Algebra.Homology.Embedding.Neg
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 
 /-!
 # Frøyshov's cohomological reducible maps and their dual

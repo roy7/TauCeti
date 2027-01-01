@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.Order.Monotone.Basic
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Martingales with vanishing quadratic variation

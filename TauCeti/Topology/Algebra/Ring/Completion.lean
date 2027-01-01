@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
-public import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.Topology.Algebra.Ring.Ideal
+public import Mathlib.Topology.Algebra.UniformRing
+public import Mathlib.RingTheory.Ideal.Maps
 
 /-!
 # Closed proper ideals survive completion

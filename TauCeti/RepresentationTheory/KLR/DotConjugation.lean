@@ -11,6 +11,7 @@ import TauCeti.Algebra.NilHecke.DotConjugation
 import TauCeti.Algebra.Polynomial.Semiconj
 import Mathlib.Algebra.Polynomial.Smeval
 import Mathlib.Tactic.NoncommRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Moving dots across a crossing in a quiver Hecke algebra

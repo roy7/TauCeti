@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.ThreeOne
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Dirac representation of the Lorentzian Clifford algebra

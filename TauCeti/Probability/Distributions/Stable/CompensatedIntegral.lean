@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
+import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
 import TauCeti.Data.Real.Truncation
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Integrability of the compensated stable characteristic kernel

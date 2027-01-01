@@ -10,6 +10,12 @@ public import TauCeti.RingTheory.Perfectoid.BDeRham.Valuation
 
 import TauCeti.RingTheory.Ideal.KerRingEquiv
 import TauCeti.RingTheory.Perfectoid.BDeRham.Thickening
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.PTypical
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+public import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The completed local period ring over `ℤ_p`

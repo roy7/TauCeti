@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Error
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.FloerOperator
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The pre-gluing error of the pre-glued composition in `L²`

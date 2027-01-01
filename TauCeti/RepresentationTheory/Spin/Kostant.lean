@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Isotypic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Isotypic
 public import TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction
 
 import TauCeti.Algebra.Lie.CartanExists
@@ -17,6 +17,19 @@ import TauCeti.Algebra.Lie.Weights.Rank
 import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.RepresentationTheory.Spin.Irreducible
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.LeftRegular
+import TauCeti.Algebra.Lie.HighestWeight.Isotypic
+public import TauCeti.Algebra.Lie.Multiplicity
+public import TauCeti.Algebra.Lie.Isotypic
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
+public import Mathlib.Algebra.Lie.Rank
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.Algebra.Lie.DirectSum
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Kostant's isotypy theorem for the spinor module

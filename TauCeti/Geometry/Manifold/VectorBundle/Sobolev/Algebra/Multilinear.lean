@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Normed.Module.Multilinear.IteratedApply
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap.Apply
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteSpan
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Duality
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+public import TauCeti.Topology.Algebra.Module.Submodule
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multilinear maps on Bessel-potential spaces of sections

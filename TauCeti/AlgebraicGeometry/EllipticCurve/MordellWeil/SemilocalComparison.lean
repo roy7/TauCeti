@@ -8,8 +8,13 @@ module
 public import Mathlib.NumberTheory.NumberField.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.LocalCondition
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SelmerGroupA
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SquarefreeDiscriminant
-public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SquarefreeDiscriminant
+import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+import Mathlib.RingTheory.Henselian
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # The semilocal comparison of `2`-descent at the finite places

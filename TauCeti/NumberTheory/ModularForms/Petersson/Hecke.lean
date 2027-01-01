@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
-public import TauCeti.NumberTheory.ModularForms.Petersson.Trace
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+import TauCeti.NumberTheory.ModularForms.Petersson.Trace
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Trace
+public import TauCeti.NumberTheory.ModularForms.Petersson.FiniteIndex
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
 
 /-!
 # The Petersson adjoint of the Hecke operators `Tₙ` at indices prime to the level

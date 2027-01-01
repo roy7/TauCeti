@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.SimpleCoordinates
 import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.RankTwo
 import Mathlib.Algebra.DualNumber
+import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Simple-root coordinate checks in ranks one and two

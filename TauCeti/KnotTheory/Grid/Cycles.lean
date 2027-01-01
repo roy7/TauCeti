@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.BasicCycles
-public import TauCeti.KnotTheory.Grid.SmallGrid.Differential
-public import TauCeti.KnotTheory.Grid.Chain.Cardinality
+import TauCeti.KnotTheory.Grid.SmallGrid.Differential
+import TauCeti.KnotTheory.Grid.Chain.Cardinality
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Small-grid cycles and boundaries for the fully blocked grid differential

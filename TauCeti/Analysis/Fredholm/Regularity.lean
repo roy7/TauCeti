@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LinearMap.Index
-public import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Analysis.Fredholm.ClosedRange
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Quotient.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Fredholm operators on a scale of spaces and regularity

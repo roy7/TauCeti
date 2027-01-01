@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnimodularHermitian
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # Orthonormal frames over the integral finite adeles, trivial at given places

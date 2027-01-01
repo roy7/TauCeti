@@ -8,6 +8,7 @@ module
 public import TauCeti.Examples.LinearAlgebra.RootSystem.HodgeInvariants
 public import TauCeti.LinearAlgebra.RootSystem.NewtonOrbit
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.RationalWeylGroup
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Chamber
 
 /-!
 # Checks for the dominance order on Newton orbits

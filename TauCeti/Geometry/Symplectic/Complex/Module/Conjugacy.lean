@@ -14,7 +14,8 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.LinearAlgebra.TotallyReal.Frame
-import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real-linear complex structures are conjugate to multiplication by `i`

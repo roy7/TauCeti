@@ -7,14 +7,19 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
+import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
 public import TauCeti.Combinatorics.SimpleGraph.LeafCount
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.Combinatorics.SimpleGraph.Basic
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ExtensionWitness
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.NeighborSet
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moments of the vertices of degree one in `G(V, p)`

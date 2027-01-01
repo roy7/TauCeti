@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.LubinTate.UniversalCover
-public import TauCeti.RingTheory.FormalGroup.Module.UniversalCover.Lift
-public import TauCeti.RingTheory.WittVector.Ramified.Complete
+import TauCeti.RingTheory.FormalGroup.LubinTate.UniversalCover
+import TauCeti.RingTheory.FormalGroup.Module.UniversalCover.Lift
+import TauCeti.RingTheory.WittVector.Ramified.Complete
 public import TauCeti.RingTheory.WittVector.Ramified.Twisted.Teichmuller
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import TauCeti.RingTheory.FormalGroup.Module.Point
+public import TauCeti.RingTheory.FormalGroup.LubinTate.FormalModule
 
 /-!
 # The Lubin–Tate Teichmüller lift

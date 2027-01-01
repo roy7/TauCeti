@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Triangulated.Opposite.Pretriangulated
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.LeftExact
+import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.LeftExact
 
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import TauCeti.CategoryTheory.Triangulated.WeakCokernels
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
 
 /-!
 # Flat modules over pretriangulated categories

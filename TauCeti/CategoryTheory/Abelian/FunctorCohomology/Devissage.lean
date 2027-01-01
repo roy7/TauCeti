@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Devissage
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.FlatPresentation
+import TauCeti.CategoryTheory.Abelian.Devissage
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.FlatPresentation
 
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Category.Grp.Adjunctions
+public import TauCeti.Logic.Function.BijectiveUpTo
+import Mathlib.Algebra.Category.Grp.Abelian
+public import Mathlib.Algebra.Category.Grp.Colimits
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Dévissage from corepresentable functors on `C ⥤ AddCommGrpCat`

@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.MulSect
 import all TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.HigherCohomology
 import all TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.LaurentCech
 import all TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.TopDual
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 
 /-!
 # Duality for the top cohomology of the twisting sheaves on projective space

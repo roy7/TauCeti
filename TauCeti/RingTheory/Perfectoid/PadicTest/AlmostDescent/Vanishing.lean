@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfect.AlmostDescent.FaithfullyFlat
-public import TauCeti.RingTheory.Perfect.AlmostDescent.Points
+import TauCeti.RingTheory.Perfect.AlmostDescent.FaithfullyFlat
+import TauCeti.RingTheory.Perfect.AlmostDescent.Points
 public import TauCeti.RingTheory.Perfect.AlmostDescent.Valuation
-public import TauCeti.RingTheory.Perfectoid.PadicTest.ValuationCover
+import TauCeti.RingTheory.Perfectoid.PadicTest.ValuationCover
 import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
 import TauCeti.RingTheory.Perfectoid.PreTilt.MaximalIdeal
 import TauCeti.RingTheory.Valuation.IdempotentMaximalIdeal
 
 import TauCeti.Algebra.CharP.Lemmas
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
+import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.CategoryTheory.Monad.Limits
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vanishing of relative almost cohomology for surjections on tilt points

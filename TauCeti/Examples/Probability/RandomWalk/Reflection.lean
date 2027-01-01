@@ -6,6 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomWalk.Reflection
+public import Mathlib.Data.Int.Notation
+public import Mathlib.Data.Nat.Notation
+import TauCeti.Probability.RandomWalk.Endpoints
+import TauCeti.Analysis.Real.Pi.Wallis
+import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Moments.Basic
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
+import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.MeasureTheory.Function.Monotone
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.Order.Interval.Set.UnorderedInterval
+import TauCeti.Probability.Cdf
 
 /-!
 # Examples: the reflection principle and the killed walk

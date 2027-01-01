@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Functor
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.TransverseZero
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Untwist
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Functor
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.TransverseZero
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Untwist
+import TauCeti.Topology.VectorBundle.Trivialization
 public import TauCeti.Topology.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # A smooth line bundle is the bundle of a divisor

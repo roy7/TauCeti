@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Cycle.Reversal
+import TauCeti.GroupTheory.Perm.Cycle.Reversal
+import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Two involutions reverse the cycle of a fixed point

@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.RingTheory.MvPowerSeries.Basic
 public import Mathlib.RingTheory.Smooth.AdicCompletion
-public import TauCeti.Algebra.Module.SpanRank
-public import TauCeti.RingTheory.Smooth.Field
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.RingTheory.Smooth.Field
 import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
 
 /-!

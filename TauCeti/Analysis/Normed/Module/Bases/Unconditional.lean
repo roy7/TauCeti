@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
-public import TauCeti.Analysis.Normed.Module.Bases.Basic
+import TauCeti.Analysis.Normed.Module.Bases.Basic
 public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Multiplier
+import TauCeti.Analysis.Normed.Module.BoundedCoefficients
+public import Mathlib.Analysis.Normed.Module.Bases
 
 /-!
 # Rearrangements and coordinate multipliers of unconditional bases

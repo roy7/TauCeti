@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
-public import TauCeti.Algebra.Homology.Contraction.Linear.TensorProduct
-public import TauCeti.Algebra.Homology.DG.Twisted.AcyclicHomotopy
-public import TauCeti.Algebra.MonoidAlgebra.Prod
+import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
+import TauCeti.Algebra.Homology.Contraction.Linear.TensorProduct
+import TauCeti.Algebra.Homology.DG.Twisted.AcyclicHomotopy
+import TauCeti.Algebra.MonoidAlgebra.Prod
 public import TauCeti.Algebra.MonoidAlgebra.TensorProduct
+public import TauCeti.Algebra.Homology.DG.Twisted.Complex
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Acyclicity of tensor products of twisted complexes over group algebras

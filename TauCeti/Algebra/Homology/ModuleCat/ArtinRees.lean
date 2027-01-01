@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.RingTheory.AdicCompletion.Exactness
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.RingTheory.AdicCompletion.Exactness
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.Noetherian.Defs
+public import Mathlib.Algebra.Algebra.Operations
 
 /-!
 # The Artin–Rees lemma for homology classes

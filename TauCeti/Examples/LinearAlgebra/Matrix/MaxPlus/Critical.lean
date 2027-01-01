@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
+import TauCeti.Examples.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.Examples.LinearAlgebra.Matrix.MaxPlus.Cyclicity
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
 
 /-!
 # Examples for the critical graph and the eigenspace

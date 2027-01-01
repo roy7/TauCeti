@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Addable
-public import TauCeti.Combinatorics.Young.Schensted.KnuthEquiv
+import TauCeti.Combinatorics.Young.Schensted.KnuthEquiv
 public import TauCeti.Combinatorics.Young.Schensted.Shape
 
 import TauCeti.Data.List.Sort
 import TauCeti.Data.Multiset.Count.LE
+public import TauCeti.Combinatorics.Words.Plactic
+public import TauCeti.Combinatorics.Young.RobinsonSchensted
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The shape of the insertion tableau of a word

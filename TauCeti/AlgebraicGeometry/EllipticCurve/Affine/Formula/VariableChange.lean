@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Formula
 
 /-!
 # The affine group-law formulae under a change of variables

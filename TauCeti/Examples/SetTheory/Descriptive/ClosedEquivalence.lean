@@ -7,6 +7,8 @@ module
 
 import TauCeti.SetTheory.Descriptive.ClosedEquivalence
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Classifying closed equivalence relations

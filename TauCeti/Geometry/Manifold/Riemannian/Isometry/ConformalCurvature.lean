@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Weyl.Integrability
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
 import TauCeti.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # Conformal curvature tensors under local Riemannian isometries

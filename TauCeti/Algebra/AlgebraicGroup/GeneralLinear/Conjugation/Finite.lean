@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Chevalley
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Chevalley
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.RingTheory.Finiteness.Comp
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Basic
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Finiteness of class functions along closed immersions into `GLₙ`

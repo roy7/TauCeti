@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
-public import TauCeti.CategoryTheory.Action.Basic
+import TauCeti.CategoryTheory.Action.Basic
+public import Mathlib.CategoryTheory.Action.Concrete
 
 /-!
 # The left regular `G`-set is projective

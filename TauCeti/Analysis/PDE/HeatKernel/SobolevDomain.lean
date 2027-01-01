@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.Generator
-public import TauCeti.Analysis.Sobolev.BesselPotential.Basic
+import TauCeti.Analysis.PDE.HeatKernel.Generator
+import TauCeti.Analysis.Sobolev.BesselPotential.Basic
 import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.LpLaplacian
 import TauCeti.Analysis.PDE.Regularity.Hessian.IntegrableLaplacian
@@ -16,6 +16,12 @@ import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.ClosedGraph
 import TauCeti.Analysis.Sobolev.Wkp.Laplacian
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+public import Mathlib.Analysis.Distribution.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The domain of the heat generator is the Sobolev space `W^{2,p}`

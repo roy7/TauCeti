@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.NormalOperator
+import TauCeti.Analysis.InnerProductSpace.NormalOperator
 import Mathlib.Algebra.Module.Submodule.EqLocus
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Interpolation
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Joint spectral projections in a generated algebra

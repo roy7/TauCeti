@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Layer.Inflation
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.InflationRestriction
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 
 /-!
 # The local invariant of a finite normal layer of the units formation

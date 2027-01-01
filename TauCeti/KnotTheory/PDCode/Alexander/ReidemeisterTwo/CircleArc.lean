@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.Alexander.Invariance
+import TauCeti.KnotTheory.PDCode.Alexander.Invariance
 public import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Clasp
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Basic
+public import TauCeti.KnotTheory.PDCode.Alexander.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander module under the second Reidemeister move between an arc and a circle

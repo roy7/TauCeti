@@ -11,6 +11,7 @@ import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
 import TauCeti.Geometry.Manifold.ContMDiff.Sigma
 import TauCeti.Geometry.Manifold.Sard.Meagre
+import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Subsets covered by smooth images of lower-dimensional manifolds

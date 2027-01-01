@@ -14,6 +14,8 @@ import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.CategoryTheory.Sites.Over.Basic
 import TauCeti.CategoryTheory.Sites.Whiskering
 import TauCeti.GroupTheory.GroupAction.Free
+public import Mathlib.CategoryTheory.Monoidal.Mon
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Sheaves of sets with an action of a sheaf of groups

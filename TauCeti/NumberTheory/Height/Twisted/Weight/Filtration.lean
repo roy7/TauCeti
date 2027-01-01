@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Extreme
+import TauCeti.Analysis.Convex.Extreme
 public import TauCeti.NumberTheory.Height.Twisted.Weight.Slope
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.Order.Interval.Set.Subdivision
+public import Mathlib.Analysis.Convex.Extreme
 
 /-!
 # The Harder--Narasimhan filtration of a weighted system of linear forms

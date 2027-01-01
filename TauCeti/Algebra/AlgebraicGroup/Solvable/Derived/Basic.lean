@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Solvability and the derived closed subgroup

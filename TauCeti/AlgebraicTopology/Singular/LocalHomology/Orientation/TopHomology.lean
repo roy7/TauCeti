@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Character
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Character
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
 
 /-!
 # The integral top homology of a nonorientable manifold

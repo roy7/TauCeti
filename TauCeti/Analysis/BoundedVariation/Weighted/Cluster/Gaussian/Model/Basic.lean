@@ -14,6 +14,8 @@ import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Topology.Order.OrderClosed
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Canonical Gaussian model clusters

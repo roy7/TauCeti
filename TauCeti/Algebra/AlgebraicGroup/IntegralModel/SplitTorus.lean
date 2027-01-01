@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.DiagonalizableGroup
+import TauCeti.Algebra.AlgebraicGroup.IntegralModel.DiagonalizableGroup
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Reductive
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Reductive.Over
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Reductive.Over
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The standard integral model of a split torus

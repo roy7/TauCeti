@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 public import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.Topology.FiberBundle.MapFiber
 import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth fibre bundles given by their total space

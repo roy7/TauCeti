@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Countable
-public import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.BackAndForth.Presentation
+public import TauCeti.ModelTheory.BackAndForth.PotentialIso
+import TauCeti.ModelTheory.PartialEquiv
+public import TauCeti.ModelTheory.BackAndForth.TupleSystem
 
 /-!
 # Potential isomorphism and all back-and-forth levels

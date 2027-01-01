@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.Basic
-public import TauCeti.NumberTheory.ModularForms.CharacterDecomp
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.ModularForms.CharacterDecomp
 public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
-public import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # The old and new subspaces at a fixed nebentypus

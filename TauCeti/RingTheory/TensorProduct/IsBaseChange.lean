@@ -10,11 +10,13 @@ public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
-public import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import TauCeti.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.Finiteness.Projective
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
-import TauCeti.Algebra.Module.LinearMap.CompHom
+public import TauCeti.Algebra.Module.LinearMap.CompHom
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Base change of a tensor product, and injectivity of base-change maps

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.AddCircle.Real
-public import TauCeti.Dynamics.Annulus.InvariantRegion.Separation
+import TauCeti.Dynamics.Annulus.InvariantRegion.Separation
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
@@ -17,6 +17,9 @@ import TauCeti.Algebra.AddCircle
 import TauCeti.Topology.Instances.AddCircle.BoundaryCircle
 import TauCeti.Topology.Instances.AddCircle.Lift
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import TauCeti.Dynamics.Annulus.InvariantRegion.Verticals
+import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Half-open annuli embedded in an annulus

@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
 public import TauCeti.Analysis.Holder.Distribution
-public import TauCeti.Analysis.Pseudodifferential.BesovSpace
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.EllipticRegularity
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+import TauCeti.Analysis.Pseudodifferential.BesovSpace
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.EllipticRegularity
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Postcomp
 import TauCeti.Analysis.Distribution.WaveFrontSet.VectorValued
+import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
+public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic regularity of properly supported pseudodifferential operators on Besov spaces

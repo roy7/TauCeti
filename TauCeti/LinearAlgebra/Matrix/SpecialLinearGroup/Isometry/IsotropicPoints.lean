@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Elementary
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Elementary
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
 
 /-!
 # The action of a special unitary group on its isotropic points

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Interior
 public import TauCeti.Topology.Constructions.DoubleAlong.Disc
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Analysis.Complex.UnitDisc.Basic
 
 /-!
 # The closed unit disc as a Riemann surface with boundary

@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Network.Distance
 public import TauCeti.Combinatorics.Network.WeightedDistance.Basic
 
 import TauCeti.Combinatorics.Quiver.Path.Weight
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # The weighted distance for unit weights is the hop distance

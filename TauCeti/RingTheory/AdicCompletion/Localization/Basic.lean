@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.Algebra.Module.LocalizedModule.Regular
+import TauCeti.Algebra.Module.LocalizedModule.Regular
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
-public import TauCeti.RingTheory.AdicCompletion.Exactness
+import TauCeti.RingTheory.AdicCompletion.Exactness
 
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import Mathlib.RingTheory.Flat.Localization
@@ -22,6 +22,8 @@ import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.QuotSMulTop
 
 import TauCeti.RingTheory.Regular.Pair
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Completions of localizations

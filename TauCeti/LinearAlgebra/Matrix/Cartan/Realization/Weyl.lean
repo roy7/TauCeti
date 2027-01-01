@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.Coxeter.Basic
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.RootLattice
-public import TauCeti.LinearAlgebra.Reflection
+import TauCeti.LinearAlgebra.Reflection
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Matrix
 import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Matrix
 import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Simple reflections and the Weyl group of a realization

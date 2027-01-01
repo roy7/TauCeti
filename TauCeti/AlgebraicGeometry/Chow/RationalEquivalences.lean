@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
 import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 import TauCeti.AlgebraicGeometry.IdealSheaf.GenericPoint
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rational equivalences as a direct sum

@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.LinearPMap.Word
 import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Polynomial
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 import Mathlib.Analysis.SpecificLimits.Normed
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.DominatedConvergence
+import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
 
 /-!
 # Natural iterated domains of a spectral integral

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Order
-public import TauCeti.Analysis.Contour.Residue.Cycle
-public import TauCeti.Analysis.Contour.Residue.LogDeriv
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Contour.Residue.Cycle
+import TauCeti.Analysis.Contour.Residue.LogDeriv
+public import Mathlib.Analysis.Meromorphic.Order
+import TauCeti.Analysis.Calculus.LogDeriv
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # The argument principle for an arbitrary null-homologous cycle

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.Algebra.Group.Pow
-public import TauCeti.Algebra.GroupWithZero.Basic
-public import TauCeti.RingTheory.Perfection
+import TauCeti.Algebra.Group.Pow
+import TauCeti.Algebra.GroupWithZero.Basic
+import TauCeti.RingTheory.Perfection
 
 /-!
 # Roots of elements of perfect rings

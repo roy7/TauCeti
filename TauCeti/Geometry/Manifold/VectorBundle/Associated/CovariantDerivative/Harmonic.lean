@@ -8,13 +8,16 @@ module
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.Hodge
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.Hodge
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.AdjointSection
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.FormalAdjoint
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.FormalAdjoint
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Harmonic one-forms with values in the adjoint bundle

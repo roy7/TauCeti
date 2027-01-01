@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.MassFormula.Krasner.Box
-public import TauCeti.NumberTheory.LocalField.MassFormula.Strata
+import TauCeti.NumberTheory.LocalField.MassFormula.Strata
 import TauCeti.Data.ENat.ENNReal
 import TauCeti.NumberTheory.LocalField.MassFormula.Total
 import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import TauCeti.NumberTheory.LocalField.MassFormula.RootCount
+import TauCeti.NumberTheory.LocalField.MassFormula.Ore.Basic
 
 /-!
 # Krasner's discriminant-refined count of totally ramified extensions

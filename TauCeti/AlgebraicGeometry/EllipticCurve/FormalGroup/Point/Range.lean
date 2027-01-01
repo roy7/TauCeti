@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.ValuationIntegrality
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.ValuationIntegrality
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.AdicCompletion
 
 /-!

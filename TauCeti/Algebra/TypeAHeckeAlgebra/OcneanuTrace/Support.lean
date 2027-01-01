@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Geometric
+import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Geometric
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 import TauCeti.Algebra.Ring.Units
 import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Support
+public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Basic
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Row and column support of the discrete Markov traces

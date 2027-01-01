@@ -11,6 +11,8 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Function
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Contraction
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import Mathlib.Topology.Order.Monotone
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Poisson representation of Hardy slices

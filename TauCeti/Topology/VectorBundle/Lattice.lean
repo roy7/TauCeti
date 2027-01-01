@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Finsupp
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Topology.VectorBundle.Section.Basic
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import TauCeti.Topology.Homotopy.Monodromy.Basic
+public import Mathlib.Topology.VectorBundle.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-!
 # Lattice families in vector bundles and their monodromy

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.ExpForm
 import TauCeti.Topology.Circle.Metric
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
+public import TauCeti.Combinatorics.Young.BetaNumbers
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
 
 /-!
 # Centered principal specialization of Schur polynomials

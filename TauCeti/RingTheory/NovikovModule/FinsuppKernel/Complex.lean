@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GradedCochainComplex
+import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.RingTheory.NovikovModule.FinsuppKernel.Map
+public import Mathlib.Algebra.Homology.Homotopy
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # The integer-graded complex of finite combinations of a kernel

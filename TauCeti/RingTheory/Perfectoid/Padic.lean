@@ -8,15 +8,18 @@ module
 public import Mathlib.NumberTheory.Padics.Complex
 public import TauCeti.NumberTheory.Padics.Complex.Basic
 public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
-public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 public import TauCeti.RingTheory.Perfectoid.Field
-public import TauCeti.RingTheory.Perfectoid.FontaineTheta
-public import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
 public import TauCeti.RingTheory.WittVector.PadicInt
 
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 import TauCeti.RingTheory.Perfectoid.UniformTilt.IsAlgClosed
+public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
+public import Mathlib.RingTheory.Perfectoid.FontaineTheta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoid properties of `ℂ_p` and `ℚ_p`, the pre-tilt of `𝓞_ℂ_[p]`, and Fontaine's `θ`

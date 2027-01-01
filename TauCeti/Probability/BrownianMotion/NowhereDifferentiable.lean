@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.GridIncrements
-public import TauCeti.Probability.BrownianMotion.NormalizedIncrements
-public import TauCeti.Probability.Distributions.Gaussian.SmallBall
+import TauCeti.Analysis.Calculus.Deriv.GridIncrements
+import TauCeti.Probability.BrownianMotion.NormalizedIncrements
+import TauCeti.Probability.Distributions.Gaussian.SmallBall
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Analysis.Calculus.Deriv.Abs
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.HasLaw
+public import Mathlib.Probability.BrownianMotion.Basic
 
 /-!
 # Nowhere differentiability and local oscillation of Brownian motion

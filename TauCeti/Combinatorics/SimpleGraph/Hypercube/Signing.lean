@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.AdjMatrix
-public import TauCeti.Analysis.Matrix.Eigenvalues.ScalarSquare
+import TauCeti.Analysis.Matrix.Eigenvalues.ScalarSquare
 public import TauCeti.Combinatorics.SimpleGraph.Hamming
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Huang's signing of the hypercube

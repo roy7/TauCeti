@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.DeterminantHeight
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.DeterminantHeight
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.LiftBudget
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.FromMainInequality
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.MainInequality
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LongForms
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.MainAmount.Admissible
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.MainInequality
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LongForms
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.MainAmount.Admissible
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
+public import TauCeti.NumberTheory.Height.IndexOverPairs
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # The main inequality from Theorems A, B and C

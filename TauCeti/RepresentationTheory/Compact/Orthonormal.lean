@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.Character.Basic
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Continuous.Schur
 
 /-!
 # The orthonormal systems cut out by Schur orthogonality

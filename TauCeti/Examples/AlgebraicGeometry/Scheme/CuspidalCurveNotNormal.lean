@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.Algebra.Polynomial.Expand
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The curve `y² + (x + c)ⁿ = 0` is not normal for odd `n ≥ 3`

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.StandardCoordinates
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.StandardCoordinates
 import Mathlib.LinearAlgebra.Matrix.Transvection
 import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.SimpleRoots
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The two ten-curve lattices of an `I₄*` fibre on an Enriques surface

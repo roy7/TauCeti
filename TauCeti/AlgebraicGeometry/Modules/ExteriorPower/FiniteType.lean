@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
+public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # Exterior powers of quasi-coherent modules of finite type

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialFDeriv
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Field
 import TauCeti.Geometry.Euclidean.Volume.Density
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Subspace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Approximate tangent planes and tangential derivatives along a subspace

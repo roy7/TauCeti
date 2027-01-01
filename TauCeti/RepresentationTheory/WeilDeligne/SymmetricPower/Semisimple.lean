@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.SymmetricPower.Basic
 import TauCeti.LinearAlgebra.SymmetricPower.Semisimple
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius semisimplicity of symmetric powers of Weil–Deligne parameters

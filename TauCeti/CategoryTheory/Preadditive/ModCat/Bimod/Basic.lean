@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
+import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Currying
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import TauCeti.CategoryTheory.Linear.FullSubcategory
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bimodules over preadditive categories

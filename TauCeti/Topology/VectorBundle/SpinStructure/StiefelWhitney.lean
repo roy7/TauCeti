@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
-public import TauCeti.Topology.VectorBundle.SpinStructure.DeterminantComparison
+import TauCeti.Topology.VectorBundle.SpinStructure.DeterminantComparison
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.Topology.FiberBundle.Separation
@@ -27,6 +27,8 @@ import TauCeti.Topology.VectorBundle.SpinStructure.Restriction
 import TauCeti.Topology.VectorBundle.SpinStructure.Stabilization.FirstChernClass
 import TauCeti.Topology.VectorBundle.SpinStructure.Twist.FirstChernClass
 import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The determinant line of a `Spinᶜ` structure reduces mod two to `w₂`

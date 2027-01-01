@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.FieldTheory.KrullTopology
+public import Mathlib.FieldTheory.KrullTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Galois groups of a tower as fixing subgroups, transported along an isomorphism

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 import TauCeti.Logic.Equiv.PartialEquiv
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pulling forms back to open subsets of normed spaces

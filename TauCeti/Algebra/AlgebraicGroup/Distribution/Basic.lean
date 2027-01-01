@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.AlgebraicGroup.Distribution.AugmentationPower
+import TauCeti.Algebra.AlgebraicGroup.Distribution.AugmentationPower
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Coalgebra.Convolution.Opposite
 import TauCeti.RingTheory.Ideal.IsAugmentation
 import TauCeti.RingTheory.Ideal.Quotient.Finite
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 
 /-!
 # The algebra of distributions of an affine monoid scheme

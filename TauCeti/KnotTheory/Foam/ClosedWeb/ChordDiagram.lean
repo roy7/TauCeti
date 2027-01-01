@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Foam.ClosedWeb.Planar
-public import TauCeti.Combinatorics.PermutationTriple.ChordDiagram
+import TauCeti.Combinatorics.PermutationTriple.ChordDiagram
+public import TauCeti.Combinatorics.RibbonGraph.Contraction
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Chord certificates for compatible planarity of closed webs

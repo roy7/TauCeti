@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SArithmetic
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SpecialLinear
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SpecialLinear
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Examples of arithmetic subgroups

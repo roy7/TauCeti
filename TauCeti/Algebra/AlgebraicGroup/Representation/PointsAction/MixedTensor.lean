@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Dual
 public import TauCeti.Algebra.Coalgebra.Comodule.Product
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.BaseChange
 public import TauCeti.LinearAlgebra.TensorAlgebra.MixedTensor
 import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.Basic
 
 /-!
 # Points fixing a mixed tensor

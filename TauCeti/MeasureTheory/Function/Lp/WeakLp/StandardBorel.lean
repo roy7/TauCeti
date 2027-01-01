@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.WeakLp.Pullback
+import TauCeti.MeasureTheory.Function.Lp.WeakLp.Pullback
 public import TauCeti.Analysis.Normed.Module.Dual.Grothendieck.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Grothendieck.Locality
 import TauCeti.MeasureTheory.Measure.Typeclasses.SFinite
+public import TauCeti.MeasureTheory.Function.Lp.WeakLp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Reduction of the weak Lebesgue Grothendieck property to a standard Borel model

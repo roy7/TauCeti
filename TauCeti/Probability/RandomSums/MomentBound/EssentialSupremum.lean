@@ -10,6 +10,7 @@ public import TauCeti.Probability.RandomSums.MomentBound.Basic
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.Probability.RandomSums.Norm.EssentialSupremum
 import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # No moment multiplier into the essential supremum

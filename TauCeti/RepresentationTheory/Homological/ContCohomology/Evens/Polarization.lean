@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Restriction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Polarization of the explicit Evens graph-cocycle class

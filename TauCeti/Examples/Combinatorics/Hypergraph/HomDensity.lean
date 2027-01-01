@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Hypergraph.HomDensity
 import Mathlib.Tactic.NormNum
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Regression examples: homomorphism densities of uniform hypergraphs

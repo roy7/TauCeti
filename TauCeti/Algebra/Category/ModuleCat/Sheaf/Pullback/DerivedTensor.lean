@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.KFlat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.KFlat
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Stalk
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Map
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
+import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Exact pullback commutes with derived tensor products and `Tor`

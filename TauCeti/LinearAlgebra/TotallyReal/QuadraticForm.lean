@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.LinearAlgebra.TotallyReal.Finrank
+import TauCeti.LinearAlgebra.TotallyReal.Finrank
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Nonpositive subspaces of quadratic forms are totally real

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Augmentation
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.Dimension
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.Dimension
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Relative
-public import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Existence of maximal tori

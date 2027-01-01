@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Ising.Basic
-public import TauCeti.Probability.Gibbs.Potential.Dobrushin
+import TauCeti.Probability.Gibbs.Potential.Dobrushin
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.Probability.Gibbs.Dobrushin.GeneralSpin
+public import TauCeti.Probability.Gibbs.Dobrushin.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Uniqueness of the Ising Gibbs measure at high temperature

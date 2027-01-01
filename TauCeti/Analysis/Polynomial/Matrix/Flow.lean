@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Matrix.Basic
-public import TauCeti.Analysis.Polynomial.UnipotentFlow
+import TauCeti.Analysis.Polynomial.Matrix.Basic
+import TauCeti.Analysis.Polynomial.UnipotentFlow
 public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import TauCeti.Analysis.Polynomial.Path
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Matrix coordinates on real unipotent flows

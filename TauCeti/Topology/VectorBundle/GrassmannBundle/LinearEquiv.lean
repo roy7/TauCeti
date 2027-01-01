@@ -9,6 +9,7 @@ public import TauCeti.Topology.VectorBundle.GrassmannBundle.ImagePlane
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.Map
 public import TauCeti.Topology.Grassmannian.LinearCongr
 import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Maps of Grassmann bundles induced by fibrewise linear equivalences

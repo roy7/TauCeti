@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
 public import TauCeti.Topology.Algebra.GroupAction.Convergence.GeometricallyFinite
-public import TauCeti.Topology.Algebra.GroupAction.OnePoint
+import TauCeti.Topology.Algebra.GroupAction.OnePoint
+public import TauCeti.Topology.Compactification.OnePoint.Action
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Integer translations of the line and the point at infinity

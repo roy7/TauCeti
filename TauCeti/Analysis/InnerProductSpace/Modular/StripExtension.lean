@@ -10,6 +10,8 @@ import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic
 public import TauCeti.Analysis.InnerProductSpace.Modular.RegularizedOrbits
 public import TauCeti.Analysis.InnerProductSpace.Modular.SpectralGroup
 import TauCeti.Analysis.InnerProductSpace.Modular.AnalyticOrbits
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Strip extension for a bounded resolvent pair

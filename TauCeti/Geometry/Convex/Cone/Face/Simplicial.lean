@@ -8,7 +8,8 @@ module
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+public import Mathlib.Geometry.Convex.Cone.Face.Lattice
 
 /-!
 # The face lattice of a simplicial cone

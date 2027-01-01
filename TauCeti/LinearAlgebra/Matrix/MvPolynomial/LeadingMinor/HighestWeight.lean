@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.LeadingMinor.Rectangular
 import TauCeti.LinearAlgebra.Matrix.MvPolynomial.TriangularOrbit
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Joint highest weight lines on rectangular matrices

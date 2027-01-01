@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Margin
+import TauCeti.Analysis.InnerProductSpace.Margin
 
 -- Proof-only: the convex hull of a difference of sets.
 import Mathlib.Analysis.Convex.Combination
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # The maximum affine margin is half the distance between the hulls

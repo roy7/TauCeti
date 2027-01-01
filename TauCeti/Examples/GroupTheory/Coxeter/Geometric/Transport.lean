@@ -9,6 +9,11 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import TauCeti.GroupTheory.Coxeter.Geometric.Transport
 public import TauCeti.GroupTheory.Coxeter.Graph
+import TauCeti.GroupTheory.Coxeter.Geometric.Sign
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 
 /-!
 # Faithfulness and transport of the geometric representation in small cases

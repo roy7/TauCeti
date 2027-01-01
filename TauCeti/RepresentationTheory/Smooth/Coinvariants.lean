@@ -7,14 +7,15 @@ module
 
 public import Mathlib.RepresentationTheory.Coinvariants
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.Coinvariants.Restriction
 public import TauCeti.RepresentationTheory.Smooth.Res
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.CategoryTheory.Adjunction.Restrict
 import TauCeti.CategoryTheory.Linear.LinearFunctor
 import TauCeti.RepresentationTheory.Quotient
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Coinvariants of smooth representations

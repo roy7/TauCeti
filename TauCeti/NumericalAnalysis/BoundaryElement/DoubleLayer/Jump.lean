@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.NumericalAnalysis.BoundaryElement.DoubleLayer.GaussIntegral
 import TauCeti.NumericalAnalysis.BoundaryElement.DoubleLayer.Integrable
 import TauCeti.Topology.MetricSpace.Bounded
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The jump relation of the double-layer potential

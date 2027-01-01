@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.MeasureTheory.Function.Lp.Translation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Modulation invariance of Fourier multiplier norms

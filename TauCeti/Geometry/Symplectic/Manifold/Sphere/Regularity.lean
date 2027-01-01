@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokern
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Constant
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Holomorphic
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Prod
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regularity of horizontal spheres in `S² × M`

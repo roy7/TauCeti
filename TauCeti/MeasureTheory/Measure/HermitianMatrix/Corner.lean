@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Block
+import TauCeti.MeasureTheory.Measure.HermitianMatrix.Block
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Lebesgue
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Splitting off the last row and column of a Hermitian matrix

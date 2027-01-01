@@ -10,6 +10,8 @@ import TauCeti.Geometry.Symplectic.Floer.Continuation.Homotopy
 import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Exact
 import TauCeti.Geometry.Symplectic.Floer.Stationary
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The energy of a Floer strip between its asymptotic paths

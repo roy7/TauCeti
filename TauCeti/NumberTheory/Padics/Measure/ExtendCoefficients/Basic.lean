@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.Ultra
-public import TauCeti.NumberTheory.Padics.Measure.CoefficientRestriction
+import TauCeti.NumberTheory.Padics.Measure.CoefficientRestriction
 public import TauCeti.NumberTheory.Padics.Measure.FiniteProjection
 import TauCeti.Analysis.Normed.Operator.Extend
 import TauCeti.Topology.DiscreteQuotient
+public import Mathlib.Topology.ContinuousMap.Compact
 
 /-!
 # Extension of coefficients of measures along bounded homomorphisms

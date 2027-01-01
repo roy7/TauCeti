@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.UniversalTheory
-public import TauCeti.GroupTheory.LimitGroup.Characterization
-public import TauCeti.ModelTheory.Algebra.Group.ExistentialUniversal
+import TauCeti.GroupTheory.GroupAlgGeom.UniversalTheory
+import TauCeti.GroupTheory.LimitGroup.Characterization
+import TauCeti.ModelTheory.Algebra.Group.ExistentialUniversal
 import TauCeti.GroupTheory.LimitGroup.TwoGenerator
+public import TauCeti.GroupTheory.LimitGroup.MarkedGroup
+public import TauCeti.ModelTheory.Algebra.Group.Basic
+public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Fully residually free groups and the universal theory of free groups

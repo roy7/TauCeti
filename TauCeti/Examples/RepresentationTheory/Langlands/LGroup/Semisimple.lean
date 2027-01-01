@@ -11,6 +11,8 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Semisimple
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Semisimple
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.FinTwo
 import TauCeti.RepresentationTheory.Langlands.LGroup.Semisimple
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the L-group and its semisimple elements

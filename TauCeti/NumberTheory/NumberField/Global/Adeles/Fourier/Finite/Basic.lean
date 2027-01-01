@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Different
-public import TauCeti.Analysis.Fourier.CharacterAnnihilator
+import TauCeti.Analysis.Fourier.CharacterAnnihilator
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
-public import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
+import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
 public import TauCeti.Topology.LocallyConstant.CompactSupport
 import TauCeti.Analysis.Fourier.Dilation
+public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
 
 /-!
 # Fourier analysis on the finite adeles of a number field

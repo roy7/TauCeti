@@ -13,6 +13,7 @@ import TauCeti.AlgebraicTopology.CyclicCategory.Factorization
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.Data.List.Rotate
 import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.Data.Int.Range
 
 /-!
 # The action of the paracyclic category on tuples of elements of a monoid

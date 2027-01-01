@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Residue
+import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Residue
 public import TauCeti.FieldTheory.RatFunc.Basic
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.FieldTheory.RatFunc.Transcendental
+public import TauCeti.FieldTheory.FunctionField.Place.Residue
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residue norms at zero and infinity for split divisors

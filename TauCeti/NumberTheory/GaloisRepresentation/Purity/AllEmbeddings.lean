@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Purity
-public import TauCeti.NumberTheory.WeilNumber.AllEmbeddings
-public import TauCeti.NumberTheory.WeilNumber.Embedding
+import TauCeti.NumberTheory.WeilNumber.AllEmbeddings
+import TauCeti.NumberTheory.WeilNumber.Embedding
 
 import Mathlib.RingTheory.Algebraic.Cardinality
 import TauCeti.FieldTheory.IsAlgClosed.Embedding
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Purity at every complex embedding and at a chosen one

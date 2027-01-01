@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.ModularLaw
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Algebra.Group.Subgroup.ModularLaw
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Generation.Basic
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The kernel of a character of a pro-`p` group, from its values on topological generators

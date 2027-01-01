@@ -11,6 +11,7 @@ public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import Mathlib.Topology.Algebra.Valued.ValuedField
 
 import Mathlib.RingTheory.Valuation.Integral
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 /-!
 # Valued fields as Tate rings

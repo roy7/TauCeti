@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
 public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
 import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Homotopy
 import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Neg
 import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
@@ -19,6 +19,10 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.Order.Filter.AtTopBot.Prod
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.LocallyConstant.Preconnected
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of the trajectory operator of a continuous path is its spectral flow

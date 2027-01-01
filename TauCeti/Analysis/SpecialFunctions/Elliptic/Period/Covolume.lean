@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Module.ZLattice.Covolume
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import TauCeti.Algebra.Module.ZLattice.Complex
 import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The covolume of a period lattice

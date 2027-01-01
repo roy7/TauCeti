@@ -9,6 +9,8 @@ public import TauCeti.Examples.RingTheory.Huber.Pair.Invariant
 public import TauCeti.RingTheory.Perfectoid.Invariant
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Invariant
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for invariants of tilted pairs

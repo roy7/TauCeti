@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
 
 /-!
 # Retract closure and local summand characterization of finite locally free sheaves

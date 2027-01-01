@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Grassmannian.CompatiblePoints
 public import TauCeti.AlgebraicGeometry.Grassmannian.Quotient.Bundle
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 
 /-!
 # The morphism to the Grassmannian scheme classifying a locally free quotient

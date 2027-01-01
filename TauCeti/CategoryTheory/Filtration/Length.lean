@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Length
-public import TauCeti.CategoryTheory.Filtration.Concentrated
+import TauCeti.CategoryTheory.Abelian.Length
+import TauCeti.CategoryTheory.Filtration.Concentrated
 import Mathlib.Data.ENat.BigOperators
 import TauCeti.CategoryTheory.Filtration.Additive
+public import TauCeti.CategoryTheory.Filtration.Decreasing
+public import TauCeti.CategoryTheory.Subobject.Length
 
 /-!
 # The length of a finitely filtered object

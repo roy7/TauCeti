@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.Integral
+import TauCeti.Analysis.Fourier.Multiplier.Integral
 public import Mathlib.MeasureTheory.Group.Circle
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Indicator
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Topology.Order.IsLUB
+import TauCeti.Analysis.Fourier.Multiplier.LowerSemicontinuity
+import TauCeti.Analysis.Fourier.Continuous
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Interval localization of operator-valued Fourier symbols

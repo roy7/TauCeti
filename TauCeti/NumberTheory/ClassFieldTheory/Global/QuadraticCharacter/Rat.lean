@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.RingTheory.Ideal.Span.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The quadratic Hecke character over the rationals

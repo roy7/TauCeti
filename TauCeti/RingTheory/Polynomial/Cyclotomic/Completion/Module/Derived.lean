@@ -13,6 +13,7 @@ import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.Algebra.Polynomial.Module.Regular
 import TauCeti.CategoryTheory.ObjectProperty.Reflective
 import TauCeti.RingTheory.QuotSMulTop
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The derived Habiro completion of a polynomial module is the ordinary one

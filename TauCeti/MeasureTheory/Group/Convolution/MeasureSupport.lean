@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.MeasureTheory.Group.Convolution.Power
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of measure convolution

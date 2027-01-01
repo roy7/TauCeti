@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Cdf
 
 /-!
 # The renewal central limit theorem

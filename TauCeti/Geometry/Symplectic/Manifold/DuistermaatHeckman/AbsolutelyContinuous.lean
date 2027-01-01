@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Null
-public import TauCeti.Geometry.Manifold.Measure.Submersion
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Null
+import TauCeti.Geometry.Manifold.Measure.Submersion
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.AffineSpan
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.Measure.Differentiable
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Absolute continuity of the Duistermaat–Heckman measure

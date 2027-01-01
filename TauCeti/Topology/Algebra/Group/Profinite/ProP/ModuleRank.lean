@@ -7,9 +7,14 @@ module
 
 public import Mathlib.Algebra.Module.SpanRank
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Rank
 import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ClosedSubmodule
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The rank of an abelian pro-`p` group as a `ℤ_p`-module

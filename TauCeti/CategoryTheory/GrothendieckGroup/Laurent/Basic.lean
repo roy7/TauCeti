@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.GrothendieckGroup.Graded
 public import TauCeti.Algebra.Polynomial.Laurent.AEval
 public import TauCeti.Algebra.Polynomial.Laurent.Specialization
-import Mathlib.RingTheory.AlgebraTower
+public import Mathlib.RingTheory.AlgebraTower
 
 /-!
 # The Laurent coefficient ring acting on the graded Grothendieck group

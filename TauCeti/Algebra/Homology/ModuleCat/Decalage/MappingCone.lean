@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Decalage.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.MappingCone
+import TauCeti.Algebra.Homology.ModuleCat.MappingCone
 public import TauCeti.Algebra.Homology.ModuleCat.QuotSMulTop
+public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 
 /-!
 # Principal décalage of a map with annihilated mapping cone

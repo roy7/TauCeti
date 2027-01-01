@@ -8,7 +8,7 @@ module
 public import TauCeti.RingTheory.CyclicCohomology.Cohomology
 public import TauCeti.RingTheory.CyclicCohomology.ConnesOperator
 public import Mathlib.Algebra.Homology.QuasiIso
-import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.RingTheory.CyclicCohomology.RowExactness
 
 /-!

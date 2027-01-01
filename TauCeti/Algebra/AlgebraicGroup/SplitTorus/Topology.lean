@@ -12,6 +12,9 @@ import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Topology
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
 import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.RingTheory.Coalgebra.CoassocSimps
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The point topology on a split torus

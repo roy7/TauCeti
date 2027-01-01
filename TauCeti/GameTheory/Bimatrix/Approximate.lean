@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.StdSimplex.DotProduct
+import TauCeti.Analysis.Convex.StdSimplex.DotProduct
 import Mathlib.Tactic.Linarith
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Approximate and well-supported Nash equilibria of bimatrix games

@@ -23,6 +23,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Lift
 import Mathlib.Tactic.Positivity
+import TauCeti.Algebra.BigOperators.ModEq
 
 /-!
 # Dedekind sums and their reciprocity law

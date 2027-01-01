@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Algebra.Order.Group.Cofinal
 public import TauCeti.RingTheory.Valuation.CharacteristicGroup
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The ideal of cofinal values

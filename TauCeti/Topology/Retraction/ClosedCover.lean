@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Coherent
+import TauCeti.Topology.Coherent
+public import Mathlib.Topology.LocallyFinite
 
 /-!
 # Retractions from locally finite closed covers

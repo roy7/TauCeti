@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.FiniteOrder
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.Representation.FiniteOrder
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 import Mathlib.Data.ZMod.QuotientGroup
 import TauCeti.Algebra.AlgebraicGroup.Hopf.LeftTranslation
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
@@ -14,6 +14,11 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.CharP
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
 import TauCeti.RingTheory.Invariant.Free
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finite subgroups of linearly reductive groups

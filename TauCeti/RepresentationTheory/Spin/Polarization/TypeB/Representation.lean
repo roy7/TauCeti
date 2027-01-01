@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Lie.UniversalEnveloping
 public import TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.RootGenerators
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.RootGenerators
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Basic
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Generators
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # The type-B spin representation of an odd polarization

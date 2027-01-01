@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
-public import TauCeti.Probability.Martingale.Difference.OnCover
+import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
+import TauCeti.Probability.Martingale.Difference.OnCover
 import TauCeti.Analysis.Normed.Module.UMD.Predictable.FiniteRange
 import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
-public import TauCeti.Probability.Martingale.Transform.Simple
+import TauCeti.Probability.Martingale.Transform.Simple
 import TauCeti.Probability.Martingale.OnCover.SimpleApproximation
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.Topology.Instances.ENNReal
 import TauCeti.Algebra.BigOperators.Intervals
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Probability.Martingale.Transform.Basic
+public import TauCeti.Probability.Martingale.Difference.Finite
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # UMD cube bounds on general filtrations

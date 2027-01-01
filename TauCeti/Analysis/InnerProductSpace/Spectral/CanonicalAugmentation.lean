@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.StarProjectionAlgebra
-public import TauCeti.Analysis.InnerProductSpace.Spectral.CongruenceModule
+import TauCeti.Analysis.InnerProductSpace.Spectral.CongruenceModule
 
 /-!
 # The congruence module of a subspace through its canonical augmentation

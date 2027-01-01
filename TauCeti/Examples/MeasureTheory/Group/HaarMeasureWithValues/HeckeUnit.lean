@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.NumberTheory.Padics.ProperSpace
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.HeckeUnit
-public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.HeckeUnit
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Examples: identity elements for convolution

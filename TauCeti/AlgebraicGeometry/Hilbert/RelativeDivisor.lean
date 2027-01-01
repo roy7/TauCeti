@@ -5,11 +5,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Universal
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Universal
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
-public import TauCeti.AlgebraicGeometry.Hilbert.Curve.Basic
+import TauCeti.AlgebraicGeometry.Hilbert.Curve.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.QuasiFiniteSubscheme
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.UniversalFamily
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
 
 /-!
 # Hilbert families and relative divisors on smooth curves

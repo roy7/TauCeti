@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Coalgebra.Equiv
-public import TauCeti.Algebra.Coalgebra.BaseChange
-public import TauCeti.Algebra.Module.GradedModule.Dual.TensorProduct
+import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.Module.GradedModule.Dual.TensorProduct
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Decomposition
+public import Mathlib.RingTheory.Coalgebra.TensorProduct
 
 /-!
 # Graded coalgebras, counit-coproduct degree behavior, and base change

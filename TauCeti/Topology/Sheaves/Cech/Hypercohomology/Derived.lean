@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Sheaves.Cech.Hypercohomology.Flasque
-public import TauCeti.Topology.Sheaves.Cech.Hypercohomology.QuasiIso
+import TauCeti.Topology.Sheaves.Cech.Hypercohomology.QuasiIso
 public import TauCeti.Topology.Sheaves.Cohomology.Godement.Total
+import TauCeti.Topology.Sheaves.Flasque.Resolution
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Čech hypercohomology computes bounded-below derived global sections

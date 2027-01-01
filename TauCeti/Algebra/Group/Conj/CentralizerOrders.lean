@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Multiset.Sort
-public import TauCeti.Algebra.Group.Conj
-public import TauCeti.Data.Fintype.Fiber.Basic
+import TauCeti.Algebra.Group.Conj
+import TauCeti.Data.Fintype.Fiber.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.GroupTheory.Subgroup.Centralizer
 
 /-!
 # Sorted centralizer orders of conjugacy classes

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.Network.Ear.Basic
 public import TauCeti.Combinatorics.Network.Isomorphism.Subnetwork
+public import TauCeti.Combinatorics.Network.Isomorphism.Walk
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Directed ear decompositions under network isomorphisms

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
-public import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.IntermediateRing
+import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.IntermediateRing
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Inertia indices in the invariant-ring double-coset law

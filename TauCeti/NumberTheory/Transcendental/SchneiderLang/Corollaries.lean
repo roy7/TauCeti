@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.SchneiderLang.Criterion
+import TauCeti.NumberTheory.Transcendental.SchneiderLang.Criterion
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.RingTheory.Algebraic.Defs
 
 /-!
 # The homogeneous corollaries of the Schneider–Lang criterion

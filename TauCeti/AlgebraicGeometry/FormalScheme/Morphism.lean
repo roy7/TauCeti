@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.GlueMorphisms
+import TauCeti.AlgebraicGeometry.FormalScheme.GlueMorphisms
 public import TauCeti.AlgebraicGeometry.FormalScheme.SectionsTopology
 
 import TauCeti.CategoryTheory.Thin

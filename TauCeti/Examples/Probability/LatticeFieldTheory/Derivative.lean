@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
+import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.FiniteProduct
 import TauCeti.Examples.Probability.LatticeFieldTheory.Griffiths
 import TauCeti.Examples.Probability.LatticeFieldTheory.IsingBlock
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.MeasureTheory.Integral.Pi
 import TauCeti.Probability.LatticeFieldTheory.Derivative
+import TauCeti.Probability.LatticeFieldTheory.SingleSite
+public import TauCeti.Probability.LatticeFieldTheory.GibbsMeasure
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Derivatives of two-point functions in the couplings

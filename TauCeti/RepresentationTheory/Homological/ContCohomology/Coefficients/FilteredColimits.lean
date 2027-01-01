@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FilteredColimits
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FilteredColimits
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 import Mathlib.CategoryTheory.Adjunction.Limits
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Filtered coefficient colimits in explicit low-degree cohomology

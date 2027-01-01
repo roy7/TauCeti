@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Basis.Submodule
 public import Mathlib.RingTheory.IsTensorProduct
 public import TauCeti.FieldTheory.RatFunc.BalancedTriple.Basic
-import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
+public import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 import TauCeti.Algebra.Module.Lattice.ResidueComplement
 import TauCeti.FieldTheory.RatFunc.Laurent.Regular
 import TauCeti.LinearAlgebra.Basis.Basic

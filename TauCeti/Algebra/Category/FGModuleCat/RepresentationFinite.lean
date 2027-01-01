@@ -7,18 +7,20 @@ module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
-public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleComposite
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.RingTheory.Artinian.Defs
 public import Mathlib.RingTheory.Length
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveGenerator
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveGenerator
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 import TauCeti.Algebra.Category.ModuleCat.Algebra
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
 import TauCeti.CategoryTheory.Preadditive.Radical.RepresentationFinite
+public import TauCeti.CategoryTheory.Preadditive.AdditiveGenerator
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # The radical and irreducible morphisms of a representation-finite Artin algebra

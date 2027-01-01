@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Normalization.SpecIntegralClosure
+import TauCeti.AlgebraicGeometry.Normalization.SpecIntegralClosure
 public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.RingTheory.Localization.GenericRank
+import TauCeti.RingTheory.Localization.GenericRank
 
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+public import Mathlib.AlgebraicGeometry.Normalization
 
 /-!
 # Recognizing a normalization by generic rank

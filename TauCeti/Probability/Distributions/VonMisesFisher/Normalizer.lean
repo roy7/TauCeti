@@ -13,6 +13,11 @@ import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
 import TauCeti.Probability.Distributions.Uniform.Sphere.OneDimensional
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
 import TauCeti.Analysis.Normed.MulAction
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The von Mises–Fisher normalizer

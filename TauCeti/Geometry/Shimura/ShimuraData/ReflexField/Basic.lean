@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Shimura.ShimuraData.Cocharacter
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CocharacterClass.Descent
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reflex field of a pure Shimura datum

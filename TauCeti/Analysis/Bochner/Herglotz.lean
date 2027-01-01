@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.PontryaginMeasure
+import TauCeti.Analysis.PositiveDefinite.PontryaginMeasure
 public import TauCeti.Topology.Algebra.PontryaginDual
 public import Mathlib.MeasureTheory.Group.Circle
 import TauCeti.Analysis.Fourier.Pontryagin.Uniqueness
 import TauCeti.MeasureTheory.Group.Circle
 import TauCeti.MeasureTheory.Measure.Prokhorov
+public import TauCeti.Analysis.Fourier.Pontryagin.Measure
+import TauCeti.Analysis.Fourier.Pontryagin.DualEval
+public import TauCeti.Analysis.PositiveDefinite.AddGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Herglotz's theorem: Bochner's theorem on the integers

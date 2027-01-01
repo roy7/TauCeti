@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Pair
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+public import TauCeti.Analysis.Matrix.Hermitian.Signature.Matrix
+public import TauCeti.Analysis.Matrix.Cayley
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Maslov index of a pair of paths of Lagrangian graphs

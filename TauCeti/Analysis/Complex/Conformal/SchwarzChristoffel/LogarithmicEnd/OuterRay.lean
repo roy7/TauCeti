@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Ray
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Ray
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
 
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 
 /-!
 # Outer boundary rays at logarithmic Schwarz--Christoffel prevertices

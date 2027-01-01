@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Real.Sqrt
 public import TauCeti.NumberTheory.HilbertSymbol.Basic
-public import TauCeti.NumberTheory.SumTwoSquares
+import TauCeti.NumberTheory.SumTwoSquares
 import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 
 /-!
 # The conic-solvability sign

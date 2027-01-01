@@ -11,6 +11,10 @@ public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Period
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.RingCoefficients
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.GradedComm
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 
 /-!
 # The Tate cohomology ring of a finite cyclic group with coefficients `ℤ/n`

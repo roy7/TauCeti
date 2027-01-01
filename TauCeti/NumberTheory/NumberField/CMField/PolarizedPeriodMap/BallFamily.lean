@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.Matrix.Hermitian.BallPeriod
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.AnalyticFamily
-public import TauCeti.Analysis.Matrix.Hermitian.PositiveBall
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
+import TauCeti.Analysis.Matrix.Hermitian.PositiveBall
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.NegReflection
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor.PosDef
 import TauCeti.NumberTheory.NumberField.CMType.PolarizedLattice
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.SignedFrame
+import TauCeti.Algebra.Algebra.Hom.Rat
 
 /-!
 # The analytic family of theta tori over the positive ball

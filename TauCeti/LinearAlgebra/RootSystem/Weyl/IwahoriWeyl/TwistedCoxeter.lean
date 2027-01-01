@@ -11,6 +11,50 @@ public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.NormalForm
 import TauCeti.GroupTheory.Coxeter.TwistedCoxeterElement.Reduction
 import TauCeti.LinearAlgebra.RootSystem.Weyl.MinimalCosetRep
+public import TauCeti.GroupTheory.Coxeter.Hecke.DiagramAutomorphism
+public import TauCeti.GroupTheory.TwistedReduction
+public import TauCeti.Algebra.Algebra.TwistedCommutator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Matrix
+import TauCeti.Algebra.Module.Submodule.GroupAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.LinearAlgebra.RootSystem.Flip
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.Module.Torsion.Free.Quotient
+import TauCeti.Algebra.Module.Torsion.Finite
+import TauCeti.LinearAlgebra.Contraction
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.Dual.Basis
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Group.Prod
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Reduction of `a t_λ` to a twisted Coxeter element

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restriction along monic weak homotopy equivalences

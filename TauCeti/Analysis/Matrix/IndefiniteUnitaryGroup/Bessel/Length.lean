@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.CosetNorm
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # Bessel length

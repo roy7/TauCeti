@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.DotOrbit
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.DotOrbit
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
 import TauCeti.Algebra.Group.Subgroup.MulOpposite
 import TauCeti.Algebra.Lie.Weights.InvariantForm

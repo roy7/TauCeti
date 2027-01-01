@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Frame
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Analysis.Sobolev.Conformal.UniqueContinuation
 import TauCeti.Geometry.Symplectic.Floer.Perturbation.Manifold
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian variations and the cokernel of the linearized Floer operator in a manifold

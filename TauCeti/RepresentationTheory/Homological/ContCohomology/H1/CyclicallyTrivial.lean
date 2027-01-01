@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFu
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cyclically trivial first cohomology

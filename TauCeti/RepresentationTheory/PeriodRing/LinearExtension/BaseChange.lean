@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.PeriodRing.BaseChange
 public import TauCeti.RepresentationTheory.PeriodRing.LinearExtension.Basic
 import TauCeti.LinearAlgebra.End.Aeval
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of linear extensions on Fontaine's period invariants

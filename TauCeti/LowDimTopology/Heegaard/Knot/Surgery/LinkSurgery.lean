@@ -11,6 +11,7 @@ public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery
 
 import TauCeti.Algebra.MvPolynomial.Coeff
 import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The knot complexes `A_s` as generalized Floer complexes of a one-component link

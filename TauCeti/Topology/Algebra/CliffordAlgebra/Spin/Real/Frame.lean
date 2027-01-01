@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.OrthonormalBasis
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Frame
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Frame
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Projection
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # The compact Spin double cover in an orthonormal frame

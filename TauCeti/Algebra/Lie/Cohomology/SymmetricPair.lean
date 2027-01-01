@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Cohomology.Relative.Basic
+import TauCeti.LinearAlgebra.Alternating.Conormal.Basic
 
 /-!
 # Relative cochains of symmetric Lie algebra pairs

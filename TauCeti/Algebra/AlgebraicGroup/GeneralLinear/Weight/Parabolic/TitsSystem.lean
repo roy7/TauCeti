@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.TitsSystem
-public import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
 import TauCeti.Order.Fin.Antitone
+public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
 
 /-!
 # Weight parabolics and the standard general-linear Tits system

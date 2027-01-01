@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Neck
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Neck
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.APriori
+public import TauCeti.Analysis.ODE.DysonSeries
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay at the two ends of a cylinder

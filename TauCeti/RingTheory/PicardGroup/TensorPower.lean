@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorPower.Basic
-public import TauCeti.LinearAlgebra.TensorPower.Basic
-public import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.RingTheory.PicardGroup.Contraction
 import TauCeti.LinearAlgebra.Multilinear.Span
 import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Indexed tensor products and tensor powers of invertible modules

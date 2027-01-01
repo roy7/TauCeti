@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.SimplexCategory.Bump
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Cylinder.Basic
 import TauCeti.CategoryTheory.Subfunctor.Image
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # The cells of the join cylinder

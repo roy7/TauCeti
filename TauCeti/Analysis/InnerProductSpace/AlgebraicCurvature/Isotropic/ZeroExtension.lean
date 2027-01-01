@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Isotropic.ComplexSectional
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Isotropic.ComplexSectional
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Isotropic.Basic
 
 /-!
 # PIC2 as PIC of the zero extension

@@ -10,6 +10,10 @@ public import TauCeti.Topology.Algebra.Module.Submodule
 public import TauCeti.Topology.Algebra.Module.Quotient
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Precomp
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Products of continuous representations and intertwining maps

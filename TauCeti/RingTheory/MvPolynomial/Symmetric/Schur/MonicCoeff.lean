@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.LinearAlgebra.Vandermonde
 import TauCeti.RingTheory.Polynomial.Resultant.FreeMonic
+public import TauCeti.RingTheory.Polynomial.RootEnumeration
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Alternant quotients in the coefficients of a monic polynomial

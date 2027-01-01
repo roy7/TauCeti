@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Cyclicity
 import Mathlib.Order.Bounds.Image
 import Mathlib.Order.Filter.AtTopBot.Archimedean
 import TauCeti.Combinatorics.Quiver.Path.Weight
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
 
 /-!
 # Eventual convergence of max-plus powers

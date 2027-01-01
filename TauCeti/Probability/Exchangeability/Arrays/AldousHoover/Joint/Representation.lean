@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
 import TauCeti.Probability.Process.Array.AldousHoover.NoiseSplit
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.MeasureTheory.Measure.Prod
@@ -14,6 +14,9 @@ import TauCeti.Probability.Exchangeability.Arrays.Strip.Cell.OffDiagonalCoding
 import TauCeti.Probability.Exchangeability.Arrays.Strip.VertexCoding
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Kernel.Randomization
+import TauCeti.Probability.Exchangeability.Arrays.Strip.Cell.JointPair
+public import TauCeti.Probability.Process.Array.AldousHoover.Basic
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # The Aldous--Hoover representation of a jointly exchangeable array

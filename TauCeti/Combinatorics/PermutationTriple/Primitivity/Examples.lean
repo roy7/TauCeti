@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.Primitivity.Basic
 public import TauCeti.Combinatorics.PermutationTriple.Examples
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of deciding primitivity of permutation triples

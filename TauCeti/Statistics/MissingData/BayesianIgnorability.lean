@@ -8,6 +8,7 @@ module
 public import Mathlib.Probability.Kernel.CondDistrib
 public import TauCeti.Statistics.MissingData.ObservedLikelihood
 import TauCeti.Probability.Kernel.CondDistrib.WithDensity
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Ignorability for Bayesian inference

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Germ
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Evaluation
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Evaluation
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # The tensor product of `𝒪ₓ`-modules on a scheme

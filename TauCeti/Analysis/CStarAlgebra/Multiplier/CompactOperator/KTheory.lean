@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompactOperatorKTheory
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
+import TauCeti.Analysis.CStarAlgebra.CompactOperatorKTheory
+import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Corona.KTheory
 import TauCeti.Analysis.CStarAlgebra.MinTensor.Multiplier
 import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.KTheory
 import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.ExponentialMap.Exact
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Projection
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 
 /-!
 # The K-theory of stable multiplier algebras and of their coronas

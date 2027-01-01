@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Topology.Homeomorph.Quotient
 public import TauCeti.Analysis.Calculus.Morse.Quartic.Basic
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Trajectory spaces of the Euclidean quartic in time-shift coordinates

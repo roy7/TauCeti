@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Fpqc.Cover
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Fpqc.Cover
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Surjective
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Separated
 import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Compact
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
 
 /-!
 # Quasi-compact morphisms of algebraic spaces

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.TensorProduct
 
 /-!

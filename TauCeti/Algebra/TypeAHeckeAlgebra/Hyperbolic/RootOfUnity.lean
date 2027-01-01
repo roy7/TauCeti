@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Hyperbolic.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.RootOfUnity
+import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.RootOfUnity
 import TauCeti.Algebra.TypeAHeckeAlgebra.Hyperbolic.ExceptionalLine
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic.Bounds
 import Mathlib.Tactic.FieldSimp
+import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Analytic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Root-of-unity hyperbolic Markov trace parameters

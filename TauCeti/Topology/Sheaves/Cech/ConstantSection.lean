@@ -8,9 +8,13 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
-public import TauCeti.Topology.Sheaves.Flasque.ConstantSheaf
+import TauCeti.Topology.Sheaves.Flasque.ConstantSheaf
 import TauCeti.CategoryTheory.Sites.ConstantSheaf
 import TauCeti.Topology.Sheaves.SheafCondition.Sites
+public import Mathlib.CategoryTheory.Sites.ConstantSheaf
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Sites.LocallyBijective
+public import Mathlib.CategoryTheory.Sites.Spaces
 
 /-!
 # Constant sections over the intersections of Čech tuples

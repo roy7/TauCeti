@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import TauCeti.Algebra.Matrix.BaseChange
-public import TauCeti.RingTheory.PolynomialLaw.Basic
-public import TauCeti.RingTheory.PolynomialLaw.Homogeneous
+import TauCeti.RingTheory.PolynomialLaw.Basic
+import TauCeti.RingTheory.PolynomialLaw.Homogeneous
 public import TauCeti.RingTheory.PolynomialLaw.Multiplicative
 import TauCeti.LinearAlgebra.Matrix.Determinant.AlgebraEndomorphism
 

@@ -8,6 +8,9 @@ module
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.FieldTheory.FunctionField.Divisor.Automorphism
 public import TauCeti.FieldTheory.FunctionField.Repartition.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group acting on repartitions

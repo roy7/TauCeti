@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Connected
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.UnipotentRadical
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Connected
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.UnipotentRadical
 import Mathlib.RingTheory.Etale.Descent
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Smooth
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Basic
 
 /-!
 # Reductivity of the generated type-D spin subgroup

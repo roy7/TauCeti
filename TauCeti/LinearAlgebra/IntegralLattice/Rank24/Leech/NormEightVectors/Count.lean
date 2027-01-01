@@ -10,6 +10,10 @@ import TauCeti.Data.Set.Card
 import TauCeti.InformationTheory.Coding.Binary.Subword
 import TauCeti.InformationTheory.Hamming
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The number of vectors of norm eight of the Leech lattice

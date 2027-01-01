@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.MultiplierKerne
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Similitude.ScalarMul
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.LocalHom
 import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.ZModTwo
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Dickson invariant of similitudes

@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
 
 import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Invariant derivatives under a change of formal group coordinate

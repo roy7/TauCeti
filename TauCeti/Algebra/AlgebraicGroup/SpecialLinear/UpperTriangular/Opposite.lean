@@ -11,6 +11,7 @@ public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Chara
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.WeylPoint
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Connected
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 
 /-!
 # The lower-triangular subgroup of `SL₂`, as a conjugate of the upper-triangular subgroup

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CapClass
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CapClass
 import TauCeti.Data.Set.Finite.Range
 import TauCeti.Geometry.Symplectic.Floer.Cap.Finite
 import TauCeti.Geometry.Symplectic.Floer.Plane.FormIntegral
 import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CompactCore
 import TauCeti.Topology.Instances.Real.Periodic
+import TauCeti.Geometry.Symplectic.Floer.Plane.CompactCore
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finitely many classes of Floer PSS planes below every area level

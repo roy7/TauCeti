@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
-public import TauCeti.RingTheory.MvPowerSeries.Substitution
-public import TauCeti.RingTheory.MvPolynomial.NormCoeff
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.MvPolynomial.NormCoeff
 import TauCeti.Algebra.MvPolynomial.Degrees
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.MvPowerSeries.Basic
 
 /-!
 # Substituting polynomials into Tate algebras

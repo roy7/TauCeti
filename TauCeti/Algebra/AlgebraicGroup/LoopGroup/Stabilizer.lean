@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Jet
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
+public import Mathlib.RingTheory.LaurentSeries
+public import TauCeti.RingTheory.HahnSeries.Map
+public import TauCeti.Algebra.HopfAlgebra.DirectLimit
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 
 /-!
 # The stabilizer of a loop in the positive loop group

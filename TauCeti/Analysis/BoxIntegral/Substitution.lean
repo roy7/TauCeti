@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.FundThmCalculus
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.Analysis.BoxIntegral.FundThmCalculus
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import Mathlib.Topology.Order.Compact
+public import TauCeti.Analysis.BoxIntegral.IntervalIntegral
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Henstock–Kurzweil substitution with countably many singularities

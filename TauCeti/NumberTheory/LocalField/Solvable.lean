@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.RamificationGroup
+import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
+import TauCeti.NumberTheory.LocalField.UnitFiltration.RamificationGroup
 import Mathlib.GroupTheory.Nilpotent
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.GroupTheory.Solvable
 
 /-!
 # The Galois group of a finite extension of local fields is solvable

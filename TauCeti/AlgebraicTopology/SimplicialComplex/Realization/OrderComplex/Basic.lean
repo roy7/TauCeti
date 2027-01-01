@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
 
 import TauCeti.Order.Chain
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Dual cells of the realization of an order complex

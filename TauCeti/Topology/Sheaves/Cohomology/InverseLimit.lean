@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.CofilteredSystem
 public import Mathlib.CategoryTheory.Sites.LeftExact
 public import Mathlib.CategoryTheory.Sites.Spaces
 public import Mathlib.Topology.Category.TopCat.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 import TauCeti.CategoryTheory.Sites.TopologicalBasis
@@ -18,6 +18,7 @@ import TauCeti.Topology.Sheaves.LocalVanishing
 import TauCeti.CategoryTheory.CofilteredSystem
 import TauCeti.CategoryTheory.Limits.Types.SectionOfCone
 import TauCeti.CategoryTheory.Sites.SheafCohomology.InverseLimit
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 
 /-!
 # Cohomology of an inverse limit of abelian sheaves on a topological space

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
-public import TauCeti.GroupTheory.NormalSubgroup.DirectFactor
+import TauCeti.GroupTheory.NormalSubgroup.DirectFactor
 
 /-!
 # Automorphisms of direct powers of a nonabelian simple group

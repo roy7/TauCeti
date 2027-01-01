@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Forest
-public import TauCeti.Combinatorics.Graph.Connectivity.Isomorphism
+import TauCeti.Combinatorics.Graph.Connectivity.Isomorphism
+public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Isomorphism
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Isomorphisms of bridge forests

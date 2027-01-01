@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.Calculus
+import TauCeti.Analysis.BoxIntegral.Oriented.Calculus
 public import TauCeti.Analysis.BoxIntegral.Perron
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.NumberTheory.Harmonic.Bounds
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
 
 /-!
 # A conditionally integrable derivative

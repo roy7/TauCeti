@@ -12,6 +12,8 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Rank
 public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.ShortExact
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 
 /-!
 # Duality of relative Grassmannians

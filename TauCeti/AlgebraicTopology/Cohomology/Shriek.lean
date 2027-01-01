@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
 import TauCeti.AlgebraicTopology.Cohomology.Cap.Unit
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 
 /-!
 # Shriek maps through Poincaré duality

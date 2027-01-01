@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Reparametrization
 public import TauCeti.Geometry.RicciFlow.Width.Filling.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Reparametrization of filling width

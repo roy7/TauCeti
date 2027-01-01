@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.CharP
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Quotient
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Quotient
 import TauCeti.RingTheory.Huber.Pair.Reduction
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tilting Huber pairs

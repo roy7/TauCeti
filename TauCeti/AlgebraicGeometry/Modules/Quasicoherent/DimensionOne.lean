@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
 import Mathlib.AlgebraicGeometry.FunctionField
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GenericFrame
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.AffineOpen
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.Properties
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frames of coherent sheaves on integral schemes of dimension at most one

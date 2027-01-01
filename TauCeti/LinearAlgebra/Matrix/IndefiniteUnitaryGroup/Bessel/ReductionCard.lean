@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orders of split Bessel unitriangular groups

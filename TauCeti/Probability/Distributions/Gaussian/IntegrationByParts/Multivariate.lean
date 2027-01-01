@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.LineDeriv.Basic
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def
-public import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
@@ -18,6 +18,8 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Distributions.Gaussian.Independence
 import TauCeti.Probability.Distributions.Gaussian.MixedMoments
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multivariate Gaussian integration by parts

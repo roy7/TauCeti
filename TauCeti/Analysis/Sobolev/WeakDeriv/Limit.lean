@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # Weak derivatives pass to `L¹` limits

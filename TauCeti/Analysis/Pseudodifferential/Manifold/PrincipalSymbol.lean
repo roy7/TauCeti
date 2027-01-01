@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The principal symbol of a classical pseudodifferential operator on a manifold

@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.HyperellipticCurve.WeierstrassCurve
 public import TauCeti.NumberTheory.BinaryQuartic.Dehomogenize
 
 import Mathlib.RingTheory.Polynomial.SmallDegreeVieta
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Genus-one models of degree two and their invariants

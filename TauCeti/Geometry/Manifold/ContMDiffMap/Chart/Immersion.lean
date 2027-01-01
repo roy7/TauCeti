@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Injective
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Injective differentials are open in the weak Whitney topology

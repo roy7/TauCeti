@@ -10,6 +10,7 @@ import Mathlib.Algebra.GroupWithZero.Action.Regular
 import Mathlib.Algebra.MvPolynomial.Division
 import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 import Mathlib.RingTheory.Prime
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The projective Weierstrass polynomial is prime

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.Subgroup.Simple
-public import TauCeti.GroupTheory.GroupAction.Primitive.Basic
-public import TauCeti.GroupTheory.GroupAction.Transitive
-public import TauCeti.GroupTheory.Subgroup.Simple
+import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.Subgroup.Simple
+import TauCeti.GroupTheory.GroupAction.FixingSubgroup
+public import Mathlib.GroupTheory.GroupAction.Primitive
 
 /-!
 # Simplicity from primitive actions

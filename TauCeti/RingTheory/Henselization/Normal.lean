@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.IndEtale.Normal
-public import TauCeti.RingTheory.Henselization.IndEtale
-public import TauCeti.RingTheory.Henselization.Local
+import TauCeti.RingTheory.Etale.IndEtale.Normal
+import TauCeti.RingTheory.Henselization.IndEtale
+import TauCeti.RingTheory.Henselization.Local
 import TauCeti.RingTheory.Localization.Normal
+public import TauCeti.RingTheory.Henselization.Algebra
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Henselizations of normal domains

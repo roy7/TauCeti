@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.TitsSystem
 public import TauCeti.LinearAlgebra.Projectivization.Hyperplane
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Basic
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Basic
 public import TauCeti.RepresentationTheory.Smooth.GeneralizedSteinberg
 
 /-!

@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.CyclotomicEight.Basic
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Two
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.NumberTheory.Cyclotomic.Irreducible
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # A quotient that does not preserve lower ramification groups

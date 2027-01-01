@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicF
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Series
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 
 /-!
 # The series of translates of automorphic forms

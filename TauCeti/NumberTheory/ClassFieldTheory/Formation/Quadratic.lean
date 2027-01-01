@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.PrimeDegree
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Artin symbols of non-norms

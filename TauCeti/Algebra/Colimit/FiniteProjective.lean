@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.RingTheory.Subring.Basic
+import TauCeti.RingTheory.Subring.Basic
 import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
 
 /-!

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Tangent.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
-public import TauCeti.RingTheory.PowerSeries.Jet.Basic
+import TauCeti.RingTheory.PowerSeries.Jet.Basic
 import TauCeti.RingTheory.LaurentSeries.Basic
 
 /-!

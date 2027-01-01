@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.FrameTopology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.FrameTopology
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.OperatorBasis
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.DenseRange
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The weak Whitney topology on tensorial one-forms and the topology on sections

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.StandardComodule
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.Positive.Basic
-public import TauCeti.Algebra.Lie.D4.Tripled.Generated.Specialization
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.CoordinateIso
+import TauCeti.Algebra.Lie.D4.Tripled.Generated.Specialization
+import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.CoordinateIso
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+public import TauCeti.Algebra.Lie.D4.Tripled.Generated.BaseChange
 
 /-!
 # The closed weight torus of the generated tripled D₄ carrier

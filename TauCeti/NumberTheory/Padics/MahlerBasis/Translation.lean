@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.TranslationDifference.Basic
+import TauCeti.NumberTheory.Padics.TranslationDifference.Basic
+public import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
 
 /-!
 # Translation in Mahler coordinates

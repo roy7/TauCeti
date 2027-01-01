@@ -12,6 +12,10 @@ public import TauCeti.ModelTheory.OMinimal.Basic
 import TauCeti.Data.Rat.Lemmas
 import TauCeti.ModelTheory.OMinimal.OneVariable
 import TauCeti.ModelTheory.OMinimal.Semialgebraic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The field of rational numbers is not o-minimal

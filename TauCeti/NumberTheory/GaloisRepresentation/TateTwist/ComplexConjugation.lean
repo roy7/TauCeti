@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.TateTwist
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Cyclotomic
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.Cyclotomic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 
 /-!
 # Complex conjugation on Tate twists

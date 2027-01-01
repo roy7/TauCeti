@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MilnorK.Transfer
 import Mathlib.Algebra.FiniteSupport.Basic
+public import TauCeti.RingTheory.Polynomial.HeightOneSpectrum
 
 /-!
 # Weil reciprocity on the projective line

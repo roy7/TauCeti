@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Gronwall.LogLipschitz
+import TauCeti.Analysis.ODE.Gronwall.LogLipschitz
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.ODE.Transform
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Checks for integral curves of log-Lipschitz fields

@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Add
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import Mathlib.Analysis.Quaternion
-public import TauCeti.Algebra.Central.Quaternion
-public import TauCeti.Analysis.Calculus.FDeriv.Remainder
+import TauCeti.Algebra.Central.Quaternion
+import TauCeti.Analysis.Calculus.FDeriv.Remainder
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import TauCeti.Algebra.Quaternion.Basic
 import Mathlib.Tactic.NoncommRing

@@ -5,13 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Skyscraper
 import TauCeti.AlgebraicGeometry.Curves.Node.Conductor
 import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
 import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cokernel
 import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.RankTwo
+import TauCeti.AlgebraicGeometry.Curves.Node.Blowup
+public import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.ResidueField
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The normalization sequence of a nodal curve

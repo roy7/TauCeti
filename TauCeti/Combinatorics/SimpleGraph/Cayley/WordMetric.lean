@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Metric
-public import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
-public import TauCeti.Geometry.Group.WordMetric.Basic
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
+import TauCeti.Geometry.Group.WordMetric.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Cayley
+public import Mathlib.Geometry.Group.WordMetric
 
 /-!
 # Word length and Cayley graph distance

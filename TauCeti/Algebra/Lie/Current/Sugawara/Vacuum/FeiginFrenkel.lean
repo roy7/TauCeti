@@ -11,6 +11,12 @@ public import TauCeti.Algebra.Lie.Current.Vacuum.Symbol
 import TauCeti.Algebra.Lie.Current.Sugawara.Symbol
 import TauCeti.Algebra.Lie.Killing.ArcCasimir
 import TauCeti.Algebra.Lie.SpecialLinear.ArcInvariants
+public import TauCeti.Algebra.Lie.Killing.SymmetricAlgebra
+import Mathlib.Algebra.Order.Star.Int
+import TauCeti.Algebra.Lie.Sl2.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The center of the affine vertex algebra at the critical level

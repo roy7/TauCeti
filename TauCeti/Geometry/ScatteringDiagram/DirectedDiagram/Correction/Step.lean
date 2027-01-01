@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Correction.Cancellation
+import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Correction.Cancellation
 import TauCeti.Combinatorics.Quiver.Path.Weight
 import TauCeti.Geometry.Convex.PolyhedralCochain.Complex
 import TauCeti.Geometry.Convex.PolyhedralCochain.Sweep.Homotopy
 import TauCeti.Geometry.ScatteringDiagram.Path.PolyhedralComplex
 import TauCeti.Geometry.ScatteringDiagram.Path.Stokes
+public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Correction.Sweep
+public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.DefectCochain.Basic
 
 /-!
 # The central step of directed scattering completion

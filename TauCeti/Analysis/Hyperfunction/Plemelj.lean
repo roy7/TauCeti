@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 public import TauCeti.Analysis.Hyperfunction.CauchyTransform
-public import TauCeti.Probability.Distributions.Cauchy.Basic
+import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.Analysis.Distribution.Order
 import TauCeti.Analysis.Distribution.Regularization
 import TauCeti.Analysis.Distribution.Support
 import TauCeti.Probability.Distributions.Cauchy.ApproximateIdentity
 import TauCeti.Topology.Instances.NNReal
+public import Mathlib.Probability.Distributions.Cauchy
 
 /-!
 # The Sokhotski–Plemelj jump of the Cauchy transform

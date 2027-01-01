@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
 public import TauCeti.Analysis.Distribution.WaveFrontSet.EllipticRegularity
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.SingularSupport
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
 import TauCeti.Algebra.BigOperators.Pi
 import TauCeti.Analysis.Distribution.LineDeriv
 import TauCeti.Analysis.Distribution.SmulLeft
@@ -18,6 +18,11 @@ import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.LineDeriv
 import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Basic
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential operators on `C^∞(E)` and wave front sets

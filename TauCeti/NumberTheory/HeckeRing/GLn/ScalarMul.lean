@@ -5,8 +5,13 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.Degree
-public import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
+import TauCeti.NumberTheory.HeckeRing.GLn.Degree
+import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
+public import TauCeti.NumberTheory.HeckeRing.Associativity
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar multiplication in the `GL_n` Hecke ring

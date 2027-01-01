@@ -7,8 +7,11 @@ module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import TauCeti.RepresentationTheory.Pseudoreflection
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Pseudoreflection
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Tor
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Pseudoreflection
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Tor
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.RepresentationTheory.Dual
 
 /-!
 # Flatness over polynomial invariants

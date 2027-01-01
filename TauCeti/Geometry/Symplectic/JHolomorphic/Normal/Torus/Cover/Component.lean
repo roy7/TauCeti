@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.Branch.GenusOne
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Curve
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.GenusOne
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Curve
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.LatticeQuotient
-import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Model
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Model
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TwistedKernel
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Topology.Connected.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compact curves near a nondegenerate square-zero torus lie on the torus

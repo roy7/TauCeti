@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Kaehler.ConormalMap
-public import TauCeti.RingTheory.Huber.Kaehler.FiniteType
+import TauCeti.RingTheory.Huber.Kaehler.FiniteType
 
 import TauCeti.RingTheory.Derivation.Quotient.Basic
 import TauCeti.RingTheory.Huber.Kaehler.FiniteTarget
+import TauCeti.RingTheory.Huber.Kaehler.Generators
+import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
+import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
+import TauCeti.RingTheory.Huber.NoetherianType.Quotient
+public import TauCeti.RingTheory.Huber.NoetherianType.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 
 /-!
 # Exact sequences for continuous differentials

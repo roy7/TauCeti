@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.SlTwo
-public import TauCeti.Algebra.Lie.Current.Congruence.Invariance
+import TauCeti.Algebra.Lie.Current.Congruence.Invariance
+public import TauCeti.CategoryTheory.Monoidal.Action.Congruence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Congruence invariance for the loop group of `SLₙ`

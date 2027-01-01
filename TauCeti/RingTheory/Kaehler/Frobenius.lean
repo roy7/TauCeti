@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Kaehler.Basic
-public import TauCeti.RingTheory.Derivation.Frobenius.Basic
+import TauCeti.RingTheory.Derivation.Frobenius.Basic
 import TauCeti.Algebra.Field.Subfield.Basic
+public import TauCeti.RingTheory.Derivation.Basic
+public import Mathlib.Algebra.CharP.Lemmas
+public import Mathlib.Algebra.Field.Subfield.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Kähler differentials in prime characteristic and the Frobenius subfield

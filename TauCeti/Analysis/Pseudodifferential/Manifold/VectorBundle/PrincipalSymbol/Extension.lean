@@ -11,6 +11,8 @@ import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.Normed.Group.ControlledClosure
 import TauCeti.Topology.VectorBundle.FrameReading
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extending symbol maps to norm closures

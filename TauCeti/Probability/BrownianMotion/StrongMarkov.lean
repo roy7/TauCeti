@@ -8,10 +8,11 @@ module
 public import Mathlib.Probability.ConditionalProbability
 public import Mathlib.Probability.Process.Stopping
 public import Mathlib.Topology.Order.Cadlag
-public import TauCeti.Probability.BrownianMotion.UsualFiltration
+import TauCeti.Probability.BrownianMotion.UsualFiltration
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Independence.Stopping
 import TauCeti.Probability.Process.StoppedValue.Basic
+public import TauCeti.Probability.BrownianMotion.Filtered
 
 /-!
 # The strong Markov property of Brownian motion

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Critical
-public import TauCeti.Analysis.Sobolev.Local.FirstOrder
+import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Critical
+import TauCeti.Analysis.Sobolev.Local.FirstOrder
 import TauCeti.Analysis.Sobolev.GraphStep.Derivative
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Localization
 import TauCeti.Data.ENNReal.NatCastDiv
+import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Group
+public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Basic
+public import TauCeti.MeasureTheory.Function.Lp.BoundedConvergence
+public import TauCeti.Analysis.Sobolev.GraphStep.Convergence
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Maurer–Cartan forms and the adjoint action on the critical gauge class

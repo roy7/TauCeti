@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.SkewNormal.Basic
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # The skew-normal law from two independent Gaussians

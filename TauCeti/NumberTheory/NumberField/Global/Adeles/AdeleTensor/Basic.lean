@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.NumberTheory.NumberField.Countable
+public import Mathlib.NumberTheory.NumberField.AdeleRing
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Topology of adelic vector spaces

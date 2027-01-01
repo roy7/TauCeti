@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Splitting
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Action
-public import TauCeti.Algebra.Homology.ModuleCat.ShortExact
+import TauCeti.Algebra.Homology.ModuleCat.ShortExact
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The first differential of a row-finite index spectral sequence

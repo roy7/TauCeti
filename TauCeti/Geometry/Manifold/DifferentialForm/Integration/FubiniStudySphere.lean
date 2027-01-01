@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.MeasureTheory.Integral.PolarCoord
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Fubini–Study area of the standard sphere of the Riemann sphere

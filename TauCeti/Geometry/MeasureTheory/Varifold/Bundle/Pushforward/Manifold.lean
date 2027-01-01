@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.GrassmannBundle
 public import TauCeti.Geometry.MeasureTheory.Varifold.Bundle.Pushforward.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Push-forward of varifolds between Riemannian manifolds

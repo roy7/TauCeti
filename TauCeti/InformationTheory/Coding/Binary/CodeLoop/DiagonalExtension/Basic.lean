@@ -13,6 +13,7 @@ import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Data.ZMod.Two
 import TauCeti.GroupTheory.Subgroup.CyclicExtension
 import TauCeti.LinearAlgebra.Dual.Basis
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The diagonal extension of a code loop

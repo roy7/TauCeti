@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.Kernel.FiniteRank
+import TauCeti.Probability.Determinantal.Kernel.FiniteRank
 public import TauCeti.Probability.Determinantal.Spectral.Form
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.Probability.Determinantal.Kernel.Fredholm
 
 /-!
 # Fredholm determinants of spectral forms

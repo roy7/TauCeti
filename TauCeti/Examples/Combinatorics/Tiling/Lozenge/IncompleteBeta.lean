@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.IncompleteBeta
+import TauCeti.Combinatorics.Tiling.Lozenge.IncompleteBeta
 import TauCeti.Examples.Analysis.SpecialFunctions.IncompleteBeta.Neighbours
+public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Kernel
 
 /-!
 # Checks: the lozenge kernel and the incomplete beta kernel

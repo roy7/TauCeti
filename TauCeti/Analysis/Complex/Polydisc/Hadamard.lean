@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Hadamard
+import TauCeti.Analysis.Analytic.Hadamard
 public import TauCeti.Analysis.Complex.Polydisc.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Holomorphic Hadamard division on polydiscs

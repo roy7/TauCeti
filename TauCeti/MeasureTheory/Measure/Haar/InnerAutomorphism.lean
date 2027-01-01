@@ -10,6 +10,8 @@ public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Haar scaling factor of an inner automorphism

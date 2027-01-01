@@ -9,12 +9,14 @@ public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 public import TauCeti.Geometry.Manifold.LieAlgebroid.AnchorDistribution
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Hom
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Isotropy
-public import TauCeti.Geometry.Manifold.LieAlgebroid.LieAlgebraBundle.Basic
+import TauCeti.Geometry.Manifold.LieAlgebroid.LieAlgebraBundle.Basic
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Restrict
-public import TauCeti.Geometry.Manifold.VectorBundle.ConstantRank
+import TauCeti.Geometry.Manifold.VectorBundle.ConstantRank
 import Mathlib.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
-import TauCeti.Geometry.Manifold.VectorBundle.Subbundle.Section
+public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle.Section
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The smooth isotropy Lie algebra bundle

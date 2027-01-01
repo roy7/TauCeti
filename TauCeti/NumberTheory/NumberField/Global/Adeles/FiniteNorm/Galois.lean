@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteNorm
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteNorm
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
 import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
 

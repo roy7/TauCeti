@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Basic
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Conjugation under base change

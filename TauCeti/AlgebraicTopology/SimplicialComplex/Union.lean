@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
+public import Mathlib.AlgebraicTopology.SimplicialComplex.Basic
 
 /-!
 # The union of two relabelled complexes

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Dissipative.Perturbation
-public import TauCeti.Analysis.Semigroups.Generator.ExponentialShift
-public import TauCeti.Analysis.Semigroups.Generator.Similarity
-public import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
+import TauCeti.Analysis.Semigroups.Dissipative.Perturbation
+import TauCeti.Analysis.Semigroups.Generator.ExponentialShift
+import TauCeti.Analysis.Semigroups.Generator.Similarity
+import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 import TauCeti.Analysis.Semigroups.Orbit.Continuity
+public import TauCeti.Analysis.Semigroups.Dissipative.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The bounded perturbation theorem

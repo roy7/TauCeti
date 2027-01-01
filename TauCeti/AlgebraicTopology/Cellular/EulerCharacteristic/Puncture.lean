@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MayerVietoris
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MayerVietoris
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 public import Mathlib.Geometry.Manifold.ChartedSpace
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Geometry.Manifold.CoordinateBall
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 
 /-!
 # The Euler characteristic of a space with finitely many points removed

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.CentralBaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.CentralBaseChange
 public import TauCeti.RingTheory.DedekindDomain.LocallyFree.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 
 /-!
 # Extension of locally free lattices

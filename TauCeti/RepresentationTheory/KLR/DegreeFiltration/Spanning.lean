@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
-public import TauCeti.RepresentationTheory.KLR.Graded.Finite
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
+import TauCeti.RepresentationTheory.KLR.Graded.Finite
 import TauCeti.Algebra.Module.GradedModule.Coarsen
+public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Basic
+public import TauCeti.RepresentationTheory.KLR.Grading
+import TauCeti.GroupTheory.Coxeter.Filtered
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degree-bounded straightening for quiver Hecke algebras

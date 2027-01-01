@@ -5,8 +5,10 @@ Authors: Jon Crall, GPT 5.6 High, OpenAI GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.SinTheta
+import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.SinTheta
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Procrustes
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Population-gap bounds for a single eigenvector

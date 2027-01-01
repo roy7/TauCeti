@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Hilbert
+import TauCeti.FieldTheory.FunctionField.Different.Hilbert
 public import TauCeti.FieldTheory.FunctionField.Different.Tame
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Additive
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.TotallyRamified
+import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Additive
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.TotallyRamified
 
 import TauCeti.FieldTheory.ArtinSchreier.Additive
+import TauCeti.FieldTheory.FunctionField.Different.Derivative
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.ConstantField
+public import TauCeti.Algebra.Polynomial.AdditivePolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different of an elementary abelian Artin–Schreier extension

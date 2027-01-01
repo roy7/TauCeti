@@ -8,7 +8,12 @@ module
 public import Mathlib.RingTheory.Polynomial.ScaleRoots
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.ChosenTamePart
 public import TauCeti.NumberTheory.MulChar.ThetaChar.MulEquiv
-public import TauCeti.NumberTheory.SecondMoment.LabelStructure
+import TauCeti.NumberTheory.SecondMoment.LabelStructure
+public import TauCeti.NumberTheory.SecondMoment.AllowedLabel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Scaled labels of a descent pair

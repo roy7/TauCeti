@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Descent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Map
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.Algebra.Module.Torsion.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernels of an isogeny, of its dual, and of their degree

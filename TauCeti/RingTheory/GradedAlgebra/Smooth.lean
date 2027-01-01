@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
 import TauCeti.RingTheory.GradedAlgebra.Cotangent
 import TauCeti.RingTheory.GradedAlgebra.Degree.Filtration
 import TauCeti.RingTheory.Kaehler.Conormal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isomorphisms onto formally smooth graded algebras

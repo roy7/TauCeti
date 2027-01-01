@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.HomeomorphProd
+import TauCeti.Algebra.Module.ZLattice.Family.HomeomorphProd
 import TauCeti.Algebra.Module.ZLattice.Quotient
+public import TauCeti.Algebra.Module.ZLattice.Family.Basic
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # Point-set topology of a family of tori

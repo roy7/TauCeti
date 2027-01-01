@@ -19,6 +19,11 @@ import TauCeti.LinearAlgebra.Eigenspace.IntCast
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import Mathlib.Algebra.Lie.InvariantForm
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Rescaled pullback of connections along a change of coordinate

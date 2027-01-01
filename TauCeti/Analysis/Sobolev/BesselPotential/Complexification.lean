@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 public import TauCeti.Analysis.InnerProductSpace.Complexification.Conj
 public import TauCeti.Analysis.Sobolev.BesselPotential.Conjugation
-public import TauCeti.Analysis.Sobolev.BesselPotential.Duality
+import TauCeti.Analysis.Sobolev.BesselPotential.Duality
 public import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp

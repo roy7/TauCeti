@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Prod
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
 public import TauCeti.Geometry.Diffeomorphism.Inversion
@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Diffeomorphisms isotopic to the identity through form-preserving diffeomorphisms

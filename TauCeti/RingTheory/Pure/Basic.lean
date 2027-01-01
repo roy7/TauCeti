@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Module.FinitePresentation
 public import Mathlib.RingTheory.Ideal.Pure
 public import Mathlib.RingTheory.TensorProduct.DirectLimitFG
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
-public import TauCeti.RingTheory.Flat.Extensions
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.RingTheory.Flat.Extensions
 
 /-!
 # Pure (universally injective) linear maps

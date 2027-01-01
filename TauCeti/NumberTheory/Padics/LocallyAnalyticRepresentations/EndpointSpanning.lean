@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.Padics.LocallyAnalyticRepresentations.Parabol
 public import TauCeti.NumberTheory.Padics.LocallyAnalyticRepresentations.Refinement
 import Mathlib.Algebra.Module.Submodule.EqLocus
 import Mathlib.Algebra.Pointwise.Stabilizer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Endpoint spanning modulo block transport

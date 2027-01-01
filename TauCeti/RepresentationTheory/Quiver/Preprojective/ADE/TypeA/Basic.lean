@@ -9,10 +9,11 @@ public import TauCeti.Algebra.Ring.LadderValley
 public import TauCeti.Combinatorics.SimpleGraph.Finite
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
 import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
 
 /-!
 # The preprojective algebra of `Aₙ` is finite-dimensional

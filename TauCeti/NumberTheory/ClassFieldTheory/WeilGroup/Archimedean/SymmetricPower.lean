@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Basic
-public import TauCeti.RepresentationTheory.Semisimple.Restriction
-public import TauCeti.RepresentationTheory.SymmetricPower.Semisimple
+import TauCeti.RepresentationTheory.Semisimple.Restriction
+import TauCeti.RepresentationTheory.SymmetricPower.Semisimple
+public import TauCeti.RepresentationTheory.SymmetricPower
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Symmetric powers of semisimple representations of the archimedean Weil groups

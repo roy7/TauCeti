@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation.Index
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation.Index
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.MonopoleMap.Basic
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Fredholm
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Fredholm
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Elliptic
 public import TauCeti.Analysis.PDE.SeibergWitten.ConjugationSign.Orientation
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gauge-fixed linearized Seiberg–Witten equations on Sobolev spaces

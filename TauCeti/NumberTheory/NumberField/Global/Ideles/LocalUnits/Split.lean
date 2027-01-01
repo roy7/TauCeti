@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Semilocal
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Semilocal
 import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.Topology.Algebra.Group.Equiv.Pi
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Basic
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Integers
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Local units at split primes

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Maximizers
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Maximizers
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
+import TauCeti.Analysis.InnerProductSpace.Polar.Frobenius
+public import TauCeti.Analysis.InnerProductSpace.Operator.TraceInner
+public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The polar factor and the nearest isometric embedding in Frobenius norm

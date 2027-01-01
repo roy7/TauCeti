@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Rank
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Rank
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Specialization
+import TauCeti.AlgebraicGeometry.SpecialFiber.LinearEquivalence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vertical Cartier divisors and the kernel of Picard specialization on a regular model

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Laurent.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Units
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Units on a Laurent piece

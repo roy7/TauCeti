@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 public import TauCeti.Analysis.SpecialFunctions.ExpIntegral.Generalized
-public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Tricomi
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Tricomi
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import Mathlib.NumberTheory.Harmonic.GammaDeriv

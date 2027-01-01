@@ -8,16 +8,20 @@ module
 public import Mathlib.Algebra.Group.Idempotent
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
-public import TauCeti.Algebra.CharP.Two
+import TauCeti.Algebra.CharP.Two
 public import TauCeti.Algebra.Homology.DG.Ungraded
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
-public import TauCeti.LinearAlgebra.PiTensorProduct.Dual
-public import TauCeti.LinearAlgebra.TensorAlgebra.ToTensorPower
+import TauCeti.LinearAlgebra.PiTensorProduct.Dual
+import TauCeti.LinearAlgebra.TensorAlgebra.ToTensorPower
 import Mathlib.Tactic.Abel
 import TauCeti.Data.Fin.StrictMono
 import TauCeti.Data.Matrix.Block
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.TensorAlgebra.MatrixPower
+public import Mathlib.LinearAlgebra.TensorAlgebra.ToTensorPower
+public import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Type `D` structures and the box tensor product

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.LinearIsometryGroup
-public import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Analysis.Complex.LinearIsometryGroup
+import TauCeti.Analysis.Complex.Circle.Basic
 public import TauCeti.Dynamics.Billiard.SideReflection
 public import Mathlib.Algebra.GCDMonoid.Finset
 public import Mathlib.Algebra.GCDMonoid.Nat
 import Mathlib.Data.ZMod.QuotientGroup
 import TauCeti.Analysis.Complex.Circle.Torsion
 import TauCeti.GroupTheory.Exponent
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reflection groups of side directions

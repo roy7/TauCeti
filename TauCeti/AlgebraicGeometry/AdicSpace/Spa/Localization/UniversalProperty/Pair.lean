@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
-public import TauCeti.RingTheory.Huber.AdicHom.Localization
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
+import TauCeti.RingTheory.Huber.AdicHom.Localization
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
+public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
 
 /-!
 # The geometric universal property for morphisms of Huber pairs

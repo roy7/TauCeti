@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
-public import TauCeti.Data.Finset.Sum
+import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
+import TauCeti.Data.Finset.Sum
+public import Mathlib.AlgebraicTopology.SimplicialComplex.Basic
+public import Mathlib.Data.Finset.Sum
 
 /-!
 # Joins of abstract simplicial complexes

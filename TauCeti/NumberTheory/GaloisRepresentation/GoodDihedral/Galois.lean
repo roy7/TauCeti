@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Solvable
+import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Solvable
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.QuadraticCharacter
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Basic
 
 /-!
 # Non-solvable image at a good-dihedral prime of a Galois representation

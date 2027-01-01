@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
-public import TauCeti.Analysis.Sobolev.Conformal.Compact
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Sobolev.Conformal.Compact
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 
 /-!

@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 -- The standard orders `O₀(r)`, the orders `End(A ⊕ uA)` and `O₀(r) = M₂(A) ∩ End(A ⊕ rA)`.
-public import TauCeti.RingTheory.IntegralOrder.Eichler
+import TauCeti.RingTheory.IntegralOrder.Eichler
 -- The Atkin–Lehner element `w_u = (0 1; u 0)` and its conjugation formulas.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.AtkinLehner
 -- Non-public: the index `[GL₂(A) : K₀(𝔭ᵉ)]` over a discrete valuation ring.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Index.Local
 -- Non-public: membership in the image of a principal ideal.
 import TauCeti.Algebra.Algebra.Subalgebra.Span
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Lattice
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.Algebra.Algebra.Subalgebra.Matrix
 
 /-!
 # The Atkin–Lehner element normalizes the standard order

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Free
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BasisChange
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BasisChange
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Enveloping
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Seminorm
 
 /-!
 # Word seminorms along a basis of the complexified Lie algebra

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance.Comparison
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Radial
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance.SquaredComparison
@@ -15,6 +15,13 @@ import TauCeti.Geometry.Manifold.Riemannian.Hessian.SquaredDistance
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.NormalDomain
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Distance from the centre of a normal ball in an extended metric space

@@ -7,6 +7,14 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Initial.Algebra
 public import TauCeti.RingTheory.MvPolynomial.Subalgebra.WeightFiltration
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The symbol map of a subalgebra weight Rees algebra

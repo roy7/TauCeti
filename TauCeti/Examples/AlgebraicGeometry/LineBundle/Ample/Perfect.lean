@@ -10,6 +10,9 @@ import TauCeti.AlgebraicGeometry.LineBundle.Ample.Perfect.Restriction
 import TauCeti.AlgebraicGeometry.LineBundle.Ample.Perfect.Sections
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Ample
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for sections of ample line bundles on perfect schemes

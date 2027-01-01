@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Basic
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
 
 /-!
 # Naturality of the spectral sequences of a first-quadrant bicomplex

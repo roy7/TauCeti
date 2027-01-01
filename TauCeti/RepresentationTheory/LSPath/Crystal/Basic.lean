@@ -13,6 +13,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Option.Basic
 import TauCeti.RepresentationTheory.LSPath.SimpleRootString
+import TauCeti.RepresentationTheory.LSPath.PartialInverse
 
 /-!
 # Normal crystals of integral piecewise-linear paths

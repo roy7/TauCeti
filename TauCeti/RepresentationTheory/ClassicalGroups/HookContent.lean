@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.HookLength.BetaNumbers
+import TauCeti.Combinatorics.Young.HookLength.BetaNumbers
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
 import TauCeti.Algebra.BigOperators.Fin
+public import TauCeti.Combinatorics.Young.HookLength.Basic
+import TauCeti.Data.Nat.Factorial.SuperFactorial
 
 /-!
 # The hook-content formula

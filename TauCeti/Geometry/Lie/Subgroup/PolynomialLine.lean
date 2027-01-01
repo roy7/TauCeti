@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.PolynomialPath
-public import TauCeti.Algebra.Algebra.Unipotent
+import TauCeti.Algebra.Algebra.Unipotent
 public import TauCeti.Geometry.Lie.Exponential.Units.Basic
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Exponential lines with polynomial adjoint action

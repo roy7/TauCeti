@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.KummerComparison
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.KummerComparison
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Local
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Isogeny Weil cups and multiplication Kummer classes

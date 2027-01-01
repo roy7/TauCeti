@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Exact.Acyclic
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
 public import Mathlib.Algebra.Homology.HomotopyCategory.Triangulated
-public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
 
 /-!
 # The bounded derived category of an exact category

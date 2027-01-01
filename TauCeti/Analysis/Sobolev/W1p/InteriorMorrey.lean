@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Function.L2Space.InnerSL
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morrey's embedding for `W^{1,p}(Ω)` in the interior of a domain

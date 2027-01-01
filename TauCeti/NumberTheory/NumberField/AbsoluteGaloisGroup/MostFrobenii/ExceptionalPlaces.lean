@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Cyclotomic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Cyclotomic
 public import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Rational
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Density
 import TauCeti.Order.WellFounded.Basic
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
 
 /-!
 # Exceptional places for most Frobenii

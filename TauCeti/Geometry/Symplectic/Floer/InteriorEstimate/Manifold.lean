@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Chart
-public import TauCeti.Geometry.Symplectic.Floer.InteriorEstimate
+import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Chart
+import TauCeti.Geometry.Symplectic.Floer.InteriorEstimate
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` estimate of the linearized Floer operator on compact parts of a manifold domain

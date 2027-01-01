@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.NumberTheory.LSeries.DirichletContinuation
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.ExplicitFormula.Dyadic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.ExplicitFormula.Dyadic
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.UniformTransfer
 import TauCeti.NumberTheory.LFunctions.Zeros.Counting.CappedReciprocal
 import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Dirichlet
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.ExceptionalSplit
+import Mathlib.NumberTheory.Chebyshev
 
 /-!
 # Uniform exceptional-term estimates from half-interval Dirichlet formulas

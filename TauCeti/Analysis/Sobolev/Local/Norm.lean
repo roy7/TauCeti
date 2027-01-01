@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import Mathlib.Analysis.Normed.Operator.NNNorm
 import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.Analysis.Complex.OperatorNorm
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # The `W^{k,p}` size of a function on a planar set

@@ -5,8 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Quiver
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.ArrowSpace
+import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Quiver
+import TauCeti.RepresentationTheory.Quiver.Kronecker.ArrowSpace
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The underlying Auslander–Reiten quiver of `A₂`

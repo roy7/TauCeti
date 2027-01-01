@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Topology.VectorBundle.Associated.Bilinear
 public import TauCeti.Topology.VectorBundle.SpinStructure.Vector
-import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The wedge of vectors of a `Spinᶜ` structure of rank four

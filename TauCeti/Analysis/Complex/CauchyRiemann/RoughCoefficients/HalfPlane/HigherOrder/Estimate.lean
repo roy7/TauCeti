@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.HigherOrder.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.HigherOrder.Basic
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Complex.CauchyRiemann.NormalDerivative
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.Estimate
@@ -20,6 +20,9 @@ import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.Reflection
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Estimate
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Estimates of every order up to the real axis for rough Cauchy–Riemann equations

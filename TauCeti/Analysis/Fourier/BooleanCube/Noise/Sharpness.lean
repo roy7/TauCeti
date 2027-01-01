@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.BooleanCube.Noise.Vector
-public import TauCeti.Analysis.Fourier.BooleanCube.Noise.TwoPointMoment
+import TauCeti.Analysis.Fourier.BooleanCube.Noise.TwoPointMoment
 
 /-!
 # Exact vector-valued cube hypercontractivity

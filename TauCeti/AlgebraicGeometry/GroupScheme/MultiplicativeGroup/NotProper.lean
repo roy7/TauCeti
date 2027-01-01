@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.Algebra.Polynomial.Laurent.Power.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Power.Basic
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.MultiplicativeGroup
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The multiplicative group scheme is not proper

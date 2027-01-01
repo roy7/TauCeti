@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.CompleteReducibility
-public import TauCeti.QuantumGroups.UqSl2.SimpleClassification
+import TauCeti.QuantumGroups.UqSl2.CompleteReducibility
+import TauCeti.QuantumGroups.UqSl2.SimpleClassification
 public import TauCeti.RingTheory.Finiteness.LocallyFinite
-public import TauCeti.RingTheory.Semisimple.IsotypicTensor
+import TauCeti.RingTheory.Semisimple.IsotypicTensor
+public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
 
 /-!
 # Locally finite `U_q(sl₂)`-modules

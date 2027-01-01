@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Comparison.Jacobi
 public import TauCeti.Algebra.Vertex.Module.Simple
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Stable subspaces in the weak-module comparison

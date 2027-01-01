@@ -5,16 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Differential
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
-public import TauCeti.Algebra.Lie.Sl2.Embedding
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Scheme
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.Lie.Sl2.Embedding
 import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
 import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Connected
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Integration
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Rigidity
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Basic
+import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.Lie.Killing.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
 
 /-!
 # Integrating an `sl₂` triple to an algebraic `SL₂` homomorphism

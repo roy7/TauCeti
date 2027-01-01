@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Path
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.TwoCategory
+public import TauCeti.Combinatorics.Quiver.Path.Power
 
 /-!
 # The presented walking adjunction

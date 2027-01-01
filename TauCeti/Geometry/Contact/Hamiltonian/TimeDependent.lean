@@ -5,11 +5,17 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Contactomorphism
-public import TauCeti.Geometry.Contact.Hamiltonian.Linearization
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.TimeDependent
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
+import TauCeti.Geometry.Contact.Contactomorphism
+import TauCeti.Geometry.Contact.Hamiltonian.Linearization
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.TimeDependent
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
+public import TauCeti.Geometry.Contact.Hamiltonian
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Time-dependent contact Hamiltonian flows

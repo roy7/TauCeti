@@ -13,6 +13,7 @@ import TauCeti.Analysis.Matrix.SpectralPower
 import TauCeti.Analysis.Matrix.StationaryIteration
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Numerics.Interval.InteriorInclusion
+import TauCeti.Algebra.Order.Interval.Pointwise
 
 /-!
 # Verified solution of linear systems

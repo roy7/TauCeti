@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.PiTensorProduct.Equiv
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.FinCases
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tensor-induced algebra and its twisted multiplication

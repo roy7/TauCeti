@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.UniformOn
-public import TauCeti.Probability.Approximation.Poisson.LocalDependence
+import TauCeti.Probability.Approximation.Poisson.LocalDependence
 import TauCeti.Data.Finset.Card.Pair
 import TauCeti.Logic.Function.Const
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Distributions.Uniform.Finite.Pi
 import TauCeti.Probability.Independence.Map
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Poisson approximation in the birthday problem

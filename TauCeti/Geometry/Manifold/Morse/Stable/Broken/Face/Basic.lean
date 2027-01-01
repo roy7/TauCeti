@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
 import TauCeti.Data.Set.Prod
 import TauCeti.Geometry.Manifold.Morse.Stable.Stratum
 import TauCeti.Topology.Maps.IsEmbedding
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The faces of the spaces of broken trajectories

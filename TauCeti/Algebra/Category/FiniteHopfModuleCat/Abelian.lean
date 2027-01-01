@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Exact
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
 import TauCeti.CategoryTheory.Subobject.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # The abelian category of finite-dimensional algebra modules

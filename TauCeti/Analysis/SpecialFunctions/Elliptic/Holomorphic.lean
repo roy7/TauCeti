@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.LieGroup
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.LieGroup
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
-public import TauCeti.Geometry.Manifold.Complex.Analytic
-public import TauCeti.Geometry.Manifold.Complex.Chart
-public import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Topology.Algebra.Module.Submodule
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.ComplexManifold
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Topology
+import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.TopologicalAddGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Complex uniformization is biholomorphic

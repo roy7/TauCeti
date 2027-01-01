@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.TensorProduct
+import TauCeti.LinearAlgebra.Matrix.TensorProduct
 public import TauCeti.RingTheory.Nilpotent.Log
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 
 /-!

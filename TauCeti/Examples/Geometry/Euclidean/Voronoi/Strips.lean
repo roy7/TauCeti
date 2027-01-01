@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Geometry.Euclidean.Voronoi.Tessellation
+import TauCeti.Geometry.Euclidean.Voronoi.Tessellation
+public import TauCeti.Geometry.Euclidean.Voronoi.Cell
+public import TauCeti.Geometry.Convex.Tessellation.Basic
 
 /-!
 # The Voronoi cells of the integer points of a line in the plane

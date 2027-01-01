@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
-public import TauCeti.Geometry.Manifold.DeRham.Punctured
+import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
+import TauCeti.Geometry.Manifold.DeRham.Punctured
 import TauCeti.AlgebraicTopology.Sphere.Zero
 import TauCeti.Geometry.Manifold.DeRham.NormedSpace
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import Mathlib.Analysis.Normed.Module.Connected
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.Opens
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The de Rham cohomology of spheres through Mayer–Vietoris

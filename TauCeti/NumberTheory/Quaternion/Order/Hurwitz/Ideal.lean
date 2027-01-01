@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Quaternion.Order.Hurwitz.Basic
-public import TauCeti.NumberTheory.Quaternion.Order.Units
-public import TauCeti.RingTheory.IntegralOrder.PrincipalIdealRing
-public import TauCeti.RingTheory.PrincipalIdealDomain.Basic
+import TauCeti.NumberTheory.Quaternion.Order.Units
+import TauCeti.RingTheory.IntegralOrder.PrincipalIdealRing
+import TauCeti.RingTheory.PrincipalIdealDomain.Basic
+public import Mathlib.Algebra.Ring.Action.ConjAct
 
 /-!
 # Ideals of the Hurwitz order and the maximal orders of `ℍ[ℚ,-1,-1]`

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.Homotopy.Homotopic.PathComponent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Approximating compact families of contractible loops by broken geodesics

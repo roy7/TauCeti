@@ -8,11 +8,13 @@ module
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 import Mathlib.Algebra.Algebra.Shrink
 import Mathlib.Logic.Small.Set
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Algebra.MvPolynomial.Rename
 
 /-!
 # Polynomial coordinates on products of general linear groups

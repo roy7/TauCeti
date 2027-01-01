@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedPareto.Cdf
+import TauCeti.Probability.Distributions.GeneralizedPareto.Cdf
 public import TauCeti.Probability.Distributions.GeneralizedPareto.PDF
-public import TauCeti.Probability.Hazard
+import TauCeti.Probability.Hazard
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Generalized Pareto survival and hazard

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Crossings.Pathwise
+import TauCeti.Probability.Martingale.Crossings.Pathwise
 import TauCeti.Probability.Process.StoppedValue.Basic
+public import Mathlib.Probability.Martingale.Upcrossing
 
 /-!
 # Upcrossings, alternations and the gains of the upcrossing strategy

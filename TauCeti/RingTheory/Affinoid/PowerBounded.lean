@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.IntegralClosure.Quotient
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
 
 /-!
 # Power-bounded and topologically nilpotent elements of affinoid algebras

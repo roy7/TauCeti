@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
-public import TauCeti.LinearAlgebra.IntegralLattice.Dual.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Dual.Scaling
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Discriminant forms of rescaled unimodular lattices

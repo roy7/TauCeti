@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
-public import TauCeti.LinearAlgebra.PerfectPairing.Prod
+import TauCeti.LinearAlgebra.PerfectPairing.Prod
 
 /-!
 # Products of Cartan data

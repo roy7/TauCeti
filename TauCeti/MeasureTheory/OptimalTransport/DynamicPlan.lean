@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
-public import TauCeti.MeasureTheory.MeasurableSpace.Uniformization
+import TauCeti.MeasureTheory.MeasurableSpace.Uniformization
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 public import TauCeti.Topology.MetricSpace.GeodesicPath
 import TauCeti.MeasureTheory.MeasurableSpace.Analytic

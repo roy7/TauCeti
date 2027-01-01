@@ -11,6 +11,8 @@ public import TauCeti.Algebra.Module.GradedModule.Concentrated
 public import TauCeti.Algebra.SteenrodAlgebra.OddPrime.Basic
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 public import TauCeti.RingTheory.GradedAlgebra.PositivePart
+import TauCeti.RingTheory.GradedAlgebra.Trivial
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # The grading of the Steenrod algebra at an odd prime

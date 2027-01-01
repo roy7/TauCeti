@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Exact
-public import TauCeti.Algebra.Category.FGModuleCat.Quotient
-public import TauCeti.Algebra.Category.FGModuleCat.Zero
-public import TauCeti.Algebra.Category.ModuleCat.Annihilated
+import TauCeti.Algebra.Category.FGModuleCat.Exact
+import TauCeti.Algebra.Category.FGModuleCat.Quotient
+import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Category.ModuleCat.Annihilated
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
-public import TauCeti.CategoryTheory.Abelian.SerreClass.FiniteFlag
+import TauCeti.CategoryTheory.Abelian.SerreClass.FiniteFlag
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
+public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Finitely generated modules killed by a power of an ideal

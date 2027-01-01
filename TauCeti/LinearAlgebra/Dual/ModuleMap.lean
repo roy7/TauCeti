@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Submodule.Dual
-public import TauCeti.LinearAlgebra.Dual.RightAction
+import TauCeti.LinearAlgebra.Dual.RightAction
 
 /-!
 # Dual module maps and minimality

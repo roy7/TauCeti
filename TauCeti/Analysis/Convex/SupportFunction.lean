@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.FenchelMoreau
+import TauCeti.Analysis.Convex.FenchelMoreau
 public import TauCeti.Analysis.Convex.NormalCone.Basic
-public import TauCeti.Analysis.InnerProductSpace.Continuous
+import TauCeti.Analysis.InnerProductSpace.Continuous
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import Mathlib.Algebra.Order.Group.Pointwise.CompleteLattice
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.Instances.EReal
+import TauCeti.Data.EReal.Operations
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Support functions

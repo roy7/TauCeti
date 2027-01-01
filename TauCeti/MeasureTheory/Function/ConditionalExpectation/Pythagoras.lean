@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
 
 /-!
 # Pythagoras for relative conditional expectations

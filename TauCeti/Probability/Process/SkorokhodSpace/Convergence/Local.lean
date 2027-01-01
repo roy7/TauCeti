@@ -12,6 +12,8 @@ import TauCeti.Probability.Process.SkorokhodSpace.Convergence
 import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Interpolation
 import TauCeti.Topology.EMetricSpace.Basic
 import TauCeti.Topology.Order.Cadlag.Jumps
+import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
+import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
 
 /-!
 # A local criterion for J1 convergence

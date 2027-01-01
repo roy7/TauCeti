@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveLattice
-public import TauCeti.RingTheory.Patching.BeauvilleLaszlo
+import TauCeti.RingTheory.Patching.BeauvilleLaszlo
+public import TauCeti.RingTheory.Patching.GlueingPair
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 
 /-!
 # Glueing lattices along a glueing pair

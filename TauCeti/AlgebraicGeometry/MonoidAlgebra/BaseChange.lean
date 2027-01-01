@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
-public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+public import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-!
 # Integral models of affine semigroup schemes

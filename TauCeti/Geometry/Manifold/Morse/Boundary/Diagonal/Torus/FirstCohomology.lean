@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Torus.Cohomology
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Torus.Cohomology
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Cohomology
+import TauCeti.Geometry.Manifold.Morse.Boundary.Circle.Cohomology
+public import TauCeti.Geometry.Manifold.Morse.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The first Morse cohomology of the two-torus

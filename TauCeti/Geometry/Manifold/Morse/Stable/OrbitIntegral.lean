@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.ModelTransport
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.ModelTransport
 public import TauCeti.Geometry.Manifold.DeRham.Period
-public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 public import TauCeti.Dynamics.Flow.ConnectingOrbit
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Integral.Asymptotics
 import Mathlib.MeasureTheory.Integral.ExpDecay
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
 
 /-!
 # Integrals of one-forms along the orbits of a pseudo-gradient

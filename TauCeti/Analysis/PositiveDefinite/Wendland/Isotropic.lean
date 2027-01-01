@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PositiveDefinite.Isotropic.Basic
 public import TauCeti.Analysis.PositiveDefinite.Wendland.Basic
 import TauCeti.Analysis.PositiveDefinite.Isotropic.Triangular
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The truncated power of exponent one as an isotropic correlation

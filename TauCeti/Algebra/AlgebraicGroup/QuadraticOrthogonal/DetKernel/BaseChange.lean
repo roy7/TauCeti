@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 
 /-!
 # Base change of the determinant-one subgroup scheme of an orthogonal group scheme

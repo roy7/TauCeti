@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Kumaraswamy.Basic
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Moments of the Kumaraswamy distribution

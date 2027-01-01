@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Pi.Finset
-public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Colimit
-public import TauCeti.RingTheory.Etale.Torsor.PiTensorProduct
-public import TauCeti.RingTheory.Etale.Torsor.Splitting
+import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Colimit
+import TauCeti.RingTheory.Etale.Torsor.PiTensorProduct
+import TauCeti.RingTheory.Etale.Torsor.Splitting
 public import TauCeti.RingTheory.Etale.Torsor.Tower.Basic
 
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.RingTheory.Etale.Small
+public import TauCeti.RingTheory.PiTensorProduct.MulSemiringAction
 
 /-!
 # The canonical finite étale torsor tower

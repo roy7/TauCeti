@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Function.SchwarzRearrangement.Lipschitz
 import TauCeti.MeasureTheory.Function.SchwarzRearrangement.PolyaSzego
 import TauCeti.MeasureTheory.Function.UniformIntegrable
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Convolution
 
 /-!
 # The `W^{1,1}` Pólya–Szegő inequality

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Join
-public import TauCeti.Analysis.Convex.Star
+import TauCeti.Analysis.Convex.Star
 
 import Mathlib.Analysis.Convex.Between
 import Mathlib.Tactic.Module

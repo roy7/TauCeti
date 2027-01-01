@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.RingTheory.DeltaRing.Basic
 import Mathlib.NumberTheory.Padics.RingHoms
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `δ`-structure on `ℤ_[p]`

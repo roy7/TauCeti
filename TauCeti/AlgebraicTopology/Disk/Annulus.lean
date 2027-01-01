@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Disk.RadialPush
 
 import Mathlib.Analysis.Normed.Module.Normalize
 import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.AlgebraicTopology.Disk
 
 /-!
 # Annulus coordinates on the Euclidean disk

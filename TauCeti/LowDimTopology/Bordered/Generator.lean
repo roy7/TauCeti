@@ -8,6 +8,8 @@ module
 public import Mathlib.Data.Finset.Sum
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Occupancy
 public import TauCeti.LowDimTopology.Heegaard.Generator
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Generators of bordered Heegaard diagrams and their idempotents

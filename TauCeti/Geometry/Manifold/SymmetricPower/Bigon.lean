@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Strip
+import TauCeti.Analysis.Complex.Conformal.Jordan.Strip
 public import TauCeti.Data.Sym.Pi
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Cons
-public import TauCeti.Geometry.Manifold.SymmetricPower.ConstantCoordinates
-public import TauCeti.Geometry.Manifold.SymmetricPower.Quotient
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Cons
+import TauCeti.Geometry.Manifold.SymmetricPower.ConstantCoordinates
+import TauCeti.Geometry.Manifold.SymmetricPower.Quotient
 import Mathlib.Analysis.Complex.OpenMapping
 import TauCeti.Analysis.Complex.Conformal.Strip.Automorphism
 import TauCeti.Analysis.Complex.Conformal.Strip.Basic
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
+public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Number
+import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The holomorphic disc of a bigon in a symmetric power

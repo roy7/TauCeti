@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
-public import TauCeti.MeasureTheory.Integral.LayerCake
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
+import TauCeti.MeasureTheory.Integral.LayerCake
 
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.MeasureTheory.OuterMeasure.SymmDiff
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
 
 /-!
 # The Wasserstein distance of two real laws at exponent one

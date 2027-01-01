@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Complement.Local
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.Complement.Basic
+public import Mathlib.GroupTheory.SemidirectProduct
 
 /-!
 # Semidirect-product decomposition of local and global complements

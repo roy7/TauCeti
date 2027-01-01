@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Killing.CompactIdeal.NoCompactFactors
-public import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Algebra.Lie.Symplectic.Basic
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.NoCompactFactors
 import TauCeti.Algebra.Lie.Symplectic.Killing
 import TauCeti.Algebra.Lie.Symplectic.Split
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # `𝔰𝔭(2n, K)` has no compact factors

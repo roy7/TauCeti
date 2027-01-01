@@ -12,6 +12,12 @@ import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
 import TauCeti.NumberTheory.Chebotarev.Bauer.Basic
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.TrivialAction
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Locally trivial characters of the absolute Galois group of a number field

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
-public import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.RingTheory.GrothendieckRing
 
 import TauCeti.Algebra.Ring.Prod
 

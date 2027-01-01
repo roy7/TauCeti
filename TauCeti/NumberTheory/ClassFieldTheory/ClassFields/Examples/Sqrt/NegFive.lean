@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.GenusField
-public import TauCeti.NumberTheory.Multiquadratic.MinusFive.GenusField
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.GenusField
+import TauCeti.NumberTheory.Multiquadratic.MinusFive.GenusField
 import TauCeti.NumberTheory.Multiquadratic.MinusFive.ClassNumber
 import TauCeti.NumberTheory.NumberField.Quadratic.RamifiedPrimesClassGroup
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.InfinitePlace
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Quadratic
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hilbert class field of `ℚ(√-5)`

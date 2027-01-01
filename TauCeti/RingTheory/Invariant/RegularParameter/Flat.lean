@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import Mathlib.RingTheory.Smooth.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import TauCeti.RingTheory.AdicCompletion.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.LocalRing
@@ -22,6 +22,10 @@ import TauCeti.RingTheory.Kaehler.Diagonal
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.FiniteAlgebra
 import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Flatness of a smooth relative curve over its invariants

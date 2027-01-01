@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Data
 public import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Bounded modular data of a cyclic separating vector

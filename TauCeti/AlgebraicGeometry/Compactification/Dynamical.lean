@@ -10,8 +10,11 @@ public import TauCeti.AlgebraicGeometry.Compactification.VectorBundle
 import TauCeti.AlgebraicGeometry.Blowup.Product
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
 import TauCeti.AlgebraicGeometry.IdealSheaf.Power
-import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Product
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
+import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Dynamical compactifications

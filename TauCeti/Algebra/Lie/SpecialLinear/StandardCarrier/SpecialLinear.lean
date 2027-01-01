@@ -5,12 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.BaseChange
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.FieldPoints
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.PointsFunctor
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.FieldPoints
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.PointsFunctor
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 
 /-!
 # The type A carrier over an algebraically closed field

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Exact.Ladder
+import TauCeti.Algebra.Exact.Ladder
 public import TauCeti.Algebra.Homology.Ext.Relative
 
 /-!

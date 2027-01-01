@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
-public import TauCeti.Analysis.Contour.Residue.Cycle
+import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
+import TauCeti.Analysis.Contour.Residue.Cycle
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
+public import TauCeti.Analysis.Contour.PolarPart.Decomposition
+import TauCeti.Analysis.Contour.Cycle.Winding
+public import TauCeti.Analysis.Contour.Cycle.Basic
 
 /-!
 # Polar parts and Cauchy's integral formula for contour cycles

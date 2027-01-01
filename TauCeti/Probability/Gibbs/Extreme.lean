@@ -9,6 +9,7 @@ public import TauCeti.Probability.Gibbs.Specification
 public import Mathlib.Probability.ConditionalProbability
 import TauCeti.Probability.Process.Tail.Subshift
 import Mathlib.Dynamics.Ergodic.RadonNikodym
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The face property of invariant Gibbs measures

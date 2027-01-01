@@ -10,6 +10,7 @@ import Mathlib.Data.Rat.Cast.Lemmas
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.GCongr
+import TauCeti.Data.Set.PowersetCard
 
 /-!
 # Padding and restricting colored triple graphs

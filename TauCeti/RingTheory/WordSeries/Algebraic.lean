@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.WordSeries.Polynomial
 public import TauCeti.RingTheory.WordSeries.ProperSystem
 import Mathlib.Basic.Finite.Sum
+import TauCeti.RingTheory.WordSeries.Inverse
+public import TauCeti.RingTheory.WordSeries.Support
+import TauCeti.LinearAlgebra.FreeAlgebra
 
 /-!
 # Algebraic series in noncommuting letters

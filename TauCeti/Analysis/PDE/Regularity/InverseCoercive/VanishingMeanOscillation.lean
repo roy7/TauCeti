@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.Boundary.Curved.VanishingMeanOscillation.FullRange
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.FullRange
+import TauCeti.Analysis.PDE.Regularity.Boundary.Curved.VanishingMeanOscillation.FullRange
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.FullRange
 import TauCeti.Analysis.PDE.Ellipticity.Integral
+public import TauCeti.Analysis.InnerProductSpace.ReifenbergFlat
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `W^{1,p}` Dirichlet problem under inverse-coercive ellipticity, `1 < p < ∞`

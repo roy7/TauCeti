@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Cell
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Cell
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Cycles
+public import TauCeti.Topology.PathSpace.Moore.Pullback
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The Wang map of a cell is multiplication by its boundary loops

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.PrescribedSlices
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.PrescribedSlices
 public import TauCeti.Topology.Algebra.Matrix.Curry
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Matrix.ContDiff
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.MixedModel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real slices given by a bump function on frames

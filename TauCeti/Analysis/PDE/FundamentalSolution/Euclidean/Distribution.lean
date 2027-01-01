@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
 public import Mathlib.Analysis.Distribution.Distribution
 -- Used only by the local-integrability proofs below.
 import Mathlib.Analysis.SpecialFunctions.Pow.Integral
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 
 /-!
 # The distribution induced by the Euclidean Newtonian kernel

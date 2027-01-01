@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Incidence.AxisParallelLines
+import TauCeti.Combinatorics.Incidence.AxisParallelLines
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import TauCeti.Combinatorics.Joints
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Grids and sharpness of the joints theorem

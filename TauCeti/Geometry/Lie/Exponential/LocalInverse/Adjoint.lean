@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Lie.Adjoint.Module
 public import TauCeti.Geometry.Lie.Exponential.LocalInverse
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 import TauCeti.Geometry.Lie.Exponential.LocalInverse.ContMDiff
+import TauCeti.Geometry.Lie.Exponential.Smoothness
 
 /-!
 # The local logarithm is equivariant for conjugation

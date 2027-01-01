@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The exceptional divisor of an affine blowup

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.MonoidAlgebra.OverPolynomial
 public import TauCeti.RingTheory.PolynomialLaw.Determinant.MonoidAlgebra
 public import TauCeti.RingTheory.PowerSeries.WeightSubst
-public import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
+import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 

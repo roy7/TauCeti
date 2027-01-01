@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
-public import TauCeti.RingTheory.Algebraic.Basic
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import TauCeti.RingTheory.Algebraic.Basic
 public import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.Compositum
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
 
 /-!
 # Algebraic extensions of the constant field

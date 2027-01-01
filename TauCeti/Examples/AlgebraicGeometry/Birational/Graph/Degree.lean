@@ -7,6 +7,47 @@ module
 
 public import TauCeti.AlgebraicGeometry.Birational.Graph.Degree
 public import TauCeti.Examples.AlgebraicGeometry.Birational.TopologicalDegree
+public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Affine.Degree
+import TauCeti.AlgebraicGeometry.Birational.FunctionField.Determination
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.AlgebraicGeometry.Birational.InversePartialIso
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
+import TauCeti.RingTheory.MvPolynomial.Expand
+import TauCeti.RingTheory.RingHom.Basis
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+import TauCeti.FieldTheory.IntermediateField.FieldRange
+import TauCeti.FieldTheory.SeparableDegree
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.RingTheory.KrullDimension.Equidimensional
+import TauCeti.RingTheory.Ideal.MinimalPrime.TensorProduct
+import TauCeti.RingTheory.Ideal.GoingDown
+import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.Topology.Sheaves.DisjointGluing
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.ClosedCover
+import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Order.KrullDimension
+import TauCeti.Data.Finsupp.DivMod
 
 /-!
 # Regression examples: the degrees of the projections of the graph of `z ↦ z²`

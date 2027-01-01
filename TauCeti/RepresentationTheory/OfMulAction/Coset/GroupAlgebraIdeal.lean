@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.LeftCoset.SubgroupAverage
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.OfModule
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # The coset permutation representation as a group-algebra ideal

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Triplet
-public import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
+import TauCeti.Probability.Distributions.Stable.LevyMeasure.Triplet
+import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.NatScaling
 import TauCeti.Probability.Distributions.Stable.Mean
 import TauCeti.Probability.Distributions.Stable.Operations
 import TauCeti.Probability.Distributions.Stable.PDF
 import TauCeti.Probability.InfinitelyDivisible.Gaussian
 import TauCeti.Probability.InfinitelyDivisible.Representation
+public import TauCeti.Probability.InfinitelyDivisible.Stable
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
+public import TauCeti.Probability.Distributions.Stable.Basic
 
 /-!
 # Classification of the stable laws on the line

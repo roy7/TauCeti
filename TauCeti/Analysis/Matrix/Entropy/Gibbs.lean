@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Matrix.Entropy
 public import Mathlib.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Matrix.LiebConcavity
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Analysis.Matrix.Exponential.Log
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Gibbs variational principle

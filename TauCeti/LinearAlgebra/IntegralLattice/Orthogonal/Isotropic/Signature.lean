@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Quotien
 
 import TauCeti.LinearAlgebra.BilinearForm.Null.Hyperplane
 import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Signature and definiteness of isotropic quotients

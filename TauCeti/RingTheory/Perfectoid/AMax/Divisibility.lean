@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Perfectoid.AMax
 
 import TauCeti.RingTheory.AdicCompletion.DivisibilityDescent
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisibility in `B⁺_max` of elements of `W(S)`

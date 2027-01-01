@@ -9,6 +9,9 @@ public import TauCeti.CategoryTheory.Preadditive.FunctorCategory
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Basic
 
 import TauCeti.CategoryTheory.Linear.FullSubcategory
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bifunctors of one-sided modules applied to bimodules

@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Subgrou
 
 import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormLimitation
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Extensions whose norm group is a ray subgroup

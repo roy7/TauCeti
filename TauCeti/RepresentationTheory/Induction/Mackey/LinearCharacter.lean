@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Two
-public import TauCeti.RepresentationTheory.Induction.Mackey.Split
+import TauCeti.GroupTheory.Index.Two
+import TauCeti.RepresentationTheory.Induction.Mackey.Split
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import Mathlib.GroupTheory.IndexNormal
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.RepresentationTheory.Induction.Conjugate
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Inducing a linear character from a normal subgroup

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.LieDeriv
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Lie derivative commutes with the exterior derivative

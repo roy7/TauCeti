@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fin.Tuple.NatAntidiagonal
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Bipartite
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.IntegralNullVector
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Bipartite
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.IntegralNullVector
+public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+import TauCeti.Combinatorics.SimpleGraph.Finite
 
 /-!
 # Vectors of weighted degree `n` on an affine diagram

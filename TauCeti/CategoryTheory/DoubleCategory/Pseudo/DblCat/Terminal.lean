@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.TightTrans.Terminal
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.TightTrans.Terminal
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Terminal
+public import Mathlib.CategoryTheory.IsoCat
 
 /-!
 # The terminal universal property in DblCat

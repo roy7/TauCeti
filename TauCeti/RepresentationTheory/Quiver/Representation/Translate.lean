@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Translate
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.Algebra.Module.Injective.SelfInjective
 
 /-!
 # The Auslander–Reiten translate of a quiver representation

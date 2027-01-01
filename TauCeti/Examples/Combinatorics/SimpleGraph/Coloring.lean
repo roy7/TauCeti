@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Coloring.Orientation
 public import TauCeti.Combinatorics.SimpleGraph.CycleGraph.Orientation
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Longest directed paths in graph orientations

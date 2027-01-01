@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Quotient
+import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Quotient
 import TauCeti.RingTheory.TwoSidedIdeal.Basic
+public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Basic
 
 /-!
 # Cutting and building full heredity chains

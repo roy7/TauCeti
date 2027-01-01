@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import TauCeti.MeasureTheory.Function.Lp.Linfty.Sigma
-public import TauCeti.MeasureTheory.Function.Lp.VanishingOn
+import TauCeti.MeasureTheory.Function.Lp.VanishingOn
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.Data.Set.Pairwise

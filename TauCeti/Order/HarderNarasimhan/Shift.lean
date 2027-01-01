@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Intervals
-public import TauCeti.Algebra.Order.BigOperators.Sum.AntitonePartialSum
+import TauCeti.Algebra.Order.BigOperators.Sum.AntitonePartialSum
 public import TauCeti.Order.HarderNarasimhan.Threshold
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

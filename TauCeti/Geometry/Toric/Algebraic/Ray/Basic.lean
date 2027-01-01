@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.Geometry.Convex.Cone.Basic
-public import TauCeti.Geometry.Convex.Cone.Face.Basic
-public import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.Geometry.Convex.Cone.Face.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+public import Mathlib.Geometry.Convex.Cone.Face.Lattice
 
 /-!
 # Rays of toric cones

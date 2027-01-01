@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Augmentation
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Unital
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit.Degenerate
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Unital
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit.Degenerate
 
 /-!
 # Augmented morphisms of `A∞` algebras and reduction to the augmentation ideal

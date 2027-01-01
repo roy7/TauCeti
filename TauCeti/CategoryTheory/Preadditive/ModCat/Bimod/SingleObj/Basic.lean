@@ -7,8 +7,11 @@ module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.SingleObj
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Basic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
+import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bimodules over one-object categories

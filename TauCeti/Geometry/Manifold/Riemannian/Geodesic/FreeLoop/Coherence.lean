@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
 public import TauCeti.Topology.Homotopy.CompactApproximation
-public import TauCeti.Topology.Homotopy.Path
-public import TauCeti.Topology.PathSpace.Moore.Reparametrization
+import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.PathSpace.Moore.Reparametrization
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
 import TauCeti.Data.Fin.PartialProd
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
+import TauCeti.Topology.UnitInterval.NNReal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Coherence of the broken-geodesic approximation of the free loop space

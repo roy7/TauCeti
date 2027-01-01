@@ -8,10 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # Surjective graded ring homomorphisms induce closed immersions of `Proj`

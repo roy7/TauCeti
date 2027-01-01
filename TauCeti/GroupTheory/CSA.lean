@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 public import TauCeti.GroupTheory.TrivialIntersection
 
 /-!

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Langlands.EnhancementGroup
 public import TauCeti.RepresentationTheory.Langlands.RealNormOneTorus.Basic
 import Mathlib.Analysis.Complex.Convex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Centralizers for the real norm-one torus

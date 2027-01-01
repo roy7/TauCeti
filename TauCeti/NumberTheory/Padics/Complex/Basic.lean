@@ -11,13 +11,13 @@ public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
-public import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.Topology.Algebra.Valued.Integer
 
 import Mathlib.Algebra.AlgebraicCard
 import Mathlib.RingTheory.Adjoin.Field
 import Mathlib.RingTheory.Valuation.Integral
 import TauCeti.Analysis.Normed.Field.Approximation
-import TauCeti.Analysis.Normed.Field.Basic
+public import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.FieldTheory.IsAlgClosed.Factor
 import TauCeti.RingTheory.Valuation.Integers
 import TauCeti.Topology.Algebra.Valued.NormedValued

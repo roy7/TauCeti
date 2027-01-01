@@ -12,6 +12,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.Algebra.BigOperators.Module
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # L2 self-attention with tied query and key weights

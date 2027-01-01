@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.MeasureTheory.Integral.Circle.LIntegral
 import TauCeti.MeasureTheory.Function.Jacobian.OneDim
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.Analysis.Complex.RootsOfUnity.Circle
 
 /-!
 # The weighted area of the weighted ellipsoid quotient

@@ -8,10 +8,12 @@ module
 import TauCeti.Algebra.Exact.Basic
 -- Unfold initialBlockModule to identify its scalar action with the pullback action.
 import all TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.LastStrand
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.LastStrand
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
 
 /-!
 # The cyclotomic last-crossing map

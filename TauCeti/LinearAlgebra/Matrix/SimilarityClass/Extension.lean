@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.Polynomial.Module.AEval
 public import TauCeti.LinearAlgebra.Matrix.SimilarityClass
 import TauCeti.Algebra.Module.LinearMap.End.Extension
 

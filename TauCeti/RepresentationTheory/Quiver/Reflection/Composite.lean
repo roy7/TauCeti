@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Admissible
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Coxeter
-public import TauCeti.RepresentationTheory.Quiver.Reflection.EulerForm
-public import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
-public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Reflection.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Representation
 
 /-!
 # The Coxeter functor

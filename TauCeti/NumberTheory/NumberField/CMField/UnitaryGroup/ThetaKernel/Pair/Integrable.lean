@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortIsotropic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.Rational
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.ShortPair.Absolute
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Data whose theta terms are integrable

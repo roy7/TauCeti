@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Filter.AtTopBot.Defs
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight
 import Mathlib.Data.Finsupp.Interval
 import Mathlib.Data.Finsupp.PWO
 import Mathlib.Data.Set.Card.Arithmetic
 import Mathlib.Order.Filter.AtTopBot.Basic
 import TauCeti.Data.Nat.Choose.Monotone
 import TauCeti.Order.WellFounded.Set
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.Data.Set.Card
 
 /-!
 # Growth of lower sets of exponents

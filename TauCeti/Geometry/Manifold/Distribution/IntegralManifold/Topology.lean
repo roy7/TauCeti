@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Manifold.Gluing.Basic
 import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Overlap
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Geometry.Manifold.Distribution
+import TauCeti.Geometry.Manifold.Immersion.Basic
 
 /-!
 # The intrinsic topology of integral plaques

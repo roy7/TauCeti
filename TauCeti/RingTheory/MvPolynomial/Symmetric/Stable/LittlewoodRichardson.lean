@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Algebra
 import TauCeti.LinearAlgebra.Basis.NonnegRepr.Map
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.LittlewoodRichardson
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Littlewood–Richardson rule in the symmetric functions

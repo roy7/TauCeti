@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Prod
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.ConsumerTheoryDuality.IndirectUtility
+import TauCeti.ConsumerTheoryDuality.IndirectUtility
+public import TauCeti.ConsumerTheoryDuality.Marshallian
 
 /-!
 # Roy's identity

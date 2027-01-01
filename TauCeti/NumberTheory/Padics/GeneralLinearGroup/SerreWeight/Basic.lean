@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.NumberTheory.Padics.PrimitiveRootModEq
 import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Unitriangular
 import TauCeti.RingTheory.MvPolynomial.Finrank
+import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # Serre weights of `GL₂(ℤ_ℓ)`

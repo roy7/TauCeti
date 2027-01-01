@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Semisimple.FrobeniusPerron
-public import TauCeti.RepresentationTheory.FDRep.Rigid
+import TauCeti.RepresentationTheory.FDRep.Rigid
 public import TauCeti.RepresentationTheory.FDRep.Semisimple
 public import TauCeti.RepresentationTheory.FDRep.Unit
 import TauCeti.RepresentationTheory.FDRep.SimpleClasses
 import TauCeti.RepresentationTheory.RepresentationRing.Finrank
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
 
 /-!
 # Frobenius–Perron dimensions of the representations of a finite group

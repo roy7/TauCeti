@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.FractionalIdeal.Basic
+import TauCeti.NumberTheory.NumberField.FractionalIdeal.Basic
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.Algebra.Module.Submodule.Pi
 import TauCeti.GroupTheory.Index.Pi
+public import Mathlib.RingTheory.FractionalIdeal.Norm
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Indices of products of fractional ideals

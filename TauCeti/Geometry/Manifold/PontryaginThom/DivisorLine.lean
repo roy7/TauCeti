@@ -15,6 +15,9 @@ import TauCeti.Topology.MetricSpace.Pseudo.Prod
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.LineEquiv
 import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.PontryaginThom.ZeroClass
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The line bundle `𝒪(Σ mᵢ Cᵢ)` of the cores of framed tubes

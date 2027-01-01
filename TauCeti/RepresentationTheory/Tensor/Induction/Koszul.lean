@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.KoszulReindex
 public import TauCeti.RepresentationTheory.Tensor.Induction.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Koszul-signed tensor induction

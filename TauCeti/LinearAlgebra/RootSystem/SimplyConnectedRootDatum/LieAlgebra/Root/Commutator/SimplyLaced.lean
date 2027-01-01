@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Subgroup
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.RootString
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Commutators of the pinned all-root subgroups in simply-laced types

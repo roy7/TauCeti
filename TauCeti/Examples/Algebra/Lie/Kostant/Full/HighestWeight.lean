@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Algebra.Lie.Chevalley.Transport
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.HighestWeight
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
+import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.Chevalley.Transport
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.HighestWeight
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
 import TauCeti.Algebra.Lie.Sl2.Basic
 import TauCeti.Algebra.Order.Field.HalfInteger
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.RankOne
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import TauCeti.Algebra.Module.IntegralOrbit
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Basic
+public import Mathlib.Algebra.Lie.BaseChange
+import TauCeti.Algebra.Lie.Matrix.Single
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The admissible lattice without roots and in the standard module of `SL₂`

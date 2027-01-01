@@ -6,17 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Complete
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Complete
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
 public import TauCeti.AlgebraicTopology.Cohomology.Triple
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
-public import TauCeti.CategoryTheory.Subobject.Cokernel
+import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.CategoryTheory.Subobject.Cokernel
 import TauCeti.Algebra.Homology.Embedding.ExtendHomology.ExactAt
 import TauCeti.Algebra.Homology.Embedding.ExtendSubobject
 import TauCeti.CategoryTheory.Subobject.FactorThru
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cohomology spectral sequence of a filtered space
@@ -125,6 +130,8 @@ This is the cohomological counterpart of `TauCeti.filteredSpaceSpectralSequence`
 * C. A. Weibel, *An Introduction to Homological Algebra*, Cambridge University Press, 1994,
   Theorem 5.5.10 (complete convergence).
 -/
+
+set_option linter.style.longFile 1700
 
 public section
 

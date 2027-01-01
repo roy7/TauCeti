@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.List.TFAE
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
-public import TauCeti.Geometry.Lie.NoSmallSubgroups
+import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.NoSmallSubgroups
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
-public import TauCeti.Geometry.Manifold.Algebra.LieGroup
-public import TauCeti.RepresentationTheory.Compact.Faithful
+import TauCeti.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.RepresentationTheory.Compact.Faithful
 
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Geometry.Lie.Representation
+import TauCeti.RepresentationTheory.Continuous.Unitary.Hom
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Star.Unitary
+public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Faithful unitary representations of compact Lie groups and the NSS characterization

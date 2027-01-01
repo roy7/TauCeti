@@ -10,7 +10,8 @@ public import Mathlib.LinearAlgebra.Matrix.Action
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.Topology.Algebra.Projectivization
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.Projectivization.Independence
+import TauCeti.LinearAlgebra.Projectivization.Independence
+public import Mathlib.LinearAlgebra.Projectivization.Independence
 
 /-!
 # Hyperplanes of `K^ι` and the action of the general linear group

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.LSPath.Stretch
-public import TauCeti.Data.Rat.ZMultiples
+import TauCeti.Data.Rat.ZMultiples
+import TauCeti.Data.Rat.NumDenDvd
 
 /-!
 # Integral subdivisions of stretched LS paths

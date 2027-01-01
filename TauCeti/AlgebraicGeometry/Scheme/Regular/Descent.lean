@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
-public import TauCeti.RingTheory.RegularLocalRing.Descent
+import TauCeti.RingTheory.RegularLocalRing.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Noetherian
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Faithfully flat descent of regularity

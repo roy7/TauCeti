@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.GradedAlgebra.Completion
 public import TauCeti.RingTheory.LambdaRing.Graded.Basic
 public import TauCeti.RingTheory.LambdaRing.Special
 import TauCeti.Algebra.MvPolynomial.Eval
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The λ-operations on the completion of a graded ring

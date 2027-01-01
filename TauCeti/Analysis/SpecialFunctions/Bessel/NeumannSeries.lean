@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Bessel.ComplexI
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Powers as Neumann series of Bessel functions

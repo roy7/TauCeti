@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.Algebra.MvPolynomial.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Expand
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.Data.Finsupp.DivMod
 
 /-!
 # Cartier operators and the Frobenius trace of a polynomial ring

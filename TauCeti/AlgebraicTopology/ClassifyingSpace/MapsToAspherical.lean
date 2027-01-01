@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Hom.Conj
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat
 public import TauCeti.Topology.CWComplex.Classical.CWType
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Comparison
@@ -21,6 +21,13 @@ import TauCeti.Topology.CWComplex.Comparison
 import TauCeti.Topology.Homotopy.Extension.Basepoint
 import TauCeti.Topology.Homotopy.Extension.CWComplex
 import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
+public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Maps from a CW space into an aspherical space

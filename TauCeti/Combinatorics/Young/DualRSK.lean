@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.KnuthCorrespondence
-public import TauCeti.Combinatorics.Young.Schensted.Transpose
+import TauCeti.Combinatorics.Young.Schensted.Transpose
+public import TauCeti.Combinatorics.Young.Schensted.DualRowInsertion
+import Mathlib.Data.List.GetD
+import Mathlib.Tactic.SetLike
 
 /-!
 # The dual Robinson--Schensted--Knuth correspondence

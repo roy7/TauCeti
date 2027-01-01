@@ -11,6 +11,10 @@ public import TauCeti.MeasureTheory.Measure.HermitianPlace.NormFiber
 import TauCeti.Data.Matrix.Basic
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.HyperbolicBasis
 import TauCeti.MeasureTheory.Measure.HermitianPlace.ClassDensity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Masses of boxes on the spheres of the standard form at a finite place

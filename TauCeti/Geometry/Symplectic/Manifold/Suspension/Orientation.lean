@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.AddCircle
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
+import TauCeti.Geometry.Manifold.Degree.AddCircle
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
 
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
@@ -14,6 +14,17 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
 import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Area
+import TauCeti.Geometry.Symplectic.Manifold.Torus.Cover
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.AddCircle
+import TauCeti.Geometry.Manifold.Degree.Integral
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Topology.SeparatedMap
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orientation, covering multiplicity and area of a horizontal curve over an orbit torus

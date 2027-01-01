@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Nondegenerate
+public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Integrated
+public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
 
 /-!
 # Recovering covariant pairs and their intertwiners from integrated forms

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Products
+import TauCeti.Algebra.Category.ModuleCat.Products
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.E2
 
 /-!

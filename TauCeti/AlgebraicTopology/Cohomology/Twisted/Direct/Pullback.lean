@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.QuasiIso
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
-public import TauCeti.Logic.Function.Extend
+import TauCeti.Logic.Function.Extend
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!

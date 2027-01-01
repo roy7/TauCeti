@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Equiv
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 public import TauCeti.Geometry.Symplectic.AlmostComplex
-public import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.FiberMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The complex structure of Sobolev sections of a complex vector bundle

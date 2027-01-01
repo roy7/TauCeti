@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Quotient
-public import TauCeti.MeasureTheory.Group.QuotientMeasure.Subgroup
+import TauCeti.MeasureTheory.Group.QuotientMeasure.Subgroup
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperUnitriangular
 public import TauCeti.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Commutator
@@ -14,6 +14,12 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commut
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.DiagonalConjugation
 import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.Topology.Algebra.Group.Conjugacy
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # The general linear group and its upper-unitriangular subgroup are unimodular

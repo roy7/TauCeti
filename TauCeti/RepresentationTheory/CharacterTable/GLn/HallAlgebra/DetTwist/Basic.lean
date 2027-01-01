@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.MulChar.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
 
 import Mathlib.LinearAlgebra.Charpoly.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Determinant character and twisting endomorphisms on the Hall algebra

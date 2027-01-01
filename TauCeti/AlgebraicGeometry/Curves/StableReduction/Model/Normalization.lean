@@ -7,24 +7,26 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import TauCeti.AlgebraicGeometry.Normalization.Basic
-public import TauCeti.AlgebraicGeometry.Normalization.IsIso
-public import TauCeti.AlgebraicGeometry.Normalization.Normal
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.AlgebraicGeometry.Normalization.IsIso
+import TauCeti.AlgebraicGeometry.Normalization.Normal
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Isomorphism
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
-public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
-import TauCeti.AlgebraicGeometry.Morphisms.Flat.Image
+public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Image
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.Normalization.Finite
 import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Normal
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
+public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
 import TauCeti.RingTheory.IntegralClosure.SeparatingCoordinate
 import TauCeti.RingTheory.Smooth.MinimalPrime
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Normalizing a model in its generic fibre

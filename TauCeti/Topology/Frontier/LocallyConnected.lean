@@ -9,6 +9,8 @@ public import Mathlib.Topology.Connected.LocallyConnected
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Frontier
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frontiers of unions and of components in locally connected spaces

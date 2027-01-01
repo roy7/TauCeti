@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.Barycenter
-public import TauCeti.Probability.Process.Excursion.Reconstruction
-public import TauCeti.Probability.Exchangeability.Recurrence.Excursion
+import TauCeti.Probability.DeFinetti.Barycenter
+import TauCeti.Probability.Process.Excursion.Reconstruction
+import TauCeti.Probability.Exchangeability.Recurrence.Excursion
 -- Non-public: the mixture form of a path law is used only inside proofs.
 import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+public import TauCeti.Probability.Exchangeability.MarkovExchangeable
+public import TauCeti.Probability.Process.PathLaw.Mixture
+import TauCeti.Probability.DeFinetti.Theorem
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Process.Excursion.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Markov exchangeable processes as mixtures of processes with i.i.d. excursions

@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
 public import TauCeti.Geometry.Manifold.Morse.Hessian
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.Subgroup.Embedded
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
@@ -19,6 +19,17 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Hessian
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Index
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Hessian
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import TauCeti.Analysis.Convex.DualHull
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.Complex.Circle
+import TauCeti.Topology.Connected.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Convexity of torus moment maps

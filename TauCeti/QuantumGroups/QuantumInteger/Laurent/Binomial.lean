@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantumInteger.Binomial
+import TauCeti.QuantumGroups.QuantumInteger.Binomial
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
-public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
+import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 public import Mathlib.RingTheory.Binomial
 
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 import Mathlib.Tactic
 import TauCeti.Algebra.Polynomial.Laurent.Units
+import TauCeti.Algebra.Polynomial.Laurent.Detection
 
 /-!
 # Signed symmetric Laurent Gaussian coefficients

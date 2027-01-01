@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Instances.Sigma
 import TauCeti.AlgebraicGeometry.WeilDivisor.Sigma
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.DisjointUnion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # High twists of a divisor sheaf on a disjoint union

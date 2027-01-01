@@ -7,15 +7,18 @@ module
 
 public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
 public import TauCeti.Analysis.PDE.Yamabe.SphereConstant
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Embedding
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Embedding
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Analysis.PDE.Yamabe.SharpSobolev
 import TauCeti.Geometry.Manifold.Riemannian.ChartCutoff
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Square
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Measure
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
+import TauCeti.Geometry.Manifold.ContMDiff.Chart.Cutoff
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The sharp Sobolev inequality on a closed manifold, up to `ε`

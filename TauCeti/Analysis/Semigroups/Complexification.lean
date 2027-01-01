@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Normed.Module.Complexification
 public import TauCeti.Analysis.Semigroups.Generator.ComplexLinear
 public import TauCeti.Analysis.Semigroups.GrowthBound
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Complexification of strongly continuous semigroups

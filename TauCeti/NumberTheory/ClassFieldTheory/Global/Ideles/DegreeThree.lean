@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Ideles.GaloisModule
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacewiseCohomology
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Ideles.GaloisModule
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacewiseCohomology
 import TauCeti.NumberTheory.ClassFieldTheory.ClassField
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.ContinuousCohomology
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Semilocal.DegreeThree
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Formation
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The third cohomology of the ideles

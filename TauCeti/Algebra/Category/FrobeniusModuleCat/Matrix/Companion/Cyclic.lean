@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Basic
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Companion.Basic
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Companion.Basic
 import TauCeti.LinearAlgebra.End.CyclicDifference
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Basic
+public import TauCeti.LinearAlgebra.Matrix.Companion.Basic
 
 /-!
 # Cyclic Frobenius modules

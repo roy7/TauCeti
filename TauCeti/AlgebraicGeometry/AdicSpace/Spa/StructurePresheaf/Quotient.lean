@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.BaseChange
-public import TauCeti.RingTheory.Huber.LocalizationTopology.IdealQuotient
+import TauCeti.RingTheory.Huber.LocalizationTopology.IdealQuotient
 
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 

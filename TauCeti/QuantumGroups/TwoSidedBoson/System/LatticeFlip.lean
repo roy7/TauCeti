@@ -10,6 +10,7 @@ import Mathlib.Data.Finsupp.WellFounded
 import Mathlib.RingTheory.Nakayama
 import TauCeti.Data.Finsupp.Single
 import TauCeti.RingTheory.Ideal.Operations.LinearMap
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The crystal lattice of a two-sided boson system

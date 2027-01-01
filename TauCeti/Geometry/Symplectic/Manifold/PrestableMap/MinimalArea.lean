@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Irreducible
-public import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
-public import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Irreducible
+import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
+import TauCeti.Geometry.Manifold.Complex.Analytic
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.SimpleSphere
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
-public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Area
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Area
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Sphere
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.SerreGraph
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Genus-zero pseudoholomorphic maps of minimal area

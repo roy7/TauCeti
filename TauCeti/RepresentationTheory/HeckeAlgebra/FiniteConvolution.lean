@@ -9,6 +9,7 @@ public import TauCeti.Algebra.MonoidAlgebra.FiniteConvolution
 public import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.Coset.Card
 
 /-!
 # Counting and normalized convolution at a finite level

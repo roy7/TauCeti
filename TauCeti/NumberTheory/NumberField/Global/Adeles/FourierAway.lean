@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
 public import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.Fourier.CharacterAnnihilator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Fourier integration over the integers away from a finite set

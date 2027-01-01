@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.FreeAlgebra.BaseChange
-public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+import TauCeti.QuantumGroups.HalfAlgebra.Basic
 public import TauCeti.QuantumGroups.HalfAlgebra.Reversal
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.RingTheory.IsTensorProduct

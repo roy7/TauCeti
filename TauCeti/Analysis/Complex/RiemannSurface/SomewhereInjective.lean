@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Instances.OnePoint.SimpleSphere
 public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Somewhere injective maps from Riemann surfaces

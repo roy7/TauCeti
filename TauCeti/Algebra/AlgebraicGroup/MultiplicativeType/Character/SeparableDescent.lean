@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Faithful
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Faithful
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Splitting
 import TauCeti.Algebra.Bialgebra.GroupLike.Descent
 import Mathlib.FieldTheory.IsSepClosed
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Functoriality
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Descent of character maps between groups of multiplicative type

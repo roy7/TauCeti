@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.LinearAlgebra.Eigenspace.Involution
+import TauCeti.LinearAlgebra.Eigenspace.Involution
 public import TauCeti.RepresentationTheory.OfGL
 
 import TauCeti.LinearAlgebra.Trace.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Adjoint invariants of an involution

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
 public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Absolute real projections on the unit circle

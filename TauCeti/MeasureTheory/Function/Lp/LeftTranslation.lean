@@ -11,6 +11,7 @@ public import Mathlib.MeasureTheory.Group.Integral
 public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 public import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Left translation on `Lᵖ` of a group

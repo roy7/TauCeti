@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Normal
+import TauCeti.Analysis.Matrix.Normal
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The eigenvalue `1` of the Souriau map and the zero axiom

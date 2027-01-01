@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Cancellation
+import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Cancellation
 import TauCeti.Analysis.SpecialFunctions.Log.OneDivSub
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
 import TauCeti.NumberTheory.Chebotarev.Density.SplitsCompletely
 import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Surjective
 import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Orthogonality
-import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Weight
+public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Weight
 import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.NumberField.DedekindZeta
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Restrict
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # The continued L-series of a cyclotomic Galois character

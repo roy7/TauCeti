@@ -8,10 +8,11 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.SpecialLinear.Basic
 public import TauCeti.CategoryTheory.CosetPresheaf
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
-public import TauCeti.RingTheory.Flat.FaithfullyFlat.Algebra
+import TauCeti.RingTheory.Flat.FaithfullyFlat.Algebra
 public import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.DoubleCoset
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # The rank-one Schubert curve of the split group `SL₂`

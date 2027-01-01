@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Degree
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Degrees on the mode Lie algebra

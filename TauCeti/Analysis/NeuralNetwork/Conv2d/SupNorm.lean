@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.Conv2d.Gradient
-public import TauCeti.Basic.Real.Sign
+import TauCeti.Analysis.NeuralNetwork.Conv2d.Gradient
+import TauCeti.Basic.Real.Sign
 import Mathlib.Data.Fintype.Order
 import Mathlib.Tactic.Positivity.Finset
+public import TauCeti.Analysis.NeuralNetwork.Conv2d.Basic
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # The sup-norm operator norm of a convolution layer

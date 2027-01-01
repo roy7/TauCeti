@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.AffineAction
 public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
-public import TauCeti.Algebra.Module.ZLattice.Family.Topology
+import TauCeti.Algebra.Module.ZLattice.Family.Topology
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth affine actions on a family of tori

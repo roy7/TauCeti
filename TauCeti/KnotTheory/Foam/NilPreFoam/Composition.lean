@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Coboundary
+import TauCeti.AlgebraicGeometry.Curves.DualGraph.Coboundary
 public import TauCeti.KnotTheory.Foam.NilPreFoam.Basic
-import Mathlib.Algebra.Ring.BooleanRing
+public import Mathlib.Algebra.Ring.BooleanRing
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Basic
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Composition of unoriented nilvalent prefoams

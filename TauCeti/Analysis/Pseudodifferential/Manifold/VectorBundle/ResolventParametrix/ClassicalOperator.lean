@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.NegativePower
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Remainder
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Remainder
+import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.PositivePower.Classical
+public import TauCeti.LinearAlgebra.Complex.Complexification.Basis
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Negative powers of elliptic operators on bundles as classical pseudodifferential operators

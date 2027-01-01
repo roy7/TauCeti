@@ -11,6 +11,58 @@ public import TauCeti.Examples.CategoryTheory.Preadditive.CategoryAlgebra.Free
 public import TauCeti.Examples.RepresentationTheory.ArtinAlgebra.UpperTriangular.Nakayama
 public import TauCeti.LinearAlgebra.Matrix.UpperTriangular.Quotient
 public import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import TauCeti.RepresentationTheory.Quiver.Kronecker.UpperTriangular.Basic
+import TauCeti.RepresentationTheory.Quiver.Kronecker.PathAlgebra
+import TauCeti.LinearAlgebra.Matrix.UpperTriangular.OffDiagonalIdeal
+import TauCeti.RepresentationTheory.Quiver.FirstArrow
+import TauCeti.CategoryTheory.Preadditive.ModCat.CategoryAlgebra
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import TauCeti.RingTheory.Idempotents.Semiperfect
+import TauCeti.RingTheory.Idempotents.Corner.Local
+import TauCeti.RingTheory.Idempotents.Corner.Jacobson
+import TauCeti.Algebra.Module.Projective.Local
+import TauCeti.RingTheory.Idempotents.Conjugate
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.Order.Atoms
+import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Quotient.Principal
+import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.Algebra.Module.LinearMap.EndQuotient
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.RingTheory.Length
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+import TauCeti.Order.CompactlyGenerated
+import TauCeti.Algebra.Module.Injective.Hom
+import TauCeti.Algebra.Ring.Units
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.Logic.Equiv.Option
+import TauCeti.RingTheory.KrullSchmidt.Exchange
+import TauCeti.LinearAlgebra.Projection
+import TauCeti.Order.SupIndep
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.Algebra.Module.Submodule.Superfluous
+import TauCeti.RingTheory.Jacobson.Module
 
 /-!
 # Tests: the simple-module covers of the upper triangular matrices

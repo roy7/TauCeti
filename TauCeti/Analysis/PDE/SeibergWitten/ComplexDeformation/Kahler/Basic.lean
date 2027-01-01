@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
-public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Decomposition
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
+import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Decomposition
 public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
 import TauCeti.Geometry.Manifold.DifferentialForm.Nijenhuis
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.AlmostKahler
 import TauCeti.Geometry.Symplectic.Finrank
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Adjoint
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Decomposition
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Taubes's complex-linear deformation operator on a Kähler surface

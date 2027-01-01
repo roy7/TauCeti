@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Algebra.Star.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.Algebra.Star.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
+import TauCeti.RepresentationTheory.ClassicalGroups.Standard
 import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.RepresentationTheory.Intertwining
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Two-dimensional inductions of characters of `W_ℂ` to `W_ℝ`

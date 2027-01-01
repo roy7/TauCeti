@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
-public import TauCeti.RingTheory.Derivation.Comp
+import TauCeti.RingTheory.Derivation.Comp
 
 /-!
 # Evaluating derivations at the identity

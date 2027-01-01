@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.TwoWeylCocharacter
-public import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.Algebra.GroupAction.TypeTags
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.WeightAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Weyl group of a torus is the Weyl group of its root datum

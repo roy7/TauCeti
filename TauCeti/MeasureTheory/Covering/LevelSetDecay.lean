@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-public import TauCeti.MeasureTheory.Covering.Vitali
+import TauCeti.MeasureTheory.Covering.Vitali
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 import TauCeti.MeasureTheory.Integral.LayerCake

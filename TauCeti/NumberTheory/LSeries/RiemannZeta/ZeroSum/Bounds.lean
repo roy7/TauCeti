@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Multiplicity
 import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Dirichlet
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Splitting the sharp Perron zero sum for zeta

@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.NumberTheory.HeckeRing.Associativity
 public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
-public import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
-public import TauCeti.NumberTheory.HeckeRing.Map.SubgroupExtension
-public import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Basic
-public import TauCeti.NumberTheory.HeckeRing.Normalizer
+import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
+import TauCeti.NumberTheory.HeckeRing.Map.SubgroupExtension
+import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Basic
+import TauCeti.NumberTheory.HeckeRing.Normalizer
 
 import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.LinearAlgebra.Matrix.Integer
 import Mathlib.Tactic.Group
 import TauCeti.NumberTheory.HeckeRing.GLn.ScalarMul
+public import TauCeti.NumberTheory.HeckeRing.Commutativity
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 
 /-!
 # Rational and full `GL_n` Hecke rings, global comparison, and central scalar units

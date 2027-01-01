@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.Weakly
-public import TauCeti.Algebra.Algebra.Epi
+import TauCeti.Algebra.Algebra.Epi
 public import TauCeti.RingTheory.Etale.IndEtale
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
@@ -14,6 +14,8 @@ import TauCeti.Algebra.Category.AlgCat.FilteredColimits
 import TauCeti.RingTheory.Flat.Colimit
 import TauCeti.RingTheory.Ideal.Pure
 import TauCeti.RingTheory.RingHom.Flat
+public import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.Algebra.Algebra.Epi
 
 /-!
 # Weakly étale algebras

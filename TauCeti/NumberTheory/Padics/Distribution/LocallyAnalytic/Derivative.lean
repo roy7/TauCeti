@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic
 import Mathlib.Algebra.Polynomial.Identities
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The derivative of locally analytic functions

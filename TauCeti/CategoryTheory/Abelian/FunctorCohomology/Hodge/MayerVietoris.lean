@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Excision
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Excision
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Raised
 
 /-!

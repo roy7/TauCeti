@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
+import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
+public import TauCeti.Analysis.PDE.Vortex.PrincipalPart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isomorphism of the gauge-fixed vortex kernel with principal-part data

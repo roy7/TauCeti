@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Step
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Relative CW approximation above a prescribed dimension

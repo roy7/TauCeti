@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Level.Four
 import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Smooth
 import TauCeti.AlgebraicGeometry.Morphisms.Integral.Affine
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # The rigidifiers `Y(3)` and `Y₁(4)` are finite over the `j`-line

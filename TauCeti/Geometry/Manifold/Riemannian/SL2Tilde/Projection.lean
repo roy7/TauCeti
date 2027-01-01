@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
@@ -14,8 +14,10 @@ import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import all TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 -- The coordinate derivative uses the inherited model-space atlas of SL2Tilde.
 import all TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Basic
 -- Identify the inclusion with the open-subset inclusion in its differential.
 import all TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 
 /-!
 # The hyperbolic projection of `SL₂ℝ~`

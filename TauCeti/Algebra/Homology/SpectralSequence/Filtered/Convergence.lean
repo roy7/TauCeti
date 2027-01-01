@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stabilization
-public import TauCeti.Algebra.Homology.SpectralObject.Abutment
+import TauCeti.Algebra.Homology.SpectralObject.Abutment
 public import TauCeti.Algebra.Homology.SpectralObject.ConvergenceBounds
 
 /-!

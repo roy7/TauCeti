@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Dual
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Evaluation
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 
 /-!
 # Coherence of internal Hom under pullback

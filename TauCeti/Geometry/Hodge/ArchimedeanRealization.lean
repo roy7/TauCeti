@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Dimension
+import TauCeti.Geometry.Hodge.Dimension
+public import TauCeti.Geometry.Hodge.Structure
 
 /-!
 # Archimedean realizations of a Hodge structure

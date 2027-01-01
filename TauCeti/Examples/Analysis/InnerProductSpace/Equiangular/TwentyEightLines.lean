@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.InnerProductSpace.Equiangular.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Kneser
-public import TauCeti.Combinatorics.SimpleGraph.TwoGraph
+import TauCeti.Combinatorics.SimpleGraph.TwoGraph
 public import TauCeti.Geometry.Euclidean.SimplexTangent
 
 import TauCeti.Analysis.InnerProductSpace.Equiangular.AbsoluteBound
@@ -17,6 +17,7 @@ import TauCeti.Analysis.InnerProductSpace.Equiangular.RelativeBound
 import TauCeti.Combinatorics.SimpleGraph.SeidelMatrix.TwoGraph
 import TauCeti.Data.Set.PowersetCard
 import TauCeti.LinearAlgebra.Eigenspace.Quadratic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The 28 equiangular lines in dimension seven

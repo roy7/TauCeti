@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Poincare.Betweenness
+import TauCeti.Analysis.Complex.Conformal.Poincare.Betweenness
 import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Analysis.Complex.Conformal.Poincare.Geodesic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Analysis.Complex.Basic
 
 /-!
 # Poincaré geodesics are Euclidean circles orthogonal to the unit circle

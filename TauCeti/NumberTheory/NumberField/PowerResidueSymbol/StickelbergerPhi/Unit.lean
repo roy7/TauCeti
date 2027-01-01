@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerP
 import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.NumberTheory.NumberField.Ideal.Norm
+import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
+public import Mathlib.NumberTheory.NumberField.Units.Basic
 
 /-!
 # The root-of-unity factor in Stickelberger's relation

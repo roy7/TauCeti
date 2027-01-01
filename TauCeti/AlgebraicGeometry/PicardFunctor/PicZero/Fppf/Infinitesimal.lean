@@ -5,10 +5,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Restriction
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Infinitesimal
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Restriction
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Infinitesimal
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import Mathlib.RingTheory.DualNumber
+public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.DualNumber
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Infinitesimal points of the degree-zero Picard sheaf

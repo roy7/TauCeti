@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.Boundary.LowerRange
+import TauCeti.Analysis.PDE.Regularity.Boundary.LowerRange
+import TauCeti.Analysis.PDE.Regularity.Boundary.Meyers
+public import TauCeti.Analysis.PDE.Regularity.HigherIntegrability
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Meyers' global `W^{1,p}` theory under inverse-coercive ellipticity

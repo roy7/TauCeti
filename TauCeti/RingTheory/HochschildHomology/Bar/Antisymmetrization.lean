@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.HochschildHomology.Antisymmetrization
-public import TauCeti.RingTheory.HochschildHomology.Bar.ChangeOfRings
+import TauCeti.RingTheory.HochschildHomology.Bar.ChangeOfRings
 public import TauCeti.RingTheory.HochschildHomology.Bar.Tensor
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Antisymmetrized bar chains

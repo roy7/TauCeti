@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.LatticeQuotient
+import TauCeti.Geometry.Manifold.Instances.AddCircle.LatticeQuotient
 public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
-public import TauCeti.Geometry.Symplectic.Manifold.Quotient.Lattice
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Manifold.Quotient.Lattice
+import TauCeti.Geometry.Symplectic.Standard.Compatible
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Torus
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Metrizable.Urysohn
+public import TauCeti.Topology.Algebra.Module.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: the symplectic torus as the quotient of the plane by `ℤ²`

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Order
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Order
 import TauCeti.GroupTheory.Presentation.PowerConjugate.NormalForm
 import TauCeti.GroupTheory.Sylow.Simple
 import Mathlib.Tactic.Simproc.Factors
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Orbits
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.PermutationModel
+public import Mathlib.GroupTheory.Subgroup.Simple
 
 /-!
 # Simplicity of the ATLAS permutation model of `J₁`

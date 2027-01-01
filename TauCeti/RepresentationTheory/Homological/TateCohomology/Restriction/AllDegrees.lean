@@ -6,10 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Positive
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Trans
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Trans
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 public import Mathlib.GroupTheory.Torsion
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restriction and corestriction in every Tate degree

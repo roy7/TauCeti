@@ -18,6 +18,7 @@ import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 import TauCeti.Analysis.PDE.Vortex.Flux.Basic
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The defect energy and the curvature current of a pulled-back plane vortex

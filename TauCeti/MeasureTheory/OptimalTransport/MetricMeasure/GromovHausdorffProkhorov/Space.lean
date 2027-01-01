@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Separation
-public import TauCeti.Topology.MetricSpace.Kuratowski
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Separation
+import TauCeti.Topology.MetricSpace.Kuratowski
 
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric.Coupling
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Distance
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The Gromov–Hausdorff–Prokhorov space

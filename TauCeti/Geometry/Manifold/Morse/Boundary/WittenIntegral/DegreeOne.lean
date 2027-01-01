@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
 import TauCeti.LinearAlgebra.Finsupp.LSum
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Witten integration map in degree one on a one-dimensional manifold

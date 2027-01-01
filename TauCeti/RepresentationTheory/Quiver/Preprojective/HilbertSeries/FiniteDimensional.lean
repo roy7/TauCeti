@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.LinearAlgebra.Matrix.PowerSeries
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.ZigzagCartan
+import TauCeti.LinearAlgebra.Matrix.PowerSeries
+import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.ZigzagCartan
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.CartanMatrix
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Hilbert series of finite-dimensional preprojective algebras

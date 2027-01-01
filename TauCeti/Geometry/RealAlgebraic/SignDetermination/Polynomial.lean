@@ -5,9 +5,11 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Sample
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Sample
 import Mathlib.Basic.Sign.Basic
 public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+import TauCeti.Data.Matrix.OccCount
 
 /-! # Sign determination from polynomial sign sums
 

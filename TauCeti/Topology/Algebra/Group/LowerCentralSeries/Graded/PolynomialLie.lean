@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Lie.AEval
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.LieRing
 import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The graded Lie algebra of the lower `p`-series over `𝔽_p[π]`, for odd `p`

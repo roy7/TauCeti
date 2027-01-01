@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Quantile
 public import TauCeti.Probability.Distributions.LogisticNormal.Reference
+public import TauCeti.Analysis.SpecialFunctions.Erf.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Quantiles of simplex logistic-normal log ratios

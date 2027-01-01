@@ -12,6 +12,9 @@ public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Trivializa
 public import TauCeti.CategoryTheory.Monoidal.Grp.Difference
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Jacobi.Morphism
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The section-free Abel map into `Pic¹` and the curve difference

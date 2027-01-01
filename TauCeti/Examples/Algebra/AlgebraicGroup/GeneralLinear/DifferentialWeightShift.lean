@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Differential
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Weight
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Weight
+import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.Differential
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 
 /-!
 # The weight shift for the standard representation of `GL_n`

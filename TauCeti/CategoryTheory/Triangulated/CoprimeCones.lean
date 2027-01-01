@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 public import TauCeti.CategoryTheory.Monoidal.TensorZeroDivisor.Basic
-public import TauCeti.CategoryTheory.Triangulated.Center
+import TauCeti.CategoryTheory.Triangulated.Center
+public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
+public import Mathlib.CategoryTheory.Monoidal.Preadditive
 
 /-!
 # Cones of coprime multiples of identities

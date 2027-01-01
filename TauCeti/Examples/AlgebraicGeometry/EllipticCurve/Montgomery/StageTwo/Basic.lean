@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Basic
 import TauCeti.Examples.AlgebraicGeometry.EllipticCurve.Montgomery.Basic
 import TauCeti.Examples.AlgebraicGeometry.EllipticCurve.Montgomery.CurveX3AddX
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Examples of Montgomery stage-2 detection

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
 import TauCeti.LinearAlgebra.RootSystem.Alcove
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Descent
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Sign
+public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Reduction of Weyl characters to the level-`ℓ` alcove

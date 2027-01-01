@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Localization
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Localization
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
-public import TauCeti.MeasureTheory.Integral.Tent
+import TauCeti.MeasureTheory.Integral.Tent
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Roots of the Newton polynomial of a slice and the zeros of the field

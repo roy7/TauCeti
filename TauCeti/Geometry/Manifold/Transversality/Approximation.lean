@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothApprox.Relative
-public import TauCeti.Geometry.Manifold.Transversality.RelativeTranslate
+import TauCeti.Geometry.Manifold.SmoothApprox.Relative
+import TauCeti.Geometry.Manifold.Transversality.RelativeTranslate
 import TauCeti.Geometry.Manifold.PartitionOfUnity.ZeroSet
+public import TauCeti.Geometry.Manifold.Transversality.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 
 /-!
 # Transverse smooth approximation on manifolds with corners

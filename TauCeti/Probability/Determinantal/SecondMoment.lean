@@ -8,6 +8,7 @@ module
 public import Mathlib.Probability.Moments.Variance
 public import TauCeti.Probability.Determinantal.PointProcess
 import TauCeti.Data.Nat.Factorial.Basic
+import TauCeti.Probability.Determinantal.Kernel.Integral
 
 /-!
 # Second moments of the counts of determinantal point processes

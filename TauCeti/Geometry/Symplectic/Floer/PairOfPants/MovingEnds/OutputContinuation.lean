@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Index
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing.Index
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Catenation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Catenation
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Linearization
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Transfer
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.Topology.UniformSpace.UniformConvergence.Translate
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Changing the output Hamiltonian of a sphere with moving input ends

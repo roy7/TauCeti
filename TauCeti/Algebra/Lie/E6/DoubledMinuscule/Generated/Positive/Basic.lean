@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 
 /-!
 # The positive subgroup of the generated doubled E₆ carrier

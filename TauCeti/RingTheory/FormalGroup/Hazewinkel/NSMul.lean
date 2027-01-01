@@ -14,6 +14,10 @@ import TauCeti.RingTheory.MvPowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.Dvd
 import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.FormalGroup.Hazewinkel.FunctionalEquation
+import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The `p`-series of Hazewinkel's formal group law

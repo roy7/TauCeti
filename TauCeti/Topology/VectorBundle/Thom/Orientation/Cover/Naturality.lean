@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Fiberwise
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
 
 /-!
 # Naturality of the Thom isomorphism with orientation-twisted coefficients

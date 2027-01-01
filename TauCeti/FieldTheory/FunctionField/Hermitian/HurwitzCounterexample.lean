@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Hermitian.Genus
+import TauCeti.FieldTheory.FunctionField.Hermitian.Genus
 public import TauCeti.FieldTheory.FunctionField.Hermitian.Translation
-public import TauCeti.FieldTheory.FunctionField.Hermitian.Existence
+import TauCeti.FieldTheory.FunctionField.Hermitian.Existence
 public import Mathlib.FieldTheory.Finite.GaloisField
-public import TauCeti.FieldTheory.FunctionField.Automorphism.HurwitzBound
+import TauCeti.FieldTheory.FunctionField.Automorphism.HurwitzBound
 public import TauCeti.SetTheory.Cardinal.Finite
 
 import TauCeti.Algebra.CharP.Lemmas
+public import TauCeti.FieldTheory.FunctionField.Different.Tame
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hermitian counterexamples to the Hurwitz automorphism bound

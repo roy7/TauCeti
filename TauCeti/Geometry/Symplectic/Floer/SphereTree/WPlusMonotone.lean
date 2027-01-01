@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.SphereTree
 public import TauCeti.Geometry.Symplectic.Floer.WPlusMonotone
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Sphere-tree strata on w⁺-monotone targets

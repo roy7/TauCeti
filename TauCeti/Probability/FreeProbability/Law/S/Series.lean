@@ -10,7 +10,9 @@ public import TauCeti.Probability.FreeProbability.Cumulant.S.Series
 public import TauCeti.Probability.FreeProbability.Law.Cumulant
 public import TauCeti.Probability.Moments.Determinacy
 import TauCeti.MeasureTheory.Function.PolynomialMemLp
-import TauCeti.Probability.Moments.Basic
+public import TauCeti.Probability.Moments.Basic
+public import TauCeti.Probability.FreeProbability.Cumulant.S.Free
+public import TauCeti.Probability.FreeProbability.Law.Realization
 
 /-!
 # The formal S-series of a measure

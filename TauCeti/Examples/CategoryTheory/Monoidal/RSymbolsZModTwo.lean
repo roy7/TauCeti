@@ -8,9 +8,12 @@ module
 public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
 public import TauCeti.Algebra.Group.AddChar.Equiv
 public import TauCeti.Algebra.Group.AddChar.Int
-public import TauCeti.CategoryTheory.GradedObject.VecTwisted.RSymbols
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.RSymbols.Cocycle
+import TauCeti.CategoryTheory.GradedObject.VecTwisted.RSymbols
+import TauCeti.CategoryTheory.Monoidal.FSymbols.RSymbols.Cocycle
 public import TauCeti.Examples.CategoryTheory.Monoidal.CocycleZModTwo
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.RSymbols.Extraction
+public import TauCeti.CategoryTheory.GradedObject.VecTwisted.FSymbols
+import TauCeti.Data.ZMod.Two
 
 /-!
 # Checks for R-symbols of the group of order two

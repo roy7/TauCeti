@@ -13,6 +13,9 @@ import TauCeti.Examples.Analysis.Normed.Operator.GeneralizedInverse.Characteriza
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.NormalForm.Theorem
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks of subimmersions and of the constant rank theorem

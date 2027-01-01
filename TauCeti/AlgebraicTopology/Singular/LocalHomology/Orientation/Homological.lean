@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Transport
 import TauCeti.Topology.PathComponent
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Homological orientations of manifolds

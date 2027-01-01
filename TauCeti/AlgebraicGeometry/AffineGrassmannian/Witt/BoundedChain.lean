@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Locus
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Locus
 public import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Perfect
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Basic
 
 /-!
 # Bounded chains of Witt vector lattices

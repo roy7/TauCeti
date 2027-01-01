@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Tube
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.ProperOrbit
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Tube
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.ProperOrbit
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
+import TauCeti.Geometry.Lie.Subgroup.BalancedProduct.FiberScaling
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Orbit
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+import TauCeti.Geometry.Manifold.TwoForm.Pullback
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The local normal form of a proper Hamiltonian action

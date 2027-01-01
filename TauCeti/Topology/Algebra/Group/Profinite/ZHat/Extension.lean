@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
-public import TauCeti.Topology.Algebra.GroupExtension.Splitting
+import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+import TauCeti.Topology.Algebra.GroupExtension.Splitting
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.Topology.Algebra.GroupAction.TypeTags
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # Extensions of the profinite integers split, and `H²(ℤ̂, M)` vanishes

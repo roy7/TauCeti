@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Submonoid.Finsupp
-public import TauCeti.Algebra.MonoidAlgebra.Grading
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Homogeneous
+import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.RingTheory.MvPolynomial.Groebner.Homogeneous
 public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.Data.Finsupp.Weight
+public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
+import TauCeti.Algebra.Group.Submonoid.Closure
+public import Mathlib.Algebra.MonoidAlgebra.Grading
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Hilbert functions of semigroup algebras and of their binomial presentations

@@ -8,10 +8,11 @@ module
 public import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.ResidueCharacter
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Host
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
+import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.ScaledLabel
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Tame
-public import TauCeti.NumberTheory.SecondMoment.AllowedLabel
+import TauCeti.NumberTheory.SecondMoment.AllowedLabel
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Lift settings

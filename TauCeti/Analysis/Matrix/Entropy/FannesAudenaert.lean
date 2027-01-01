@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Matrix.Entropy
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Lidskii
 import TauCeti.InformationTheory.ShannonEntropyContinuity
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Fannes–Audenaert inequality

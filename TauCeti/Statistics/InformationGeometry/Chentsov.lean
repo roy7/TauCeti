@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Statistics.InformationGeometry.Simplex
-public import TauCeti.Analysis.Convex.StdSimplex.Dense
-public import TauCeti.LinearAlgebra.BilinearForm.Perm
+import TauCeti.Analysis.Convex.StdSimplex.Dense
+import TauCeti.LinearAlgebra.BilinearForm.Perm
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 

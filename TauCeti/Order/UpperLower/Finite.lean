@@ -9,7 +9,7 @@ public import Mathlib.Data.Finset.Grade
 public import Mathlib.Data.Set.Card
 public import Mathlib.Order.Sublattice
 public import Mathlib.Order.UpperLower.CompleteLattice
-import TauCeti.Order.UpperLower.Grade
+public import TauCeti.Order.UpperLower.Grade
 
 /-!
 # The lattice of finite lower sets

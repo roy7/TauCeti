@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Regularity
+import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Regularity
 import TauCeti.Analysis.Matrix.Contraction
 import TauCeti.Analysis.PDE.Ellipticity.MeanOscillation
 import TauCeti.Analysis.PDE.Regularity.Hessian.Bootstrap
@@ -19,6 +19,12 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.Sets.Opens
+import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Normalized
+import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Basic
+import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # The interior `W^{2,q}` estimate for `W^{2,p}` solutions, for VMO coefficients

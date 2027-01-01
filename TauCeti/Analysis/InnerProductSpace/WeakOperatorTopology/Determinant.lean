@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology.Realization
+import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology.Realization
 public import TauCeti.LinearAlgebra.End.Restrict
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.Trace
 import TauCeti.LinearAlgebra.Charpoly.AlgebraAction
 import TauCeti.LinearAlgebra.Charpoly.Trace
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Determinant comparison for weak sums of algebra actions

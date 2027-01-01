@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceClasses.Ihara
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Principal
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ihara's lemma for characters of `Γ₁(N)`

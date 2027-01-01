@@ -12,6 +12,8 @@ public import TauCeti.Algebra.Category.ModuleCat.NatEnd
 public import TauCeti.CategoryTheory.Tannaka.Hull.Algebra
 public import TauCeti.CategoryTheory.Tannaka.RepresentingObject
 import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.Kernels
 
 /-!
 # The hull of an object is equivalent to finite modules over the fibre-endomorphism algebra

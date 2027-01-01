@@ -6,12 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
-public import TauCeti.Algebra.Coalgebra.GroupLike.BaseChange
+import TauCeti.Algebra.Coalgebra.GroupLike.BaseChange
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
-public import TauCeti.LinearAlgebra.TensorProduct.FiniteExtension
+import TauCeti.LinearAlgebra.TensorProduct.FiniteExtension
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import TauCeti.Algebra.Bialgebra.BaseChange
+public import Mathlib.FieldTheory.IntermediateField.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite fields of definition for characters

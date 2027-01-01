@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Separation
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Compress
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectrumOf
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # The spectral measure of a reduced restriction

@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.AffineSpace.Transverse
+import TauCeti.LinearAlgebra.AffineSpace.Transverse
 public import TauCeti.Analysis.Convex.Sweep.Basic
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.Homeomorph.Defs

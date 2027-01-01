@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.Algebra.Category.Grp.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
-public import TauCeti.CategoryTheory.Monoidal.Whiskering
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
+import TauCeti.CategoryTheory.Monoidal.Whiskering
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
+public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
 
 /-!
 # The tensor-automorphism group functor of a fibre functor

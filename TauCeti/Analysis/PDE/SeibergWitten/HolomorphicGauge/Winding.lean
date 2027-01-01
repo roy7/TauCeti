@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Similarity.Winding
-public import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge
+import TauCeti.Analysis.Complex.Wirtinger.Similarity.Winding
+import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Winding of the field along pseudoholomorphic discs

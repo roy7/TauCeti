@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Cone
-public import TauCeti.Topology.PL.Compact
+import TauCeti.Topology.PL.Compact
 import TauCeti.Analysis.Convex.Polyhedron.Homogenization
+public import TauCeti.Topology.PL.Map
+public import Mathlib.Analysis.Normed.Group.AddTorsor
+public import Mathlib.Analysis.Normed.Ring.Basic
 
 /-!
 # Coning piecewise-affine maps

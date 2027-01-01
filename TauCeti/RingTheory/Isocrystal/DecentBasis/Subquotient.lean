@@ -13,6 +13,9 @@ import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.InformationTheory.Coding.InformationSet
 import TauCeti.LinearAlgebra.LinearIndependent.Extend
 import TauCeti.LinearAlgebra.LinearMap.Semiconj
+public import TauCeti.RingTheory.Isocrystal.DecentBasis
+import TauCeti.LinearAlgebra.Basis.RangeSpan
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Decent bases of stable subspaces and quotients

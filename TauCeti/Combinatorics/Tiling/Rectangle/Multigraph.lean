@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
 public import TauCeti.Combinatorics.Graph.Serre.MergeParallel
 public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
 import TauCeti.Combinatorics.Tiling.Rectangle.Connected
 import TauCeti.Combinatorics.Tiling.Rectangle.SpanningTree
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Smith multigraph of a rectangle tiling

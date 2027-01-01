@@ -7,12 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Cocycle
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.Unit
+import TauCeti.AlgebraicGeometry.Modules.Unit
 import Mathlib.Algebra.Group.Idempotent
 import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.Topology.Sheaves.Presheaf
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
 
 /-!
 # Invertible sheaves from transition functions

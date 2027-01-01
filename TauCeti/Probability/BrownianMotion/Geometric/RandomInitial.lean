@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Geometric.Basic
-public import TauCeti.Probability.Martingale.Local.InitialMultiplier
+import TauCeti.Probability.Martingale.Local.InitialMultiplier
 import Mathlib.Probability.Independence.Integration
+public import Mathlib.Probability.Process.LocalProperty
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Geometric Brownian motion with a random initial value

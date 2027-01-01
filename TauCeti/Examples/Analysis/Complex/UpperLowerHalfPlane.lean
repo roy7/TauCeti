@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 public import TauCeti.Analysis.Complex.UpperHalfPlane.UpperLowerHalfPlane
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the Möbius action on `ℍ^±`

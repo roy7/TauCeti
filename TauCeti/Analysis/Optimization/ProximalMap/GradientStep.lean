@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.Strong.Basic
 public import TauCeti.Analysis.Optimization.GradientDescent.Basic
-public import TauCeti.Analysis.Optimization.LipschitzSmooth
+import TauCeti.Analysis.Optimization.LipschitzSmooth
 public import TauCeti.Analysis.Optimization.ProximalMap.Basic
 import TauCeti.Analysis.Convex.Strong
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare

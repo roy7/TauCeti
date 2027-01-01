@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Equivalence
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
-public import TauCeti.Analysis.OperatorIdeal.Family
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
+import TauCeti.Analysis.OperatorIdeal.Family
 public import TauCeti.Analysis.OperatorIdeal.OperatorNorm
 public import TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The operator-ideal family induced by a symmetric gauge

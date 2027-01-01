@@ -20,6 +20,7 @@ import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Bezout
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Finiteness
 import TauCeti.RingTheory.PowerSeries.Hensel
 import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Counting nonsingular zeros of a square system

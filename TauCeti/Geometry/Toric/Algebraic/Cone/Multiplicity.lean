@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Sublattice
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
 import Mathlib.Algebra.Group.Subgroup.Finsupp
 import Mathlib.Data.Pi.Interval
 import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.LinearAlgebra.Basis.Exact
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+public import TauCeti.Geometry.Toric.Algebraic.Regular
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # The multiplicity and the box points of a simplicial cone

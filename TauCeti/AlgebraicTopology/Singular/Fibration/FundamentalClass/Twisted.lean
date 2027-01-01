@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology.Twisted
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Over
+import TauCeti.AlgebraicTopology.Singular.Twisted.Over
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!
 # Twisted top classes under the shriek map of a point

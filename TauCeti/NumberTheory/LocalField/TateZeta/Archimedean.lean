@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 public import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
-public import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.MeasureTheory.Constructions.Polish.Units
 public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar
 public import TauCeti.NumberTheory.LocalField.TateZeta.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.SingularWeight

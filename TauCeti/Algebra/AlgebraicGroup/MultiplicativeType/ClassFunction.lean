@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Finite
+import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Finite
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Basic
+import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 
 /-!
 # Finite restriction of class functions to groups of multiplicative type

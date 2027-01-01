@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.IrwinHall.Cdf
+import TauCeti.Probability.Distributions.IrwinHall.Cdf
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
@@ -15,6 +15,9 @@ import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.Uniform.Affine
 import TauCeti.Probability.Independence.ConvolutionPower
+public import TauCeti.Probability.Distributions.IrwinHall.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.PositivePart
+import TauCeti.MeasureTheory.Group.Convolution.Translation
 
 /-!
 # Densities of Irwin–Hall laws

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Projective
+import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Projective
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.ArithmeticLattice.Basic
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Semisimple.Basic
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Topology
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SpecialLinear
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup.Connected
+public import TauCeti.MeasureTheory.Measure.Haar.Matrix.ProjectiveSpecialLinearTwo
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # `PSL(2, ℤ)` is an arithmetic lattice in `PSL(2, ℝ)`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+import TauCeti.AlgebraicTopology.FundamentalGroup.Product
 public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 public import TauCeti.Topology.Instances.AddCircle.Torus
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import Mathlib.Topology.Homotopy.Product
 
 /-!
 # The fundamental group of a torus

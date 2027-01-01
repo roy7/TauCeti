@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Varifold.Constancy
+import TauCeti.Geometry.MeasureTheory.Varifold.Constancy
 import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.NormedSpace
+public import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Varifold
+public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for the constancy theorem

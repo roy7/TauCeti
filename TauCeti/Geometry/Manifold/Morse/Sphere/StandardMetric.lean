@@ -7,15 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Sphere.MorseChart
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.EuclideanMetric
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Gradient
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Interpolation
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Gradient
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Interpolation
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Diffeomorphism.Sphere
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # A metric on the sphere, standard near the poles and invariant under the axial isometries

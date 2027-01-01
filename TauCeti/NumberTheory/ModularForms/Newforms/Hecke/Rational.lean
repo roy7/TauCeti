@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ModularForms.Newforms.Hecke.Integral
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import Mathlib.Algebra.Algebra.RestrictScalars
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The rational Hecke algebra of the newspace

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
-public import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
 public import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.CategoryTheory.Linear.Biproduct
 import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded Hom-dimension coordinates on `K₀^gr(proj A)`

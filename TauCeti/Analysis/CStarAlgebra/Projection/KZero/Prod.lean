@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Unitization
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import TauCeti.Algebra.Star.Projection.Add
-public import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
+import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
 import TauCeti.Algebra.Ring.Idempotent.Basic
 import TauCeti.Algebra.Star.SelfAdjoint
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # `K₀` of a direct sum of C⋆-algebras

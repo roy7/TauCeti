@@ -6,14 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.ArrowQuiver
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Linear
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Presentable
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Semiperfect
+import TauCeti.CategoryTheory.Preadditive.ModCat.Linear
+import TauCeti.CategoryTheory.Preadditive.ModCat.Presentable
+import TauCeti.CategoryTheory.Preadditive.ModCat.Semiperfect
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import TauCeti.CategoryTheory.Linear.LinearFunctor
 import TauCeti.CategoryTheory.Preadditive.Opposite
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import TauCeti.RingTheory.Idempotents.Semiperfect
+public import TauCeti.RingTheory.Jacobson.Semiperfect
+public import Mathlib.CategoryTheory.Presentable.Finite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Modules over the `k`-linear quiver `1 → 2` and over `ℤ`

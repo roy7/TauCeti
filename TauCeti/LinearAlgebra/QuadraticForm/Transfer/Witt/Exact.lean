@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Witt.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.QuadraticExtension
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.QuadraticExtension
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Transfer.QuadraticExtension
+import TauCeti.RingTheory.Norm.Quadratic
+public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 
 /-!
 # Exactness of Scharlau transfer for a quadratic extension

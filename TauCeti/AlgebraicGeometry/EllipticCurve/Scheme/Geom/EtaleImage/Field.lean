@@ -12,6 +12,11 @@ import TauCeti.AlgebraicGeometry.Curves.Genus.Etale
 import TauCeti.AlgebraicGeometry.Curves.Genus.One.Weierstrass
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Genus
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.SmoothDescent
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elliptic curves as finite étale images over fields

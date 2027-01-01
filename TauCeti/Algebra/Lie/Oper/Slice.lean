@@ -13,6 +13,10 @@ import TauCeti.Algebra.Lie.Derivation.BaseChange
 import TauCeti.Algebra.Lie.Sl2.Centralizer
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The pullback of oper normal forms along a change of coordinate

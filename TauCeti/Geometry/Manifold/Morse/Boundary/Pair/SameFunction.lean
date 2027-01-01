@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SignedChainMap
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SignedChainMap
 public import TauCeti.LinearAlgebra.Finsupp.Transvection
 import TauCeti.LinearAlgebra.Finsupp.TriangularIntMatrix
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Two pseudo-gradients of one Morse function, and handle slides

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Kummer.Degree
-public import TauCeti.FieldTheory.Kummer.Monomial
+import TauCeti.FieldTheory.Kummer.Monomial
 
 import TauCeti.GroupTheory.Finiteness
 

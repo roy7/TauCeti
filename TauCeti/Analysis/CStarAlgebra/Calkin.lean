@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.RingTheory.SimpleRing.Basic
 public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
-public import TauCeti.Analysis.Normed.Operator.Compact.Ideal
+import TauCeti.Analysis.Normed.Operator.Compact.Ideal
 import Mathlib.Analysis.Normed.Ring.Units
 import TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal
 import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Cutoff

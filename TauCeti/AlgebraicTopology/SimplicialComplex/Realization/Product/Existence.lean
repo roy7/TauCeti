@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.OrderedCoupling.Existence
+import TauCeti.Data.Finsupp.OrderedCoupling.Existence
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Product
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Lifting points to an ordered simplicial product

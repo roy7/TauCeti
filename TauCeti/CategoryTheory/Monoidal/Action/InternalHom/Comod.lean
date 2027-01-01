@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Monadicity
+import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Monadicity
 public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Transition
 public import TauCeti.CategoryTheory.Monoidal.Comod.Dual
 public import TauCeti.CategoryTheory.Monoidal.Opposite.Rigid
+public import Mathlib.CategoryTheory.Monad.Monadicity
 
 /-!
 # Internal Homs as comodules over the dual of the internal endomorphisms

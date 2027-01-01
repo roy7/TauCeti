@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GramSize.Near
-public import TauCeti.LinearAlgebra.Matrix.GramSize.StableProducts
+import TauCeti.LinearAlgebra.Matrix.GramSize.Near
+import TauCeti.LinearAlgebra.Matrix.GramSize.StableProducts
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+public import TauCeti.LinearAlgebra.Matrix.GramSize.Head.Basic
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.StableVectors
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Near
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stable products at near points: shallow units and integrality

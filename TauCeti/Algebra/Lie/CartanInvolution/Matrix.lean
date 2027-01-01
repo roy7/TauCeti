@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.SkewAdjoint
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Cartan involutions of matrix Lie algebras

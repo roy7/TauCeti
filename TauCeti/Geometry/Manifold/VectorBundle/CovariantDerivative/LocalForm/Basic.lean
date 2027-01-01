@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The connection form of a covariant derivative in a trivialization

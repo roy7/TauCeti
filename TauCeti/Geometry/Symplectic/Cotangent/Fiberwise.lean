@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Liouville
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fibrewise negation and magnetic translation of a linear cotangent space

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Simplex
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Simplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import TauCeti.Topology.PL.Map
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+public import TauCeti.Analysis.Convex.CoordinateSimplex
 
 /-!
 # PL charts on open vertex stars with spherical links

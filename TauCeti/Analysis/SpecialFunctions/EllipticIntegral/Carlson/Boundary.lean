@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Artanh
-public import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.Analysis.Complex.Sqrt
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Basic
 import Mathlib.Analysis.Complex.ReImTopology
 import Mathlib.Analysis.Complex.SqrtDeriv
@@ -14,6 +14,8 @@ import Mathlib.Analysis.SpecialFunctions.Arsinh
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.AddSqrt
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.FirstKindSine
+public import Mathlib.Analysis.RCLike.Sqrt
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Boundary values of Carlson's elementary integral

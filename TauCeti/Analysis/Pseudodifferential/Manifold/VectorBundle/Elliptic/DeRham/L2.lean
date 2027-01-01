@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.Real
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
+import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Density
 
 /-!
 # The `L²` Hodge Laplacian is the realization of the complexified Hodge Laplacian

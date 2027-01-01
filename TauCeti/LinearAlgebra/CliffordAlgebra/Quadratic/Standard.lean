@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
 public import TauCeti.LinearAlgebra.CliffordAlgebra.StandardBivector
 public import TauCeti.LinearAlgebra.QuadraticForm.Standard
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The quadratic realization in the coordinates of the standard form

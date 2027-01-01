@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Polynomial.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Preimage
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Closed subgroups pulled back to positive polynomial loops

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.Proportional
+import TauCeti.Analysis.Complex.AppellHumbert.Proportional
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
 import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.Complex.AppellHumbert.Frobenius

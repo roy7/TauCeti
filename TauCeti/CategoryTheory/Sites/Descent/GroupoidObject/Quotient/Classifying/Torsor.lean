@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Classifying
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Torsor
+import TauCeti.CategoryTheory.Limits.Types.Sections
+public import Mathlib.CategoryTheory.Conj
 
 /-!
 # The classifying stack is the stack of torsors

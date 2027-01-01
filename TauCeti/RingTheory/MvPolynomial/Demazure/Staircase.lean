@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Perm
-public import TauCeti.GroupTheory.Perm.LongestElement
+import TauCeti.GroupTheory.Perm.LongestElement
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The staircase normalization of the longest divided difference

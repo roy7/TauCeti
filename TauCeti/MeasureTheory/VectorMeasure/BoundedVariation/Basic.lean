@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
-public import TauCeti.MeasureTheory.VectorMeasure.IntervalIntegral
+import TauCeti.MeasureTheory.VectorMeasure.IntervalIntegral
 import TauCeti.MeasureTheory.VectorMeasure.Integral
 
 /-!

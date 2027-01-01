@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictScalars
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Complex.RootPairing
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The real rank of `𝔰𝔩_n(ℂ)` viewed as a real Lie algebra

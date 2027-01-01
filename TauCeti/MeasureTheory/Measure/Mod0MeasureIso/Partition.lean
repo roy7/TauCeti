@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasurePreserving
+import TauCeti.Dynamics.Ergodic.MeasurePreserving
 public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
+import TauCeti.MeasureTheory.Measure.Restrict.Partition
 
 /-!
 # Gluing mod-zero measure isomorphisms

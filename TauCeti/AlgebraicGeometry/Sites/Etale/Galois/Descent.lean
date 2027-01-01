@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Torsor
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Torsor
 public import Mathlib.AlgebraicGeometry.Sites.Etale
 public import Mathlib.CategoryTheory.Sites.Over
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
 import TauCeti.CategoryTheory.Sites.KernelPair
 import TauCeti.CategoryTheory.Sites.Over.Basic
+public import TauCeti.AlgebraicGeometry.Quotient.Affine
+public import TauCeti.RingTheory.Etale.Torsor.Basic
 
 /-!
 # Galois descent for sheaves on the big étale site

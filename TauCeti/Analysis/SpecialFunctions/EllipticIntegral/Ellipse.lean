@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
 public import TauCeti.Analysis.Green.Examples.CurveArea.Ellipse
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The perimeter of an ellipse

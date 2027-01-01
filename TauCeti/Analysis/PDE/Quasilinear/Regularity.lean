@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
-public import TauCeti.Analysis.PDE.Regularity.Hessian.DivergenceForm
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.DivergenceForm
 import TauCeti.Algebra.Order.Group.MinMax
 import TauCeti.Analysis.Holder.Superposition
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
@@ -21,6 +21,11 @@ import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.HolderOnWith
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Interior regularity for quasilinear divergence-form equations

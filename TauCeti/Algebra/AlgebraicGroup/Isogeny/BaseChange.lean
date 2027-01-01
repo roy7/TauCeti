@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
 import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.BaseChange
 import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Isomorphism
+import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.BaseChange
 
 /-!
 # Base change of isogenies in Hopf coordinates

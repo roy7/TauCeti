@@ -14,6 +14,8 @@ import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Fourier.FinsetSum
 import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Fourier multipliers on uniformly bounded trigonometric sums

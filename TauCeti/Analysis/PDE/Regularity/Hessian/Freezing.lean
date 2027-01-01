@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Leibniz
-public import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Topology.Algebra.Module.Trace
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Freezing the coefficients of a localized trace-form equation

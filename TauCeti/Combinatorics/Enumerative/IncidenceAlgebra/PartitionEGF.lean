@@ -10,6 +10,10 @@ public import Mathlib.Algebra.Group.Units.Opposite
 public import TauCeti.Combinatorics.Enumerative.ExponentialFormula.MultiplicativeSequence
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.LowerIntervalSum
 public import TauCeti.RingTheory.PowerSeries.Coordinate.FormalSubstitution
+import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+public import TauCeti.RingTheory.Polynomial.Pochhammer
+public import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 
 /-!
 # The exponential series as an isomorphism of monoids
@@ -97,12 +101,12 @@ noncomputable def multiplicativeEGFEquiv :
             (mem_multiplicativeSubmonoid.1 G.property) })
     ⟨fun F G h ↦ Subtype.ext <| (IsMultiplicative.multiplicativeEGF_inj
         (mem_multiplicativeSubmonoid.1 F.property) (mem_multiplicativeSubmonoid.1 G.property)).1 <|
-        congrArg (fun φ : (FormalSubstitution K)ᵐᵒᵖ ↦ φ.unop.toPowerSeries) h,
-      fun φ ↦
-        let ⟨F, hF, hFφ⟩ :=
-          bijOn_multiplicativeEGF.surjOn φ.unop.constantCoeff_toPowerSeries
+        congrArg (fun Φ : (FormalSubstitution K)ᵐᵒᵖ ↦ Φ.unop.toPowerSeries) h,
+      fun Φ ↦
+        let ⟨F, hF, hFΦ⟩ :=
+          bijOn_multiplicativeEGF.surjOn Φ.unop.constantCoeff_toPowerSeries
         ⟨⟨F, mem_multiplicativeSubmonoid.2 hF⟩,
-          MulOpposite.unop_injective <| FormalSubstitution.ext hFφ⟩⟩
+          MulOpposite.unop_injective <| FormalSubstitution.ext hFΦ⟩⟩
 
 @[simp]
 theorem toPowerSeries_unop_multiplicativeEGFEquiv (F : multiplicativeSubmonoid K) :
@@ -111,9 +115,9 @@ theorem toPowerSeries_unop_multiplicativeEGFEquiv (F : multiplicativeSubmonoid K
   (rfl)
 
 @[simp]
-theorem multiplicativeEGF_multiplicativeEGFEquiv_symm (φ : (FormalSubstitution K)ᵐᵒᵖ) :
-    (((multiplicativeEGFEquiv K).symm φ : multiplicativeSubmonoid K) :
-      PartitionIncidence K).multiplicativeEGF = φ.unop.toPowerSeries := by
+theorem multiplicativeEGF_multiplicativeEGFEquiv_symm (Φ : (FormalSubstitution K)ᵐᵒᵖ) :
+    (((multiplicativeEGFEquiv K).symm Φ : multiplicativeSubmonoid K) :
+      PartitionIncidence K).multiplicativeEGF = Φ.unop.toPowerSeries := by
   rw [← toPowerSeries_unop_multiplicativeEGFEquiv, MulEquiv.apply_symm_apply]
 
 /-- The multiplicative sequence with the exponential series `P` is multiplicative with

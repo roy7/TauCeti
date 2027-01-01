@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Universally.Closed
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universal homeomorphisms of adic spaces

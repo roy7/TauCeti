@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.SpatialNorm
-public import TauCeti.Analysis.CStarAlgebra.Representation.GNS
+import TauCeti.Analysis.CStarAlgebra.Representation.GNS
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.Analysis.CStarAlgebra.Hom
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The maximal C*-norm on an algebraic tensor product of C*-algebras

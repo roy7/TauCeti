@@ -5,12 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.RightFibration
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory.Lifting
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.BinaryProduct
-public import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.MorphismLifting
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.RightFibration
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory.Lifting
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.BinaryProduct
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.MorphismLifting
 public import TauCeti.AlgebraicTopology.Quasicategory.Stable.HomotopyCategory
-public import TauCeti.CategoryTheory.Preadditive.NaturalAddition
+import TauCeti.CategoryTheory.Preadditive.NaturalAddition
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The homotopy category of a stable quasicategory is additive

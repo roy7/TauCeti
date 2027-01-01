@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CommonDeterminant
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The real determinant fibre product for the Hilbert group

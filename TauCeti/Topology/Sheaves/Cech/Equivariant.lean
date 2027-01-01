@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Sheaves.Cech.Functoriality
 public import TauCeti.Topology.Sheaves.Equivariant
-import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
+public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
 
 /-!
 # Čech cohomology of equivariant presheaves

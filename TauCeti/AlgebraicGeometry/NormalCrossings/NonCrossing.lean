@@ -11,6 +11,8 @@ import TauCeti.AlgebraicGeometry.Limits.Coproduct.IsoLocus
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.Topology.Sober
 import TauCeti.Topology.Sets.Closeds
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Branches over the non-crossing locus

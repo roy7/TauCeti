@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
+public import TauCeti.AlgebraicGeometry.Fibers
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The special fibre of a flat scheme is an effective Cartier divisor

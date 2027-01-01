@@ -13,6 +13,7 @@ import TauCeti.RingTheory.AlgebraicIndependent.BaseChange
 import TauCeti.RingTheory.AlgebraicIndependent.ValuationRing
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import Mathlib.RingTheory.Flat.Localization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fibre dimensions of a flat finitely generated algebra over a valuation ring

@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.PowerSeries.Exp
 public import TauCeti.RingTheory.PowerSeries.Operator
 import TauCeti.Data.Nat.Factorial.Field
 import TauCeti.RingTheory.PowerSeries.Exp.Basic
+import TauCeti.RingTheory.PowerSeries.Rescale
 
 /-!
 # Coefficientwise derivations of formal power series

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.RankOne.Points
+import TauCeti.Algebra.Lie.F4.ShortRoot.RankOne.Points
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+public import TauCeti.Algebra.Lie.F4.ShortRoot.RankOne.Short
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Short-node rank-one groups in the characteristic-two F₄ carrier

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Cusps
-public import TauCeti.LinearAlgebra.Projectivization.PSL.Stabilizer
+import TauCeti.LinearAlgebra.Projectivization.PSL.Stabilizer
+public import Mathlib.LinearAlgebra.Projectivization.PSL.Stabilizer
 
 /-!
 # Strict periods and the translations at a cusp

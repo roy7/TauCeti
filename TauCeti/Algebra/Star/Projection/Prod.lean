@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.Prod
-public import TauCeti.Algebra.Star.Projection.Basic
+import TauCeti.Algebra.Star.Projection.Basic
 import Mathlib.Algebra.GroupWithZero.Prod
 import TauCeti.Algebra.Group.Idempotent
+public import Mathlib.Algebra.Star.StarProjection
 
 /-!
 # Star projections in products

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.HilbertFunction
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Orbit
-public import TauCeti.RingTheory.MvPolynomial.Ideal.Philippon
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Orbit
+import TauCeti.RingTheory.MvPolynomial.Ideal.Philippon
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Data.Set.Card
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Stabilizer
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Philippon's inequality at a stabilizer of the differential-translation ideals

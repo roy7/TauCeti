@@ -8,6 +8,11 @@ module
 public import Mathlib.ModelTheory.Order
 public import TauCeti.ModelTheory.RelationalConfiguration.Theory
 public import TauCeti.ModelTheory.RelationalConfiguration.WellOrder
+import TauCeti.ModelTheory.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The configuration space of linear orders and the dense linear order orbit

@@ -9,6 +9,8 @@ public import TauCeti.KnotTheory.Grid.Filtered.Alexander
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Maslov
 public import Mathlib.Algebra.Category.ModuleCat.EpiMono
 public import Mathlib.Algebra.Homology.HomologicalComplex
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maslov-graded Alexander-filtered grid complexes

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.LocalClass
-public import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.LocalClass
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Cohomology
+public import TauCeti.AlgebraicTopology.Cellular.ComplSingleton
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
 
 /-!
 # The Hopf invariant

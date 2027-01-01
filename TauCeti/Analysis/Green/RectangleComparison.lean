@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Division.Rectangle
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem
 import TauCeti.Analysis.Calculus.Bilinear
 import Mathlib.MeasureTheory.Integral.DivergenceTheorem
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Agreement with existing rectangle formulas

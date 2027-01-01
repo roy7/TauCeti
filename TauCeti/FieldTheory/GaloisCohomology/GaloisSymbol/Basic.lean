@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.FieldTheory.GaloisCohomology.Steinberg
+import TauCeti.FieldTheory.GaloisCohomology.Steinberg
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.TensorPower
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Unit
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Unit
 public import TauCeti.RingTheory.MilnorK.Grading
 import TauCeti.FieldTheory.GaloisCohomology.Kummer.TensorPower
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Averaging
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
 import TauCeti.RingTheory.MilnorK.Divisible
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
+import TauCeti.Algebra.Polynomial.Splits
 
 /-!
 # The Galois symbol on Milnor `K`-theory

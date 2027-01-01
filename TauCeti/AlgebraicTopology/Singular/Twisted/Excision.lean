@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Excision
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Relative
-public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Relative
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
 import TauCeti.Algebra.Homology.ComplexShape.Basic
 import TauCeti.Topology.Closure
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Excision for relative singular homology with local coefficients

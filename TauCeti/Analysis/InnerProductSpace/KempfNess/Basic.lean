@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Exponential
 import TauCeti.Analysis.Normed.Operator.Exponential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Minimal vectors of linear groups on a real inner product space

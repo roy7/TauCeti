@@ -17,6 +17,8 @@ import TauCeti.RingTheory.WittVector.BaseChange
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Truncated.Verschiebung
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Flatness and base change of truncated Witt vectors of perfect rings

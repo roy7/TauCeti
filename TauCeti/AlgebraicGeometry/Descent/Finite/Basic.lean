@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.Descent.Open
 public import TauCeti.AlgebraicGeometry.Fibers.SubsetOpen
 import TauCeti.AlgebraicGeometry.Descent.QuasiAffine
 import TauCeti.AlgebraicGeometry.Descent.Saturation
+import TauCeti.CategoryTheory.EquivalenceRelation
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effective descent along finite locally free covers

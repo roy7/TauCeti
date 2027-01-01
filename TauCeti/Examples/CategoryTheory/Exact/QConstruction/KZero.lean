@@ -8,6 +8,9 @@ module
 import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.Opposite
 import TauCeti.CategoryTheory.Exact.QConstruction.KZero
 import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Example: `K₀` of finite-dimensional vector spaces

@@ -12,6 +12,13 @@ import TauCeti.AlgebraicGeometry.Curves.Node.Cotangent
 import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cokernel
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.RingTheory.Ideal.AffineBlowup.Conductor
+import TauCeti.AlgebraicGeometry.Curves.Node.Blowup
+import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The conductor of a nodal curve

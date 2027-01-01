@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.PointsFunctor
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.Basic
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.RootGenerator
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple Weyl representatives in the full-weight type-D spin carrier

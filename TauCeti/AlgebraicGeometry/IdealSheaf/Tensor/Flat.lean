@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
 import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
@@ -14,6 +14,8 @@ import TauCeti.AlgebraicGeometry.LineBundle.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Flat.Exact
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Basic
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Flatness of the twisted ideal sheaf of a flat closed subscheme

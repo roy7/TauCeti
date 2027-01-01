@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
+import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 import Mathlib.Algebra.GCDMonoid.Finset
@@ -22,6 +22,10 @@ import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.Topology.Compactification.OnePoint.Nhds
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Holomorphic maps from the Riemann sphere to projective space are polynomial

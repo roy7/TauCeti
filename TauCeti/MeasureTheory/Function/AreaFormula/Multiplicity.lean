@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
+import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.MeasureTheory.Function.Jacobian.Decomposition
 import TauCeti.MeasureTheory.Function.AreaFormula.Integral
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
@@ -19,6 +19,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Topology.EMetricSpace.Lipschitz
 import TauCeti.MeasureTheory.Function.LusinN.Hausdorff
+import TauCeti.MeasureTheory.Integral.FiberCardinality
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # The area formula with multiplicity

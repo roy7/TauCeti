@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.MvPowerSerie
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
 public import TauCeti.RingTheory.MvPowerSeries.Symmetric
 import TauCeti.Data.Finsupp.Fin
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The symmetric functions as symmetric power series

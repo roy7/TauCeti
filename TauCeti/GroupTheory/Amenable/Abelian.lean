@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.Int
+import TauCeti.GroupTheory.Amenable.Int
 import TauCeti.GroupTheory.Amenable.DirectedUnion
 import TauCeti.GroupTheory.Amenable.DiscreteFoelner
 import TauCeti.GroupTheory.Amenable.Prod
 import TauCeti.GroupTheory.Finiteness
 import TauCeti.GroupTheory.NoncommPiCoprod.Basic
+import TauCeti.GroupTheory.Amenable.Discrete
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
+public import Mathlib.GroupTheory.Finiteness
 
 /-!
 # Amenability of commutative groups

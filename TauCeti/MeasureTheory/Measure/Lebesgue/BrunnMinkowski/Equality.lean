@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Quantile
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Quantile
 -- Proof-only: weighted AM-GM with its equality case, the one-dimensional change of variables,
 -- and functions with equal derivatives on an interval.
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import TauCeti.Analysis.MeanInequalities
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Section
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+public import TauCeti.Probability.Quantile
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Equality in Brunn–Minkowski for convex sets: matching height quantiles

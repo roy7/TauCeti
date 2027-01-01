@@ -7,11 +7,14 @@ module
 
 public import TauCeti.GroupTheory.GroupAction.PeripheralSurjection.Surface
 public import TauCeti.GroupTheory.SpecificGroups.Affine.CommutatorProduct
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.GeneratingTuples
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.GeneratingTuples
 import Mathlib.RingTheory.IntegralDomain
 import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.GroupTheory.SpecificGroups.Affine.Permutation
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.NumberTheory.ArithmeticFunction.JordanTotient
+import TauCeti.GroupTheory.FreeGroup.Basis
+import TauCeti.GroupTheory.SemidirectProduct
 
 /-!
 # Counting affine monodromy classes over a fixed multiplier tuple

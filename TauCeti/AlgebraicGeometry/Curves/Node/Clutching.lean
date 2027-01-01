@@ -5,8 +5,11 @@ Authors: OpenAI Codex, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.Clutching
-public import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.UniversalProperty
+import TauCeti.RingTheory.Node.Clutching
+import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.UniversalProperty
+public import TauCeti.RingTheory.Node.BranchSequence
+public import TauCeti.AlgebraicGeometry.Limits.GeometricPushout
+import TauCeti.RingTheory.Pullback
 
 /-!
 # The split node as a clutching of two affine lines

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.PrincipalIdeal
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PrincipalIdeal
 import TauCeti.FieldTheory.IntermediateField.ScalarTower
 import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Transport
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hilbert class field tower in the separable closure

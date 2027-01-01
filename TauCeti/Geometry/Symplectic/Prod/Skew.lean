@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Prod.Basic
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.Transport
 
 /-!
 # Skew products of almost complex structures and symplectic forms

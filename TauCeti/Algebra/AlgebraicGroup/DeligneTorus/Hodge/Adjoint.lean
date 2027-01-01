@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Invariants
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Invariants
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
 import TauCeti.Algebra.Lie.BaseChange.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
+public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Cotangent
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Adjoint Hodge components for the Deligne torus

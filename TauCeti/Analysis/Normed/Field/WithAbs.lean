@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Field.WithAbs
-public import TauCeti.Analysis.Normed.Ring.WithAbs
+import TauCeti.Analysis.Normed.Ring.WithAbs
 
 /-!
 # Completion maps along extensions and isomorphisms of absolute values

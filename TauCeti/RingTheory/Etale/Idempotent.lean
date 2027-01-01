@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Etale.Pi
 public import Mathlib.RingTheory.Ideal.IdempotentFG
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Idempotents.BaseChange
+import TauCeti.RingTheory.Idempotents.BaseChange
 import TauCeti.RingTheory.Etale.Basic
 
 /-!

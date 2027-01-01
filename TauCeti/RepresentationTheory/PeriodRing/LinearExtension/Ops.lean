@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.PeriodRing.LinearExtension.Basic
-public import TauCeti.RepresentationTheory.PeriodRing.Twist
+import TauCeti.RepresentationTheory.PeriodRing.Twist
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!

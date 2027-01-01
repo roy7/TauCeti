@@ -12,6 +12,8 @@ import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Normed.Module.Multilinear.Basic
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hölder derivatives from Hölder representatives

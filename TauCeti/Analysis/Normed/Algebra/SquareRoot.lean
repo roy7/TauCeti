@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Analytic.ChangeOrigin
 public import Mathlib.Topology.Algebra.Algebra.Equiv
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.Analytic.Binomial
-import Mathlib.Analysis.Analytic.Binomial
+import TauCeti.Analysis.Analytic.Binomial
+public import Mathlib.Analysis.Analytic.Binomial
 import TauCeti.Topology.Algebra.Star.RealModule
 
 /-!

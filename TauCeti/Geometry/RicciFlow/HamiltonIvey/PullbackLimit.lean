@@ -5,9 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.HamiltonIvey.BlowupLimit
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Jet
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Pullback
+import TauCeti.Geometry.RicciFlow.HamiltonIvey.BlowupLimit
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Jet
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Pullback
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 
 /-!
 # Nonnegative curvature operator in pinched blowup limits

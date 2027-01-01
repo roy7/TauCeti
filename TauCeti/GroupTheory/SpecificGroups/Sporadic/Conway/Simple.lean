@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormalClosure
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.SignChangeCentralizer
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormalClosure
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.SignChangeCentralizer
 import TauCeti.GroupTheory.QuotientGroup.Simple
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Order
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Isometry
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Simplicity of the first Conway group

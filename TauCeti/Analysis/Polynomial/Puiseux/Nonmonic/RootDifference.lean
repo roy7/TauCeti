@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Nonmonic.Basic
-public import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Nonmonic
-public import TauCeti.Analysis.Analytic.Laurent.Global
+import TauCeti.Analysis.Polynomial.Puiseux.Nonmonic.Basic
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Nonmonic
+import TauCeti.Analysis.Analytic.Laurent.Global
+import TauCeti.Topology.Covering.PowerSubstitution
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Constructing nonmonic Puiseux root differences

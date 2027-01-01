@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Inverse
-public import TauCeti.Analysis.Complex.Beltrami.HigherHolder
+import TauCeti.Analysis.Holder.Inverse
+import TauCeti.Analysis.Complex.Beltrami.HigherHolder
 public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import Mathlib.Analysis.Normed.Operator.LinearIsometry
@@ -14,6 +14,11 @@ import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Analysis.Holder.Jet.Bounds
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.NormNum
+public import TauCeti.Analysis.Complex.Pompeiu.Basic
+public import TauCeti.Analysis.Holder.OpenSet.Basic
+import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Native inverse Hölder readings

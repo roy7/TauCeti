@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Order.RegionBetween
+import TauCeti.Topology.Order.RegionBetween
 import TauCeti.Topology.Order.IntermediateValue
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Graphs and consecutive bands over a connected base

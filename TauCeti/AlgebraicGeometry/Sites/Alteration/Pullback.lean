@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Alteration.Coreflection
+import TauCeti.AlgebraicGeometry.Sites.Alteration.Coreflection
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.CategoryTheory.Limits.Constructions.LimitsOfProductsAndEqualizers
 
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+public import TauCeti.AlgebraicGeometry.Sites.Alteration.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.DominantPart
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Fibre products in the category of alterations

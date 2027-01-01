@@ -10,6 +10,7 @@ public import TauCeti.Algebra.DirectSum.Laurent
 public import TauCeti.RepresentationTheory.KLR.BaseChange
 public import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.RepresentationTheory.KLR.Rescale.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Grading quiver Hecke algebras over a graded coefficient ring

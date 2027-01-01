@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.GroupAction.Slice.Linear
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Tube
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Tube
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
 
 /-!
 # Slices of proper actions from equivariant local additions

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Formation
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 /-!
 # Every layer of the idele formation as a Galois module

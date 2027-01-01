@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Gram
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Gram
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 import TauCeti.Analysis.Matrix.Determinant.Sqrt
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-! # Gram determinants under metric comparison -/
 

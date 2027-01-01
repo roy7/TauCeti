@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
-public import TauCeti.Probability.Process.Filtration.Natural
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
+import TauCeti.Probability.Process.Filtration.Natural
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.Probability.BrownianMotion.Integral.Exponential
@@ -17,6 +17,10 @@ import TauCeti.Probability.BrownianMotion.Integral.Process
 import TauCeti.Probability.BrownianMotion.Predictable
 import TauCeti.Probability.BrownianMotion.RightContinuity
 import TauCeti.Probability.Distributions.Gaussian.Transforms
+public import TauCeti.Probability.BrownianMotion.Integral.Ito.Basic
+public import TauCeti.Probability.BrownianMotion.Integral.L2
+public import TauCeti.Probability.Process.Filtration.NullAugmentation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Brownian martingale representation theorem

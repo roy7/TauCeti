@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Artin
-public import TauCeti.RepresentationTheory.Langlands.FrobeniusSatake
+import TauCeti.RepresentationTheory.Langlands.FrobeniusSatake
 
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.NumberTheory.NumberField.FinitePlace.AbsNorm
+public import TauCeti.RepresentationTheory.Langlands.CharacterSatake
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Recovery of Hecke character blocks by global reciprocity

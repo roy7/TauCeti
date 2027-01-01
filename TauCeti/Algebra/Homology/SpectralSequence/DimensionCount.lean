@@ -7,14 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.DivisionRing
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Filtration.Finrank
-public import TauCeti.Algebra.Category.ModuleCat.Finrank
-public import TauCeti.Algebra.Homology.ModuleCat.Finrank
+import TauCeti.Algebra.Category.ModuleCat.Filtration.Finrank
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Algebra.Homology.ModuleCat.Finrank
 public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
-public import TauCeti.Algebra.Homology.SpectralSequence.LimitPage
+import TauCeti.Algebra.Homology.SpectralSequence.LimitPage
 import TauCeti.Algebra.Category.ModuleCat.Length
 import TauCeti.Algebra.Homology.SpectralSequence.Length
 import TauCeti.Algebra.Homology.SpectralSequence.ModuleCat
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The dimension count for spectral sequences of vector spaces

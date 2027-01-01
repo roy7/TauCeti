@@ -5,15 +5,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Coframe
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Coframe
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.RadialFrame
-public import TauCeti.Analysis.Normed.Operator.NormedSpace
+import TauCeti.Analysis.Normed.Operator.NormedSpace
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Smoothness
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Joint smoothness of the exponential Jacobi families

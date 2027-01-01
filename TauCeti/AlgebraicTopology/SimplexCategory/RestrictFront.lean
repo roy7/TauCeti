@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+public import Mathlib.AlgebraicTopology.SimplexCategory.Basic
 
 /-!
 # Restricting simplicial operators to front faces

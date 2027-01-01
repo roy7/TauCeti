@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
 import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Exterior multiplication on vectors and the derivation of a symmetric endomorphism

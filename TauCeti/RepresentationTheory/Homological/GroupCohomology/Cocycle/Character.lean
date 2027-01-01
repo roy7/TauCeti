@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.R
 
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Character cocycles

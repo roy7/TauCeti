@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Basic
-public import TauCeti.Topology.Sets.CompactOpens
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.Sets.CompactOpens
+import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Topology.LocallyConstant.Compact
 
 /-!
 # Products of Haar measures with values in a ring

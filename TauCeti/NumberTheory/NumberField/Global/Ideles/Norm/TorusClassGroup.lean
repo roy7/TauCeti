@@ -11,6 +11,7 @@ import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Ideles.Hilbert90
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
 
 /-!
 # Unramified classes of norm-one ideles in a cyclic extension

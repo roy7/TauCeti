@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.Topology.Algebra.Module.LinearPMap
-public import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Group.ModularCharacter
 public import TauCeti.RepresentationTheory.Continuous.GraphSpace
 public import TauCeti.RepresentationTheory.Continuous.Irreducible
 public import TauCeti.RepresentationTheory.Continuous.LeftRegular.Basic
@@ -21,6 +21,7 @@ import TauCeti.Analysis.Normed.Group.NormSqProduct
 import TauCeti.MeasureTheory.Function.Lp.RightTranslation
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.RepresentationTheory.Continuous.Unitary.Schur.SquareIntegral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Square-integrable irreducible representations have a formal degree

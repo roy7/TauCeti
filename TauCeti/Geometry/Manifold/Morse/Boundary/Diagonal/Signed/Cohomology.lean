@@ -8,10 +8,12 @@ module
 public import TauCeti.Algebra.Homology.ModuleCat.Bilinear
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CupProduct
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Transverse
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
 import TauCeti.LinearAlgebra.TensorProduct.Dual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse cup product on cohomology

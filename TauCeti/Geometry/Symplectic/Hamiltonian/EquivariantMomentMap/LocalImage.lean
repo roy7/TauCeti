@@ -8,10 +8,16 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice.MomentMap
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice.Module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Subrepresentation
+import TauCeti.Geometry.Lie.Adjoint.Representation.Subrepresentation
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice.LinearAction
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.SymplecticSlice
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LinearNormalForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The image of an equivariant moment map near a point

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+public import TauCeti.LinearAlgebra.LinearPMap.ArrowCongr
 
 /-!
 # Adjoints of operators transported along unitaries

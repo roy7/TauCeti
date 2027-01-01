@@ -12,9 +12,10 @@ public import Mathlib.Algebra.Polynomial.FieldDivision
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.Algebra.Module.GradedModule.Polynomial
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.Polynomial
+import TauCeti.Algebra.Module.GradedModule.Quotient
 import TauCeti.Algebra.Module.GradedModule.DirectSum
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Homogeneous torsion in graded polynomial modules

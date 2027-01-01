@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ReducedForm
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Submanifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ReducedForm
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Submanifold
 
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
@@ -20,6 +20,10 @@ import TauCeti.Geometry.Manifold.Instances.PUnit
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Marsden–Weinstein–Meyer reduced space

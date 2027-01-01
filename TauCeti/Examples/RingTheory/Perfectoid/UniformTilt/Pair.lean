@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Basic
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.CharP
-public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
+import TauCeti.RingTheory.Perfectoid.UniformTilt.CharP
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.NumberTheory.Padics.Complex.Basic
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import TauCeti.RingTheory.Huber.Prod
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.Analysis.Normed.Field.Instances
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for tilted Huber pairs

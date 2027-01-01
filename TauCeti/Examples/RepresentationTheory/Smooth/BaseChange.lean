@@ -8,6 +8,24 @@ module
 public import TauCeti.RepresentationTheory.Smooth.BaseChange
 public import TauCeti.RepresentationTheory.OfMulAction.BaseChange
 public import Mathlib.Data.ZMod.Basic
+public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Data.Setoid.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Dimension.RankNullity
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
 
 /-!
 # Examples of change of coefficients

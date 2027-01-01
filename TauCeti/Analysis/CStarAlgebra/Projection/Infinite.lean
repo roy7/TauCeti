@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Order.Star.Projection
 public import Mathlib.Analysis.Matrix.Order
-public import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.Algebra.Star.PartialIsometry
 import TauCeti.Algebra.Order.Star.Basic
 
 /-!

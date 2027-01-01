@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.KellerVossieck
+import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.KellerVossieck
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Conflation
-public import TauCeti.CategoryTheory.Exact.Stable.Triangulated
+import TauCeti.CategoryTheory.Exact.Stable.Triangulated
+public import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.Stable.Basic
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+public import TauCeti.CategoryTheory.Exact.Stable.Pretriangulated
 
 /-!
 # The Keller–Vossieck equivalence is a triangle equivalence

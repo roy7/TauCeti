@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CoordinateRealification.Conjugate
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor.Tensor
+import TauCeti.Analysis.Complex.CoordinateRealification.Conjugate
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor.Tensor
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.WhitneySum
 public import TauCeti.Topology.VectorBundle.FiniteRank.Realification
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
 
 /-!
 # Complexification of variable-rank bundle atlases

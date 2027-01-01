@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Surjectivity
-public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # The Spin double cover as a group extension

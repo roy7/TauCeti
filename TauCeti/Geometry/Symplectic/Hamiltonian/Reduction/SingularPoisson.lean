@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.LieAlgebra.Invariant
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Dynamics
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Dynamics
 
 import TauCeti.Algebra.Lie.Quotient
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Poisson bracket on a singular reduced space

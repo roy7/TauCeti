@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
-public import TauCeti.GroupTheory.GroupAction.Orbit.PrimeOrder
+import TauCeti.GroupTheory.GroupAction.Orbit.PrimeOrder
 import Mathlib.GroupTheory.GroupAction.SubMulAction
 import TauCeti.Algebra.Group.Action.End
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Group.Subgroup.Lattice
+public import Mathlib.GroupTheory.GroupAction.Defs
+public import Mathlib.Algebra.Group.Action.Pretransitive
 
 /-!
 # The action on tuples with a given sum

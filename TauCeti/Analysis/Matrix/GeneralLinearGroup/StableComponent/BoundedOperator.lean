@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.BoundedOperator
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.FiniteDimensional
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SwindleK1
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K₁` of bounded operators

@@ -8,12 +8,13 @@ module
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.CoordinateCharacter
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
-public import TauCeti.Topology.FiberBundle.Associated.Section
+import TauCeti.Topology.FiberBundle.Associated.Section
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 import TauCeti.Algebra.AddCircle
 import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.MulAction.LeftToRight
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The facet lines and facet classes of a Delzant toric manifold

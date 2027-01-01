@@ -8,13 +8,16 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Descent
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.Algebra.Homology.Ext.Map.Injective
-public import TauCeti.Algebra.Homology.Ext.Map.Descent
-public import TauCeti.Algebra.Homology.Ext.Map.Adjunction
-public import TauCeti.RingTheory.FormalGlueing.Torsion
-public import TauCeti.Algebra.Module.Torsion.Presentation
+import TauCeti.Algebra.Homology.Ext.Map.Injective
+import TauCeti.Algebra.Homology.Ext.Map.Descent
+import TauCeti.Algebra.Homology.Ext.Map.Adjunction
+import TauCeti.RingTheory.FormalGlueing.Torsion
+import TauCeti.Algebra.Module.Torsion.Presentation
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 import Mathlib.Algebra.Category.ModuleCat.Products
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Ext comparison under formal base change for ideal-power torsion modules

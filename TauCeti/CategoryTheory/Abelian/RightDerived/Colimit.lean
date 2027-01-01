@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
+import TauCeti.CategoryTheory.Abelian.RightDerived
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Right derived functors commute with exact colimits of functors

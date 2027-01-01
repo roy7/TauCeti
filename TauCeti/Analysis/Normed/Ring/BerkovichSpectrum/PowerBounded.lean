@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
 public import TauCeti.RingTheory.Huber.Basic
 
 import TauCeti.RingTheory.Huber.Uniform.Normed
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Berkovich points on power-bounded elements

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Multilinear.Polarization
+import TauCeti.LinearAlgebra.Multilinear.Polarization
 public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
 
 /-!
 # Wedge products of families of real alternating forms

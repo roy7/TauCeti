@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FreeLevel
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FreeLevel
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.TargetLattice
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
 

@@ -11,6 +11,7 @@ import TauCeti.Logic.Equiv.Pi
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Symmetries of the mixed `p`-spin models

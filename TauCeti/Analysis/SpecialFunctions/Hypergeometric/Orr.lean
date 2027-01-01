@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 public import Mathlib.RingTheory.Binomial
-public import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
+import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import Mathlib.Analysis.Normed.Ring.InfiniteSum
 import TauCeti.Analysis.Analytic.Binomial
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Orr's product formula for Gauss hypergeometric series

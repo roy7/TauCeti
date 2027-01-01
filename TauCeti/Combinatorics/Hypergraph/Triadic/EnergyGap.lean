@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Gap
+import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Gap
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
 import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Stability
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+public import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Top regularity over a coarse skeleton from a small energy gap

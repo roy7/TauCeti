@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Monoidal.Braided.Balanced.Scalar
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.RSymbols.Extraction
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import TauCeti.LinearAlgebra.Matrix.Module
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The double braiding in R-symbols

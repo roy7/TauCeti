@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
 public import TauCeti.Geometry.Sphere.Circle
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Homotopy.Cube.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The standard parametrization of the circle

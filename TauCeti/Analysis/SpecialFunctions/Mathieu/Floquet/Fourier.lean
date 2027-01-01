@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Fourier.AddCircle
 public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
 public import TauCeti.Analysis.Complex.QuasiPeriodic.Fourier
-public import TauCeti.Analysis.SpecialFunctions.Mathieu.Floquet.Basic
+import TauCeti.Analysis.SpecialFunctions.Mathieu.Floquet.Basic
 import TauCeti.Analysis.SpecialFunctions.Mathieu.FourierSeries
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn
+public import TauCeti.Analysis.SpecialFunctions.Mathieu.Basic
 
 /-!
 # Fourier series of Floquet solutions of Mathieu's equation

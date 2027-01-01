@@ -11,6 +11,9 @@ public import Mathlib.RingTheory.Polynomial.DegreeLT
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.VectorField
 import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Holomorphic sections of `𝒪(k)` on the Riemann sphere

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.MinimumCut.Symmetric
+import TauCeti.Combinatorics.Network.MinimumCut.Symmetric
 public import TauCeti.Data.Finset.Laminar
 import Mathlib.Data.Set.Card
+public import TauCeti.Combinatorics.Network.MinimumCut.Basic
 
 /-!
 # Non-crossing minimum cuts

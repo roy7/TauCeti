@@ -5,12 +5,14 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Laplacian of an isometric immersion into a Euclidean space

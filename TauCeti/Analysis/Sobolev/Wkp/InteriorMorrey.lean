@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.InteriorMorrey
+import TauCeti.Analysis.Sobolev.W1p.InteriorMorrey
 public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
 import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import TauCeti.Analysis.Sobolev.Wkp.Embedding
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Continuity and differentiability of Sobolev functions in the interior

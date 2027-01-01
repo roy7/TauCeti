@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Simple
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Simple
 public import TauCeti.CategoryTheory.Semisimple.Basic
-public import TauCeti.CategoryTheory.Semisimple.Rigid
+import TauCeti.CategoryTheory.Semisimple.Rigid
+import TauCeti.CategoryTheory.Preadditive.Schur
+import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Squared norms of objects, without a pivotal structure

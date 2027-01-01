@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
 public import TauCeti.Topology.ComplexProjectiveSpace.Charts
 public import TauCeti.Topology.ComplexProjectiveSpace.Homogeneous
-public import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
+import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Householder.Basic
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+import Mathlib.Topology.Algebra.Star.Unitary
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Local sections of the unitary group over complex projective space

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Contraction
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
 public import TauCeti.RingTheory.Derivation.CyclicVector
 import TauCeti.LinearAlgebra.End.SquareZero
 

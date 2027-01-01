@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.JacobiSum.Quartic
+import TauCeti.NumberTheory.JacobiSum.Quartic
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Primary
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
-public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.JacobiSum
+import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.JacobiSum
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+public import Mathlib.NumberTheory.JacobiSum.Basic
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # The Jacobi sum of a quartic character

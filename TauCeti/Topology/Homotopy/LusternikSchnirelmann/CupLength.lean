@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Point
 public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.Category
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cup length and the Lusternik–Schnirelmann category

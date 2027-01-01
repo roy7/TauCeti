@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Smoothed.ModularUnit
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.Data.Int.LinearCongruence
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
 
 /-!
 # The distribution relations of the smoothed Siegel units

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Flow
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Flow
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.VectorField.ModelChart
 import TauCeti.Geometry.Manifold.Flow.Diffeomorph
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
 import Mathlib.Tactic.Convert
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
+public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Flat, empty and disconnected Schottky flow examples

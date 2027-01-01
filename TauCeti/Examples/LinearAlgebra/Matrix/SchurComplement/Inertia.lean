@@ -9,6 +9,10 @@ public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.Data.Fin.Sum
 import TauCeti.LinearAlgebra.Matrix.Determinant.FromBlocks
 import TauCeti.LinearAlgebra.Matrix.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # A counterexample to Haynsworth's inertia formula

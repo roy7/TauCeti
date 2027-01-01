@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Real.MonotoneOfDini
+import TauCeti.Analysis.Real.MonotoneOfDini
 import Mathlib.Analysis.Calculus.Deriv.Mul
+public import TauCeti.Analysis.Real.DiniDeriv
 
 /-!
 # Perron major and minor functions

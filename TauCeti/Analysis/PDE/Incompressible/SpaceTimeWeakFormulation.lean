@@ -14,6 +14,8 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Matrix
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Triangle
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The space-time weak formulation of the Navier–Stokes equations

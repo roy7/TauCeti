@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Poincare.Potential
+import TauCeti.Analysis.Sobolev.Poincare.Potential
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Integral.NormRpow
 import TauCeti.MeasureTheory.Integral.RieszPotential.Basic
 import TauCeti.MeasureTheory.Integral.SchurTest
 import TauCeti.MeasureTheory.Measure.MeasurableHull
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Average
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Poincaré–Wirtinger inequality for `C¹` functions on a convex domain

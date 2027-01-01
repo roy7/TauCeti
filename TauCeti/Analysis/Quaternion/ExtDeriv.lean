@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The exterior derivative of the coefficient forms of `Dq`

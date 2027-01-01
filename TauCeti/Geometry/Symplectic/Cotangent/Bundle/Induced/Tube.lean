@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The tubular comparison of the local model with a neighbourhood of an orbit

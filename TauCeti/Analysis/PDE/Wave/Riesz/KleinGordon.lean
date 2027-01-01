@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Wave.Riesz.ValueAtZero
+import TauCeti.Analysis.PDE.Wave.Riesz.ValueAtZero
 public import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
 import Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Prod
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
 import TauCeti.MeasureTheory.Integral.Bochner.MeasurePreserving
+public import TauCeti.Analysis.PDE.Wave.Riesz.Continuation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Klein–Gordon fundamental solution as a Riesz series

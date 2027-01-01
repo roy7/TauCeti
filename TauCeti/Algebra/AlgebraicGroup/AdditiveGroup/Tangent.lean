@@ -9,7 +9,7 @@ import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
 
 /-!

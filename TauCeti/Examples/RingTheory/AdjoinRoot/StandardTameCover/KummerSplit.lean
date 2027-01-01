@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.KummerSplit
-public import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.KummerSplit
+import TauCeti.RingTheory.RegularLocalRing.PowerSeries
 
 import Mathlib.Data.Nat.Prime.Int
 import Mathlib.RingTheory.Localization.AtPrime.Basic
@@ -18,6 +18,10 @@ import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.Normalization
 import TauCeti.RingTheory.PowerSeries.Hensel
 import TauCeti.RingTheory.RegularLocalRing.Basic
+public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.Basic
+import TauCeti.FieldTheory.IsSepClosed
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Examples for Kummer splitting of standard tame covers

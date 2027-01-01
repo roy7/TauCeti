@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.ArbitraryBase
 import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # The Serre spectral sequence of a fibration with empty total space

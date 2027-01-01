@@ -9,6 +9,10 @@ public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Bulk
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Oscillator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Primitives of Hermite functions in the bulk

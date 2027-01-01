@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.Contraction.Perturbation.Adic
 public import TauCeti.Algebra.Homology.Hypercube.Transfer
-public import TauCeti.Algebra.Homology.SquareZero.AdicCompletion
+import TauCeti.Algebra.Homology.SquareZero.AdicCompletion
 import TauCeti.RingTheory.AdicCompletion.Pi
+public import TauCeti.Algebra.Homology.SquareZero
 
 /-!
 # Adic completions of hypercubes of chain complexes

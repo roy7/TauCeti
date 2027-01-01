@@ -5,8 +5,11 @@ Authors: Jon Crall, Claude Opus 5
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Basic
+import TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Analysis.Normed.Operator.NormedSpace
+public import Mathlib.Analysis.SpecificLimits.Normed
 
 /-!
 # Real spectral sets of partial linear maps

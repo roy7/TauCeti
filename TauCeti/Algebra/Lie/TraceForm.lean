@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.TraceForm
 public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.LinearAlgebra.Trace.Nilpotent
+import TauCeti.LinearAlgebra.Trace.Nilpotent
 import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!

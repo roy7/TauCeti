@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 import TauCeti.Geometry.Manifold.VectorField.Frame.ChartJet
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Orbit
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # The smooth-vector topology is compact convergence of chart derivatives

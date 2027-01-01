@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Basic
-public import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Topology.EMetricSpace.Lipschitz
 
 /-!
 # Restriction of parabolic Hölder maps of every order to smaller slabs

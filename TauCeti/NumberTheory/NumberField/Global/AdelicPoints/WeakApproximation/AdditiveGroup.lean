@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.WeakApproximation.Basic
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Topology
 import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
 import TauCeti.Topology.DenseRange
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
 
 /-!
 # Weak approximation for `𝔾ₐ`

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Topology.VectorBundle.Core.Basic
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Point-indexed coordinate cores of `C^n` vector bundles

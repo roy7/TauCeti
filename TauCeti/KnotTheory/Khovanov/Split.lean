@@ -9,7 +9,9 @@ public import Mathlib.LinearAlgebra.Basis.Bilinear
 public import Mathlib.LinearAlgebra.Dual.Basis
 public import Mathlib.Logic.Equiv.Bool
 public import TauCeti.KnotTheory.Khovanov.CircleTensor
-public import TauCeti.Logic.Basic
+import TauCeti.Logic.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Split maps on circle tensors

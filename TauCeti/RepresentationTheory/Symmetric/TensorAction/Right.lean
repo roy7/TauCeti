@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Faithful
-public import TauCeti.Algebra.MonoidAlgebra.Antipode
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.Faithful
+import TauCeti.Algebra.MonoidAlgebra.Antipode
+public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # The right place action on tensor space

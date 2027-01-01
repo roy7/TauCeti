@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Analysis.Calculus.FDeriv.DiagonalQuadratic
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.EuclideanMetric
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.EuclideanMetric
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Gradient
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 
 /-!
 # Isometric Morse charts

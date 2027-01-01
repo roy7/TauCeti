@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Bounds
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.JInvariant
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Bounds
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.JInvariant
 import TauCeti.Analysis.SpecialFunctions.Exp.NegPiMulSqrt
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.Complex.Periodic.Basic
+public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Recovering the discriminant from the six singular values of `j`

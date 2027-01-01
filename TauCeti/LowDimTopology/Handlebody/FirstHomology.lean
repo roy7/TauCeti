@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
-public import TauCeti.LowDimTopology.Handlebody.FundamentalGroup
-public import TauCeti.Topology.Circle.Degree
+import TauCeti.LowDimTopology.Handlebody.FundamentalGroup
+import TauCeti.Topology.Circle.Degree
 
 import Mathlib.RingTheory.OrzechProperty
 import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
+import TauCeti.LowDimTopology.Handlebody.HomotopyType
+public import TauCeti.LowDimTopology.Handlebody.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # The first homology of a handlebody

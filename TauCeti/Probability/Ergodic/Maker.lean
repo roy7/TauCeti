@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Ergodic.PointwiseErgodic
+import TauCeti.Probability.Ergodic.PointwiseErgodic
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
@@ -13,6 +13,11 @@ import TauCeti.Analysis.Normed.Group.NullSequence
 import TauCeti.Dynamics.BirkhoffSum.Average
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Order
 import TauCeti.Probability.Ergodic.InvariantSigma
+public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
+public import Mathlib.Dynamics.Ergodic.Ergodic
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+public import Mathlib.MeasureTheory.Integral.Average
+public import Mathlib.Dynamics.BirkhoffSum.Average
 
 /-!
 # Maker's ergodic theorem

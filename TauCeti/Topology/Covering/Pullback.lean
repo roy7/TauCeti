@@ -8,8 +8,8 @@ module
 public import Mathlib.Topology.Covering.Basic
 public import Mathlib.Topology.Homotopy.Equiv
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.Data.Set.Prod
-public import TauCeti.Topology.Constructions.Basic
+import TauCeti.Data.Set.Prod
+import TauCeti.Topology.Constructions.Basic
 
 /-!
 # Pulling a covering map back along a continuous map

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Parametrized
+public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The quasicategory of equivalences

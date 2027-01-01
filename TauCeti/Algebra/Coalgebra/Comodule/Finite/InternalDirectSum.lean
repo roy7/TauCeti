@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.DirectSum.Finite
-public import TauCeti.Algebra.Coalgebra.Comodule.DirectSum.Subcomodule
+import TauCeti.Algebra.Coalgebra.Comodule.DirectSum.Subcomodule
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
 public import TauCeti.RingTheory.Finiteness.DirectSum
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Iso
+public import TauCeti.Algebra.Coalgebra.Comodule.DirectSum.Basic
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 
 /-!
 # Finite direct sums of finitely generated comodules are biproducts

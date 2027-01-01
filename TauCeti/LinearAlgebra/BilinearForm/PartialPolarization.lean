@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.BilinearForm.Isotropic
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.BilinearForm.QuotientDual
 import TauCeti.LinearAlgebra.SesquilinearForm.Orthogonal
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 
 /-!
 # Partial polarizations: coordinates adapted to an isotropic subspace

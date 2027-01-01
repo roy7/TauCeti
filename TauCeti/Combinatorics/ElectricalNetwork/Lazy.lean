@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
-public import TauCeti.Probability.Kernel.Lazy
+import TauCeti.Probability.Kernel.Lazy
 public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lazy network

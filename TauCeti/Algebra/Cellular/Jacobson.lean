@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cellular.Simple
+import TauCeti.Algebra.Cellular.Simple
 import TauCeti.RingTheory.Ideal.Primitive
 import TauCeti.RingTheory.Jacobson.Module.Largest
 import TauCeti.RingTheory.Semisimple.Burnside
 import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+public import TauCeti.Algebra.Cellular.CellModule
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The semisimple quotient of a cellular algebra

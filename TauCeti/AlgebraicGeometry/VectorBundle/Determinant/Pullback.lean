@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.LocallyConstant
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.LocallyConstantRank
 -- Proof-only: the bodies of the full-subcategory lifts `determinant`, `FixedRank.pullback` and

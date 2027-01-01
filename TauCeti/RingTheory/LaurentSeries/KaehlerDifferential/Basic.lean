@@ -8,8 +8,10 @@ module
 public import Mathlib.RingTheory.Kaehler.Basic
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
 public import TauCeti.RingTheory.Derivation.Topology
-public import TauCeti.RingTheory.LaurentSeries.ContinuousDerivation
+import TauCeti.RingTheory.LaurentSeries.ContinuousDerivation
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
+public import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Continuous Kähler differentials of formal Laurent series

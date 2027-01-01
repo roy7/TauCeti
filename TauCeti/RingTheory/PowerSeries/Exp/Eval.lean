@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.Exp.HasseDeriv
+import TauCeti.RingTheory.PowerSeries.Exp.HasseDeriv
 import TauCeti.RingTheory.PowerSeries.Rescale
 import Mathlib.Tactic.Module
 public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.RingTheory.PowerSeries.Exp
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Evaluation of the formal exponential

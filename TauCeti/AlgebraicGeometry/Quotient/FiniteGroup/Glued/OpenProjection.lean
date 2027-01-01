@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.OpenProjection
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Openness of a finite group quotient

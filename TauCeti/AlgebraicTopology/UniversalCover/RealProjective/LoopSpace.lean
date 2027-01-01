@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
-public import TauCeti.Topology.Covering.LoopSpace
-public import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
+import TauCeti.Topology.Covering.LoopSpace
+import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+public import TauCeti.Topology.PathSpace.Moore
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The contractible loops of real projective space

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Whittaker.W
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Conjugation
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+public import TauCeti.Analysis.SpecialFunctions.Whittaker.M
 
 /-!
 # Complex conjugation of Whittaker functions

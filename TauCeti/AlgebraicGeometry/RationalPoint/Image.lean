@@ -7,9 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Fibers.SubsetOpen
-public import TauCeti.AlgebraicGeometry.RationalPoint.Dense
+import TauCeti.AlgebraicGeometry.RationalPoint.Dense
 public import TauCeti.AlgebraicGeometry.RationalPoint.Over
-public import TauCeti.Topology.Constructible.Jacobson
+import TauCeti.Topology.Constructible.Jacobson
 
 /-!
 # Rational points in images of scheme morphisms

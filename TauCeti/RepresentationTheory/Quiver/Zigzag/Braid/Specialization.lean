@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.IntegralReflection
+import TauCeti.GroupTheory.Coxeter.IntegralReflection
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.K0
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Specializing the zigzag braid action

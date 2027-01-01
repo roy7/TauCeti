@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.FiniteQuotients
-public import TauCeti.Topology.Algebra.Group.Profinite.Generation
-public import TauCeti.Topology.Algebra.Group.Profinite.Hopfian
-public import TauCeti.Topology.Algebra.Group.Profinite.Limit
-public import TauCeti.Topology.Compactness.InverseSystem
+import TauCeti.Topology.Algebra.Group.Profinite.Generation
+import TauCeti.Topology.Algebra.Group.Profinite.Hopfian
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Compactness.InverseSystem
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import TauCeti.GroupTheory.QuotientGroup.Map
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite-quotient determinacy of profinite groups

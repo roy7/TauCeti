@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
-public import TauCeti.CategoryTheory.Functor.LocallySmall
+import TauCeti.CategoryTheory.Functor.LocallySmall
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 import Mathlib.Algebra.Category.Grp.AB

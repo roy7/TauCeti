@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
-public import TauCeti.GroupTheory.DoubleCoset.Identity
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Level.Quotient
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.StrongApproximation.SpecialLinear
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import TauCeti.GroupTheory.DoubleCoset.Identity
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Level.Quotient
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.StrongApproximation.SpecialLinear
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 
 /-!
 # Examples of level quotients

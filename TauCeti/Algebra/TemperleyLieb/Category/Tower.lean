@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.Algebra.Basic
 public import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
-import TauCeti.CategoryTheory.Linear.Endomorphism
+public import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The tower of Temperley–Lieb diagram algebras

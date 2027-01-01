@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Orthochronous
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski.Orthochronous
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Polar.Reflection
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lorentz transformations and point reflections of the hyperboloid

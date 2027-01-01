@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Prescribed
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Prescribed
 import TauCeti.Geometry.Symplectic.Manifold.Suspension.Seam.Jet
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Seam.Family
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Seam-compatible families with prescribed values on closed parameter faces

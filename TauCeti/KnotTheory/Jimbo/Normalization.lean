@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Jimbo.Stabilization
+import TauCeti.KnotTheory.Jimbo.Stabilization
 public import TauCeti.KnotTheory.Markov.Basic
 import TauCeti.KnotTheory.Markov.Skein
+import TauCeti.KnotTheory.Jimbo.StrandInclusion
+public import TauCeti.KnotTheory.Jimbo.Trace
 
 /-!
 # Writhe normalization of the Jimbo trace

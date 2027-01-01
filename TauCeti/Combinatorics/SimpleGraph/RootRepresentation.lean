@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GramFactorization
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+import TauCeti.Analysis.Matrix.GramFactorization
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 
 /-!
 # The Euclidean representation and root representations of a graph

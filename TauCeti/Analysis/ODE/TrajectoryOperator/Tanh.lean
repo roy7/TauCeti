@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.EnergyEstimate.Reversal
+import TauCeti.Analysis.ODE.EnergyEstimate.Reversal
 import TauCeti.Analysis.ODE.Tanh
 import TauCeti.MeasureTheory.Integral.Cosh
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The trajectory operators `d/ds - tanh s` and `d/ds + tanh s`

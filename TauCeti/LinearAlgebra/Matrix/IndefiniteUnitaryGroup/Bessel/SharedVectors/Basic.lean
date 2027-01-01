@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.Span.LeadingPairs
 import TauCeti.LinearAlgebra.Matrix.Determinant.SharedColumns
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.RowCol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The volume ratio of two Bessel frames modulo their shared vectors

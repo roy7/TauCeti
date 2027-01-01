@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.TensorPower.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Map
 public import TauCeti.Algebra.Module.GradedModule.Shift
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
 import Mathlib.Tactic.Ring
 
 /-!

@@ -9,6 +9,10 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.Projectivization.Cardinality
 public import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
 public import TauCeti.NumberTheory.Multiquadratic.CoprimeSquarefree
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
+import TauCeti.NumberTheory.Multiquadratic.SquareClass.Basic
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # The number of quadratic subfields of a multiquadratic field

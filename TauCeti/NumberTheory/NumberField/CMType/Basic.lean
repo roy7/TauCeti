@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.Algebra.Star.Basic
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
+import TauCeti.Algebra.Star.Basic
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
 import Mathlib.Data.Sym.Sym2
 import TauCeti.Algebra.Algebra.Pi
 import TauCeti.Algebra.Algebra.Prod
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # CM types

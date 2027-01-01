@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Hypergeometric.Dictionary
 public import TauCeti.NumberTheory.Hypergeometric.GammaVector
-public import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.RingTheory.Polynomial.Pochhammer
+public import Mathlib.RingTheory.Polynomial.Pochhammer
 
 /-!
 # The factorial ratio of a cyclotomic datum

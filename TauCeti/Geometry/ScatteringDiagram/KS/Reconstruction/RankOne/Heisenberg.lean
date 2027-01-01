@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Heisenberg.CompletedBCHGroup
-public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.RankOne.Basic
+import TauCeti.Algebra.Lie.Heisenberg.CompletedBCHGroup
+import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.RankOne.Basic
 import TauCeti.Geometry.ScatteringDiagram.KS.Transport
+public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.Completion
+public import TauCeti.Algebra.Lie.Heisenberg.Grading
 
 /-!
 # Noncommuting rank-one reconstructions in the Heisenberg algebra

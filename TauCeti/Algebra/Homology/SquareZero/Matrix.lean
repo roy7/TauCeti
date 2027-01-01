@@ -7,6 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import TauCeti.Algebra.Homology.SquareZero
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Computing the homology of a square-zero map from a rectangular matrix

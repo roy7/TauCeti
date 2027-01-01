@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Carleson.Area.Tent
+import TauCeti.MeasureTheory.Measure.Carleson.Area.Tent
+public import TauCeti.MeasureTheory.Measure.Carleson.Area.Functional
+public import TauCeti.MeasureTheory.Measure.Carleson.Tent
 
 /-!
 # Atoms of the tent space `T¹₂`

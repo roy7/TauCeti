@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Degrees
 public import Mathlib.Algebra.Polynomial.Bivariate
-public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.Degree
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
 import Mathlib.RingTheory.Localization.Integral
 import TauCeti.Algebra.Polynomial.Bivariate.Basic
@@ -15,6 +15,7 @@ import TauCeti.Algebra.MvPolynomial.Fin.Two
 import TauCeti.FieldTheory.FunctionField.PlaneCurve.Relation
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Algebraic relations between two meromorphic functions

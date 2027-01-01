@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.GradedModule.IdempotentSum
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.ModifiedForm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homomorphisms out of the modified form

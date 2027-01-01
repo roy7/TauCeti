@@ -8,6 +8,7 @@ module
 public import TauCeti.InformationTheory.Coding.Binary.Basic
 public import TauCeti.InformationTheory.Coding.DirectSum
 public import TauCeti.InformationTheory.Coding.Semilinear.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Operations on even and doubly-even binary codes

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.GradedMonoid
-public import TauCeti.RingTheory.PowerSeries.Derivative
-public import TauCeti.RingTheory.LambdaRing.Binomial
+import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.LambdaRing.Binomial
 public import TauCeti.RingTheory.LambdaRing.MonoidAlgebra
 public import TauCeti.RingTheory.LambdaRing.UniversalPolynomial
 import TauCeti.Algebra.GradedMonoid
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.FilteredAlgebra.Basic
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Rescale
+public import Mathlib.RingTheory.PowerSeries.Derivative
 
 /-!
 # Adams operations of a pre-λ structure

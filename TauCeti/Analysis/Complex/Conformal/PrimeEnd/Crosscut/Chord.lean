@@ -11,6 +11,7 @@ import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Topology.ConnectedComponents
 import Mathlib.Analysis.InnerProductSpace.Continuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chords of the unit disc

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NashBlowup.UniversalProperty
+public import Mathlib.CategoryTheory.Comma.Over.OverClass
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Checks for the universal property of the Nash blowup

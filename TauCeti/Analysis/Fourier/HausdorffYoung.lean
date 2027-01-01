@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LpSpace
-public import TauCeti.MeasureTheory.Integral.RieszThorin
+import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.MeasureTheory.Integral.RieszThorin
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
 import TauCeti.MeasureTheory.Function.SimpleFunc.Lp
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # The Hausdorff–Young inequality

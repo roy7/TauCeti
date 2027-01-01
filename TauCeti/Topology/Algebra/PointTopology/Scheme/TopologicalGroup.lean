@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Group
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 
 /-!
 # The topological group of points of a group scheme

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Analysis.Calculus.Morse.ChartRescaling
-public import TauCeti.Analysis.InnerProductSpace.Indefinite
-public import TauCeti.Analysis.InnerProductSpace.Polar.Det
-public import TauCeti.Analysis.Normed.Module.NegativeSubspace
-public import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.Analysis.Calculus.Morse.ChartRescaling
+import TauCeti.Analysis.InnerProductSpace.Indefinite
+import TauCeti.Analysis.InnerProductSpace.Polar.Det
+import TauCeti.Analysis.Normed.Module.NegativeSubspace
+import TauCeti.Topology.Algebra.OrthogonalGroup
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
 
 /-!
 # Transitions between split Morse charts

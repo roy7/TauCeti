@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Affinoid.MaximalSpectrum
-public import TauCeti.RingTheory.Dagger.NoetherNormalization
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+import TauCeti.RingTheory.Dagger.NoetherNormalization
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
 
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Ring.MaximalIdeals
+public import TauCeti.RingTheory.Dagger.GaussNorm
+import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Normed.Ring.Units
 
 /-!
 # Maximal ideals of the Monsky–Washnitzer algebra and of the Tate algebra

@@ -9,6 +9,14 @@ public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.CrossProduct
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
+import TauCeti.Algebra.Homology.Semisimple
+public import TauCeti.Algebra.Homology.PrincipalIdealRing
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cubical Eilenberg–Zilber theorem and the Künneth theorem for cubical homology

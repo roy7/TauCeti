@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.CompositionSeries.Basic
-public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Diamonds of composition steps

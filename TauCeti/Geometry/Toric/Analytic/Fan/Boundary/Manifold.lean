@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.NormalForm
+import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.NormalForm
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 import TauCeti.Data.Fin.Sum
 import TauCeti.Geometry.Manifold.LinearSlice
 import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Intersection
+public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Complex manifolds on toric orbit closures and boundary components

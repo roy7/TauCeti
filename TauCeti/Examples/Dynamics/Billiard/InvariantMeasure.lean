@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.PolygonalTable.Flow.Liouville
+import TauCeti.Dynamics.Billiard.PolygonalTable.Flow.Liouville
 import TauCeti.Dynamics.Billiard.PolygonalTable.Flow.Continuity
 import TauCeti.MeasureTheory.Group.Circle.LinearIsometry
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
+public import TauCeti.Dynamics.Billiard.PolygonalTable.Flow
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Invariant and noninvariant measures of polygonal billiards

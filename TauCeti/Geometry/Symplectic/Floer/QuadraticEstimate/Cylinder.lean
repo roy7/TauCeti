@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
 import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Uniformly close Floer cylinders are close in `W^{1,q}`

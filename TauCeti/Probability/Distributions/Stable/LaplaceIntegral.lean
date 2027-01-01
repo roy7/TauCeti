@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.CompensatedIntegral
+import TauCeti.Probability.Distributions.Stable.CompensatedIntegral
 import TauCeti.Analysis.SpecialFunctions.Integrals.RationalMellin
 import TauCeti.MeasureTheory.Integral.RpowLaplace
+public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Evaluation of the stable compensated Laplace integral

@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.WittVector.ModP.ResidueCoefficient
 public import TauCeti.RingTheory.WittVector.ResidueAlgebra
 
 import TauCeti.RingTheory.WittVector.Teichmuller.Congruence
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The modified Verschiebung on Witt vectors modulo `p`

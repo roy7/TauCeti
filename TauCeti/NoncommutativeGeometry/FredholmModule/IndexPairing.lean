@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Ring.Hom
 public import TauCeti.Analysis.Fredholm.Compression
 public import TauCeti.NoncommutativeGeometry.FredholmModule.Basic
-public import TauCeti.RingTheory.Idempotents.SquareRootOne
+import TauCeti.RingTheory.Idempotents.SquareRootOne
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The index pairing of Fredholm modules with idempotents and invertibles

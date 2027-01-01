@@ -15,6 +15,14 @@ import TauCeti.Algebra.Ring.SumsOfSquares
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.Transfer
 import TauCeti.RingTheory.Localization.IsSumSq
 import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+import TauCeti.Algebra.MvPolynomial.Eval
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Topology.Order.T5
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Topology.Algebra.Order.Field
 
 /-!
 # Artin's theorem on nonnegative polynomials

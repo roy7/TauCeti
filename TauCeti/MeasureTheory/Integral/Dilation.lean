@@ -11,13 +11,15 @@ public import Mathlib.MeasureTheory.Integral.Average
 public import Mathlib.MeasureTheory.Integral.Prod
 public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.Analysis.Calculus.Deriv.CompMul
-public import TauCeti.Analysis.Calculus.FDeriv.Comp
+import TauCeti.Analysis.Calculus.FDeriv.Comp
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Dilation scaling of the lower Lebesgue integral

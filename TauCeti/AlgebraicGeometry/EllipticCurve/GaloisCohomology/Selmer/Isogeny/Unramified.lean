@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Unramified
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Isogeny.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Places.Completion
+import TauCeti.NumberTheory.NumberField.Global.Places.Completion
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AlmostEverywhere
 import TauCeti.NumberTheory.NumberField.GaloisCohomology.FiniteRamification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unramified local conditions of the `φ`-Selmer structure

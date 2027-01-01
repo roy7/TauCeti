@@ -6,9 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Short.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.RiemannianExpCone
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.RiemannianExpCone
 import Mathlib.Topology.Path
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Radial
+public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Filling area of radial free-loop contractions

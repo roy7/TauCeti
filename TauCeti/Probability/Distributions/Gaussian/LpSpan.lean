@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
-public import TauCeti.Analysis.Normed.Lp.Summation
+import TauCeti.Analysis.Normed.Lp.Summation
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Remainder
 import TauCeti.MeasureTheory.Function.Lp.Basic
@@ -16,6 +16,10 @@ import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
 import TauCeti.Probability.Distributions.Gaussian.Sum.Real
 import TauCeti.Probability.HasLaw
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian linear combinations in `Lᵖ`

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.Algebra.Homology.ModuleCat.LocallyFiniteOrdinaryProjection
-public import TauCeti.RingTheory.AdicCompletion.FactorialPower
+import TauCeti.Algebra.Homology.ModuleCat.LocallyFiniteOrdinaryProjection
+import TauCeti.RingTheory.AdicCompletion.FactorialPower
 import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 import TauCeti.Algebra.Homology.Embedding.CochainComplex
 import TauCeti.Algebra.Homology.Embedding.IsSupported
@@ -16,6 +16,11 @@ import TauCeti.Algebra.Homology.ModuleCat.FiniteHom
 import TauCeti.Algebra.Homology.ModuleCat.LocallyFiniteOrdinaryProjection.FactorialIdempotent
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.Finiteness.Cardinality
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+public import Mathlib.RingTheory.Noetherian.Defs
+public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 
 /-!
 # The ordinary idempotent of an endomorphism of a perfect complex

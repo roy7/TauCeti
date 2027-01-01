@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Group.Submonoid.Closure
+import TauCeti.Algebra.Group.Submonoid.Closure
 public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Analysis.Normed.Operator.Bilinear
 public import Mathlib.GroupTheory.Finiteness

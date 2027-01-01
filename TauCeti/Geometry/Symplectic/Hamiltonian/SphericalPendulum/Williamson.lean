@@ -11,6 +11,12 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint.Manifold
 import TauCeti.Analysis.Calculus.Morse.Index
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.FocusFocus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Williamson types of the equilibria of the spherical pendulum

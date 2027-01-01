@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Finrank
+import TauCeti.Geometry.Symplectic.Finrank
 import Mathlib.Tactic.Module
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The real Cauchy–Riemann symbol

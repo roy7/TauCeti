@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
-public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
+import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Tensor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Tensor
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import Mathlib.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Finiteness of cohomology by dimension shifting

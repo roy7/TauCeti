@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Covolume
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
-public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
+import TauCeti.Topology.MetricSpace.IsometricSMul
 import TauCeti.MeasureTheory.Group.DirichletDomain.Compact
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Dirichlet domains of Fuchsian groups

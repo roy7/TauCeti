@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Immersion
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.Immersion
 import TauCeti.AlgebraicGeometry.LineBundle.Ample
 import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FilteredColimit
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GeneratingSections
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Relatively ample line bundles give projective embeddings

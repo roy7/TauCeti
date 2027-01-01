@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Points.Basic
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Group
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Points of an abelian scheme over a field and of its abelian variety

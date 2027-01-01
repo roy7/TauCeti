@@ -13,6 +13,9 @@ import TauCeti.Algebra.Module.Torsion.Essential
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.RingTheory.Artinian.LocalRing
 import TauCeti.RingTheory.MatlisDuality.Finite
+import TauCeti.Algebra.Module.Injective.Cogenerator.LocalRing
+import TauCeti.RingTheory.Artinian.Module
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Artinian modules over a Noetherian local ring and their socles

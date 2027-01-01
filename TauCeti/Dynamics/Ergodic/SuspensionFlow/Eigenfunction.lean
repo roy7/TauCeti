@@ -14,6 +14,9 @@ import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Diagonal
 import TauCeti.Dynamics.Ergodic.MeasurePreserving
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.MeasureTheory.Measure.Prod.Translation
+import TauCeti.MeasureTheory.Group.ErgodicExtreme
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Eigenfunctions and weak mixing of suspension flows

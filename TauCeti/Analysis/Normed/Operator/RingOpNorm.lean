@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Group.Basic
 public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The operator norm over ring scalars

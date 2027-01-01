@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.CrossedProduct.BrauerClass
 public import TauCeti.Algebra.CrossedProduct.Splitting.Basic
-public import TauCeti.Algebra.CentralSimple.Splitting
+import TauCeti.Algebra.CentralSimple.Splitting
 -- Non-public: the dimension counts, the matrix model of `End_K(Lⁿ)` and the uniqueness of the
 -- algebra of given dimension in a Brauer class are used only in proofs.
 import Mathlib.LinearAlgebra.Basis.MulOpposite

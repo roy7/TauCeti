@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Valued.WithVal
+import TauCeti.Topology.Algebra.Valued.WithVal
+public import TauCeti.Topology.Algebra.UniformRing
+public import Mathlib.Topology.Algebra.Valued.WithVal
 
 /-!
 # Completion of a valued division ring along a dense division subring

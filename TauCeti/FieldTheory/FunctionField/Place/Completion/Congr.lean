@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
-public import TauCeti.Topology.Algebra.Valued.WithVal
+import TauCeti.Topology.Algebra.Valued.WithVal
 public import Mathlib.RingTheory.Valuation.RamificationGroup
+public import TauCeti.Topology.Algebra.UniformRing
 
 /-!
 # Transporting completions along isomorphisms

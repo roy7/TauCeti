@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.QPochhammer.Bailey.Transformation
-public import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import Mathlib.Analysis.Normed.Group.Tannery
+public import Mathlib.Analysis.Normed.Field.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 
 /-!
 # The infinite Bailey transformation

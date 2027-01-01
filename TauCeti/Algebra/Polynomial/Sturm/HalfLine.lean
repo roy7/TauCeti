@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.Infinity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Algebra.BigOperators.Finset.Filter
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Sturm–Tarski on closed half-lines
 

@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Finite.Etale
 import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.RationalLocalization
 import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.FiniteEtale
 import TauCeti.RingTheory.Huber.ModuleTopology.EtaleCancellation
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
+import TauCeti.RingTheory.Huber.OpenIdeal
 
 /-!
 # Cancellation for finite étale morphisms of adic spaces

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Levy.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Gaussian construction of the Lévy distribution

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Lorentzian.Null.Corner
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
+import TauCeti.Geometry.Manifold.Lorentzian.Null.Corner
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
 public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
+public import TauCeti.Geometry.Manifold.Corners.Stratum
+public import TauCeti.Geometry.Manifold.Lorentzian.Null.OpticalFunction
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # An optical function that is not regular on the stratum of a corner

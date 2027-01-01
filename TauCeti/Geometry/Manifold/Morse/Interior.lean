@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Interior
-public import TauCeti.Geometry.Manifold.Morse.Index
-public import TauCeti.Geometry.Manifold.Morse.Persistence
+import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.Geometry.Manifold.Morse.Persistence
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Critical points at interior points of a manifold with corners

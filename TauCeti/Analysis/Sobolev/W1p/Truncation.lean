@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.CompactSupport
-public import TauCeti.Analysis.Sobolev.W1p.LevelSet
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Sobolev.W1p.LevelSet
 
-public import TauCeti.MeasureTheory.Function.Lp.Order
-public import TauCeti.MeasureTheory.Function.UnifTight
+import TauCeti.MeasureTheory.Function.Lp.Order
+import TauCeti.MeasureTheory.Function.UnifTight
 import Mathlib.Analysis.Calculus.Deriv.Inv
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Calculus.Deriv.Shift
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Continuity of positive truncation

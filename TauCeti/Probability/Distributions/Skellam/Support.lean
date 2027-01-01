@@ -6,9 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Skellam.Basic
-public import TauCeti.Probability.Distributions.Poisson.Support
+import TauCeti.Probability.Distributions.Poisson.Support
 import Mathlib.Data.Nat.Cast.SetInterval
 import Mathlib.Topology.Instances.Int
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of Skellam laws

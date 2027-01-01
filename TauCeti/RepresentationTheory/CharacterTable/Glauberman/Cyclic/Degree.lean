@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Correspondence
 import TauCeti.GroupTheory.SemidirectProduct.CyclicCoset
+import TauCeti.RepresentationTheory.CharacterTable.CentralCharacter
+import TauCeti.RingTheory.IntegralClosure.Rat
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The degree bound for the cyclic Glauberman correspondence

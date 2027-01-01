@@ -22,6 +22,10 @@ import TauCeti.Algebra.MonoidAlgebra.NotReduced
 import TauCeti.GroupTheory.Coxeter.FiniteType.Basic
 import TauCeti.GroupTheory.Coxeter.NilCoxeter.Algebra
 import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # Dihedral group algebras in characteristic two

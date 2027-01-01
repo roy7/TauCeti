@@ -9,10 +9,11 @@ public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.PeriodRing.Filter.Basic
-public import TauCeti.RepresentationTheory.RestrictScalars
+import TauCeti.RepresentationTheory.RestrictScalars
 import Mathlib.LinearAlgebra.DirectSum.Finsupp
 import Mathlib.LinearAlgebra.FreeModule.Basic
 import TauCeti.Data.Finsupp.MapRange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of period invariants and admissibility

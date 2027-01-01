@@ -7,11 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Components
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
-public import TauCeti.GroupTheory.Perm.Coxeter
-public import TauCeti.GroupTheory.Perm.FiberSubgroup
+import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.GroupTheory.Perm.FiberSubgroup
 public import TauCeti.RingTheory.MvPolynomial.PermInvariant.Basic
-public import TauCeti.RingTheory.MvPolynomial.PermInvariant.Family
+import TauCeti.RingTheory.MvPolynomial.PermInvariant.Family
 public import Mathlib.Algebra.Algebra.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Central polynomial scalars for coloured crossings

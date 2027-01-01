@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Basic
-public import TauCeti.Geometry.Lie.TestFunction.Continuity
+import TauCeti.Geometry.Lie.TestFunction.Continuity
+public import TauCeti.Geometry.Lie.TestFunction.Topology
 
 /-!
 # Continuity of left translation of test functions on a Lie group

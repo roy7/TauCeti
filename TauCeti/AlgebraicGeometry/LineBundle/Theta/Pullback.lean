@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Structure
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Theta structures pulled back along homomorphisms

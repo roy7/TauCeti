@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Boundary
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Classification
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Classification
+public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affine Dynkin diagrams of boundaries of `(-2)`-curves

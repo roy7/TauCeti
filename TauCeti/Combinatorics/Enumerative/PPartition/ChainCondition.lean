@@ -15,6 +15,7 @@ import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.Order.Grade.HeightShift
 import TauCeti.Order.KrullDimension
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Chain conditions on a poset and its natural labellings

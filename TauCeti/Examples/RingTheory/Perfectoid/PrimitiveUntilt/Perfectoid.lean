@@ -9,6 +9,69 @@ public import TauCeti.Examples.RingTheory.Perfectoid.PrimitiveUntilt.Basic
 public import TauCeti.RingTheory.Perfectoid.Almost.Setup
 public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Pair
 public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.RootIdeal
+import TauCeti.RingTheory.Huber.RootIdeal
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Quotient
+import TauCeti.RingTheory.Perfectoid.Complete
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Frobenius.RootClosure
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.PerfectRing
+import TauCeti.RingTheory.Huber.Pair.Complete
+import TauCeti.RingTheory.Huber.Pair.Uniform
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+import TauCeti.RingTheory.Ideal.Flat
+import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.Algebra.Ring.NonZeroDivisors
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
+import TauCeti.RingTheory.AdicCompletion.Quotient
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.Ideal.CompatibleRoots
+import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.Teichmuller
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Algebra.Group.Submonoid.Membership
+import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Ideal.Quotient.PowLift
+import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.Isomorphisms
+import TauCeti.RingTheory.Subring.Basic
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.Algebra.Group.Pow
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Checks for the perfectoid pair structure and tilting isomorphism of primitive untilts

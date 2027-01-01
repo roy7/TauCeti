@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.Block
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.IndecomposableModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Block diagonal form of the Cartan matrix of a group algebra

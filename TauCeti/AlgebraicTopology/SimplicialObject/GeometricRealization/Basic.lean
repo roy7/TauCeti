@@ -11,6 +11,7 @@ public import Mathlib.Topology.Compactness.Lindelof
 public import TauCeti.AlgebraicTopology.FatRealization
 import TauCeti.Topology.Compactness.Lindelof
 import TauCeti.Topology.Convenient.CompactlyGenerated
+import TauCeti.AlgebraicTopology.TopologicalSimplex
 
 /-!
 # Geometric realization of a simplicial space

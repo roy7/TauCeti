@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.Continuous.Subrepresentation
 public import TauCeti.RepresentationTheory.WeightSpace
 import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.RepresentationTheory.Continuous.Coinduced
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous functions with a fixed central character

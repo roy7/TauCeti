@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Space
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.AtlasRelation
 
 /-!
 # Presentations of algebraic spaces

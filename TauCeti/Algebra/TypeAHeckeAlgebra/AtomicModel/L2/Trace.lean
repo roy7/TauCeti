@@ -10,6 +10,10 @@ public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.ProductDensity
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
 import TauCeti.Analysis.Normed.Ring.InfiniteSum
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Atomic traces on infinite alphabets

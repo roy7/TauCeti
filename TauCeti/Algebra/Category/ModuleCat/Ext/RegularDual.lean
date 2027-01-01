@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Category.ModuleCat.End
 public import TauCeti.Algebra.Homology.Ext.Presentation
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.LinearAlgebra.Dual.Opposite.Injective
+import TauCeti.LinearAlgebra.Dual.Opposite.Basic
 
 /-!
 # The regular dual of Ext over the opposite ring

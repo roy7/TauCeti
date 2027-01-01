@@ -5,14 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Boundary.Basic
-public import TauCeti.Analysis.Green.Comparison.Regularity
-public import TauCeti.Analysis.Green.Comparison.PullbackExteriorDerivative
-public import TauCeti.Geometry.Manifold.DifferentialForm.SmoothPartition
+import TauCeti.Analysis.Green.Comparison.Boundary.Basic
+import TauCeti.Analysis.Green.Comparison.Regularity
+import TauCeti.Analysis.Green.Comparison.PullbackExteriorDerivative
+import TauCeti.Geometry.Manifold.DifferentialForm.SmoothPartition
 import Mathlib.Topology.Compactness.SigmaCompact
 
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Analysis.Green.Comparison.Area.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+import TauCeti.Geometry.Manifold.Boundary.Restriction
+public import TauCeti.Geometry.Manifold.Boundary.Integration
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global circulation on an actual smooth boundary

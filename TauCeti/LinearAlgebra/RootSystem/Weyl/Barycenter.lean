@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.LinearAlgebra.RootSystem.Irreducible
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
 import TauCeti.RingTheory.Invariant.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Basic
 
 /-!
 # Weyl-fixed weights and the barycentre of a Weyl orbit

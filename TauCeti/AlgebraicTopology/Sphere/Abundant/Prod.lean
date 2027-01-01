@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.ProductBase
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.ProductBase
 public import TauCeti.AlgebraicTopology.Sphere.Abundant.Basic
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Products of manifolds abundant with two-spheres

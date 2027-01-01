@@ -17,6 +17,7 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
 import TauCeti.Topology.UniformSpace.UniformConvergence.Periodic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
 
 /-!
 # Floer pairs of pants from Sobolev perturbations

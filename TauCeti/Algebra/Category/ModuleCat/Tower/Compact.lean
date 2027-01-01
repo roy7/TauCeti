@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Monoid.Defs
 public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
-public import TauCeti.Topology.Compactness.InverseSystem
+import TauCeti.Topology.Compactness.InverseSystem
 
 /-!
 # Towers of compact Hausdorff modules have vanishing `lim¹`

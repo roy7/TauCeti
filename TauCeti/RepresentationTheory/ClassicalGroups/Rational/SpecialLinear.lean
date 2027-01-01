@@ -12,6 +12,8 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.SpecialLinear
 -- `MvPolynomial.eval_eq_sum_homogeneousComponent_of_eval_smul`, the averaging over roots of unity.
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import Mathlib.RingTheory.RootsOfUnity.Complex
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
+import TauCeti.RepresentationTheory.MatrixCoefficients
 
 /-!
 # Rational representations of the special linear group

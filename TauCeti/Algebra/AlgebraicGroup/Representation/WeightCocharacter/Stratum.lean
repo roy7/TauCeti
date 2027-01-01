@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Point
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Point
 public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.Stratum
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
@@ -14,6 +14,9 @@ import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
 import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Global
 import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.RealPart
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 
 /-!
 # Central compact parts and nilpotent strata

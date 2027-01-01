@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.StandardEtale.RootPairs
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
+public import TauCeti.Algebra.Homology.Ext.FiniteLerayHirsch
+public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 
 /-!
 # Leray–Hirsch excision for standard étale root pairs

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.Hom
 public import Mathlib.LinearAlgebra.RootSystem.Reduced
-import TauCeti.GroupTheory.Perm.Basic
-import TauCeti.LinearAlgebra.RootSystem.EquivComp
+public import TauCeti.GroupTheory.Perm.Basic
+public import TauCeti.LinearAlgebra.RootSystem.EquivComp
 
 /-!
 # Restricting a root pairing to a reflection-stable set of roots

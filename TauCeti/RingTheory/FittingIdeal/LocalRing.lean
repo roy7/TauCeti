@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Content
+import TauCeti.RingTheory.FittingIdeal.Content
 public import Mathlib.RingTheory.LocalRing.Module
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # Fitting ideals over a local ring

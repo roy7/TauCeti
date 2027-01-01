@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Coordinate
 public import TauCeti.Algebra.Lie.Current.CompletedCoordinateAction
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Loops and coordinate changes on the completed enveloping algebra

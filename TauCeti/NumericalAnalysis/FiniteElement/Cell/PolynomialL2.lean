@@ -11,6 +11,9 @@ import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.BoundedVariation.Simplex
 import TauCeti.Analysis.MvPolynomial.Divergence
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # L² pairings of polynomial vector fields on a simplex

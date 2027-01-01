@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Contact.Flow
 public import TauCeti.Geometry.Contact.StableHamiltonian.ClosedOrbit.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
 public import TauCeti.Geometry.Manifold.VectorField.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Closed Reeb orbits

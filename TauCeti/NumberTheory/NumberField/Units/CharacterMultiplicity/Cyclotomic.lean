@@ -7,12 +7,19 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
-public import TauCeti.NumberTheory.NumberField.Units.CharacterMultiplicity.Reduction
+import TauCeti.NumberTheory.NumberField.Units.CharacterMultiplicity.Reduction
 public import TauCeti.RingTheory.Henselian.Teichmuller.Character
 import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
 import TauCeti.NumberTheory.NumberField.Cyclotomic.InfinitePlace.PrimitiveRoot
+import TauCeti.NumberTheory.NumberField.Units.CharacterMultiplicity.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.CharacterMultiplicity
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import TauCeti.RepresentationTheory.BaseChange
+public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 
 /-!
 # The inverse cyclotomic eigenspace in the units of `F(ζ_p)`

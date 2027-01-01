@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
 
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import TauCeti.Geometry.Manifold.VectorField.LieBracket
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Involutivity of the eigenbundles of an almost complex structure

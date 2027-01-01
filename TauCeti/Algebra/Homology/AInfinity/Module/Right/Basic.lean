@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.GradedCoderivation
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
 
 /-!
 # Right A-infinity modules: the suspended bar differential

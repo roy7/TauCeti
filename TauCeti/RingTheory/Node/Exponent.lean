@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.Jacobian.Locus
+import TauCeti.RingTheory.Node.Jacobian.Locus
 public import Mathlib.RingTheory.Etale.Kaehler
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import Mathlib.RingTheory.RingHom.Flat
 import TauCeti.RingTheory.FittingIdeal.KaehlerDifferential
 import TauCeti.RingTheory.Kaehler.UnramifiedBase
+import TauCeti.RingTheory.Node.Differential
+public import TauCeti.RingTheory.Node.Basic
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # The exponent of an étale local node chart

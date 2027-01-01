@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.LisseMonodromy.Constant
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.LisseMonodromy.Equivalence
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.LisseMonodromy.Field
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.LisseMonodromy.Field
 public import TauCeti.Examples.AlgebraicGeometry.Sites.Etale.QuadraticLocalSystem
+import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.RingTheory.QuasiFinite.Basic
 
 /-!
 # Monodromy of the quadratic local system on `Spec ℝ`

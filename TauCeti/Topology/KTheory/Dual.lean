@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KTheory.Ring
+import TauCeti.Topology.KTheory.Ring
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Dual
+public import TauCeti.Topology.KTheory.Pullback
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Duality on topological `K⁰`

@@ -10,10 +10,12 @@ public import Mathlib.CategoryTheory.Limits.FullSubcategory
 public import Mathlib.CategoryTheory.Limits.Shapes.Connected
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.Localization.Defs
-import TauCeti.Algebra.CharP.Frobenius.PowRingHom
+public import TauCeti.Algebra.CharP.Frobenius.PowRingHom
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.Localization
 import TauCeti.RingTheory.Perfect.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The category of perfect rings of characteristic `p`

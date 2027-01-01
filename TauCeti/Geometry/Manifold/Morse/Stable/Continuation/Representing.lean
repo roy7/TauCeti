@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FundamentalChainSystem
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Corner
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Dense
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Face
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FundamentalChainSystem
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Corner
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Dense
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Face
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.TotallyDisconnected
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Prod
 import TauCeti.Data.Set.Image
@@ -16,6 +16,12 @@ import TauCeti.Data.Set.Prod
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.ContinuousMap.CodRestrict
 
 /-!
 # Representing continuation chain systems of the Morse continuation spaces

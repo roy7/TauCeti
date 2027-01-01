@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Contraction
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
-public import TauCeti.LinearAlgebra.Dual.Transfer
+import TauCeti.LinearAlgebra.Dual.Transfer
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Extension of scalars as a right adjoint of restriction, along a perfect trace

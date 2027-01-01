@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ChainComplex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Opposite
+import TauCeti.Geometry.Manifold.Morse.Boundary.Opposite
 public import Mathlib.LinearAlgebra.Dual.Lemmas
+import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Poincaré duality for mod-two Morse homology

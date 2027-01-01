@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Gluing.Centre
+import TauCeti.Analysis.Calculus.Morse.Gluing.Centre
 import TauCeti.Analysis.Normed.Group.Lipschitz
+public import TauCeti.Analysis.Calculus.Morse.SplitModel
 
 /-!
 # Gluing in a fixed time through the split hyperbolic box

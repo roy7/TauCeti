@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
 
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Monoidal composition coherence of quasicoherent pullback

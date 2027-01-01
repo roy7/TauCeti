@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Homotopy
-public import TauCeti.RepresentationTheory.Continuous.Coinduced
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.RepresentationTheory.Continuous.Coinduced
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Comparing a contractible complex with the coinduced resolution

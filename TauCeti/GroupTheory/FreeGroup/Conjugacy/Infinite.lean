@@ -10,6 +10,8 @@ public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 public import Mathlib.Algebra.Group.Conj
 import Mathlib.GroupTheory.FreeGroup.Reduce
 import TauCeti.GroupTheory.FreeGroup.CSA
+import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Infinite conjugacy classes in nonabelian free groups

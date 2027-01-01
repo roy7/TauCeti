@@ -5,13 +5,15 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Proper
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Proper
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Change
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.NarrowPic
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.NarrowPic
 import TauCeti.Algebra.QuadraticAlgebra.Discriminant
 import Mathlib.RingTheory.Norm.Basic
 import Mathlib.Tactic.Ring
+public import TauCeti.NumberTheory.NumberField.Global.Orders.NarrowPic
+import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # Oriented form ideals and narrow classes

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.GroupTheory.Coprod.Commute
+import TauCeti.GroupTheory.Coprod.Commute
 public import TauCeti.GroupTheory.CoprodI
 
 /-!

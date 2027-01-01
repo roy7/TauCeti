@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Computad.Presentation
-public import TauCeti.CategoryTheory.Preadditive.Mat
+import TauCeti.CategoryTheory.Preadditive.Mat
 
 /-!
 # Adjoining inverses of matrices of 2-morphisms to a linear 2-category

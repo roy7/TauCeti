@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Idempotent
+import TauCeti.Algebra.Group.Idempotent
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Opposite.Congr
 public import TauCeti.RingTheory.Morita.Corner.Multiplication.Basic
 public import TauCeti.RingTheory.Idempotents.Corner.Opposite

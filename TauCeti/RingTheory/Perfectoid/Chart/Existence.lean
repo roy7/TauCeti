@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.WittVector.KisinMap
 
 import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 import TauCeti.RingTheory.WittVector.Primitive.Basic
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Construction of charts in `A_inf`

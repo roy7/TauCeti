@@ -11,6 +11,7 @@ import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.MeasureTheory.Function.Jacobian.Decomposition
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Measure.Hausdorff
 
 /-!
 # Bi-Lipschitz parametrizations of rectifiable sets

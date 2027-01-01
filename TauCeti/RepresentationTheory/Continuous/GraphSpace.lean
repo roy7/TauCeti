@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.GraphSpace
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
-public import TauCeti.RepresentationTheory.Continuous.KernelCokernel
-public import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
-public import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
+import TauCeti.RepresentationTheory.Continuous.KernelCokernel
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
 public import TauCeti.RepresentationTheory.Continuous.WithLpProd
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The graph space of an equivariant closed operator

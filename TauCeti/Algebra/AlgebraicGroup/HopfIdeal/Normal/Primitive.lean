@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Comap
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Comap
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Primitive
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
 

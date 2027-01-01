@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
-public import TauCeti.Analysis.CStarAlgebra.ContinuousMap.EvalKer
-public import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.CStarAlgebra.ContinuousMap.EvalKer
+import TauCeti.Analysis.CStarAlgebra.Hom
 public import TauCeti.Analysis.CStarAlgebra.Quotient
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.TanHomeomorph
 public import TauCeti.Topology.ContinuousMap.Star

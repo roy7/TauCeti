@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.ArcConstancy
-public import TauCeti.Analysis.Complex.Conformal.ClusterSet
-public import TauCeti.Topology.JordanCurve.Monotone
+import TauCeti.Analysis.Complex.Conformal.ArcConstancy
+import TauCeti.Analysis.Complex.Conformal.ClusterSet
+import TauCeti.Topology.JordanCurve.Monotone
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Injectivity of a monotone conformal extension

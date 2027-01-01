@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.MixedPoisson
-public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.ProjectionError
+import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.ProjectionError
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Divergence error in the mixed Poisson method

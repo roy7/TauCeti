@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SkewForm.Grading
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Radical degrees of the skew Lie algebra

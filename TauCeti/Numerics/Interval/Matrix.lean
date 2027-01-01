@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Algebra.Order.Interval.CornerHull
-public import TauCeti.Algebra.Order.Interval.Pointwise
+import TauCeti.Algebra.Order.Interval.CornerHull
+import TauCeti.Algebra.Order.Interval.Pointwise
 public import TauCeti.Numerics.Interval.Box
 
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Order.Interval.CornerHull
+public import Mathlib.Algebra.Order.Interval.Basic
 
 /-!
 # Interval matrix-vector products

@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFu
 
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
 import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Naturality of evaluation on continuous first cohomology

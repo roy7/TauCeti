@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.FiberBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Associated.Basic
 public import TauCeti.Topology.FiberBundle.Associated.Principal
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Smooth transitivity and equivariant comparison for associated bundles

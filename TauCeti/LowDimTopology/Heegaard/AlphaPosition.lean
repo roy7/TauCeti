@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 public import TauCeti.LowDimTopology.Heegaard.Domain
 
 /-!

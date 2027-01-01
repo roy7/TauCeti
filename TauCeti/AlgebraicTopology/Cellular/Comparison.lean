@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.Homology
-public import TauCeti.AlgebraicTopology.Singular.DirectedUnion
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
-public import TauCeti.Topology.CWComplex.Classical.CompactSupport
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Colimit
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Colimit
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cellular and singular homology of CW pairs

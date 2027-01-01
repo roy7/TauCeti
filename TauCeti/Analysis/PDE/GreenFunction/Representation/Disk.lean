@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.GreenFunction.Disk
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.Basic
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DirichletBall
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Basic
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DirichletBall
 public import TauCeti.Analysis.PDE.PoissonIntegral.Rescaled
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
@@ -17,6 +17,10 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
 import TauCeti.Analysis.PDE.GreenFunction.Representation.Jensen
 import TauCeti.MeasureTheory.Integral.Kernel.Potential
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Analysis.PDE.DirichletProblem
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Normed.Module.Ball
+public import Mathlib.Analysis.Convolution
 
 /-!
 # Green's representation formula on a disk of any centre and radius

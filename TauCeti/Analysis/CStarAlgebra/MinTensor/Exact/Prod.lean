@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Prod
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Prod
 
 /-!
 # Exactness of direct sums

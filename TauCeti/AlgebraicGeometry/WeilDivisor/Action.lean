@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.SMul
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Basic
 
 /-!
 # Monoid and group actions on Weil divisors

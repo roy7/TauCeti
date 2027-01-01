@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Linearization
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Linearization
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 import TauCeti.Analysis.Calculus.FDeriv.Prod
@@ -16,6 +16,10 @@ import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.Rectangle
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The nonzero Fourier modes of the linearized operator along a time-independent cylinder

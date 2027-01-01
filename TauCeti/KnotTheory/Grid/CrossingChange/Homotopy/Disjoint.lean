@@ -7,6 +7,11 @@ module
 
 public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Decomposition
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Disjoint
+import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Diagonal
+public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Annulus
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cancelling disjoint terms of the crossing change homotopy equation

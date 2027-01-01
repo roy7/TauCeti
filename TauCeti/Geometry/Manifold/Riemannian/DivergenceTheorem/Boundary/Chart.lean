@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.LinearAlgebra.Alternating.Uncurry.Fin
 import TauCeti.MeasureTheory.Integral.DivergenceTheorem.HalfSpace
 import TauCeti.Topology.Algebra.Support
+import TauCeti.Geometry.Manifold.Boundary.Derivative
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Single-chart boundary divergence theorem

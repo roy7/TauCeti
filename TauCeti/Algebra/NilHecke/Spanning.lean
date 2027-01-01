@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Basic
-public import TauCeti.GroupTheory.Coxeter.NilCoxeter
+import TauCeti.GroupTheory.Coxeter.NilCoxeter
 public import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Spanning the nilHecke algebra by reduced crossings

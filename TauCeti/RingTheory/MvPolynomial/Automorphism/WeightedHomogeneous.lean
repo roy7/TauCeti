@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.RingTheory.MvPolynomial.Dominant
 import TauCeti.RingTheory.MvPolynomial.Triangular
+public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weighted homogeneous changes of polynomial generators

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Matrix.Order
+import TauCeti.Analysis.CStarAlgebra.Matrix.Order
 public import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
-public import TauCeti.Analysis.CStarAlgebra.State.Pure
+import TauCeti.Analysis.CStarAlgebra.State.Pure
 public import TauCeti.LinearAlgebra.Projectivization.HermitianProjector
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+public import TauCeti.Analysis.CStarAlgebra.State.Space
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Vector states of matrix algebras

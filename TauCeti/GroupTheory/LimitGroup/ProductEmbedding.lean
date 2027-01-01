@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.LimitGroup.Characterization
+import TauCeti.GroupTheory.LimitGroup.Characterization
 import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Components
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
+public import TauCeti.GroupTheory.LimitGroup.MarkedGroup
+public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+import TauCeti.GroupTheory.GroupAlgGeom.Linear
+import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finitely generated residually free groups embed in finite products of limit groups

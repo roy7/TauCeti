@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Grp.Ulift
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.FiberFunctor
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Functoriality
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.SemimoduleCat
-public import TauCeti.Algebra.Category.SemimoduleCat.Iso
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.FiberFunctor
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Functoriality
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.SemimoduleCat
+import TauCeti.Algebra.Category.SemimoduleCat.Iso
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Comp
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.StrongMonoidal
+public import TauCeti.CategoryTheory.Tannaka.TensorAutFunctor
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Points and uniqueness of marked comodule equivalences

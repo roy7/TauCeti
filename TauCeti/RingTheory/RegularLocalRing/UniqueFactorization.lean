@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.Ideal.UFD
 import TauCeti.RingTheory.PicardGroup.Submodule
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
@@ -16,6 +16,8 @@ import Mathlib.Algebra.Module.StablyFree.FreeOfInvertible
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Localization.LocalizationLocalization
+import Mathlib.RingTheory.LocalRing.MaximalIdeal.Square
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Regular local rings are factorial

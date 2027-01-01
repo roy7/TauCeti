@@ -8,9 +8,13 @@ module
 public import Mathlib.Order.Antisymmetrization
 public import Mathlib.Order.KrullDimension
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Chains
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Dimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Chains
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Dimension
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Projective dimensions from lengths of chains

@@ -17,6 +17,7 @@ import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.DominatedConvergence
 import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
 import TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Basic
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # The essential spectrum of a self-adjoint operator

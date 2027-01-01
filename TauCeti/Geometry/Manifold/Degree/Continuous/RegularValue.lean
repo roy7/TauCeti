@@ -10,6 +10,8 @@ import Mathlib.Topology.Separation.Connected
 import TauCeti.Geometry.Manifold.Degree.Homological
 import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
 import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Sard.EqualDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The mapping degree of a continuous map at a regular value

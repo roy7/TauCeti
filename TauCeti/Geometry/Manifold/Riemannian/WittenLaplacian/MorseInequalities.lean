@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Count
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Hodge
-public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.SmallComplex
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Count
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.Hodge
+import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian.SmallComplex
 import TauCeti.Algebra.BigOperators.AlternatingSum
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Eigenbasis
+public import TauCeti.Geometry.Manifold.Morse.IsometricChart
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Witten's proof of the Morse inequalities

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Derivation
+import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Derivation
 import Mathlib.Algebra.GroupWithZero.Indicator
 import Mathlib.GroupTheory.GroupAction.Ring
 import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Generators
+public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Grading
+import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Contractions and partial derivatives of the signed symmetric algebra

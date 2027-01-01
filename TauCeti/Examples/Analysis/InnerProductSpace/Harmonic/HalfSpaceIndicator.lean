@@ -7,7 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.InnerHalfSpace
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.InnerHalfSpace
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # The indicator of a half-space is not weakly harmonic

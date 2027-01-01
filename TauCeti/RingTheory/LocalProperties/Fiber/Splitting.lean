@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LocalProperties.Fiber
+import TauCeti.RingTheory.LocalProperties.Fiber
 import TauCeti.RingTheory.Flat.LocalCriterion
 import TauCeti.Algebra.Exact.Split
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.LinearAlgebra.TensorProduct.TensorKer
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 
 /-!
 # Fibrewise splitting into projective modules

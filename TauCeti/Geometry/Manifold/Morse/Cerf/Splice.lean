@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Morse.Cerf.Isolated
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Family
 import TauCeti.Geometry.Manifold.Morse.Persistence
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A birth–death point of a family is a local birth, up to a path of Morse functions

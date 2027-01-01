@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 -- `TauCeti.irreducibleCharacters_GL2_eq_union`, the four families and their disjointness.
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.Classification
+import TauCeti.RepresentationTheory.CharacterTable.GL2.Classification
 -- `TauCeti.IsCharacterTableSpec` and its stability under row permutations.
 public import TauCeti.RepresentationTheory.CharacterTable.Specification
 -- Non-public: `FDRep.nonempty_iso_of_character_eq` recovers an isomorphism from a character
@@ -18,6 +18,11 @@ import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
 -- Non-public: `TauCeti.card_conjClasses_GL2` counts the conjugacy classes of `GL₂(𝔽_q)`.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
+import TauCeti.RepresentationTheory.CharacterTable.GL2.Boundary
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.Linear
+import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Parameters
+import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Irreducible
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.Cuspidal.Irreducible
 
 /-!
 # The character table of `GL₂(𝔽_q)`

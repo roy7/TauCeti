@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
-public import TauCeti.Algebra.Homology.Ext.Biproduct
+import TauCeti.Algebra.Homology.Ext.Biproduct
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.Dimension.Constructions
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finite sums and the Ext-Euler characteristic

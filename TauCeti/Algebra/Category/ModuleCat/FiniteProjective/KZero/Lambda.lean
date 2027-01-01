@@ -7,12 +7,17 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ExteriorPower
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.StalkRank
-public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Lambda
+import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Lambda
 public import TauCeti.RingTheory.LambdaRing.LocallyConstant
 public import Mathlib.RingTheory.PicardGroup
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
 import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
+import TauCeti.Topology.LocallyConstant.ClopenRingHom
+import TauCeti.RingTheory.PicardGroup.RankOne
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The exterior pre-λ structure on projective `K₀`

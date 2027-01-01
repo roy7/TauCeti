@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Approximate
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Uniqueness
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Approximate
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Uniqueness
 public import Mathlib.Order.LiminfLimsup
 public import Mathlib.Analysis.InnerProductSpace.NormDet
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
@@ -16,6 +16,12 @@ import TauCeti.Geometry.Euclidean.Volume.Density
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.MeasureTheory.Function.Jacobian.Decomposition
 import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Measurable
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Density
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Cone
+import TauCeti.Analysis.Calculus.FDeriv.ImageCone
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
 
 /-!
 # Canonical approximate tangent planes and projections

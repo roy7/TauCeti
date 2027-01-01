@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.Algebra.Homology.MixedComplex.Cofiber
 public import TauCeti.Algebra.Homology.MixedComplex.Cyclic.Basic
 import TauCeti.CategoryTheory.Endomorphism.Power.Basic

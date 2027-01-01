@@ -7,7 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Torsor
-public import TauCeti.CategoryTheory.Sites.KernelPair
+import TauCeti.CategoryTheory.Sites.KernelPair
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Free
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
 
 /-!
 # The affine quotient by a free finite group represents the fppf quotient sheaf

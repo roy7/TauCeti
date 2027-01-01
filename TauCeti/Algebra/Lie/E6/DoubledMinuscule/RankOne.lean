@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.RankOne.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.GroupScheme
 
 /-!
 # Rank-one maps into the doubled E₆ minuscule carrier

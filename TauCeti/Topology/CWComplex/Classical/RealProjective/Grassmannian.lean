@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 public import TauCeti.Topology.CWComplex.Classical.RealProjective.Inclusion
 public import TauCeti.Topology.Grassmannian.Infinite.Projectivization
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real projective spaces as the finite stages of `RP∞`

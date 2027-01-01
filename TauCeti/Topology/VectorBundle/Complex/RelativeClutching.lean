@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Complex.Clutching
+import TauCeti.Topology.VectorBundle.Contractible
 
 /-!
 # The relative clutching number of a complex vector bundle over a square

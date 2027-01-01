@@ -7,10 +7,14 @@ module
 
 public import TauCeti.MeasureTheory.Measure.FiberMeasure
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Complex
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
 import TauCeti.MeasureTheory.Measure.Disintegration.Basic
 import TauCeti.MeasureTheory.Measure.Disintegration.FiberMeasure
+import TauCeti.Topology.Algebra.Star.SkewAdjoint
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Disintegrations at a place bound fiber measures

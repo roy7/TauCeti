@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Homotopy
 
 import TauCeti.AlgebraicTopology.RationalHomotopy.PathObject
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.TensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Edge restrictions and the diagonal of the polynomial square

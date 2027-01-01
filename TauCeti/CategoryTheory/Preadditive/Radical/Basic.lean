@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.IrreducibleMorphism
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Mul
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Mul
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Opposite
 public import Mathlib.Algebra.Group.Subgroup.Lattice
 public import Mathlib.CategoryTheory.Linear.Basic

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.Eval
-public import TauCeti.Probability.Renewal.Count
+import TauCeti.MeasureTheory.MeasurableSpace.Eval
+import TauCeti.Probability.Renewal.Count
 public import TauCeti.Probability.Renewal.Equation
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.IdentDistrib.Basic

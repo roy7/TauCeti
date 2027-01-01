@@ -13,6 +13,7 @@ import Mathlib.RingTheory.Valuation.LocalSubring
 import TauCeti.RingTheory.Henselian.IntegrallyClosed
 import TauCeti.RingTheory.MvPolynomial.Evaluation.Valuation
 import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Simultaneous attainment of polynomial Gauss norms

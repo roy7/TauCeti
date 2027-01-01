@@ -7,7 +7,7 @@ module
 
 public import TauCeti.KnotTheory.TristramLevine.Basic
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.Algebra.Polynomial.Laurent.Detection
+import TauCeti.Algebra.Polynomial.Laurent.Detection
 
 /-!
 # Alexander roots and the Tristram--Levine form

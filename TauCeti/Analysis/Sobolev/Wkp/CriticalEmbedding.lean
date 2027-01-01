@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
-public import TauCeti.Analysis.Sobolev.Wkp.Density
-public import TauCeti.Analysis.Sobolev.Wkp.ZeroAtInfty
+import TauCeti.Analysis.Sobolev.Wkp.Density
+import TauCeti.Analysis.Sobolev.Wkp.ZeroAtInfty
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Distribution.TestFunction.ZeroAtInfty
 import TauCeti.Analysis.FunctionalSpaces.SobolevInequality
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Zero
+import TauCeti.Analysis.Sobolev.Wkp.Classical
 
 /-!
 # The critical Sobolev embeddings `W^{n,1}(ℝⁿ) ⊆ C₀(ℝⁿ)` and `W^{n+j,1}(ℝⁿ) ⊆ Cʲ(ℝⁿ)`

@@ -13,7 +13,7 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Invariant
 import TauCeti.Analysis.Normed.Module.Alternating.Curry
 import TauCeti.Analysis.Calculus.Moser
 import TauCeti.Dynamics.Flow.RestPoint
-import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.RepresentationTheory.Continuous.InvariantNeighborhood
 import TauCeti.Topology.Algebra.Module.BilinearForm
 

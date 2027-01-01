@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.MultivariateT.Marginal
-public import TauCeti.Probability.Distributions.StudentT.Moments
+import TauCeti.Probability.Distributions.MultivariateT.Marginal
+import TauCeti.Probability.Distributions.StudentT.Moments
+public import TauCeti.Probability.Distributions.MultivariateT.Basic
+import TauCeti.Probability.Distributions.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential integrability of multivariate t laws

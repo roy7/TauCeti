@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
 import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
 import Mathlib.Algebra.Lie.Matrix
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.GroupScheme
 
 /-!
 # Adjacent-root relations in the doubled minuscule E₆ carrier

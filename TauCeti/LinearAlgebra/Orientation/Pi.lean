@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.StdBasis
-public import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.GroupTheory.Perm.Inversion
 public import TauCeti.LinearAlgebra.Orientation.Basis
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.Data.Finset.Inversions
 
 /-!
 # Products of finitely many linear orientations

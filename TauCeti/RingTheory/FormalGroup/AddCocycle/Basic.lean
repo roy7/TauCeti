@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.PowerSeries.Substitution
 public import TauCeti.RingTheory.FormalGroup.Hom.Basic
 public import TauCeti.RingTheory.FormalGroup.SymmetricCocycle.Basic
 import TauCeti.Algebra.MvPolynomial.Fin.Three
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Additive 2-cocycles given by power series in characteristic zero

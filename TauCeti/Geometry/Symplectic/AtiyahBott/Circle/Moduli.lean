@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.CircleHolonomy
+import TauCeti.Geometry.Manifold.DeRham.CircleHolonomy
 public import TauCeti.Geometry.Symplectic.AtiyahBott.Circle.Basic
 import TauCeti.Algebra.Module.Equiv.IntLinear
+public import TauCeti.Geometry.Manifold.DeRham.IntegralLattice
+import TauCeti.Geometry.Manifold.Morse.CWModel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The moduli torus of flat connections on the trivial circle bundle

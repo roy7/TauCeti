@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 import Mathlib.GroupTheory.IsPerfect
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Solvable
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Solvability and nonnilpotence of `SL₂` and `PSL₂`

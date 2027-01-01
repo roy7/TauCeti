@@ -15,6 +15,7 @@ import TauCeti.Analysis.Polynomial.MultipleRoots.ContDiff
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.Polynomial.Vieta.Indexed
 import TauCeti.Topology.Separation.Hausdorff
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Root branches of constant multiplicity of the Newton coefficient equation

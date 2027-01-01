@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.LagrangeReduction
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Split.Classes
+import TauCeti.NumberTheory.BinaryQuadraticForm.LagrangeReduction
+import TauCeti.NumberTheory.BinaryQuadraticForm.Split.Classes
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finitely many classes of binary quadratic forms of each nonzero discriminant

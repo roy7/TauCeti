@@ -10,7 +10,7 @@ import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 public import TauCeti.Combinatorics.Graph.Connectivity.CutCapacity
-public import TauCeti.Combinatorics.Graph.Union
+import TauCeti.Combinatorics.Graph.Union
 
 /-!
 # Aggregating weighted multigraph cuts

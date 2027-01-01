@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NahmSeries.CoordinateField.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Mobius
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.Real.GoldenRatio
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coordinate fields of the Nahm equation of `A = 1 / 2`

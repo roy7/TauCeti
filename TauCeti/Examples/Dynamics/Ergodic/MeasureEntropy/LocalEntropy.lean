@@ -11,6 +11,7 @@ public import Mathlib.Topology.MetricSpace.PiNat
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Equicontinuous
 import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Generator
 import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Information
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # Worked examples: local entropy

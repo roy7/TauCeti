@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.TwistMap.Exact.Area
-public import TauCeti.Examples.Dynamics.TwistMap.Exact.Basic
+import TauCeti.Dynamics.TwistMap.Exact.Area
+import TauCeti.Examples.Dynamics.TwistMap.Exact.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.LinearAlgebra.Determinant.Prod
+public import TauCeti.Examples.Dynamics.TwistMap.OpenStrip.Basic
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # Exact maps preserve area: checks

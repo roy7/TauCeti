@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Basis
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Centralizer.Basic
-public import TauCeti.RepresentationTheory.KLR.Polynomial.InvariantFree
+import TauCeti.RepresentationTheory.KLR.Basis
+import TauCeti.RepresentationTheory.KLR.Polynomial.Centralizer.Basic
+import TauCeti.RepresentationTheory.KLR.Polynomial.InvariantFree
 public import Mathlib.Algebra.Central.Defs
+public import TauCeti.RepresentationTheory.KLR.Scalars
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The centre of the quiver Hecke algebra

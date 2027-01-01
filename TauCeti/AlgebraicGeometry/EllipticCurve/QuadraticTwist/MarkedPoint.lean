@@ -11,6 +11,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Discriminant
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
 import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.DivisionPolynomial
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The quadratic twist on which a given abscissa is rational

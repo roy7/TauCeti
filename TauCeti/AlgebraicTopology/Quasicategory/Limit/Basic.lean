@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Core
+import TauCeti.AlgebraicTopology.Quasicategory.Core
 public import TauCeti.AlgebraicTopology.Quasicategory.InitialVertex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Coslice
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Coslice
 import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.TerminalVertex
 import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.IteratedSlice
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
 
 /-!
 # Limits and colimits in simplicial sets

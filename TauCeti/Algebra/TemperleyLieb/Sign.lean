@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.StarAlgHom
-public import TauCeti.Algebra.TemperleyLieb.Trace.Radical
+import TauCeti.Algebra.TemperleyLieb.Trace.Radical
 public import TauCeti.Algebra.TemperleyLieb.Trace.Star
 
 import TauCeti.Algebra.Ring.Invertible

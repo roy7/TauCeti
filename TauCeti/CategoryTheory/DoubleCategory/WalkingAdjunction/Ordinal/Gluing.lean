@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.TopOrdinal
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Action
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Action
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 
 /-!
 # Mixed right whiskering as endpoint gluing

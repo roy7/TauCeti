@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Dihedral.Three
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.SymmetricFour.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.TotallyOrthogonal
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Dihedral.Three
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.SymmetricFour.Basic
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.TotallyOrthogonal
+public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.InvolutionCount
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 
 /-!
 # The symmetric groups `S₃` and `S₄` are totally orthogonal

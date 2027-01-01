@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 import TauCeti.NumberTheory.Modular.Abelianization
+public import TauCeti.NumberTheory.ModularForms.DedekindEta.Transformation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Galois conjugation of the character of `η²`

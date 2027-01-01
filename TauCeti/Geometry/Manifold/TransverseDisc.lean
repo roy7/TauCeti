@@ -11,6 +11,8 @@ import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Discs transverse to a projection

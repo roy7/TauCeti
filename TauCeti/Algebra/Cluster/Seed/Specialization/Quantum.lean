@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.BasedChart.Expansion
+import TauCeti.Algebra.Cluster.BasedChart.Expansion
 public import TauCeti.Algebra.Cluster.Seed.Classical
 public import TauCeti.Algebra.Cluster.Seed.Principal
-public import TauCeti.Algebra.Cluster.Seed.Quantum
-public import TauCeti.Algebra.Cluster.Seed.Specialization.Basic
+import TauCeti.Algebra.Cluster.Seed.Quantum
+import TauCeti.Algebra.Cluster.Seed.Specialization.Basic
 public import TauCeti.RingTheory.TwoSidedIdeal.Quotient
 
 import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 import Mathlib.RingTheory.TwoSidedIdeal.Operations
+public import TauCeti.Algebra.Cluster.Seed.Laurent.Common
+public import TauCeti.Algebra.QuantumTorus.Specialization
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Quantum specialization to the classical limit

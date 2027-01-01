@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 public import TauCeti.NumberTheory.Quaternion.Ramification.Basic
 import Mathlib.Data.Nat.Squarefree
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat

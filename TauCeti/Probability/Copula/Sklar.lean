@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Copula.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Cdf.DistributionalTransform
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Sklar's theorem

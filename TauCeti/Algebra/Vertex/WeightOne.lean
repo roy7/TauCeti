@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Vertex.Hom
 public import Mathlib.Algebra.Lie.Basic
 import TauCeti.Algebra.Vertex.Borcherds.Basic
 import TauCeti.Algebra.Vertex.SkewSymmetry
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Lie algebra on the weight-one space of a graded vertex algebra

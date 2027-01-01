@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Local
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Proportional functions of sections of a line bundle near a point

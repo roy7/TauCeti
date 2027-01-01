@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Schwarz
 public import Mathlib.Data.Set.Function
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Isometry
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Isometry
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Analysis.Calculus.DSlope.Basic
 

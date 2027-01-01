@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.BrokenPair
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ChainMap
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.BrokenPair
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ChainMap
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Transverse
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mod-two continuation map is a chain map

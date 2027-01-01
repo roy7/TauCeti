@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Burkholder.Slope
+import TauCeti.Analysis.InnerProductSpace.Burkholder.Slope
 public import TauCeti.Probability.Martingale.OnCover
 import TauCeti.MeasureTheory.Integral.Burkholder
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
+public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Majorization
 
 /-!
 # Differential subordination in Hilbert spaces

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ChartCutoff
+import TauCeti.Geometry.Manifold.Riemannian.ChartCutoff
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.LpSeminorm.Oscillation
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 
 /-!
 # The Poincaré–Wirtinger inequality on a closed Riemannian manifold

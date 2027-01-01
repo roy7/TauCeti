@@ -14,6 +14,9 @@ import TauCeti.NumberTheory.LFunctions.DedekindZeta.Growth
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Nonvanishing
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Riesz.ExplicitFormula
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Riesz.Poles
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Riesz.Mellin
+import TauCeti.Analysis.Meromorphic.Order
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Power windows for the Dedekind zeta Riesz remainder

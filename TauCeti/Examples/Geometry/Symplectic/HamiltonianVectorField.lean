@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CanonicalTransformation
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Translation
+import TauCeti.Geometry.Symplectic.Hamiltonian.CanonicalTransformation
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Translation
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Plane
+import TauCeti.Geometry.Symplectic.Manifold.Plane
 public import TauCeti.Geometry.Symplectic.Prod.Basic
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Symplectic.Floer.Examples.LinearPerturbation
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: Hamiltonian vector fields on the plane

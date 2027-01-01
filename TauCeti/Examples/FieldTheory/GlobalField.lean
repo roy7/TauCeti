@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.FieldTheory.FunctionField.GlobalField
-public import TauCeti.NumberTheory.NumberField.Global.Places.ProductFormulaFamily
+import TauCeti.FieldTheory.FunctionField.GlobalField
+import TauCeti.NumberTheory.NumberField.Global.Places.ProductFormulaFamily
 
 /-!
 # Tests of the axioms of Artin and Whaples

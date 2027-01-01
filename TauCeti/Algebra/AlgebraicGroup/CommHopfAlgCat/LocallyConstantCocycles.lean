@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CrossedCocycle
-public import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import TauCeti.GroupTheory.CrossedCocycle.Continuous
 public import TauCeti.GroupTheory.CrossedCocycle.LocallyConstant
+public import Mathlib.Topology.Algebra.Monoid.Defs
 
 /-!
 # Locally constant crossed cocycles with values in an affine group

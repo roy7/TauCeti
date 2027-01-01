@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
 import TauCeti.Combinatorics.SimpleGraph.DistMatrix
+public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Effective resistance and commute times in a tree

@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Massey
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
+import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegerGrading
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
+import Mathlib.Data.Rat.Floor
 
 /-!
 # A finite homological transfer with a nonzero ternary operation

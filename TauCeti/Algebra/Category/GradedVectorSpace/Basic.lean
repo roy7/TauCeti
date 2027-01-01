@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Adjunction.Unique
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.CategoryTheory.Equivalence.Pow
+import TauCeti.CategoryTheory.Equivalence.Pow
 public import TauCeti.CategoryTheory.GradedObject
 
 /-!

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Shifted
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 
 import TauCeti.RingTheory.Perfection
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Surjectivity of the finite Fontaine maps

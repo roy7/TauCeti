@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 public import Mathlib.Analysis.Normed.Operator.Mul
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Logic.Equiv.Fin.Basic
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
 
 /-!
 # Wedge powers of real alternating forms

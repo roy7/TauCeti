@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Fourier.AddCircle
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
-public import TauCeti.Topology.Instances.AddCircle.Lift
+import TauCeti.Topology.Instances.AddCircle.Lift
 
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.Topology.Instances.AddCircle.Annulus
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
 
 /-!
 # Pushforwards of volume and Haar measure along circle maps

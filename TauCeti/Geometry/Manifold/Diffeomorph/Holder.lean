@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.PositiveOrder
+import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.PositiveOrder
 import TauCeti.Geometry.Manifold.ContMDiff.Holder.Inverse
+public import TauCeti.Geometry.Manifold.ContMDiff.Holder
 
 /-!
 # Hölder diffeomorphisms

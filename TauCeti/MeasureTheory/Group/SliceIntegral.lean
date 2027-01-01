@@ -7,11 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Group.Integral
 public import TauCeti.Topology.Algebra.Group.Slice
-public import TauCeti.Topology.LocallyConstant.CompactSupport.OpenClosed
+import TauCeti.Topology.LocallyConstant.CompactSupport.OpenClosed
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Tactic.Group
 import TauCeti.Topology.Algebra.Group.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.Topology.LocallyConstant.CompactSupport
 
 /-!
 # Integration along the fibres of a slice

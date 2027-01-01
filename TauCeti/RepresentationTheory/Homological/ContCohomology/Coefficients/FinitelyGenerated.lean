@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.DirectedUnion
-public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FilteredColimits
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous cohomology as a colimit over finitely generated subrepresentations

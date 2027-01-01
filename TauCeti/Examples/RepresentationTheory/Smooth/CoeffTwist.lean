@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.RepresentationTheory.Smooth.CoeffTwist
+import TauCeti.RepresentationTheory.Smooth.CoeffTwist
 
 /-!
 # Examples for twists of smooth representations by ring automorphisms

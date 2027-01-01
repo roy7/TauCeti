@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Group.AddTorsor
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Centroid
+import TauCeti.LinearAlgebra.AffineSpace.Centroid
+public import Mathlib.LinearAlgebra.AffineSpace.Centroid
 
 /-!
 # Distances to the centroid of finitely many points

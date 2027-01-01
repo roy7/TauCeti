@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.InfinitePlace.Basic
 public import TauCeti.NumberTheory.NumberField.CMType.Basic
 
 import TauCeti.Data.ZMod.Pow
 import TauCeti.NumberTheory.Cyclotomic.TightFrame.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Gal
 
 /-!
 # Cyclotomic labels of the places of the prime-sum host

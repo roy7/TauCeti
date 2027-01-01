@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.Shallow.Ridge.Basic
+import TauCeti.Analysis.NeuralNetwork.Shallow.Ridge.Basic
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Algebra.Group.MixedDifference
 import TauCeti.Algebra.MvPolynomial.Fin.Two
@@ -13,6 +13,8 @@ import TauCeti.Algebra.Polynomial.Eval.Mem
 import TauCeti.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Analysis.MvPolynomial.InnerProductSpace
 import TauCeti.Topology.ContinuousMap.CompactConvergence.Polynomial
+public import TauCeti.Analysis.InnerProductSpace.RidgeFunction
+public import TauCeti.Topology.ContinuousMap.CompactConvergence.Dense
 
 /-!
 # Ridge functions with infinitely many directions in the plane

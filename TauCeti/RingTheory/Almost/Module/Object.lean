@@ -10,6 +10,10 @@ public import TauCeti.CategoryTheory.Monoidal.Mod.ModuleCat
 public import TauCeti.RingTheory.Almost.Algebra
 import Mathlib.CategoryTheory.Adjunction.Unique
 import TauCeti.CategoryTheory.Monoidal.Mod.Comap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Modules over almost algebras

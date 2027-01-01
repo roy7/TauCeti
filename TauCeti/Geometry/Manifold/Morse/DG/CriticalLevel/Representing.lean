@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.CriticalLevel.Basic
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.MoorePath
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Kunneth
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.LowerPair
 import TauCeti.LinearAlgebra.Finsupp.Supported
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The critical levels of the DG Morse complex for representing chain systems

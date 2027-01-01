@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
 import TauCeti.CategoryTheory.Adjunction.Representable
 import TauCeti.CategoryTheory.EffectiveEpi.Representable
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effective étale descent for representability of étale sheaves of sets

@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
 import TauCeti.Geometry.Manifold.RegularValue.Open
+import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!
 # Maps of injective differential into regular levels

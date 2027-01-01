@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Conjugation and the connecting maps of continuous cohomology

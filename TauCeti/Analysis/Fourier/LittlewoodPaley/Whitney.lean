@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Directional
-public import TauCeti.Analysis.Fourier.Haar.WhitneyCutoff
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.Duality
+import TauCeti.Analysis.Fourier.Haar.Directional
+import TauCeti.Analysis.Fourier.Haar.WhitneyCutoff
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Duality
 import TauCeti.Analysis.Fourier.Haar.UMDBound
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Projection
 import TauCeti.Analysis.Normed.Module.SteinhausSum.Lp
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Haar.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
+public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Whitney
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import TauCeti.Analysis.Fourier.FinsetSum
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Sharp Littlewood–Paley estimates for Whitney cubes and shells

@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Étale and smooth morphisms on the manifolds of points

@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Equiv.RestrictScalars.OfAlgEquiv
-public import TauCeti.Data.Fin.SuccAbove
-public import TauCeti.KnotTheory.Grid.Homology.Bigraded.CyclicPermutation
-public import TauCeti.KnotTheory.Grid.Homology.Commutation.Invariance
-public import TauCeti.KnotTheory.Grid.Homology.ComponentAction.Naturality
-public import TauCeti.KnotTheory.Grid.Homology.Transpose
+import TauCeti.Algebra.Module.Equiv.RestrictScalars.OfAlgEquiv
+import TauCeti.Data.Fin.SuccAbove
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Homology.Commutation.Invariance
+import TauCeti.KnotTheory.Grid.Homology.ComponentAction.Naturality
+import TauCeti.KnotTheory.Grid.Homology.Transpose
 public import TauCeti.KnotTheory.Grid.Move.Stabilization
-public import TauCeti.KnotTheory.Grid.Stabilization.Bigraded
-public import TauCeti.KnotTheory.Grid.Stabilization.NorthEast.Grading
+import TauCeti.KnotTheory.Grid.Stabilization.Bigraded
+import TauCeti.KnotTheory.Grid.Stabilization.NorthEast.Grading
+public import TauCeti.KnotTheory.Grid.Homology.ComponentAction.Basic
+public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Collapsed
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariance of the bigraded `GH⁻` of a link

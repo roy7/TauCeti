@@ -27,6 +27,8 @@ import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 import TauCeti.NumberTheory.Quaternion.Definite
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # The local trace and semilocal integrality theorem over `ℚ`

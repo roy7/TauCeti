@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.Prod
-public import TauCeti.Geometry.Symplectic.Floer.Linearization.Prod
+import TauCeti.Analysis.Sobolev.Conformal.Prod
+import TauCeti.Geometry.Symplectic.Floer.Linearization.Prod
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Analysis.Sobolev.Conformal.Map
+public import TauCeti.Geometry.Symplectic.Prod.Metric
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The linearized Floer operator of split data is the direct sum of its blocks

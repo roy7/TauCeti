@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Module.Defs
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
 public import TauCeti.Analysis.CStarAlgebra.Ideal
-public import TauCeti.Analysis.CStarAlgebra.Module.Self
+import TauCeti.Analysis.CStarAlgebra.Module.Self
+public import TauCeti.Analysis.CStarAlgebra.Module.Semidef
 
 /-!
 # Submodules of Hilbert C⋆-modules and closed right ideals

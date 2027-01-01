@@ -9,6 +9,7 @@ public import TauCeti.Logic.Propositional.MinimalImplicate
 public import TauCeti.Logic.Propositional.UnitResolution
 
 import TauCeti.Logic.Propositional.Propagation.Resolution
+import TauCeti.Data.Bool.Lattice
 
 /-!
 # Horn clauses and infima of models

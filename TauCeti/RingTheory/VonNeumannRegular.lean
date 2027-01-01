@@ -10,16 +10,20 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.Algebra.Ring.BooleanRing
 public import Mathlib.CategoryTheory.Preadditive.SingleObj
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
+import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
 
 import Mathlib.Algebra.Category.ModuleCat.Projective
-import Mathlib.RingTheory.Jacobson.Radical
+public import Mathlib.RingTheory.Jacobson.Radical
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
 import TauCeti.CategoryTheory.Preadditive.ModCat.VonNeumannRegular
 import TauCeti.CategoryTheory.Preadditive.Radical.SingleObj
 import TauCeti.CategoryTheory.SingleObj
 import TauCeti.RingTheory.Semisimple.Regular
+public import TauCeti.CategoryTheory.VonNeumannRegular
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Von Neumann regular rings and their one-object categories

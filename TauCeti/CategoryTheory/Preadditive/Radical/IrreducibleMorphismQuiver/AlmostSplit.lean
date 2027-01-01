@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.AlmostSplit.RadicalQuotient
+import TauCeti.CategoryTheory.AlmostSplit.RadicalQuotient
 public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Basic
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 
 /-!
 # Arrow counts from almost-split sequences

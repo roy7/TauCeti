@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Quasiregular.Beltrami
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Projection
+import TauCeti.Analysis.Quasiregular.Beltrami
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Projection
 import TauCeti.Analysis.Complex.PowSubstitution
+public import TauCeti.Analysis.Quasiregular.Euclidean
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The margin between the distortion of projected curves and the branch exponent

@@ -11,6 +11,8 @@ public import Mathlib.Geometry.Manifold.Diffeomorph
 import TauCeti.Analysis.Calculus.ContDiff.Star
 import TauCeti.Geometry.Manifold.ContMDiff.Submodule
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Analysis.Matrix.Cartan.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth Cartan decomposition of a closed matrix group stable under conjugate transpose

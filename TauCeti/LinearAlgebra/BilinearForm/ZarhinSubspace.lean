@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Prod
-public import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.LinearAlgebra.Matrix.Module
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.LinearAlgebra.BilinearForm.Isotropic

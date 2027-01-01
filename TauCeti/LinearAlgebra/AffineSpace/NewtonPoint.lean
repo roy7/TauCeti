@@ -8,11 +8,15 @@ module
 public import Mathlib.Data.Rat.Cast.CharZero
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
 import TauCeti.Algebra.BigOperators.Finset.Periodic
 import TauCeti.Dynamics.PeriodicPts.MulHom
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
+public import Mathlib.GroupTheory.OrderOfElement
+public import Mathlib.LinearAlgebra.TensorProduct.Lift
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # The Newton point of a twisted affine action on a lattice

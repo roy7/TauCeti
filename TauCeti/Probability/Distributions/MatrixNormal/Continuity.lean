@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Continuity
+import TauCeti.Probability.Distributions.Gaussian.Continuity
 public import TauCeti.Probability.Distributions.MatrixNormal.Basic
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak continuity of matrix normal laws

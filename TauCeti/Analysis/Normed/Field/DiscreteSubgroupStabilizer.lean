@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Field.Basic
-public import TauCeti.Algebra.Module.Submodule.Pointwise
-public import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
+public import Mathlib.Topology.MetricSpace.ProperSpace
 
 /-!
 # Units stabilizing a discrete subgroup of a normed division ring

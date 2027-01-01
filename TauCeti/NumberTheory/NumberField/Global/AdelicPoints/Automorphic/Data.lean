@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ClosedImmersion
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.IntegralModel
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.ModerateGrowth
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.ModerateGrowth
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Archimedean
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Height
+public import TauCeti.Analysis.Asymptotics.ModerateGrowth
 
 /-!
 # Auxiliary choices for automorphic forms

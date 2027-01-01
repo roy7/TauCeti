@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.Capacity
 public import TauCeti.Combinatorics.ElectricalNetwork.Flow
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Thomson's principle between sets of vertices

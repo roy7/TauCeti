@@ -12,6 +12,7 @@ import TauCeti.GroupTheory.CrossedCocycle.Continuous
 import TauCeti.Topology.Algebra.Group.Pointwise
 import TauCeti.Topology.Algebra.Group.Quotient.Compact
 import TauCeti.Topology.Separation.Hausdorff
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Tempered and essentially tempered crossed cocycles

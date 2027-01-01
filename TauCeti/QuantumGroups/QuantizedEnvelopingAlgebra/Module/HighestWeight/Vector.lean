@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.Algebra.Group.Action.List
 import TauCeti.LinearAlgebra.Span.Singleton
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
 
 /-!
 # Highest-weight vectors in integrable modules

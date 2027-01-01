@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.ZPow
 import TauCeti.Analysis.Complex.Sector.Bounds
 import TauCeti.Analysis.Complex.Sector.Deriv
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Ritt's theorem: differentiating order relations in sectors

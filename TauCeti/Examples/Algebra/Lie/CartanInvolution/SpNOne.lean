@@ -7,6 +7,22 @@ module
 
 public import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.RankOne
 import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.RealRank
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Data.Nat.Notation
+import TauCeti.Algebra.Lie.Symplectic.QuaternionicUnitary.Cartan
+import TauCeti.Algebra.Lie.Orthogonal.Cartan
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.WeightSpace
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Invariant
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Check: the restricted roots of `𝔰𝔭(n, 1)`

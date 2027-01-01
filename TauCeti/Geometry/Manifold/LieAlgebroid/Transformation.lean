@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.AffineLine
+import TauCeti.Algebra.Lie.AffineLine
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Manifold.LieAlgebroid.AnchorDistribution
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Isotropy
-public import TauCeti.Geometry.Manifold.LieAlgebroid.LieAlgebraBundle.Basic
-public import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
+import TauCeti.Geometry.Manifold.LieAlgebroid.LieAlgebraBundle.Basic
+import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Action (transformation) Lie algebroids

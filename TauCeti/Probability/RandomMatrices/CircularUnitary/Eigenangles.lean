@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Eigenangles
-public import TauCeti.Probability.RandomMatrices.CircularUnitary.Weyl
+import TauCeti.Probability.RandomMatrices.CircularUnitary.Weyl
 import Mathlib.Probability.IdentDistrib
 import TauCeti.Analysis.Matrix.SpectralMeasure.PointMeasure
+public import TauCeti.Probability.RandomMatrices.CircularUnitary.Kernel
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The eigenangles of a Haar unitary matrix

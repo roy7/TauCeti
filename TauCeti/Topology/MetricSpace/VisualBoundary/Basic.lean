@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.Coarse.Close
-public import TauCeti.Topology.MetricSpace.Length.Ray
+import TauCeti.Topology.MetricSpace.Length.Ray
 import Mathlib.Topology.MetricSpace.Closeds
 
 /-!

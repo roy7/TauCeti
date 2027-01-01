@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Expanders.Bipartite.Basic
 public import TauCeti.Combinatorics.Expanders.RotationMap.Spectral
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Second
 
 /-!
 # Double covers of rotation maps

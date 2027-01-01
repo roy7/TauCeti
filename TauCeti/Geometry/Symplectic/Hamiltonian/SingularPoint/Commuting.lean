@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic.Reduction
+import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic.Reduction
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint.Manifold
-public import TauCeti.Geometry.Symplectic.Manifold.Darboux
+import TauCeti.Geometry.Symplectic.Manifold.Darboux
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.DarbouxChart
 import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic.Symplectomorphism
 import TauCeti.Geometry.Symplectic.Manifold.StronglyNondegenerate
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Singular points of Poisson-commuting maps on symplectic manifolds

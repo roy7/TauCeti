@@ -15,6 +15,7 @@ import TauCeti.Analysis.Sobolev.W1p.Holder.Embedding
 import TauCeti.MeasureTheory.Function.L2Space.InnerSL
 import TauCeti.MeasureTheory.Integral.JohnNirenberg
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The borderline Sobolev embedding `W^{1,n} ⊆ BMO`

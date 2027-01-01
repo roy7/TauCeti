@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Symplectic.Liouville.Sector.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.Sector.Inclusion
 import TauCeti.Geometry.Symplectic.Liouville.Ball
 import TauCeti.Geometry.Symplectic.Liouville.Sector.Completion
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Half-spaces of a symplectic vector space are Liouville sectors

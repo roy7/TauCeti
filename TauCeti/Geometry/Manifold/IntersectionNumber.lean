@@ -8,11 +8,16 @@ module
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IntersectionIndex
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
 public import TauCeti.Geometry.Manifold.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
 import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation.Naturality
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Diagonal.Orientation
 import TauCeti.Geometry.Manifold.TubularNeighborhood.ThomClass
 import TauCeti.Topology.VectorBundle.Thom.Tube.Diagonal
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The intersection number as a sum of local intersection indices

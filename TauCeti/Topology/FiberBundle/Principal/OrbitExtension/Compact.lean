@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import TauCeti.Topology.FiberBundle.Principal.OrbitExtension
 import TauCeti.Topology.Algebra.GroupAction.CharacterAverage
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local equivariant maps for characters of compact groups

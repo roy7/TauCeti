@@ -8,6 +8,7 @@ module
 public import Mathlib.Order.Filter.ZeroAndBoundedAtFilter
 public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Functions bounded on Siegel domains

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.Mass.Measure
 public import Mathlib.Analysis.Distribution.Distribution
+import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 
 /-!
 # Mass of finite atomic distributions

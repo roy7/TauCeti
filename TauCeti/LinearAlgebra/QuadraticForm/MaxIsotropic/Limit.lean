@@ -11,6 +11,10 @@ public import TauCeti.Probability.Distributions.PoonenRains
 import Mathlib.Algebra.FiniteSupport.Basic
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.MaxIsotropic.Card
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.RCLike.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Poonen–Rains limit of quadratic intersection laws

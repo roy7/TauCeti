@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.DaggerAlgebra.FaithfullyFlat
-public import TauCeti.RingTheory.Dagger.FiniteExtension
+import TauCeti.RingTheory.Dagger.DaggerAlgebra.FaithfullyFlat
+import TauCeti.RingTheory.Dagger.FiniteExtension
 public import Mathlib.Algebra.DualNumber
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Faithful dagger completion with and without nilpotents

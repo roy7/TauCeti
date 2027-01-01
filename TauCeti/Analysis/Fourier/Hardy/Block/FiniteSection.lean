@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Fourier.Hardy.Block.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite block Hardy sections

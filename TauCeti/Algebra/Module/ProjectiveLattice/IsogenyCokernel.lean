@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.ProjectiveLattice
 public import TauCeti.Algebra.Module.PseudoCoherent.FiniteProjectiveDimension
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 
 /-!
 # Finite projective lattices inside a given one

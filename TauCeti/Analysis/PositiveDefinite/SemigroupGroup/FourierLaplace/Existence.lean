@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Kernel
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Kernel
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.PositiveDefinite
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Uniqueness
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Density
+import TauCeti.Analysis.CompletelyMonotone.Bernstein.Kernel
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Kernel
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.PositiveDefinite
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Uniqueness
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Density
+public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Transform
 
 /-!
 # The Berg--Christensen--Ressel representation theorem

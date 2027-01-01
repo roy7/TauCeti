@@ -7,6 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 public import TauCeti.Algebra.Homology.LinearHomComplex.DualTensor
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The dual of a finite complex of finite projective modules is a right dual

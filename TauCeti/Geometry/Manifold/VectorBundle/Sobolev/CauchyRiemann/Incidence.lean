@@ -5,20 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Constraint
-public import TauCeti.Analysis.Fredholm.Pi
-public import TauCeti.Analysis.Normed.Operator.Compact.Pi
+import TauCeti.Analysis.Fredholm.Constraint
+import TauCeti.Analysis.Fredholm.Pi
+import TauCeti.Analysis.Normed.Operator.Compact.Pi
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Evaluation
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Orientation
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
 public import TauCeti.LinearAlgebra.Determinant.Complex.Augmentation
-public import TauCeti.LinearAlgebra.Determinant.Complex.Orientation
+import TauCeti.LinearAlgebra.Determinant.Complex.Orientation
 import TauCeti.Analysis.Fredholm.DeterminantLine.Augmentation
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.ContinuousRepresentative
 import TauCeti.LinearAlgebra.Complex.Finrank
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Transfer
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Cokernel
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SemiFredholm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Point constraints on a real Cauchy–Riemann operator

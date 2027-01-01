@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge.FirstChernClass
+import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge.FirstChernClass
 import TauCeti.Analysis.Complex.UnitDisc.Retraction
+import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FirstChernClass
+public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.Tube
+public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The relative first Chern class of a zero-charge limit

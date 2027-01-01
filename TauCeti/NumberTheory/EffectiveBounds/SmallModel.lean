@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.WellPoisedParameters
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.WellPoisedParameters
 public import TauCeti.RingTheory.Etale.JacobianOpen
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.BoundedEvaluation
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
 import TauCeti.NumberTheory.NumberField.Discriminant.ShortRelations
+public import TauCeti.RingTheory.MvPolynomial.JetInterpolation.UniversalMinor
+import Mathlib.NumberTheory.Height.Projectivization
+public import Mathlib.NumberTheory.NumberField.House
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Small models of number fields

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.RelativeK1
 public import TauCeti.RingTheory.CyclicCohomology.OddPairing.AlgebraicK1
-public import TauCeti.RingTheory.CyclicCohomology.Relative.Matrix
+import TauCeti.RingTheory.CyclicCohomology.Relative.Matrix
+public import TauCeti.RingTheory.CyclicCohomology.Relative.Basic
 
 /-!
 # The odd pairing of a nonunital algebra

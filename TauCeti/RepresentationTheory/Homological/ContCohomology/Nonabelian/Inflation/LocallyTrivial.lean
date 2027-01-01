@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Inflation
 import TauCeti.GroupTheory.CrossedCocycle.Splitting
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Classes of nonabelian `H¹` that are trivial on a family of subgroups

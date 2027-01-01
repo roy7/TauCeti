@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Stable
-public import TauCeti.CategoryTheory.Exact.Stable.Connecting
+import TauCeti.CategoryTheory.Exact.Stable.Connecting
 public import TauCeti.CategoryTheory.Exact.Stable.Shift
-public import TauCeti.CategoryTheory.Exact.Stable.Suspension
+import TauCeti.CategoryTheory.Exact.Stable.Suspension
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Frobenius
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stable suspension of curved right modules is the cohomological shift

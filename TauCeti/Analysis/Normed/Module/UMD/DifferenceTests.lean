@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
 public import TauCeti.Probability.Martingale.Difference.Finite
-public import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
+import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
 import TauCeti.Analysis.Normed.Module.UMD.Martingale
 import TauCeti.Probability.Martingale.Difference.Localization
 import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Sharp UMD tests on a fixed measure space

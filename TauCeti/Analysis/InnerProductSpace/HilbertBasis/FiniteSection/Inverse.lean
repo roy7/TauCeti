@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Corner
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Stability
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Corner
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Stability
+public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Basic
+public import TauCeti.Analysis.Normed.Ring.StableSequence
 
 /-!
 # Inverses of finite sections, extended by zero

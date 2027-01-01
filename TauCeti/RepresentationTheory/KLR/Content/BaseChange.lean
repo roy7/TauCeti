@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.BaseChange
-public import TauCeti.RingTheory.Idempotents.Corner.BaseChange
+import TauCeti.RingTheory.Idempotents.Corner.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Scalar extension of fixed-content quiver Hecke algebras

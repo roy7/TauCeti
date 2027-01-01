@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.PL.Map
-public import TauCeti.Analysis.Convex.Polyhedron.Simplex
+import TauCeti.Analysis.Convex.Polyhedron.Simplex
 public import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
 public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
 import TauCeti.Analysis.Convex.SimplicialComplex.Arrangement

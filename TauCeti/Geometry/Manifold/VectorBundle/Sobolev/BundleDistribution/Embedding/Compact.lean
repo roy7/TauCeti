@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Embedding
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Embedding
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Compact
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `H^s`-bounded smooth sections take values in a compact set

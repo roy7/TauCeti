@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Asymptotics.Defs
 public import Mathlib.Data.Multiset.Basic
 public import Mathlib.NumberTheory.PrimeCounting
 public import Mathlib.NumberTheory.SmoothNumbers
-public import TauCeti.NumberTheory.FactorialFactorization.Balance
-public import TauCeti.NumberTheory.FactorialFactorization.Basic
+import TauCeti.NumberTheory.FactorialFactorization.Balance
+import TauCeti.NumberTheory.FactorialFactorization.Basic
 public import TauCeti.NumberTheory.FactorialFactorization.Score
 import Mathlib.Analysis.SpecialFunctions.Log.Sum
 import Mathlib.Data.Nat.Choose.Factorization

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.Level.KaehlerDifferential
+import TauCeti.RingTheory.LaurentSeries.Level.Trace
 
 /-!
 # Topology and continuous trace of ramified-level one-forms

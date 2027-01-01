@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
-public import TauCeti.CategoryTheory.Adjunction.Restrict
+import TauCeti.CategoryTheory.Adjunction.Restrict
 public import TauCeti.CategoryTheory.Comma.Over.Pullback
 
 /-!

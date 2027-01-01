@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.WeilPolynomial.Lift
-public import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.RingTheory.Polynomial.Dickson
 import Mathlib.Algebra.Polynomial.Roots
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import Mathlib.RingTheory.Polynomial.Dickson
 
 /-!
 # Symmetric Weil polynomials and the real Weil polynomial

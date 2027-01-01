@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
-public import TauCeti.NumberTheory.Multiquadratic.Galois.Relative
+import TauCeti.NumberTheory.Multiquadratic.Galois.Relative
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Construction
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The relative Galois group of the candidate genus field

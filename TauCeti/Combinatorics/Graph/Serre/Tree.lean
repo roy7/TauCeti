@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Iso
-public import TauCeti.Combinatorics.Graph.Serre.Reduction
+import TauCeti.Combinatorics.Graph.Serre.Reduction
 import TauCeti.Combinatorics.Quiver.Prefunctor
+public import TauCeti.Combinatorics.Graph.Serre.Path.Basic
 
 /-!
 # Trees of Serre graphs

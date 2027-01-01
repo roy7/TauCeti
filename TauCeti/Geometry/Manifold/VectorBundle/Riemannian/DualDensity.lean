@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Density
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.PairingDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dual-density bundle of a bundle with a fibre metric

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Grading.Collapsed
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The collapsed bigrading of the unblocked grid complex `GC⁻` of a link

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.PeriodPerturbation
+import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
+import TauCeti.Geometry.Symplectic.Manifold.PeriodPerturbation
 import Mathlib.Dynamics.FixedPoints.Topology
 import TauCeti.Geometry.Manifold.FixedPointIndex.Homotopy
 import TauCeti.Geometry.Manifold.FixedPointIndex.Persistence
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Retract
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nondegenerate perturbations of a symplectic surface map count compact fixed sets by their index

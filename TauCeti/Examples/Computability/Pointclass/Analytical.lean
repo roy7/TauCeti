@@ -9,6 +9,10 @@ import TauCeti.Computability.Hierarchy.Post
 import TauCeti.Computability.Pointclass.Analytical.Cantor
 import TauCeti.Computability.Pointclass.Analytical.Discrete
 import TauCeti.Computability.Pointclass.Analytical.Universal
+import TauCeti.Computability.Jump.Iterate
+import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Examples for lightface analytical pointclasses

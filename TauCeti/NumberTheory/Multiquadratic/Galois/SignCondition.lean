@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
-public import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rank
+import TauCeti.NumberTheory.Multiquadratic.Galois.Group
+import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rank
 import Mathlib.Algebra.Field.ZMod
+public import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
+import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Automorphisms of a multiquadratic field with prescribed signs

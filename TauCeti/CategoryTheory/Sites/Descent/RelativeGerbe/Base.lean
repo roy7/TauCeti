@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Discrete.Moduli
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Moduli
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Moduli
+public import TauCeti.CategoryTheory.Sites.Descent.Moduli
+public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # The base of a relative gerbe over a sheaf

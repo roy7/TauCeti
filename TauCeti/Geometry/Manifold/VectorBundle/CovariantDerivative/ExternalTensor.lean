@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.TensorProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The connection on an external tensor product

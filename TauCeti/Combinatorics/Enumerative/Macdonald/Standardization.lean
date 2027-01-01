@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Macdonald.CompositionalParking
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Standardization and fundamental expansions of parking words

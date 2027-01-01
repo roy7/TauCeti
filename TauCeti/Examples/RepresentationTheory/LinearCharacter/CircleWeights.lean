@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.RepresentationTheory.Intertwining.Tprod
+import TauCeti.RepresentationTheory.Intertwining.Tprod
 public import TauCeti.RepresentationTheory.LinearCharacter.Intertwining
 
 /-!

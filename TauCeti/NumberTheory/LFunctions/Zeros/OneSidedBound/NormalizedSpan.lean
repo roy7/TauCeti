@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.Basic
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.NormalizationBudget
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.NormalizationBudget
 import TauCeti.NumberTheory.Height.LatticeOverPairs.Seminorm
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.ShortForms
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SmallNonsplitPrimes
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.GainFactor
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AllowedLoss
 
 /-!
 # Short spanning sets after prime-gain normalization

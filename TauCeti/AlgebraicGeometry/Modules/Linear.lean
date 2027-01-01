@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Center.Linear
 public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 
 /-!
 # The linear category of sheaves of modules on a scheme over a ring

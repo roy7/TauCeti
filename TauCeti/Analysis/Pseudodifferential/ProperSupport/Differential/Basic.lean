@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Analysis.Distribution.SmulLeft
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff

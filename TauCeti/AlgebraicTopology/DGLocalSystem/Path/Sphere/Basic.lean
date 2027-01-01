@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Cell
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Cell
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CellularComparison
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomologyZero
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+public import TauCeti.Topology.PathSpace.Moore.Pullback
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+public import TauCeti.Topology.Homotopy.Cube.Radius
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Multiplication by the attaching class on the homology of the loops of a sphere

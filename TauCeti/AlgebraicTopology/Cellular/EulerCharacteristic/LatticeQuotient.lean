@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # The Euler characteristic of a lattice quotient

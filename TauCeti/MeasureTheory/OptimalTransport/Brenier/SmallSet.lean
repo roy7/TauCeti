@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.SingularSet.FiniteDimensional
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.Analysis.Convex.SingularSet.FiniteDimensional
+import TauCeti.MeasureTheory.OptimalTransport.Brenier
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import TauCeti.Analysis.InnerProductSpace.OrthogonalLine.HausdorffDimension
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Brenier's theorem for sources vanishing on Lipschitz hypersurfaces and small sets

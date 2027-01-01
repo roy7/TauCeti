@@ -10,6 +10,12 @@ public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 public import TauCeti.AlgebraicGeometry.Limits.FieldExtension.DirectedUnion
 import TauCeti.AlgebraicGeometry.Limits.Finite.Basic
 import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import Mathlib.AlgebraicGeometry.Noetherian
+public import TauCeti.CategoryTheory.Comma.Over.Pullback
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Descent of morphisms to finitely generated intermediate fields

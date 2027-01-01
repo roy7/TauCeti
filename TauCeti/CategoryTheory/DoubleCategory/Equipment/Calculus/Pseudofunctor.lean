@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Fiber
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Functor
 public import TauCeti.CategoryTheory.FiberedCategory.Pseudofunctor
+import Mathlib.Tactic.SetLike
 
 /-!
 # Restriction and extension as pseudofunctors

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Capacity.Relative
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hofer–Zehnder capacities with contractibility tested in a retract

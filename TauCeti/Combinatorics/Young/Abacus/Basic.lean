@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Young.RimHook
 import Mathlib.Data.Int.CardIntervalMod
 import TauCeti.Data.Finset.Card
 import TauCeti.Data.Finset.Range
+import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # The abacus and cores of Young diagrams

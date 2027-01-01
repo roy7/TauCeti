@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Module.Equiv.IntLinear
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # The outer automorphism group of a free abelian group of finite rank

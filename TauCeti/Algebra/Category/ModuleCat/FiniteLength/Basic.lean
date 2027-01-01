@@ -11,10 +11,11 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.RingTheory.FiniteLength
 public import Mathlib.RingTheory.Length
 public import TauCeti.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.Algebra.Category.ModuleCat.Quotient
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 import TauCeti.RingTheory.Artinian.FiniteLength
+public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 
 /-!
 # Finite-length modules

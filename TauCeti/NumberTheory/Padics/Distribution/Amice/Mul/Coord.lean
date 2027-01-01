@@ -7,8 +7,13 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
 public import TauCeti.NumberTheory.Padics.Distribution.Mul.Coord
-public import TauCeti.NumberTheory.Padics.Measure.Moments
+import TauCeti.NumberTheory.Padics.Measure.Moments
 import Mathlib.Algebra.CharZero.Infinite
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+public import TauCeti.RingTheory.PowerSeries.MahlerDerivation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Amice transform of multiplication by the coordinate

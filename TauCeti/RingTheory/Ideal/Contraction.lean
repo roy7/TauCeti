@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.GoingUp
-public import TauCeti.RingTheory.Ideal.LiesOver
+import TauCeti.RingTheory.Ideal.GoingUp
+import TauCeti.RingTheory.Ideal.LiesOver
 import Mathlib.Data.Set.Card
 import Mathlib.Order.Preorder.Finite
 import Mathlib.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
+public import Mathlib.RingTheory.Ideal.Over
 
 /-!
 # Prime ideals above an ideal in an increasing union

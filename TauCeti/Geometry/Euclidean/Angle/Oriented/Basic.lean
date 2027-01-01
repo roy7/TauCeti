@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Euclidean.Angle.Oriented.Basic
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 
 /-!

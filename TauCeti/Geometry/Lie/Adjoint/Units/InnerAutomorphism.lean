@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Complexification
-public import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.Algebra.Lie.GeneralLinear.InnerAutomorphism
 import TauCeti.Geometry.Lie.Adjoint.Units.Basic
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 /-!
 # The adjoint action of a real form of `GLₙ(ℂ)` is by inner automorphisms

@@ -5,12 +5,13 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Algebra.QuadraticAlgebra.Square
-public import TauCeti.Algebra.Ring.Semireal
+import TauCeti.Algebra.QuadraticAlgebra.Square
+import TauCeti.Algebra.Ring.Semireal
 public import Mathlib.Analysis.RCLike.Sqrt
 public import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.FieldTheory.RealClosure.Sqrt
 import TauCeti.Algebra.Order.Ring.Ordering.Semireal
+public import Mathlib.Algebra.QuadraticAlgebra.Defs
 
 /-! # Square roots in the complexification of a real closed field
 

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.DualNumber
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.PoleBounded.IndAffine
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.PoleBounded.IndAffine
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.PoleBounded.Representable
 
 /-!
 # Pole-bounded loops of the additive group

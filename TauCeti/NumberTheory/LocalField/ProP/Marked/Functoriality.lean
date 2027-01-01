@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Map
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Tower
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.MarkedCase
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Functoriality of the marked presentations of `G_K(p)`

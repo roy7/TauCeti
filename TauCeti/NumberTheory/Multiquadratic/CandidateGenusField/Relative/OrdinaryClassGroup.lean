@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.GenusCharacter
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
 import Mathlib.LinearAlgebra.Isomorphisms
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.Algebra.Squarefree
 
 /-!
 # The ordinary class-group quotient in genus-field sign coordinates

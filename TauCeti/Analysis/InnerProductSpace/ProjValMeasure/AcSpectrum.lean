@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectrumOf
 public import TauCeti.MeasureTheory.Measure.Support.EssentialClosure
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The absolutely continuous spectrum of a projection-valued measure

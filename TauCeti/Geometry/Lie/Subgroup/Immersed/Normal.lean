@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
 import TauCeti.Geometry.Lie.Adjoint.Connected
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normal immersed Lie subgroups and Lie ideals

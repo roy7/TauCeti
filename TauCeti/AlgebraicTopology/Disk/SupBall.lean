@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.Topology.MetricSpace.Pseudo.ULift
+import TauCeti.Topology.MetricSpace.Pseudo.ULift
+import TauCeti.Topology.Homotopy.Cube.Radius
+import TauCeti.Topology.Category.TopPair
 
 /-!
 # The closed unit ball of the sup norm and its boundary sphere

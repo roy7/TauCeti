@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Basic
 public import Mathlib.Topology.Sheaves.AddCommGrpCat
 public import Mathlib.Topology.Sheaves.LocallySurjective
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!
 # Local equations for Cartier divisors

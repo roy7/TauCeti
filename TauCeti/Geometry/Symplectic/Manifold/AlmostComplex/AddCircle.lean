@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.Instances.AddCircle
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
 import TauCeti.Geometry.Symplectic.Orientation
+public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The standard almost complex structure on a product of two circles

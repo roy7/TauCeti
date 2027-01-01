@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Tensor.Restricted.Irreducible
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+public import Mathlib.Order.Filter.Defs
 
 /-!
 # Checks for irreducible restricted tensor products

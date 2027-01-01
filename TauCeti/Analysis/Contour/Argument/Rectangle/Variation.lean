@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Argument.Rectangle.Divisor
+import TauCeti.Analysis.Contour.Argument.Rectangle.Divisor
 import Mathlib.Analysis.Meromorphic.NormalForm
 import TauCeti.Analysis.Contour.Argument.Lift
 import TauCeti.Analysis.Contour.Argument.Variation
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
+public import TauCeti.Analysis.Contour.Curve.Rectangle
+public import TauCeti.Analysis.Meromorphic.Counting.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The argument principle on a rectangle as a variation of the argument

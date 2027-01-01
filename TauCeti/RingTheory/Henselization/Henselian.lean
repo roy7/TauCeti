@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselization.Jacobson
-public import TauCeti.RingTheory.Henselization.Residue
-public import TauCeti.RingTheory.Etale.StandardEtale.Quotient
+import TauCeti.RingTheory.Henselization.Jacobson
+import TauCeti.RingTheory.Henselization.Residue
+import TauCeti.RingTheory.Etale.StandardEtale.Quotient
 public import Mathlib.RingTheory.Henselian
+public import TauCeti.RingTheory.Henselization.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The henselization of a pair is henselian

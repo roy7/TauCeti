@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.UnipotentInvariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Shear invariance

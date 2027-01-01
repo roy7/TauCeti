@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Affine spanning by signed unimodular vectors

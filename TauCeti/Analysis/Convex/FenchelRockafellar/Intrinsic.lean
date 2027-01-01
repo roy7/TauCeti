@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.Intrinsic
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Convex.FenchelRockafellar
+import TauCeti.Analysis.Convex.FenchelRockafellar
 
 import TauCeti.Analysis.Convex.Conjugate.InnerProduct
 import TauCeti.Analysis.Convex.EffectiveDomain.Intrinsic
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Convex.EpigraphOperations
 import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.Subdifferential.Intrinsic
 import TauCeti.Analysis.InnerProductSpace.Adjoint.Functional
+public import TauCeti.Analysis.Convex.Conjugate.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 
 /-!
 # Fenchel–Rockafellar duality under the relative-interior qualification

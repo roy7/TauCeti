@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Triple.TwoHandle.Basic
 public import TauCeti.Topology.ConnectedComponents
-public import TauCeti.Topology.Instances.AddCircle.StraightCircle
+import TauCeti.Topology.Instances.AddCircle.StraightCircle
 public import Mathlib.Topology.Instances.AddCircle.Real
 import Mathlib.Analysis.Convex.GaugeRescale
 import Mathlib.Analysis.Convex.PathConnected
@@ -18,6 +18,8 @@ import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
 import TauCeti.Topology.Maps.IsOpenMap
 import Mathlib.Tactic.FinCases
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The regions of the two-handle triple on the torus

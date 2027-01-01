@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.LinearEquation
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.LinearEquation
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Section
+public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
 
 /-!
 # Coordinate points of projective space

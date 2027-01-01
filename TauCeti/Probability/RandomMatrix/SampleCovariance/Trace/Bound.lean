@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Word
+import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Word
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Combinatorics.TraceWord.Bipartite.Coding
 import Mathlib.Tactic.FieldSimp
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Füredi–Komlós bound on growing sample covariance traces

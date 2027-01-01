@@ -7,8 +7,13 @@ module
 
 public import Mathlib.Data.Set.Card
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.ExtSegment
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Ideal.Boundary
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Ideal.Boundary
 import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+public import TauCeti.Analysis.Complex.UpperHalfPlane.IdealBoundary
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hyperbolic convex hulls of ideal sets

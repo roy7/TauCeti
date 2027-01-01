@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.L2Bound
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 import TauCeti.Topology.Algebra.Support
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel.PairingTail
 
 /-!
 # Necessity in the `T(1)` theorem

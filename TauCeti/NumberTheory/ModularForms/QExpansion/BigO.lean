@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.ConvergenceRadius
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Analytic.ConvergenceRadius
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # `q`-coefficient vanishing and cusp-function growth

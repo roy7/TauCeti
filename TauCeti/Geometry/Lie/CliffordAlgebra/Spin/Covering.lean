@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
 
 /-!
 # Smooth evenly covered neighborhoods for the compact Spin projection

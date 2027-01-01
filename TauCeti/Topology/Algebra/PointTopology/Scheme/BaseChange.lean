@@ -7,8 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Scheme.OverPoints.BaseChange
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
+import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.FiberProduct
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Scheme.SectionValue
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Points of a base change

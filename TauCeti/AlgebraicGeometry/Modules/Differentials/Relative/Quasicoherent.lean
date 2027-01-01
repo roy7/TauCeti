@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
 import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
 import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # Quasi-coherence and finiteness of the relative differentials of a morphism

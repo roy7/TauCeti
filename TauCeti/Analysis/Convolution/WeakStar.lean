@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.WeakStar
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.WeakStar
 public import Mathlib.Analysis.Convolution
 import Mathlib.Topology.ContinuousMap.CocompactMap
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Convolution limits for bounded families of integrable kernels

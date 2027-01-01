@@ -6,13 +6,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Laplacian
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Distortion
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Distortion
 import TauCeti.Analysis.Calculus.BumpFunction.Semiconcavity
 import TauCeti.Analysis.Convex.UpperSupport
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Connection
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import Mathlib.Analysis.Convex.Strong.InnerProductSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Local intrinsic smoothing from upper supports

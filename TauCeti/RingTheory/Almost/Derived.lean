@@ -8,10 +8,18 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 public import Mathlib.CategoryTheory.Monoidal.Tor
-public import TauCeti.RingTheory.Almost.SerreClass
+import TauCeti.RingTheory.Almost.SerreClass
 
 import TauCeti.Algebra.Category.ModuleCat.Ext.Basic
 import TauCeti.CategoryTheory.Abelian.LeftDerived
+public import TauCeti.RingTheory.Almost.BasicSetup
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Tor and Ext of almost zero modules

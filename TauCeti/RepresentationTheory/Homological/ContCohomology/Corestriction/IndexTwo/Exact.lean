@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.IndexTwo
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.TrivialF2
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The index-two exact sequence of restriction and corestriction

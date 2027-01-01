@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Covolume
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.FlatLine.Frame
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.FlatLine.Frame
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
-public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
+import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.Analysis.Complex.Circle.Torsion
@@ -21,6 +21,15 @@ import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Integral
 import TauCeti.Geometry.Symplectic.Manifold.NeighborhoodGerm
 import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis.Pullback
 import TauCeti.Geometry.Symplectic.Manifold.Torus.Area
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Frame.Basic
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.FlatLine
+public import TauCeti.Geometry.Symplectic.Manifold.Quotient.Lattice
+public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine.ZeroSection
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The flat neighbourhood of a square-zero torus

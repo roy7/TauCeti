@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Coarea
+import TauCeti.Analysis.BoundedVariation.Coarea
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # Scalar truncation and total variation

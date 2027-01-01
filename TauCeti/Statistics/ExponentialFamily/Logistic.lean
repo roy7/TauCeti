@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Convex.Parallelepiped
-public import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
+import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
 public import TauCeti.Statistics.Learning.Risk.Basic
 
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Convex.Separation
 import TauCeti.Analysis.InnerProductSpace.OrthonormalSplitting
 import TauCeti.Combinatorics.Optimization.QuadraticBinary.Exp
 import TauCeti.MeasureTheory.Measure.Support
+public import TauCeti.Statistics.ExponentialFamily.Basic
 
 /-!
 # The logistic likelihood as a natural exponential family

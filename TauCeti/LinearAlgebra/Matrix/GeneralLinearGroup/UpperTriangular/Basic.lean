@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 -- `Matrix.GeneralLinearGroup.diagonal` supplies the diagonal section below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- The upper-unitriangular subgroup is the kernel of the diagonal projection.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
 

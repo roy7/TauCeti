@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.EvenClifford.Basic
 public import TauCeti.Data.Fin.Sum
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fermion operators from Majorana generators

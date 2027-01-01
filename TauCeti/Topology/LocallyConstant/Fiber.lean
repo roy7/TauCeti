@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sets.Compacts
-public import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Basic
 public import TauCeti.Topology.Sets.Clopens
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Fibers of a locally constant function as clopen sets

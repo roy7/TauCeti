@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
 public import TauCeti.CategoryTheory.Sites.Limits
 public import TauCeti.Topology.Sheaves.Stalks.ConstantSheaf
 public import TauCeti.Topology.Sheaves.Stalks.Pullback
+public import TauCeti.Topology.Sheaves.Functors
 
 /-!
 # Inverse images on derived categories of sheaves

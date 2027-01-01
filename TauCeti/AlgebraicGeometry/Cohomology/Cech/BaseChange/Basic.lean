@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Descent
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Linear
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.Linear
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DegreeZero
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.CategoryTheory.Limits.Lattice
 
 /-!
 # Base change for the Čech cohomology of quasi-coherent sheaves

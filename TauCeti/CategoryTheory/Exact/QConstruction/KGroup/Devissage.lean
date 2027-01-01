@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.QConstruction.Devissage
+import TauCeti.CategoryTheory.Exact.QConstruction.Devissage
 public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.SmallModel
 public import TauCeti.CategoryTheory.ObjectProperty.Small
 import Mathlib.CategoryTheory.Abelian.Transfer
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.MappingSpace
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Functor
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Dévissage for K-groups

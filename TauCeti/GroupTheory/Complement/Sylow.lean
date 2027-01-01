@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Sylow
-public import TauCeti.GroupTheory.Complement.Gaschutz
+import TauCeti.GroupTheory.Complement.Gaschutz
+public import TauCeti.GroupTheory.Complement.Local
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Sylow detection of complements

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.UnitEquation.SmallSolutions.Algebraic
+import TauCeti.NumberTheory.UnitEquation.SmallSolutions.Algebraic
 
 import TauCeti.NumberTheory.UnitEquation.Degenerate
 import TauCeti.NumberTheory.UnitEquation.PerturbedConstants
+public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
+public import TauCeti.NumberTheory.Height.ScalarSum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Subspace covers for the small-height regime of perturbed unit equations

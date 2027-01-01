@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Classification
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Classification
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.AffineD
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.AffineE6
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.AffineE7
@@ -18,6 +18,8 @@ public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Gen
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Star
 import Mathlib.Tactic.ITauto
 import Mathlib.Tactic.IntervalCases
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Classification of minimal numerical types of genus one

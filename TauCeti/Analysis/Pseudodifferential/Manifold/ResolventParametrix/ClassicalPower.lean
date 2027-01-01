@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.NegativePower
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Balakrishnan
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 
 /-!
 # The negative powers of an operator of Laplace type are chart quantizations of classical symbols

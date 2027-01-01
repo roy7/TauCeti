@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Complex
-public import TauCeti.Algebra.Star.Symmetrized
+import TauCeti.Algebra.Algebra.Complex
+import TauCeti.Algebra.Star.Symmetrized
 import TauCeti.Algebra.Star.SelfAdjoint
+public import Mathlib.Algebra.Symmetrized
+import TauCeti.Algebra.Star.SelfAdjoint.LinearMap
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Jordan star maps

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.CombinedProducts
 public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 import TauCeti.Topology.CWComplex.Classical.Image
 import TauCeti.Topology.Category.TopPair.Subspace
 

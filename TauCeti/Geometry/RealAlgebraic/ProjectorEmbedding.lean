@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
 public import TauCeti.LinearAlgebra.Projectivization.Projector
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real projective space as a compact real algebraic set of matrices

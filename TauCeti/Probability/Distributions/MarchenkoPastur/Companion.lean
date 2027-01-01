@@ -13,6 +13,8 @@ import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Real
 import TauCeti.Probability.Distributions.MarchenkoPastur.ResolventTransform
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The companion transform of the Marchenko–Pastur law

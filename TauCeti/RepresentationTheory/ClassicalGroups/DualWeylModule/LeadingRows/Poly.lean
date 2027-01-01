@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Denominator
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Denominator
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Poly
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LeadingRows.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LeadingRows.Basic
 import Mathlib.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
 

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.RimHook
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Algebra
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Algebra
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.MurnaghanNakayama
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Murnaghan–Nakayama rule in the symmetric functions

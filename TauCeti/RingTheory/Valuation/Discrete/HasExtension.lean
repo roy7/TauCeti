@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 public import TauCeti.RingTheory.Valuation.Discrete.AddVal
 public import TauCeti.RingTheory.Valuation.Discrete.Normalize
 public import TauCeti.RingTheory.Valuation.Ramification.Idx
@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Valuation.NontrivialComap
 import TauCeti.RingTheory.Valuation.Surjective
 import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.RingTheory.Valuation.ValueGroupTransport
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Extensions of rank-one discrete valuations and ramification scaling

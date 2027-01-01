@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth families of nondegenerate metrics

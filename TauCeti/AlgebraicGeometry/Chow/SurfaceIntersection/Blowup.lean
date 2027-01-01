@@ -6,15 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Picard
-public import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.CartierTwist
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Pullback
+import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.CartierTwist
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Pullback
 public import TauCeti.AlgebraicGeometry.Noetherian
 
 import TauCeti.AlgebraicGeometry.Blowup.Ample
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.IntersectionNumber.Blowup
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
+import TauCeti.AlgebraicGeometry.Blowup.Cohomology
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The exceptional summand of the surface intersection pairing

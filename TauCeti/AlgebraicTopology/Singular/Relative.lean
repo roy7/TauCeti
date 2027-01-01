@@ -9,17 +9,20 @@ public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative
 public import Mathlib.Topology.Category.TopCat.EpiMono
 public import Mathlib.Topology.Category.TopPair
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Vanishing
 public import TauCeti.AlgebraicTopology.SimplicialSet.Restrict
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
-public import TauCeti.AlgebraicTopology.Singular.Basic
-public import TauCeti.Topology.Category.TopCat.Subspace
-public import TauCeti.Topology.Category.TopCat.Opens
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.Topology.Category.TopCat.Opens
 public import TauCeti.Topology.Category.TopPair
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Excision
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Category.TopCat.Opens
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Relative singular chains

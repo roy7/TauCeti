@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ArithmeticExactSequence
-public import TauCeti.Topology.Algebra.GroupExtension.SectionClasses
+import TauCeti.Topology.Algebra.GroupExtension.SectionClasses
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Clopen
+public import TauCeti.GroupTheory.GroupExtension.NonabelianH1
 
 /-!
 # Conjugacy classes of Galois sections and the section map of rational points

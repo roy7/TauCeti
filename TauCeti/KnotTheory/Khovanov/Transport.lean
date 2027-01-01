@@ -7,6 +7,9 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.Resolution.Split
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Transport
+import TauCeti.RingTheory.PiTensorProduct.Equiv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Transport of resolution saddle maps

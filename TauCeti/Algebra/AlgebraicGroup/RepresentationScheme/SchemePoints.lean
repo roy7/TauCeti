@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 public import TauCeti.Algebra.AlgebraicGroup.RepresentationScheme.Basic
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Points of the representation scheme with values in a scheme

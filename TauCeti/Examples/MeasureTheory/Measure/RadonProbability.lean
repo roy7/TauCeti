@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.RadonProbability.Barycenter
+import TauCeti.MeasureTheory.Measure.RadonProbability.Barycenter
+public import TauCeti.MeasureTheory.Measure.RadonProbability.Basic
 
 /-!
 # Worked examples: Radon probabilities on two points

@@ -11,6 +11,8 @@ import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
 import TauCeti.AlgebraicTopology.Sphere.PointedMap
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Geometry.Manifold.InvarianceOfDomain
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # Self-maps of a sphere of degree zero

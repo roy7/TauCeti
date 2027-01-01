@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
+import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.Boundary
@@ -15,6 +15,11 @@ import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Analysis.Sobolev.WeakDeriv.Removable
 import TauCeti.MeasureTheory.Integral.NormRpow
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.PointwiseDecay
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Removal of a finite-energy boundary puncture

@@ -5,16 +5,22 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.LaplacianEvolution
-public import TauCeti.Geometry.RicciFlow.GradientEvolution
+import TauCeti.Geometry.RicciFlow.LaplacianEvolution
+import TauCeti.Geometry.RicciFlow.GradientEvolution
 public import TauCeti.Geometry.RicciFlow.Soliton.Basic
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Bilinear
 import TauCeti.Data.Matrix.EntrySum
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Bochner.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Family
-import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
 import TauCeti.Geometry.RicciFlow.Scalar.Evolution
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Variation
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Trace
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pointwise entropy and gradient Ricci solitons

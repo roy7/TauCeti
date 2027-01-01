@@ -7,6 +7,11 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.Label
 import TauCeti.GroupTheory.GroupAction.Orbit.Finsum
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The newspace named by a label prefix

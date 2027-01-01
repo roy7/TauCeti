@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.Unipotent.PowerOrder
+import TauCeti.RepresentationTheory.Unipotent.PowerOrder
 -- Non-public: `IsPGroup.exists_pow_pow_eq_one_map` gives the `p`-group forms of the results.
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
 import TauCeti.RepresentationTheory.Intertwining.Unipotent
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Semisimple unipotent representations are trivial

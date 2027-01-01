@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Collection
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Truth
+import TauCeti.ModelTheory.SetTheory.Collection
+import TauCeti.SetTheory.Forcing.CodedPreorder.Truth
+import TauCeti.SetTheory.Forcing.CodedPreorder.Forces
+public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
+public import TauCeti.SetTheory.Forcing.CodedPreorder.Generic
+public import TauCeti.SetTheory.Forcing.PName.Extension
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.ModelTheory.Semantics
 
 /-!
 # Collection and Replacement in the generic extension

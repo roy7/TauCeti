@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Convex.Basic
-public import TauCeti.Combinatorics.Graph.Serre.Dist
+import TauCeti.Combinatorics.Graph.Serre.Dist
 public import Mathlib.Data.Finset.Insert
 
 /-!

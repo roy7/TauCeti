@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Class data for finite cyclic groups

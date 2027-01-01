@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
 public import Mathlib.Probability.Independence.Conditional
 import TauCeti.Probability.Independence.Conditional
 import TauCeti.Data.Set.Infinite
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # Local conditional independence of finite array blocks

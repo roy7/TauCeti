@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.Combinatorics.ElectricalNetwork.BurtonPemantle
+import TauCeti.Combinatorics.ElectricalNetwork.BurtonPemantle
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TransferCurrent
+public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The transfer-current theorem on small networks

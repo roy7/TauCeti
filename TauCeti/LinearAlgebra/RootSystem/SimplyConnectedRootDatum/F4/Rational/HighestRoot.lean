@@ -7,11 +7,16 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.DualCoxeterNumber
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Short
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Rational.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Rational.Basic
 import TauCeti.LinearAlgebra.RootSystem.HighestRoot.CoxeterNumber
 import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Recognition
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.HighestRoot
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
+import Mathlib.Algebra.Order.Star.Rat
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The highest root, the highest short root and the lacing number of `F₄`

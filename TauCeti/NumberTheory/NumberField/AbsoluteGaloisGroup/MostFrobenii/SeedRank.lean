@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Density
-public import TauCeti.RepresentationTheory.Continuous.KillingPolynomials
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Density
+import TauCeti.RepresentationTheory.Continuous.KillingPolynomials
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Basic
+public import TauCeti.Combinatorics.Additive.FreeIntegers
+public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Rank and characteristic polynomials from most Frobenii

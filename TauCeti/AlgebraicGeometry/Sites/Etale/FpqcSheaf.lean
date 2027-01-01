@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.PiXEqLocus
-public import TauCeti.CategoryTheory.Comma.Over.LeftPullback
+import TauCeti.AlgebraicGeometry.Sites.Etale.PiXEqLocus
+import TauCeti.CategoryTheory.Comma.Over.LeftPullback
 
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.Sites.Etale.BigComparison
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # `π_X⁻¹ F` is an fpqc sheaf

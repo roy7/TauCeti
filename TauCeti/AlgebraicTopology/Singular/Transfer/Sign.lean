@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Permutation
 public import TauCeti.AlgebraicTopology.Singular.Transfer.PermutationLocalSystem
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Singular homology of a double cover and the sign local system

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Defs
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Basic
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.DG.Module.Defs
 
 /-!
 # The differential on a balanced tensor product of DG modules

@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Persistence.Sublevel
 public import TauCeti.Topology.MetricSpace.Reach
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.Topology.Homotopy.DeformationRetract
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Offsets below the reach

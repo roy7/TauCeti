@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Completion
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
-public import TauCeti.FieldTheory.Galois.AxSen
-public import TauCeti.NumberTheory.Padics.Complex.Basic
-public import TauCeti.RingTheory.Huber.Normed
+import TauCeti.Analysis.Normed.Algebra.Completion
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.FieldTheory.Galois.AxSen
+import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Huber.Normed
 import TauCeti.FieldTheory.Galois.IsometricAction
 import TauCeti.FieldTheory.IsAlgClosed.ULift
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
+public import TauCeti.RingTheory.Huber.PowerBounded
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.Topology.Algebra.UniformRing
+public import Mathlib.FieldTheory.KrullTopology
 
 /-!
 # Comparing a completed algebraic closure with the p-adic complex numbers

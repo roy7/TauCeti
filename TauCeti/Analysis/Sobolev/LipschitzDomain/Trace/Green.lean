@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Simplex
+import TauCeti.Analysis.BoundedVariation.Simplex
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
-public import TauCeti.Analysis.Sobolev.Trace.Green
+import TauCeti.Analysis.Sobolev.Trace.Green
 public import TauCeti.Analysis.Sobolev.Wkp.Laplacian
 import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
 import TauCeti.Analysis.BoundedVariation.LipschitzDomain.Perimeter
@@ -24,6 +24,10 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import TauCeti.Analysis.Sobolev.W1p.IntegrationByParts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Green's formula on a simplex for Sobolev functions

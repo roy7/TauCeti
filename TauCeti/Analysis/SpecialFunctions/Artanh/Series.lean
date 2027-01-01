@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Artanh
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import Mathlib.RingTheory.PowerSeries.Trunc
-import Mathlib.RingTheory.PowerSeries.Expand
+public import Mathlib.RingTheory.PowerSeries.Expand
 import TauCeti.Analysis.Asymptotics.TruncatedPowerSeries
 import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.RingTheory.PowerSeries.Kaluza
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The power series of `artanh x` and of `x / artanh x`

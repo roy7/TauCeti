@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.FiniteHolomorphicMap
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Cusp
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Cusp
 public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
 public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Integral
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The level-one modular function field is `ℚ(j)` over the rationals

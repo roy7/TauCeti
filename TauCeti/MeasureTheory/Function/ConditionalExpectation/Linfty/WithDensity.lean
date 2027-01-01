@@ -7,8 +7,8 @@ module
 
 public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Linfty.Basic
 public import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.MeasureTheory.Measure.WithDensity.Trim
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity.Trim
 
 /-!
 # The conditional expectation on `L∞` under a change of density

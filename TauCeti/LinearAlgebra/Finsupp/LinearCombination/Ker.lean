@@ -24,6 +24,7 @@ import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.RingTheory.TensorProduct.BaseChange.Kernel
+import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 
 /-!
 # Kernels of finite linear combinations

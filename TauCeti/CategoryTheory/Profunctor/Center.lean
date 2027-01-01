@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.CategoryTheory.Center.Basic
 public import Mathlib.CategoryTheory.Profunctor.Basic
+public import Mathlib.CategoryTheory.Center.Basic
+public import Mathlib.CategoryTheory.SingleObj
+public import Mathlib.GroupTheory.Submonoid.Center
 
 /-!
 # Centers and endomorphisms of identity profunctors

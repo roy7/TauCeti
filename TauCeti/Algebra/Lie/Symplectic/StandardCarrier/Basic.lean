@@ -9,12 +9,19 @@ public import Mathlib.Algebra.Lie.Classical
 public import Mathlib.Algebra.Lie.Sl2
 public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 public import TauCeti.Algebra.Lie.Presentation.Serre
-public import TauCeti.Algebra.Lie.Symplectic.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CoordinateLattice
-public import TauCeti.Algebra.Lie.UniversalEnveloping.MatrixRepresentation
+import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CoordinateLattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.MatrixRepresentation
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Datum
 import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
 import TauCeti.Algebra.Lie.Sl2.WeightString
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
+import TauCeti.Algebra.Lie.Matrix.Single
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Data.Fin.Basic
 
 /-!
 # Type-C standard generators and full-weight lattice

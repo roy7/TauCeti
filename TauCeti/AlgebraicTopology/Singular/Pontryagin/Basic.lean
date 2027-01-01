@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.CrossProduct
-public import TauCeti.Topology.Category.TopCat.MonObj
+import TauCeti.Topology.Category.TopCat.MonObj
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The Pontryagin product in singular homology

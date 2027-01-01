@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Localization.FractionRing
+import TauCeti.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.Localization.LocalizationLocalization
 
 /-!
 # The localization away from a non-zero-divisor, inside a fraction ring

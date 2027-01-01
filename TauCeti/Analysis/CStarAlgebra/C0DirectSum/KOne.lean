@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.C0DirectSum
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.PointNorm
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.PointNorm
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Orthogonal
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K₁` of `c₀` direct sums

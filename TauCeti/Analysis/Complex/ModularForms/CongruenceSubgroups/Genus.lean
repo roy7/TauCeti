@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Signature
-public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Degree
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Signature
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Degree
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Count
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Zero
 import Mathlib.Tactic.NormNum.Prime
@@ -18,6 +18,14 @@ import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Gamma1
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Basic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.One
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.RamificationDegree
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import TauCeti.NumberTheory.LegendreSymbol.QuadraticCongruence
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The genus formula for modular curves

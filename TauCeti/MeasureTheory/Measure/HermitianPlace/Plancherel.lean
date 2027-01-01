@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Integral.SchurTest
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.FiniteProduct
 import TauCeti.Probability.Kernel.Composition.IntegralCompProd
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 
 /-!
 # Plancherel's inequality at a place

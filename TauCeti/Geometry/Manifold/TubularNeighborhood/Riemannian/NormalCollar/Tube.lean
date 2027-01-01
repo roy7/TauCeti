@@ -6,10 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.LevelSet
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.LevelSet
 import TauCeti.Geometry.Manifold.ContMDiffMap.Radius
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.RegularValue
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.LevelSet
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Along
+public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Topology.OpenPartialHomeomorph.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Module.Normalize
 
 /-!
 # Normal tubes of a hypersurface

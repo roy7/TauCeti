@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.DecompositionRestrict
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.DecompositionRestrict
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
 public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Frobenius
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The local Artin symbols of a number field in a finite Galois extension

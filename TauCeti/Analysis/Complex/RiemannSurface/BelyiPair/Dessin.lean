@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Automorphism
 public import TauCeti.Combinatorics.RibbonGraph.Regular
+import TauCeti.Combinatorics.RibbonGraph.Classification
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Automorphism, deck, and regularity comparisons for analytic Belyi pairs and dessins

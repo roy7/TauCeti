@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.PUnit
 public import TauCeti.CategoryTheory.DoubleCategory.CommutativeSquares
 public import TauCeti.CategoryTheory.DoubleCategory.Functor
+public import Mathlib.Tactic.ToAdditive
 
 /-!
 # The terminal strict double category

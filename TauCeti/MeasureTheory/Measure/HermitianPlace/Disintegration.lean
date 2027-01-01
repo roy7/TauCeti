@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Disintegration.Sum
+import TauCeti.MeasureTheory.Measure.Disintegration.Sum
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Basic
+public import Mathlib.Probability.Kernel.Defs
 
 /-!
 # Skew-adjoint indices and fiber-convolution symmetry at a place

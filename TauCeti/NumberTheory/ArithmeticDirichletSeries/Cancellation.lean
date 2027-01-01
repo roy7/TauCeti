@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.HalfPlane.Identity
+import TauCeti.Analysis.Complex.HalfPlane.Identity
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.AbelSummation
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Restrict
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
-public import TauCeti.NumberTheory.LSeries.SumCoeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Restrict
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
+import TauCeti.NumberTheory.LSeries.SumCoeff
+import TauCeti.NumberTheory.LSeries.Twist
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # Cancellation in ideal partial sums and the continued L-function of a weight

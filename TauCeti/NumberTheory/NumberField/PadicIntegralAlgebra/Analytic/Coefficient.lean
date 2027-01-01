@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Analytic
+import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Analytic
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Analytic
+public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Uniform
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform.OrderedCoordinates
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weights as analytic coefficients on the principal units

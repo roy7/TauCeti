@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Distribution.Sobolev
 public import Mathlib.Analysis.Distribution.Support
 public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Enlarged
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.Kernel
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Kernel
 public import TauCeti.Analysis.Distribution.TemperedDistribution.ChangeOfVariables
 public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
@@ -24,6 +24,7 @@ import TauCeti.Analysis.Fourier.LittlewoodPaley
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
 import TauCeti.MeasureTheory.Function.Lp.Star
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import TauCeti.Analysis.Distribution.SchwartzSpace.LittlewoodPaley
 
 /-!
 # The inhomogeneous Littlewood–Paley decomposition of a tempered distribution

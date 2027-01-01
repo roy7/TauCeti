@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Basepoint change and the pullback of DG local systems along arbitrary maps

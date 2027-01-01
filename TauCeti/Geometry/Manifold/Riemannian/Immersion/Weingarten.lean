@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Metric
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The Weingarten equation for an immersion into a Riemannian manifold

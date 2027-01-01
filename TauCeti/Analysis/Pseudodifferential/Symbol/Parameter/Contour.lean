@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.ParametricIntegral
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Evaluation
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Map
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Map
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod

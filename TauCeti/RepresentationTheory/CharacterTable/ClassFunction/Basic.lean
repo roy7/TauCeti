@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Group.ConjFinite
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Class functions

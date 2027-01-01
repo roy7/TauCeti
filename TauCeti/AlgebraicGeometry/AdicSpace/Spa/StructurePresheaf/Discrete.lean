@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Discrete
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.IsSheafFor
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.KanExtension
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Discrete
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.IsSheafFor
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.KanExtension
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SheafyRing
 
 import TauCeti.RingTheory.Localization.Away.Gluing
 import TauCeti.Topology.Category.TopCommRingCat.Sheaf
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Discrete
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Discrete
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Discrete Huber pairs are sheafy

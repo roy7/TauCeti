@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
-public import TauCeti.KnotTheory.Khovanov.Resolution.Support
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
+import TauCeti.KnotTheory.Khovanov.Resolution.Support
+public import TauCeti.KnotTheory.Khovanov.Resolution.Cube
+public import TauCeti.Algebra.Homology.Embedding.Add
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The normalized Khovanov complex

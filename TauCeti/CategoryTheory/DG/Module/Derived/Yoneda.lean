@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.DG.Module.Derived.Basic
 public import TauCeti.CategoryTheory.DG.Yoneda
-public import TauCeti.CategoryTheory.Localization.Bousfield.Colocal
+import TauCeti.CategoryTheory.Localization.Bousfield.Colocal
+public import Mathlib.CategoryTheory.ObjectProperty.Local
 
 /-!
 # Derived DG Yoneda

@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Basic
 public import TauCeti.Geometry.Manifold.Groupoid.WeightedIntegral.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Orientation.Pullback
 public import TauCeti.Geometry.Manifold.Orientation.Quotient
 import Mathlib.Topology.Algebra.ProperAction.CompactlyGenerated
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.DifferentialForm.Support
 import TauCeti.Geometry.Manifold.Groupoid.Cutoff
 import TauCeti.Topology.Compactness.LocallyCompact
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import Mathlib.Topology.Metrizable.Urysohn
 
 /-!
 # Weighted integrals over groupoids presenting a manifold

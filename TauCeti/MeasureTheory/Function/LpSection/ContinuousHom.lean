@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.VectorBundle.Hom
 public import TauCeti.MeasureTheory.Function.LpSection.Basic
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.MeasureTheory.Function.LpSection.BundleMap
 import TauCeti.Topology.VectorBundle.BundleMap.Hom
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian.OpNorm

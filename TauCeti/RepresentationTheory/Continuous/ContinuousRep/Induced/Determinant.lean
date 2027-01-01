@@ -7,11 +7,13 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Induced.Basic
 public import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
-public import TauCeti.RepresentationTheory.Induction.Determinant.Basic
+import TauCeti.RepresentationTheory.Induction.Determinant.Basic
 
 import TauCeti.GroupTheory.Transfer.Basic
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Induced.Coinduced
+public import TauCeti.GroupTheory.Index.Indicator
+public import Mathlib.GroupTheory.Transfer
 
 /-!
 # The determinant of a continuously induced representation

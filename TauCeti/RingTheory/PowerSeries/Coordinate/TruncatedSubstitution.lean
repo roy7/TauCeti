@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.Coordinate.Jet
-public import TauCeti.RingTheory.PowerSeries.Jet.Basic
+import TauCeti.RingTheory.PowerSeries.Jet.Basic
 public import Mathlib.RingTheory.Nilpotent.Defs
 import TauCeti.RingTheory.Polynomial.Truncated.Basic
-public import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Substitution automorphisms of truncated polynomial algebras

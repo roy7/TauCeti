@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
 public import TauCeti.Geometry.Diffeomorphism.Holder
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
 /-!
 # A smooth circle diffeomorphism in every Hölder diffeomorphism group

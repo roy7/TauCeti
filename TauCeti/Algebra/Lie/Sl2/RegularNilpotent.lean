@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Borel
-public import TauCeti.Algebra.Lie.Sl2.Principal
+import TauCeti.Algebra.Lie.Sl2.Borel
+import TauCeti.Algebra.Lie.Sl2.Principal
 import Mathlib.Algebra.CharZero.Infinite
+public import TauCeti.Algebra.Lie.AdjointAction.Regular
+public import TauCeti.Algebra.Lie.Weights.Borel
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Density of the regular nilpotent elements

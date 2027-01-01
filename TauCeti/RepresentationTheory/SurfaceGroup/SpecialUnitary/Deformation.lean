@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Coboundary
 public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.Linearization
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
+public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary
 
 /-!
 # The deformation complex of the commutator relation in `SU(r)`

@@ -9,6 +9,10 @@ public import TauCeti.Examples.Probability.CentralLimitTheorem.SlowVariation
 public import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.SecondMoment
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.ConvergenceOfTypes
+public import Mathlib.Basic.Real.Basic
+import TauCeti.Probability.CentralLimitTheorem.SlowVariation
+import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 
 /-!
 # Norming constants and the second moment: examples

@@ -7,6 +7,36 @@ module
 
 import Mathlib.Algebra.Colimit.Ring
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.DirectLimit
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.DirectLimit
+import TauCeti.RingTheory.IntegralClosure.DirectLimit
+import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
+import TauCeti.RingTheory.Localization.Completion
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.OfDirected
+import TauCeti.RingTheory.Huber.Continuous.OfCofinal
+import TauCeti.RingTheory.Huber.Continuous.Valuation
+import TauCeti.RingTheory.Valuation.ValuativeRel.Comap
+import TauCeti.RingTheory.Valuation.ValuativeRel.Localization
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.Algebra.Order.Group.Subgroup
+import TauCeti.Algebra.Group.Submonoid.Membership
+import TauCeti.RingTheory.Perfection
+import TauCeti.Algebra.CharP.LocalRing
+import TauCeti.Topology.Algebra.Group.DenseRange
+import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.RingTheory.Valuation.ValueGroupTransport
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Checks for the adic spectrum of a directed colimit

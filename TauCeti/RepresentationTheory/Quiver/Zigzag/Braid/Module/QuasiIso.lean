@@ -7,10 +7,15 @@ module
 
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.CategoryTheory.Localization.LocalizerMorphism
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.Exactness
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.Support
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.Exactness
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.Support
 import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+public import Mathlib.Algebra.Homology.Bifunctor
+import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
 
 /-!
 # Quasi-isomorphisms under the two zigzag braid tensor actions

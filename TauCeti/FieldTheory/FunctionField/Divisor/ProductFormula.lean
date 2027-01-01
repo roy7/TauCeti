@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Place
-public import TauCeti.AlgebraicGeometry.WeilDivisor.PicZeroQuotient
+import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
+import TauCeti.FieldTheory.FunctionField.AffineModel.Place
+import TauCeti.AlgebraicGeometry.WeilDivisor.PicZeroQuotient
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
 import TauCeti.Algebra.Group.Hom.Int
 import TauCeti.Data.Nat.MulSucc
 import TauCeti.RingTheory.Algebraic.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The product formula for algebraic function fields

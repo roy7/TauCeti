@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Adjunction.Mates
 public import TauCeti.Algebra.Category.ModuleCat.CoextendScalars
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.RestrictScalars
 public import TauCeti.AlgebraicGeometry.Modules.Derived.PushforwardRightAdjoint
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
+public import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-!
 # The right adjoint of total direct image along a morphism of affine schemes

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.PrincipalSymbol
 import Mathlib.Analysis.Normed.Module.DoubleDual
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Averaging keeps closeness to an invariant family

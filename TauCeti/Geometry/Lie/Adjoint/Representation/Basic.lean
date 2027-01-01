@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Derivation
-public import TauCeti.Geometry.Lie.Adjoint.Smooth
-public import TauCeti.RepresentationTheory.Continuous.Transport
+import TauCeti.Geometry.Lie.Adjoint.Smooth
+import TauCeti.RepresentationTheory.Continuous.Transport
 public import TauCeti.Topology.Algebra.Lie.Automorphism
 import TauCeti.RepresentationTheory.Continuous.Basic
+public import Mathlib.RepresentationTheory.Continuous.Basic
 
 /-!
 # The group adjoint representation

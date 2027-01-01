@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.Algebra.Ring.Action.Invariant
 public import TauCeti.LinearAlgebra.RootSystem.Flip
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Alternating
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.GroupAlgebra
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
 
 /-!
 # Weyl-invariant elements of the group algebra of a weight space

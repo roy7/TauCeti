@@ -8,10 +8,11 @@ module
 public import Mathlib.NumberTheory.NumberField.Ideal.Basic
 public import Mathlib.RingTheory.Frobenius
 public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 
 /-!
 # The arithmetic Frobenius on roots of unity

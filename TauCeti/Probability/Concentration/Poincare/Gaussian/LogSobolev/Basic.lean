@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Entropy.Basic
+import TauCeti.MeasureTheory.Integral.Entropy.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Probability.Concentration.Poincare.CompactSupport
+import TauCeti.Probability.Concentration.Poincare.CompactSupport
 import TauCeti.Probability.Concentration.Poincare.Transport
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
@@ -19,6 +19,9 @@ import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Probability.HasLaw
+public import TauCeti.Probability.Concentration.Poincare.LogSobolev
+import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.Gaussian.Symmetry
 
 /-!
 # The scalar Gaussian logarithmic Sobolev inequality

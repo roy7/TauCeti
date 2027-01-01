@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Index.DedekindCubic.RingOfIntegers
-public import TauCeti.NumberTheory.NumberField.Index.CommonIndexDivisor
+import TauCeti.NumberTheory.NumberField.Index.DedekindCubic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Index.CommonIndexDivisor
 public import TauCeti.NumberTheory.NumberField.Monogenic
 public import Mathlib.RingTheory.DedekindDomain.Factorization
 import Mathlib.RingTheory.Ideal.Int
 import Mathlib.Tactic.LinearCombination
 import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.NumberTheory.RamificationInertia.Tower
+public import TauCeti.NumberTheory.NumberField.Index.DedekindCubic.Basic
 
 /-!
 # The primes above `2` in Dedekind's cubic field

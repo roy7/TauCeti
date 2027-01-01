@@ -6,7 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Splitting.ParallelGradient
-public import TauCeti.Geometry.Manifold.Riemannian.Bochner.Vanishing
+import TauCeti.Geometry.Manifold.Riemannian.Bochner.Vanishing
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Splitting by a smooth harmonic function

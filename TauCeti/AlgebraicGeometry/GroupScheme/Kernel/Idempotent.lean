@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Algebra.Group.Idempotent
 public import Mathlib.CategoryTheory.Retract
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+public import Mathlib.CategoryTheory.Monoidal.CommGrp_
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
+public import Mathlib.AlgebraicGeometry.Limits
 
 /-!
 # The kernel of `1 - e` for an idempotent endomorphism `e` of a commutative group scheme

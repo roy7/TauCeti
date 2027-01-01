@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Conformal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Conformal.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+public import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rotationally symmetric conformal metrics on the closed unit ball

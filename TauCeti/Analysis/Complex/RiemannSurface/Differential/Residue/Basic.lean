@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Divisor
-public import TauCeti.Analysis.Contour.Residue.ChangeOfVariables
+import TauCeti.Analysis.Contour.Residue.ChangeOfVariables
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Analysis.Contour.Residue.LogDeriv
+public import TauCeti.Analysis.Contour.Residue.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The residue of a `1`-form

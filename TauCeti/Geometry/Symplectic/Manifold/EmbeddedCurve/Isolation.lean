@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.IncidenceSign
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Immersion
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Coincidence
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Isolation.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isolation of embedded pseudoholomorphic curves through points

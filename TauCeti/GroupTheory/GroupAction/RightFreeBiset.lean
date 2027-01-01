@@ -9,13 +9,15 @@ public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.GroupTheory.Index
 public import TauCeti.Algebra.Group.Action.Opposite
 public import TauCeti.GroupTheory.GroupAction.BisetProduct
-public import TauCeti.GroupTheory.GroupAction.Quotient.Equiv
+import TauCeti.GroupTheory.GroupAction.Quotient.Equiv
 public import TauCeti.GroupTheory.Subgroup.PartialGraph
 public import TauCeti.GroupTheory.Subgroup.RightMulAction
 import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
-import TauCeti.GroupTheory.GroupAction.Transitive
+public import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Transitive right-free bisets

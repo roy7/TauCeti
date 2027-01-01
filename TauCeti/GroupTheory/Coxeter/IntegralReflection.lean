@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.DeformedReflection
 public import TauCeti.GroupTheory.Coxeter.Geometric.Integral
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral reflections of a graph

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Congr
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Congr
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Flow
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a member of the associativity family

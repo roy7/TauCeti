@@ -10,6 +10,11 @@ public import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
 public import TauCeti.Probability.Exchangeability.RelationalLaw.Basic
 -- Non-public: `measure_ext_of_map_restrict_val`, the window determination of laws on `ℕ`.
 import TauCeti.MeasureTheory.Measure.RelationalConfiguration
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Exchangeable graph laws as exchangeable relational laws

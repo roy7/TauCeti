@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Homotopy
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Subdivision.Basic
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Functoriality
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Barycentric subdivision of locally finite chains with local coefficients

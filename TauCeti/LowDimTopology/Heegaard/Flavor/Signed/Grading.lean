@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Signed.LongExactSequence
-public import TauCeti.LowDimTopology.Heegaard.Grading
+import TauCeti.LowDimTopology.Heegaard.Grading
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.LowDimTopology.Heegaard.Flavor.GradedLongExactSequence
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Maslov grading of the integral Heegaard Floer complexes

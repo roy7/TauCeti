@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.QuantifierElimination.Models
+import TauCeti.ModelTheory.QuantifierElimination.Models
 import TauCeti.ModelTheory.Satisfiability
+public import TauCeti.ModelTheory.QuantifierElimination
+import TauCeti.ModelTheory.Complexity
 
 /-!
 # Embedding criteria for quantifier elimination

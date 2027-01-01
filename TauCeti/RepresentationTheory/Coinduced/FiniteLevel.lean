@@ -6,10 +6,13 @@ Authors: Codex
 module
 
 public import Mathlib.GroupTheory.DoubleCoset
-public import TauCeti.RepresentationTheory.Coinduced.Level
+import TauCeti.RepresentationTheory.Coinduced.Level
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.RingTheory.Noetherian.Defs
 import Mathlib.RingTheory.Noetherian.Basic
+public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Finite character levels in coinduced representations

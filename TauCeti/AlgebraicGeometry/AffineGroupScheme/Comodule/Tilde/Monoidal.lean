@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Tilde.Representation
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Tilde.Tensor
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Representation
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Tilde.Tensor
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Representation
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Quasicoherent
 public import TauCeti.Algebra.Coalgebra.Comodule.ForgetMonoidal
+public import TauCeti.CategoryTheory.Sites.Descent.Representation.Monoidal
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Monoidal
 
 /-!
 # The representation on `V~` of a tensor product of comodules

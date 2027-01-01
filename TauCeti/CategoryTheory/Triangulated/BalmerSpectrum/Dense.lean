@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Braided
+import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Braided
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Map
-public import TauCeti.CategoryTheory.Triangulated.Karoubi.Monoidal
+import TauCeti.CategoryTheory.Triangulated.Karoubi.Monoidal
 import TauCeti.CategoryTheory.ObjectProperty.Map
 import TauCeti.CategoryTheory.Triangulated.Dense
 import TauCeti.CategoryTheory.Triangulated.ThickTensor.Dense
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Basic
+public import TauCeti.CategoryTheory.Triangulated.Karoubi.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The Balmer spectrum of a dense subcategory and of the idempotent completion

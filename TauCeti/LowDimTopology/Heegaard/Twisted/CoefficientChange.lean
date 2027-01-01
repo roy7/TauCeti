@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Bockstein.Tor
+import TauCeti.Algebra.Homology.SquareZero.Bockstein.Tor
 public import TauCeti.Algebra.MonoidAlgebra.Basic
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
 public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Group.UniqueProds.Submonoid
 public import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.LinearAlgebra.Finsupp.MapRange
+public import TauCeti.RingTheory.Regular.Tor
 
 /-!
 # Changing the coefficients of the twisted hat complex to `𝔽₂`

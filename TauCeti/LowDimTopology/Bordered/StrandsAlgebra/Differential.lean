@@ -10,6 +10,8 @@ public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Resolution
 import Mathlib.Algebra.CharP.Two
 import TauCeti.Order.MinMax
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The differential of the strands algebra

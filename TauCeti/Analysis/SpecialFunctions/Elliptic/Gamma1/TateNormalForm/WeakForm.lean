@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateNormalForm
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateNormalForm
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.WeakForm
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.DivisionValues.WeakForm
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Pointed
+import TauCeti.NumberTheory.ModularForms.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TateNormalForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Tate normal form coefficients are weak forms

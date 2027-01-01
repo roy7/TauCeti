@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
-public import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
 
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The geometric convention for real Clifford actions

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.InternalHom
+import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
 
 /-!
 # Weak homotopy equivalences of simplicial sets

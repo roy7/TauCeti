@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Finsupp.Transpose
+import TauCeti.LinearAlgebra.Finsupp.Transpose
 public import TauCeti.LowDimTopology.Heegaard.Flavor.GradedLongExactSequence
-public import TauCeti.LowDimTopology.Heegaard.Grading
-public import TauCeti.LowDimTopology.Heegaard.StableInvariant
-public import TauCeti.LowDimTopology.Heegaard.Swap.Basic
+import TauCeti.LowDimTopology.Heegaard.Grading
+import TauCeti.LowDimTopology.Heegaard.StableInvariant
+import TauCeti.LowDimTopology.Heegaard.Swap.Basic
 import TauCeti.Algebra.Module.GradedModule.Transpose
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The chain complexes of the diagram of `-Y`

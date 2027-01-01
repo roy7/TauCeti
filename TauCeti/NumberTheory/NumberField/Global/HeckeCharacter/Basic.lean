@@ -7,9 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Basic
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
 
 /-!
 # Hecke characters

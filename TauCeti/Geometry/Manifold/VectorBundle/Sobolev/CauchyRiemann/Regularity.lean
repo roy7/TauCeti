@@ -12,6 +12,8 @@ import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.Basi
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothRange
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regularity of the kernel and cokernel of smooth real Cauchy–Riemann operators

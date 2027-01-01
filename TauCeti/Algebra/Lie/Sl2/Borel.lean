@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
+import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
 public import TauCeti.Algebra.Lie.Weights.Borel
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.Sl2.Spectrum

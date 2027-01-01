@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-public import TauCeti.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.Analysis.Normed.Lp.PiLp.Topology
+import TauCeti.Analysis.Normed.Lp.MeasurableSpace
+import TauCeti.Analysis.Normed.Lp.PiLp.Topology
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Measures on `L^p` products

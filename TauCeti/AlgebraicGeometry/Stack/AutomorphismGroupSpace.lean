@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Over
-public import TauCeti.AlgebraicGeometry.Stack.Inertia
+import TauCeti.AlgebraicGeometry.Stack.Inertia
 public import TauCeti.AlgebraicGeometry.Stack.Monomorphism
-public import TauCeti.AlgebraicGeometry.Stack.Yoneda
+import TauCeti.AlgebraicGeometry.Stack.Yoneda
 public import TauCeti.CategoryTheory.Sites.Descent.AutomorphismGroup.Functoriality
-public import TauCeti.CategoryTheory.Sites.Descent.Discrete.StrongTrans
+import TauCeti.CategoryTheory.Sites.Descent.Discrete.StrongTrans
 public import TauCeti.CategoryTheory.Sites.Over.Sigma.Restrict
+public import TauCeti.CategoryTheory.Sites.Descent.Yoneda
 
 /-!
 # The automorphism group space of an object of a stack

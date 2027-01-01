@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Galois
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pure semilinear actions of the real Weil group

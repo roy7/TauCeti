@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Naturality
-import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Naturality
+public import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Composition
 
 /-!
 # Canonical metric transports between `i`-invariant metrics

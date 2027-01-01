@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Extension.Presentation.Basic
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.Algebra.Algebra.Hom
+import TauCeti.Algebra.Algebra.Hom
 import Mathlib.RingTheory.Localization.Algebra
 import Mathlib.RingTheory.SurjectiveOnStalks
 

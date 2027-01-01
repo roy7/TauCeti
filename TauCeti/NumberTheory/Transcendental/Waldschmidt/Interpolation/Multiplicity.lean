@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Derivation.FormalFlow
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.LinearAlgebra.End.Aeval
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Directional multiplicities at Waldschmidt grid points

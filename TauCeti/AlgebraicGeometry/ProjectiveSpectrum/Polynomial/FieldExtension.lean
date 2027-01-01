@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ZeroLocus
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.CoefficientMap
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Scalar extension of projective zero loci

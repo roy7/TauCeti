@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.DiracProba
-public import TauCeti.MeasureTheory.Measure.Measurability
-public import TauCeti.Probability.Exchangeability.MixedMarkovChain
+import TauCeti.MeasureTheory.Measure.Measurability
+import TauCeti.Probability.Exchangeability.MixedMarkovChain
 public import TauCeti.Probability.Exchangeability.RowExchangeable
-public import TauCeti.Probability.Process.SuccessorArray
+import TauCeti.Probability.Process.SuccessorArray
+public import TauCeti.Probability.Process.MixedMarkovChain
+public import TauCeti.Combinatorics.Enumerative.SuccessorArray
 
 /-!
 # From a row exchangeable successor array back to a mixture of Markov chains

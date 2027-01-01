@@ -11,6 +11,8 @@ import Mathlib.MeasureTheory.Integral.PeakFunction
 import TauCeti.Analysis.Normed.Module.ModulusOfContinuity
 import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Probability.Distributions.Cauchy.Continuity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Cauchy densities as an approximate identity

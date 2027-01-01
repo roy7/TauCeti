@@ -7,10 +7,15 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.WeilGroup.Transition
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Shift
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
 import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Invariance
 import TauCeti.Topology.Instances.NNReal
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compatibility
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The norm of the relative global Weil group

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
-public import TauCeti.Topology.Homotopy.HurewiczFibration.Universe
+import TauCeti.Topology.Homotopy.HurewiczFibration.Universe
 public import TauCeti.Topology.Homotopy.MappingPath.Fiber
-public import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
-public import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
+import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 
 /-!
 # Fibrewise weak homotopy equivalences between Hurewicz fibrations

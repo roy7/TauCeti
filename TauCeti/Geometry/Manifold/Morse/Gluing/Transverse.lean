@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
 import TauCeti.Geometry.Manifold.Morse.Gluing.EntranceGraph
 import TauCeti.Algebra.Order.Ring.Basic
 import TauCeti.Analysis.Calculus.Morse.Gluing.Centre
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Data.Set.Function
+import TauCeti.Geometry.Manifold.Morse.Gluing.BoxCrossing
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
+import TauCeti.Geometry.Manifold.Morse.Stable.Gluing
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import TauCeti.Geometry.Manifold.TransverseDisc
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Half-open gluing charts into a transverse set

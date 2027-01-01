@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import TauCeti.GroupTheory.QuotientGroup.Prod
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Quotient
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import Mathlib.Topology.Covering.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Quotients of a product of topological groups by a discrete subgroup

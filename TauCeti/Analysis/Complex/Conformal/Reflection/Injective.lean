@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
-public import TauCeti.Analysis.Complex.Conformal.Biholomorph
+import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+import TauCeti.Analysis.Complex.Conformal.Biholomorph
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
+public import Mathlib.Analysis.Calculus.Conformal.NormedSpace
+public import TauCeti.Analysis.Complex.Conformal.Reflection.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Schwarz reflection of a conformal map is conformal

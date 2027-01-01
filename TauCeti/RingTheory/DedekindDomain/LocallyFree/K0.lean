@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.ClassGroup.Localization
+import TauCeti.RingTheory.ClassGroup.Localization
 public import TauCeti.RingTheory.DedekindDomain.LocallyFree.IdealClass
 public import Mathlib.GroupTheory.Torsion
 -- Proof-only: localizations are flat; torsion-free modules over a Dedekind domain are flat, so
@@ -20,6 +20,8 @@ import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.RingTheory.DedekindDomain.Localization.Basic
+public import TauCeti.RingTheory.ClassGroup.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Projective `K₀` of a Dedekind domain

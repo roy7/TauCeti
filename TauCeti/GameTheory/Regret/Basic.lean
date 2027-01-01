@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.Convex.StdSimplex.DotProduct
+import TauCeti.Analysis.Convex.StdSimplex.DotProduct
 import TauCeti.Data.Matrix.DotProduct
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.Order
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
 import Mathlib.Tactic.Linarith
+public import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Regret in online decision problems

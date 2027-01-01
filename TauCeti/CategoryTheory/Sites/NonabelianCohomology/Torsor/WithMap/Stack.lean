@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.WithMap.Basic
+import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The stack of torsors with an equivariant map

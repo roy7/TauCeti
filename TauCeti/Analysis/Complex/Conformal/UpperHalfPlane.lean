@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
-public import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
 import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Conformal maps of the closed upper half-plane

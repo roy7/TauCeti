@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Filtration
 import TauCeti.Algebra.Group.Equiv.Pow
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.KerReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Range
 
 /-!
 # The formal filtration of `E(F_u)` and the valuation of `x`

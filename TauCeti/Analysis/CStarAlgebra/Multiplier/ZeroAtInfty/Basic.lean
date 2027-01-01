@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer
-public import TauCeti.Topology.ContinuousMap.Bounded.ZeroAtInfty
+import TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer
+import TauCeti.Topology.ContinuousMap.Bounded.ZeroAtInfty
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.CompactlySupported
+public import Mathlib.Analysis.CStarAlgebra.Multiplier
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The multiplier algebra of `C₀(X)`

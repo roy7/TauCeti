@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
-public import TauCeti.RingTheory.Congruence.Hom
+import TauCeti.RingTheory.Congruence.Hom
 
 import Mathlib.RingTheory.Congruence.BigOperators
+public import Mathlib.RingTheory.Congruence.Hom
 
 /-!
 # Kernel congruences of maps of polynomial semirings

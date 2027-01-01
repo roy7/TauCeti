@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Summands
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Coefficients
-public import TauCeti.Algebra.Ring.Opposite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Coefficients
+import TauCeti.Algebra.Ring.Opposite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Polynomial scalars over fixed-content cyclotomic algebras

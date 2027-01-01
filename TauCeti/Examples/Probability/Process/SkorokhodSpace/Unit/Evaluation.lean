@@ -12,6 +12,7 @@ import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Unit.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Unit.Measurable
 import TauCeti.Topology.UnitInterval.NNReal
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: continuity of evaluations on the unit interval

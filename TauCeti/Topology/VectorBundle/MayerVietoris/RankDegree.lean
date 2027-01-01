@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.FiniteUnion
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.FiniteUnion
 public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Topology.VectorBundle.MayerVietoris.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Isomorphisms onto the bottom homology of Thom pairs, glued over the base

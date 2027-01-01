@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Closed
-public import TauCeti.Topology.VectorBundle.ClosedComplementRank
+import TauCeti.Dynamics.HyperbolicSet.Closed
+import TauCeti.Topology.VectorBundle.ClosedComplementRank
 public import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.Topology.LocallyConstant.Basic
+public import TauCeti.Dynamics.HyperbolicSet.Basic
 
 /-!
 # The dimensions of the stable and unstable subspaces are locally constant

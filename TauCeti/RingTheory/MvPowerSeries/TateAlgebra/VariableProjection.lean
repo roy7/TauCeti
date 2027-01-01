@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 public import TauCeti.RingTheory.MvPowerSeries.VariableProjection
 -- Proof-only: restrictedness of a series of shifted coefficients.
 import TauCeti.RingTheory.MvPowerSeries.Expand
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 
 /-!
 # Splitting restricted power series along the exponent of one variable

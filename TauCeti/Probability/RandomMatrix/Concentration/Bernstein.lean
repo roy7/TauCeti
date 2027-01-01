@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Concentration.LaplaceTransform
+import TauCeti.Probability.RandomMatrix.Concentration.LaplaceTransform
 import TauCeti.Analysis.Matrix.Exponential.Order
 import TauCeti.Analysis.Matrix.Exponential.Trace
-import TauCeti.Analysis.Matrix.L2OpNorm
+public import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.Resolvent.HermitianDilation
 import TauCeti.MeasureTheory.Integral.Bochner.Matrix
 import TauCeti.Probability.Moments.Bernstein.Basic
 import TauCeti.Probability.RandomMatrix.Integrability
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The matrix Bernstein inequality

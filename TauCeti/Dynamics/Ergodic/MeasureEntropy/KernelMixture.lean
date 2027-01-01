@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.CountablyGenerated
-public import TauCeti.InformationTheory.CondExpPartitionEntropy.Kernel
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.CountablyGenerated
+import TauCeti.InformationTheory.CondExpPartitionEntropy.Kernel
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 import TauCeti.Dynamics.Ergodic.Factor.KernelProduct
 import TauCeti.Dynamics.Ergodic.InvariantProbabilities.Measurable
@@ -20,6 +20,8 @@ import TauCeti.InformationTheory.PartitionEntropy.Mixture
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Probability.Kernel.ProbabilityMeasure
 import TauCeti.Probability.Process.PathLaw.Basic
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
 
 /-!
 # Entropy of invariant probability kernels

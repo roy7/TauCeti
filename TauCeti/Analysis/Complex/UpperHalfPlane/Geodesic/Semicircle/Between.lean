@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Angle
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Between
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Between
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
-public import TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Affine
+import TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Affine
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The geodesic through two points as a semicircle

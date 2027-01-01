@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Stabilization.Cone
-public import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+import TauCeti.KnotTheory.Grid.Stabilization.Rectangle
+public import TauCeti.KnotTheory.Grid.XHomotopy.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The `X`-marking homotopy of a stabilized grid

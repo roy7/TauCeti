@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
+import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
 import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
 import TauCeti.LinearAlgebra.End.RangePow
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Topology.Algebra.Module.Complement
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Stable kernel and range splittings for compact operators

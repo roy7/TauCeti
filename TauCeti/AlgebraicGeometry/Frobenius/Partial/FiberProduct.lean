@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Partial.Basic
 public import TauCeti.CategoryTheory.Comma.Over.FiberProduct
-public import TauCeti.CategoryTheory.Comma.Over.Pullback
+import TauCeti.CategoryTheory.Comma.Over.Pullback
 
 /-!
 # The partial Frobenius on fibre products over a base

@@ -9,9 +9,13 @@ public import Mathlib.AlgebraicTopology.SimplicialCategory.SimplicialObject
 public import Mathlib.AlgebraicTopology.SimplicialNerve
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct
-public import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
-public import TauCeti.AlgebraicTopology.SimplicialNerve.Quasicategory
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+import TauCeti.AlgebraicTopology.SimplicialNerve.Quasicategory
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The simplicial category of quasicategories and `Cat∞`

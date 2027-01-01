@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Ring.WithAbs
-public import TauCeti.NumberTheory.Padics.FermatLittle
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.AnalyticSubst
+import TauCeti.NumberTheory.Padics.FermatLittle
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.AnalyticSubst
 public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.HasseDeriv.Basic
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.Basic
 public import TauCeti.RingTheory.PowerSeries.TateAlgebra
 public import Mathlib.Analysis.Normed.Field.WithAbs
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.RingTheory.MvPowerSeries.Substitution
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Values, translations and derivatives of restricted power series

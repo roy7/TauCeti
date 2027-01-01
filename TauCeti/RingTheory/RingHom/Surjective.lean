@@ -12,6 +12,8 @@ import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.Artinian.Quotient
 import TauCeti.RingTheory.Finiteness.Nakayama.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Surjectivity of finite ring maps, checked at maximal ideals

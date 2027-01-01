@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Hilbert.Holomorphy
-public import TauCeti.Analysis.Complex.PowerSeries.Polydisc
+import TauCeti.Analysis.Complex.PowerSeries.Polydisc
+public import TauCeti.Analysis.Analytic.MultiIndex.TaylorCoeff
 
 /-!
 # Cauchy estimates on Hilbert upper half-space

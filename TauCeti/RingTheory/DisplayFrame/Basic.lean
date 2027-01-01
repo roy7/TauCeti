@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.Ring.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.Jacobson.Ideal
 public import TauCeti.RingTheory.DeltaRing.Basic
-public import TauCeti.RingTheory.Ideal.Span.Basic
+import TauCeti.RingTheory.Ideal.Span.Basic
 
 /-!
 # Frames

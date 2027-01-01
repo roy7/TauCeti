@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.GroupAction.PermutationRepresentation
 public import TauCeti.Combinatorics.PermutationTriple.Basic
-public import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.GroupAction.Transitive
 public import TauCeti.GroupTheory.TriangleGroup.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Permutation triples as permutation representations of triangle groups

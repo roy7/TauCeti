@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Cube
 import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
+import TauCeti.Probability.Martingale.PaleyWalsh.Randomized
 
 /-!
 # Binary operator decoupling detects randomized UMD bounds

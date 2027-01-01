@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.FieldTheory.AlgebraicClosure
 public import Mathlib.RingTheory.Spectrum.Prime.Homeomorph
 import Mathlib.FieldTheory.LinearDisjoint
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # The unique prime of an algebraic extension of constants

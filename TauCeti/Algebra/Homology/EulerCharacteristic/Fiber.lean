@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
+import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import Mathlib.Topology.LocallyConstant.Basic
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.Data.Int.Interval
 
 /-!
 # Euler characteristics of fibres of bounded complexes

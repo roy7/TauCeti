@@ -8,6 +8,10 @@ module
 public import Mathlib.Topology.Homotopy.Equiv
 public import TauCeti.Analysis.Matrix.Polar.Deformation
 public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.DeformationRetraction
+import TauCeti.Analysis.Matrix.Polar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `SL(n, 𝕜)` and `PSL(n, 𝕜)` deformation retract onto `SU(n)` and `PSU(n)`

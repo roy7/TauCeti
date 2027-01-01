@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Boundary
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Holomorphy
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Nonpositive
 import TauCeti.RingTheory.RootsOfUnity.PartialFractions
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Distribution relations of polylogarithms

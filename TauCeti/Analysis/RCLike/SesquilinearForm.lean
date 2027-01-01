@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Analysis.InnerProductSpace.Defs
-public import TauCeti.Analysis.Calculus.Bilinear
-public import TauCeti.Analysis.RCLike.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Analysis.RCLike.Basic
+import TauCeti.LinearAlgebra.SesquilinearForm.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Extend
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 
 /-!
 # Sesquilinear forms: real quadratic forms, Cauchy--Schwarz, real forms, real-part bilinear maps

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.SubMulAction
+import TauCeti.GroupTheory.GroupAction.SubMulAction
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.RepresentationTheory.Coinduced.Spherical
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.Quotient.RightRel
 
 /-!
 # Compact induction as compactly supported sections over the coset space

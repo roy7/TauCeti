@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Square
 
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # The exterior operator of an orthogonal sum of two planes

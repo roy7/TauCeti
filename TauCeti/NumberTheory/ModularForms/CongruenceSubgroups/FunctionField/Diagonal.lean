@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.CoeffAction
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Action
 public import TauCeti.Analysis.Complex.RootsOfUnity.Automorphism
+import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # The action of `diag(1, d)` on the modular function field `F_N`

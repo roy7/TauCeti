@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Relative
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.TopColumn.ShiftMap
+import TauCeti.Algebra.Ring.Int.Units
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classes living over the fundamental class of a manifold with boundary

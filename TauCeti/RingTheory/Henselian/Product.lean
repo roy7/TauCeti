@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Eval.Pi
-public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.Polynomial.Eval.Pi
+import TauCeti.RingTheory.Henselian.Basic
 import Mathlib.Algebra.Group.Pi.Units
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Products of henselian pairs

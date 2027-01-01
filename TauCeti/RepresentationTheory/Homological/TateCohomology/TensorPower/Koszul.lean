@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Monomial
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Monomial
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.KoszulFactorPerm
 import TauCeti.GroupTheory.GroupAction.Orbit.PrimeOrder
 import TauCeti.RepresentationTheory.Homological.TateCohomology.TensorPower.Basic
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Tate cohomology of the tensor power of a graded module

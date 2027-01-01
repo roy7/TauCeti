@@ -11,6 +11,7 @@ import Mathlib.RingTheory.SimpleModule.Rank
 import TauCeti.Analysis.Fredholm.Constraint
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.LowerBound
 import TauCeti.Analysis.Sobolev.Conformal.Evaluation
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
 
 /-!
 # Gluing a cylinder operator with a one-dimensional kernel into an end, with one constraint

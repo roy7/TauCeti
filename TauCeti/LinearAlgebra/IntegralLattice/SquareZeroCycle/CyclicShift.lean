@@ -10,6 +10,8 @@ import TauCeti.Data.ZMod.MonoidHomEquiv
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Reflection
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Transvection
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Splitting
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Cyclic shift isometry for a split square-zero cycle

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Antidiagonal
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Antidiagonal
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
 public import TauCeti.NumberTheory.HigherColeman.SiegelThreefold
 public import TauCeti.NumberTheory.HigherColeman.Slope
 import TauCeti.NumberTheory.HigherColeman.BundleWeight
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Antidiagonal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude
+import TauCeti.LinearAlgebra.RootSystem.Flip
 
 /-!
 # Compatible strata and slope bounds of the Siegel threefold

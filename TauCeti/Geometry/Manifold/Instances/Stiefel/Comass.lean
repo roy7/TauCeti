@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
-public import TauCeti.Geometry.Manifold.Instances.Stiefel
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
+import TauCeti.Geometry.Manifold.Instances.Stiefel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Module.Alternating.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Orthonormal
 
 /-!
 # Attainment of comass on the Stiefel manifold

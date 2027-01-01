@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Eulerian.Worpitzky
-public import TauCeti.Combinatorics.Enumerative.Stirling.Basic
+import TauCeti.Combinatorics.Enumerative.Eulerian.Worpitzky
+import TauCeti.Combinatorics.Enumerative.Stirling.Basic
+public import TauCeti.Combinatorics.Enumerative.Eulerian
+public import Mathlib.Combinatorics.Enumerative.Stirling
 
 /-!
 # Eulerian numbers and Stirling numbers of the second kind

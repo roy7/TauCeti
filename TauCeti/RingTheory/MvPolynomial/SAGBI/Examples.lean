@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Criterion
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Monic
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Criterion
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Monic
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.MvPolynomial.SAGBI.Remainder
+public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Test families for the SAGBI criterion

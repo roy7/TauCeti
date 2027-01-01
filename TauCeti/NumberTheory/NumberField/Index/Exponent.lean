@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
-public import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
 import Mathlib.GroupTheory.Perm.Cycle.Type
+public import TauCeti.NumberTheory.NumberField.Index.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # The index and the conductor exponent have the same prime divisors

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CohenMacaulay.Quotient
-public import TauCeti.RingTheory.CohenMacaulay.Localization
-public import TauCeti.RingTheory.KrullDimension.Presentation
+import TauCeti.RingTheory.CohenMacaulay.Quotient
+import TauCeti.RingTheory.CohenMacaulay.Localization
+import TauCeti.RingTheory.KrullDimension.Presentation
 import TauCeti.RingTheory.Extension.Presentation.Basic
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import Mathlib.RingTheory.RegularLocalRing.Polynomial
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.RingTheory.CohenMacaulay.Basic
+import TauCeti.RingTheory.KrullDimension.FiniteType
+public import Mathlib.RingTheory.Extension.Presentation.Basic
 
 /-!
 # Cohen–Macaulay local rings of complete intersections over fields

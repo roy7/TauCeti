@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Regularity
+import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Regularity
 public import TauCeti.MeasureTheory.Function.MemLpLoc
-public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import TauCeti.MeasureTheory.Function.PreciseRepresentative
 import TauCeti.Analysis.PDE.Regularity.Hessian.Bootstrap
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.InteriorMorrey
 import TauCeti.Analysis.Sobolev.Wkp.Restriction.Comparison
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Interior `W^{2,q}` regularity of strong solutions for VMO coefficients

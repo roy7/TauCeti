@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.RingTheory.Ideal.TensorProduct
 public import TauCeti.RingTheory.Perfect.FrobeniusRootIdeal
 import TauCeti.Algebra.CharP.Lemmas
+import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Tensor products of perfect rings and `Tor₁` of radical quotients

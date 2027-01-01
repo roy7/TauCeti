@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Compactification.OnePoint.SecondCountable
-public import TauCeti.Topology.MetricSpace.Polish.OpenEmbedding
+import TauCeti.Topology.Compactification.OnePoint.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.OpenEmbedding
 import Mathlib.Topology.Metrizable.Urysohn
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Locally compact second-countable Hausdorff spaces are Polish

@@ -15,6 +15,9 @@ import TauCeti.Condensed.Light.Solid.Discrete
 import TauCeti.Topology.Category.LightProfinite.Approximation
 import TauCeti.Topology.Category.LightProfinite.AsLimit
 import TauCeti.Topology.Category.LightProfinite.Cell
+import TauCeti.Condensed.Light.Solid.Product
+public import TauCeti.Condensed.Light.Solid.Reflection
+import TauCeti.Condensed.Light.NullSequence.Sections
 
 /-!
 # The free light solid module on a light profinite set

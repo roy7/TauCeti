@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Toric.Delzant.Torus
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Polytope
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.WeightBasis
 import TauCeti.Geometry.Toric.Delzant.NormalFan.Basic
+import TauCeti.Analysis.Convex.Polyhedron.TangentCone
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The isotropy groups of a toric orbifold and its labelled moment polytope

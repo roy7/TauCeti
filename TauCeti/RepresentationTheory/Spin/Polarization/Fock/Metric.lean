@@ -9,11 +9,15 @@ public import TauCeti.LinearAlgebra.BilinearForm.Complexification
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.HermitianMetric
 public import TauCeti.RepresentationTheory.Spin.Polarization.Fock.Basic
-public import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 -- Private: the polar form of `Q v = -‖v‖²` (`CliffordAlgebra.OrthonormalBasis`) and the Clifford
 -- `*`-representation criterion (`CliffordAlgebra.Hermitian.Complex`) are used only inside proofs.
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
+import TauCeti.Geometry.Symplectic.Complex.QuadraticForm
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The Hermitian metric of the normalized Fock module

@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 public import TauCeti.Topology.Algebra.PointTopology.Basic
 import TauCeti.Topology.Algebra.PointTopology.Localization
+import TauCeti.RingTheory.Localization.AlgHom
 
 /-!
 # Points of a smooth algebra factor through standard smooth localizations

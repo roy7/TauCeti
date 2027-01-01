@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Uniqueness
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.OpenSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Uniqueness
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.OpenSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Finite
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Open subgroups of Demushkin groups, up to isomorphism

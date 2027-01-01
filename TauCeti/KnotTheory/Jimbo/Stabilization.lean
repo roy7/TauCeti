@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Jimbo.StrandInclusion
+import TauCeti.KnotTheory.Jimbo.StrandInclusion
 import TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein
+public import TauCeti.KnotTheory.Jimbo.Trace
 
 /-!
 # Markov stabilization of the Jimbo weighted trace

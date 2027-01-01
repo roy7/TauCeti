@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Janko.One
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Janko.One.Index
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Simple
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Janko.One
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Janko.One.Index
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Simple
 import TauCeti.Algebra.Group.Subgroup.Finite
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Order
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Presentation.Hom
 
 /-!
 # Recognition and simplicity of the presented group of `J₁`

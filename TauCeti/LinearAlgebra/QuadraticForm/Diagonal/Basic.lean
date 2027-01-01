@@ -11,8 +11,13 @@ public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 import Mathlib.Algebra.Regular.Pi
 import Mathlib.LinearAlgebra.Determinant
 import Mathlib.LinearAlgebra.Matrix.DotProduct
-import TauCeti.LinearAlgebra.Pi
+public import TauCeti.LinearAlgebra.Pi
 import TauCeti.Logic.Equiv.Set
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
 
 /-!
 # Diagonal quadratic forms
@@ -233,7 +238,7 @@ theorem _root_.QuadraticForm.isometryEquivWeightedSumSquaresReindex_symm_apply (
   -- Evaluate `f (f.symm y) = y` at `e.symm i`, where `f` is the reindexing isometry.
   have h := QuadraticForm.isometryEquivWeightedSumSquaresReindex_apply w e
     ((QuadraticForm.isometryEquivWeightedSumSquaresReindex w e).symm y) (e.symm i)
-  rwa [IsometryEquiv.apply_symm_apply, Equiv.apply_symm_apply, eq_comm] at h
+  rwa [QuadraticMap.IsometryEquiv.apply_symm_apply, Equiv.apply_symm_apply, eq_comm] at h
 
 /-- Weighted sums of squares whose weights agree after reindexing, up to their action on `1`, are
 equivalent. -/

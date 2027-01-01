@@ -8,13 +8,15 @@ module
 public import Mathlib.Algebra.Module.StablyFree.Basic
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 public import Mathlib.RingTheory.Finiteness.Prod
-public import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.Algebra.Module.Projective.Schanuel
 public import TauCeti.Algebra.Module.PseudoCoherent.FiniteProjectiveDimension
 import Mathlib.RingTheory.AlgebraTower
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.Algebra.Module.StablyFree.Prod
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Finite free resolutions

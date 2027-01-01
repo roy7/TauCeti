@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.CyclicallyReduced
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
 public import TauCeti.Combinatorics.Graph.Stallings.Unbased
 
 import TauCeti.Combinatorics.Graph.Stallings.Examples
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
 
 /-!
 # Type graphs and conjugacy of subgroups of free groups

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
-public import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
+import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Dual submodules and the real Fourier character

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Diffeomorphism.Group
 public import TauCeti.Geometry.Diffeomorphism.Topology
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuity of composition of diffeomorphisms

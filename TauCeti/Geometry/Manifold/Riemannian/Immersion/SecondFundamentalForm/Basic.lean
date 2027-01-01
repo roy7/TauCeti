@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Torsion
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Torsion
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 
 /-!
 # The second fundamental form of an immersion into a Riemannian manifold

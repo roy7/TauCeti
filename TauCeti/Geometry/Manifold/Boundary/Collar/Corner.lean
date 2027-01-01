@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Order.Interval.Set.Instances
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
-public import TauCeti.Topology.Order.MinCoord
+import TauCeti.Topology.Order.MinCoord
+public import TauCeti.Order.MinCoord
 
 /-!
 # Diagonal collars at corners

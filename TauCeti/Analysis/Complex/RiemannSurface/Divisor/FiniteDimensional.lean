@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
 import TauCeti.Analysis.Meromorphic.PrincipalPart
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sheaf
 
 /-!
 # Finite-dimensional spaces of divisor sections

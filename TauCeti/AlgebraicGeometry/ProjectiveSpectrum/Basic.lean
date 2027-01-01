@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.GradedAlgebra.Radical
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
 public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Points of `Proj` through standard charts, and compatibilities of `Proj.map`

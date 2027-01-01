@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GKModule.CommutingAction
-public import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
-public import TauCeti.RepresentationTheory.Admissible
+import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
+import TauCeti.RepresentationTheory.Admissible
 import TauCeti.RepresentationTheory.Admissible.Quotient
 import TauCeti.RepresentationTheory.Subrepresentation.Core
+public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.CenterFinite
 
 /-!
 # Finiteness of central translations

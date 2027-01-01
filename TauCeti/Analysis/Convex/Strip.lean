@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Separation
+import TauCeti.Analysis.Convex.Separation
 public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 public import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise

@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.BilinearForm.Hom
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.TimeCone
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The energy–momentum tensor of a wave at a point

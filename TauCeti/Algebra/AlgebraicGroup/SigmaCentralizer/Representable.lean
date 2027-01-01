@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Corepresentable
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Corepresentable
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
 public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.Basic
 import TauCeti.Algebra.Algebra.Hom
@@ -18,8 +18,9 @@ import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.Structure
 import TauCeti.LinearAlgebra.LinearMap.FixedPoints
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
-import TauCeti.RingTheory.TensorProduct.AlgEquiv
+public import TauCeti.RingTheory.TensorProduct.AlgEquiv
 import TauCeti.RingTheory.TensorProduct.Injective
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 
 /-!
 # Representability of the twisted centralizer over an infinite extension

@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Module.PID
 public import Mathlib.LinearAlgebra.Dimension.Torsion.Basic
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.LinearAlgebra.Pi.Map
-public import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Quotient.Prod
 
 /-!
 # The cokernel of a localization away from an irreducible element

@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.StandardCap.CylindricalEnd
+import TauCeti.Geometry.RicciFlow.StandardCap.CylindricalEnd
 import TauCeti.LinearAlgebra.Dimension.FactFinrank
+public import TauCeti.Geometry.RicciFlow.StandardCap.Metric
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
 
 /-!
 # Curvature bounds of a standard cap

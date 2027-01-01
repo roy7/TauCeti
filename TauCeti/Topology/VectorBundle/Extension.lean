@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Complex.Tietze
 public import Mathlib.Topology.PartitionOfUnity
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 
 import TauCeti.Topology.FiberBundle.Extension
 import TauCeti.Topology.VectorBundle.Ball
+public import Mathlib.Topology.VectorBundle.Hom
 
 /-!
 # Extending sections and bundle maps from closed subsets

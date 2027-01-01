@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Prod
-public import TauCeti.Algebra.Subalgebra.Center.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basis
 
 /-!
 # The centre of a zigzag algebra

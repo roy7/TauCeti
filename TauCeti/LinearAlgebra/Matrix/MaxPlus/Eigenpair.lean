@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.CycleMean
-public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Basic
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Basic
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Walk
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.Dynamics.PeriodicPts.FinRotate

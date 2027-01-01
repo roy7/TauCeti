@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CharacterCarry
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CharacterFormula
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleLocalization
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CharacterCarry
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CharacterFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleLocalization
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LayerInvariant
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftingObstruction
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Layer.Hom
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Cyclic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Localization of global character carry classes and the idelic character formula

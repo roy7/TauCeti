@@ -9,6 +9,69 @@ public import Mathlib.RingTheory.LittleWedderburn
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Symmetric
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Algebra
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Simple
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.Idempotents.Corner.Central
+import TauCeti.RingTheory.Semisimple.CentralIdempotent
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.NormalPSubgroup
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.TraceMinimality
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Basic
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Kernel
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Criterion
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+import TauCeti.LinearAlgebra.Basis.AlgHom
+import TauCeti.GroupTheory.Perm.FinThree.Complement
+import TauCeti.RingTheory.Idempotents.Corner.Local
+import TauCeti.RingTheory.Idempotents.Corner.Jacobson
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.RepresentationTheory.GroupAlgebra.TraceSplit
+import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.Coset
+import TauCeti.GroupTheory.Complement.Basic
+import TauCeti.GroupTheory.GroupExtension.Splitting
+import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.Idempotents.Primitive.Central
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.MonoidAlgebra.Eigenvector
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Algebra.Group.Subgroup.ModularLaw
+import TauCeti.Data.Setoid.Basic
+import TauCeti.GroupTheory.PGroup.FixedPointSum
+import TauCeti.Algebra.Algebra.Prod
+import TauCeti.Algebra.Ring.Units
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Algebra.Group.Action.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.Logic.Equiv.Option
+import TauCeti.RingTheory.KrullSchmidt.Exchange
+import TauCeti.LinearAlgebra.Projection
+import TauCeti.Order.SupIndep
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The defect-zero block of `𝔽₂[S₃]` is `M₂(𝔽₂)`

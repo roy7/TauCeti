@@ -12,6 +12,7 @@ import TauCeti.Analysis.Fourier.LittlewoodPaley.LocalSquareFunction
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.T1.Pairing.Continuity
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Analysis.Distribution.SchwartzSpace.Translation
 
 /-!
 # The dyadic symbol of `T1`

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.WeightedGrowth
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.RelationIdeal
-public import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+import TauCeti.Algebra.Order.BigOperators.WeightedGrowth
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.RelationIdeal
+import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
 import TauCeti.LinearAlgebra.Dimension.RankNullity
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Path algebras with one quadratic relation per vertex are large

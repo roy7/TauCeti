@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedAtPrime.Completion
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedAtPrime.Completion
 import TauCeti.AlgebraicGeometry.FormalScheme.Spf.HomEquiv
 import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.GammaSpecAdjunction
 import TauCeti.RingTheory.Ideal.Quotient.QuotientMap
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
 
 /-!
 # The canonical morphism from a formal spectrum to the spectrum

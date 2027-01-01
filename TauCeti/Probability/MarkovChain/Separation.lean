@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Measure.GiryMonad
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.Probability.Kernel.Composition.Power
 import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Kernel.Composition.TotalVariation
 
 /-!
 # Separation distance of a Markov chain

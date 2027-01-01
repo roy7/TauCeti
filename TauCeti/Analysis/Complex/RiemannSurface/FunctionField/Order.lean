@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.Valuation.Integers
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
 import Mathlib.Topology.DiscreteSubset
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orders and divisors of meromorphic functions on a Riemann surface

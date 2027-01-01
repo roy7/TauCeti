@@ -11,6 +11,8 @@ public import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.Basic
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Cayley
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Circle averages as strip Poisson integrals

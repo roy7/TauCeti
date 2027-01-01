@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Category.Grp.Basic
 public import Mathlib.CategoryTheory.Quotient
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
 public import TauCeti.Topology.Category.BasedTopologicalSpace
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.Homotopic.Rel
+public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # The pointed homotopy category

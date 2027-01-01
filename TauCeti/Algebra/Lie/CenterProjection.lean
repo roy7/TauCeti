@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Lie.InvariantForm
 public import Mathlib.LinearAlgebra.Projection
-public import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.LinearAlgebra.Projection
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The projection onto the centre along the derived algebra

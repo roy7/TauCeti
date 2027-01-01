@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Coherent.Basic
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Saturated
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Saturated
 
 import Mathlib.RingTheory.Finiteness.Ideal
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.FinitePresentation
+public import TauCeti.RingTheory.Huber.CompleteRankOneBase.Basic
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Coherence of algebras topologically of finite presentation

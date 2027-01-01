@@ -12,6 +12,10 @@ import TauCeti.LinearAlgebra.Matrix.LDU
 import TauCeti.LinearAlgebra.Matrix.MvPolynomial.LeadingMinor.Basic
 import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Evaluation
+import TauCeti.LinearAlgebra.Matrix.Block
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cyclic vectors for the lower triangular subgroup of `GL_N` inside `GL_{N+1}`

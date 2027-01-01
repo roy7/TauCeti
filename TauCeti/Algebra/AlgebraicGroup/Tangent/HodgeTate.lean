@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Convolution.Integral
+import TauCeti.Analysis.Normed.Algebra.Convolution.Integral
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.CharacterDifferential
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Relations
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Torsion
-public import TauCeti.Algebra.Coalgebra.GroupLike.Finite
-public import TauCeti.Algebra.Module.ValuationRing.Separation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Relations
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Torsion
+import TauCeti.Algebra.Coalgebra.GroupLike.Finite
+import TauCeti.Algebra.Module.ValuationRing.Separation
+import TauCeti.Analysis.Normed.Field.NatCast
+public import Mathlib.Topology.Algebra.Valued.NormedValued
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # The finite flat Hodge–Tate cokernel bound at every prime

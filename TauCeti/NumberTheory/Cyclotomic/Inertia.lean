@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.NumberTheory.Cyclotomic.Place.Frobenius
+import TauCeti.NumberTheory.Cyclotomic.Place.Frobenius
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
 

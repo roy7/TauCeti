@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Huber.LocalizationTopology.RatLoc
 public import TauCeti.RingTheory.Huber.Pair.Invariant
 import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
 import TauCeti.RingTheory.Huber.PowerBounded
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 
 /-!
 # Group actions on completed rational localisations

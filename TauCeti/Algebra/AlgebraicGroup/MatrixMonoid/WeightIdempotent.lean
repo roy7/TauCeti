@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.Antidiag.Finsupp
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.Diagonal
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.WordMonomial
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 import TauCeti.Data.Finsupp.MapDomain
 
 /-!

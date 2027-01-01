@@ -10,6 +10,10 @@ public import TauCeti.SetTheory.Descriptive.BorelReducibility
 import TauCeti.ModelTheory.RelationalConfiguration.Observables
 import TauCeti.ModelTheory.RelationalConfiguration.LevelSentence
 import TauCeti.SetTheory.Descriptive.Silver
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Smoothness of isomorphism on relational configurations

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Corona.Basic
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.ExponentialMap.Exact
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.ExponentialMap.Exact
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
+public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.ExponentialMap.Basic
+public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary maps of the corona extension

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.GaltonWatson.Extinction
-public import TauCeti.Probability.GaltonWatson.Thinning
+import TauCeti.Probability.GaltonWatson.Thinning
+import TauCeti.Probability.Distributions.Binomial.Basic
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Extinction and survival of a Galton–Watson process with binomial offspring

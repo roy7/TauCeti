@@ -6,15 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Solvable
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.QuotientProd
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Connectivity
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
-public import TauCeti.Geometry.Lie.Interior
+import TauCeti.AlgebraicTopology.EilenbergMacLane.QuotientProd
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Connectivity
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
+import TauCeti.Geometry.Lie.Interior
 
 import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
 import TauCeti.AlgebraicTopology.UniversalCover.Torus.EilenbergMacLane
 import TauCeti.Geometry.Lie.UniversalCover.Compact
 import TauCeti.Topology.Algebra.Group.Quotient.Prod
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LeftInvariantDerivation
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Aspherical compact Lie groups

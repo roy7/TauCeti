@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Distance
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Distance
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.Analysis.InnerProductSpace.SmoothRadius
 import TauCeti.Topology.MetricSpace.CoboundedImage
+public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
 
 /-!
 # Compact exhaustion of a finite-ended asymptotically Euclidean manifold

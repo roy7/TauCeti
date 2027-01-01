@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.BoundaryMonotone
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Differential
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Differential
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Products and differentials of chords in the algebra of a matching

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
 public import TauCeti.LinearAlgebra.Determinant.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
 
 /-!
 # The line of invariant top-degree forms of an affine group

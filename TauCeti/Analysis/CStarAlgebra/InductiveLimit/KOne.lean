@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.DirectLimit
+import TauCeti.Algebra.Colimit.DirectLimit
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Basic
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Normed.Algebra.Unitization.Continuity
 import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Analysis.Normed.Algebra.Exponential.IdentityComponent
+import TauCeti.Topology.Algebra.Group.Connected
 
 /-!
 # Continuity of `K₁` along C⋆-inductive limits

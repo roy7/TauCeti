@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import Mathlib.RingTheory.Flat.Basic
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Geometric connectedness of commutative Hopf algebras

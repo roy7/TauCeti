@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Translation.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Translation.BaseChange
 import TauCeti.CategoryTheory.Sites.KernelPair
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GlobalSections
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Integral
@@ -25,6 +25,14 @@ import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Translation.Basic
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # The scheme quotient of an elliptic curve by a finite subgroup scheme

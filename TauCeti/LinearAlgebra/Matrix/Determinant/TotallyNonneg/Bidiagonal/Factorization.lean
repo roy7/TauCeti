@@ -21,6 +21,7 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Density
 import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.InitialMinors
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.LU
+import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
 
 /-!
 # Bidiagonal factorization of totally positive and totally nonnegative matrices

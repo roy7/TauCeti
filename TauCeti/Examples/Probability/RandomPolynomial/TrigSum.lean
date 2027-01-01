@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomPolynomial.TrigSum
+import TauCeti.Probability.RandomPolynomial.TrigSum
 import TauCeti.Algebra.BigOperators.Intervals
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 /-!
 # Zeros of the random cosine and of Dunnage's random trigonometric sums

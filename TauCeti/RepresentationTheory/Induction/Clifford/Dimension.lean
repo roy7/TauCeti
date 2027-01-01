@@ -7,6 +7,8 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import TauCeti.RepresentationTheory.Induction.Clifford.Equivalence
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The dimension form of Clifford's theorem

@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.InvolutionTransversal
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Bipartite
-public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Transversal
-public import TauCeti.GroupTheory.Perm.Partition
+import TauCeti.Combinatorics.Enumerative.PerfectMatching.Transversal
+import TauCeti.GroupTheory.Perm.Partition
 public import TauCeti.RepresentationTheory.Symmetric.ClassSize
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 import TauCeti.GroupTheory.Perm.Cycle.Colouring

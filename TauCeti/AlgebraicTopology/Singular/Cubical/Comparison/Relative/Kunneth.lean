@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Free
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Free
+import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Relative
 import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Left
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
 
 /-!
 # The relative cubical cross product and the Künneth theorem for a pair times a space

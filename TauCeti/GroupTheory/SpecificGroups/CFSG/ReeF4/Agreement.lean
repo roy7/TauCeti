@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.SpecialIsogeny.F4.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Ree carrier of type `F₄` and the simply connected group

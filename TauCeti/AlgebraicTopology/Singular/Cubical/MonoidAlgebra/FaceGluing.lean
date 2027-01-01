@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Dense
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Dense
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Pair
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Relative
+import TauCeti.AlgebraicTopology.Singular.Cubical.Relative
 public import TauCeti.Topology.ContinuousMap.CodRestrict
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Triple
+public import Mathlib.Geometry.Manifold.ChartedSpace
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Representing cycles glued from faces

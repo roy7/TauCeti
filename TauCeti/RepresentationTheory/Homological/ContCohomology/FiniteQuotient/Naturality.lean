@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Canonical
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 
 /-!
 # Naturality of the canonical finite-quotient system

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Monoid
 public import TauCeti.Probability.FreeProbability.Cumulant.S.Series
+import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Basic
+public import TauCeti.Probability.FreeProbability.Cumulant.S.Free
 
 /-!
 # Boxed-convolution inverses and the S-series group isomorphism

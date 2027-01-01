@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.GradedCoderivation
+public import TauCeti.LinearAlgebra.TensorCoalgebra.CoalgHom
 
 /-!
 # Coaugmenting morphisms of reduced tensor coalgebras

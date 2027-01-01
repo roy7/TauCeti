@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.Tactic.LinearCombination
-public import TauCeti.Algebra.Star.Grading.Clifford
-public import TauCeti.Analysis.Fourier.Winding
+import TauCeti.Algebra.Star.Grading.Clifford
+import TauCeti.Analysis.Fourier.Winding
 
 /-!
 # Off-diagonal blocks in the matrix model of `Cl₂`

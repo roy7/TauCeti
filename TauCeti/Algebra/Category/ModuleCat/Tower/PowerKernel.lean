@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
+import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
+public import TauCeti.CategoryTheory.Functor.ProZero
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Towers of kernels of powers

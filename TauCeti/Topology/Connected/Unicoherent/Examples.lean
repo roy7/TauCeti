@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
-public import TauCeti.Topology.Connected.Unicoherent.SimplyConnected
+import TauCeti.Topology.Connected.Unicoherent.SimplyConnected
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Analysis.Convex.PathConnected
+public import TauCeti.Topology.Connected.Unicoherent.Basic
 
 /-!
 # Convex sets are unicoherent and the circle is not

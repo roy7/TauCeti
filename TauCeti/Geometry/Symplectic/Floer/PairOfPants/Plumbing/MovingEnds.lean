@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Family
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Switching off the neck of a plumbed four-punctured sphere

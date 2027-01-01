@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Complex.CauchyIntegral
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
 
 /-!
 # Maps with constant conjugate Wirtinger derivative

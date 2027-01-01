@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Datum
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Frobenius
 import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Realizing the standard type-`A_r` Chevalley datum on the explicit carrier

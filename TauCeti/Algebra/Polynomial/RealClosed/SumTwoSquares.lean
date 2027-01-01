@@ -14,6 +14,8 @@ import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.Algebra.Polynomial.Eval.Infinity
 import TauCeti.Algebra.Polynomial.Eval.OneSided
 import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Nonnegative polynomials in one variable over a real closed field

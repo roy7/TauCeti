@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.OrientedGraphWithLegs.CompactlySupportedCoho
 public import TauCeti.Combinatorics.OrientedGraphWithLegs.Hom
 public import TauCeti.Combinatorics.OrientedGraphWithLegs.OrdinaryCohomology
 public import TauCeti.LinearAlgebra.Finsupp.TendstoCofinite
+import TauCeti.Order.Filter.TendstoCofinite
 
 /-!
 # Functoriality of the cohomology of oriented graphs with legs

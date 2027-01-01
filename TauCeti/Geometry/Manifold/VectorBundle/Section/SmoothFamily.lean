@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
-import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
 
 /-!
 # Local expansion of a smooth family of sections

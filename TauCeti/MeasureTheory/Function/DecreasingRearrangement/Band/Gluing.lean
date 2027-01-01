@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.DecreasingRearrangement.Band.Transport
-public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso.Partition
+import TauCeti.MeasureTheory.Function.DecreasingRearrangement.Band.Transport
+import TauCeti.MeasureTheory.Measure.Mod0MeasureIso.Partition
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import TauCeti.MeasureTheory.Function.DecreasingRearrangement
+import TauCeti.MeasureTheory.Measure.Restrict.Partition
+public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
 
 /-!
 # Gluing the geometric transports of a decreasing rearrangement

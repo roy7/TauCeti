@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Topology
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Topology
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Classification
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The orthogonal group is homeomorphic to the round-sphere isometry group

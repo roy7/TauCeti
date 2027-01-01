@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Convex.Strong.InnerProductSpace
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import Mathlib.Probability.Kernel.Composition.MeasureComp
 public import Mathlib.Probability.Kernel.Invariance
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Convolution
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Convolution
 import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Analysis.Convex.Cocoercive
 import TauCeti.MeasureTheory.Measure.WithDensity
@@ -17,6 +17,9 @@ import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Basic
 import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Probability.Kernel.Composition.Power
 import TauCeti.Probability.Kernel.Randomization
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The unadjusted Langevin kernel

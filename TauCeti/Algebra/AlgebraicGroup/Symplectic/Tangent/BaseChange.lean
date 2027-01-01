@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of the symplectic tangent Lie algebra

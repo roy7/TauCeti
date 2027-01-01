@@ -8,9 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
-public import TauCeti.LinearAlgebra.Matrix.Determinant.OffsetSign
+import TauCeti.LinearAlgebra.Matrix.Determinant.OffsetSign
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The `h`--`e` convolution and the Toeplitz inverse

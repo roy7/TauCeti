@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
 public import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
 public import TauCeti.Topology.Category.TopCat.Fiber
 public import Mathlib.Topology.Covering.Quotient
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 
 /-!
 # Local coefficient systems associated to representations

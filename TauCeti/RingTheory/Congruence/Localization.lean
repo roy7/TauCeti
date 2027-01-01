@@ -10,8 +10,9 @@ public import Mathlib.Algebra.Module.LocalizedModule.IsLocalization
 public import Mathlib.Algebra.Module.LocalizedModule.Submodule
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.RingTheory.Congruence.Hom
+import TauCeti.RingTheory.Congruence.Hom
 public import TauCeti.RingTheory.Congruence.Subsemiring
+public import Mathlib.RingTheory.Congruence.Hom
 
 /-!
 # Congruences and localization

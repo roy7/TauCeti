@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Schur
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Subst
 import TauCeti.Data.Matrix.Mul
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The block Schur map and conjugation by a Levi subgroup

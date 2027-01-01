@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Neighbours
+import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Neighbours
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Kernel
 
 /-!
 # Examples: the incomplete beta kernel at the slopes `(1/3, 1/3)` and `(1/2, t)`

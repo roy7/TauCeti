@@ -11,6 +11,11 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Kernel
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Etale
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The kernel of a homomorphism to an étale group scheme is open

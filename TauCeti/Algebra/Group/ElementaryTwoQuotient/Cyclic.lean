@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
-public import TauCeti.Algebra.Group.ElementaryTwoQuotient.FreeModule
+import TauCeti.Algebra.Group.ElementaryTwoQuotient.FreeModule
+public import TauCeti.Algebra.Group.ElementaryTwoQuotient.Basic
+import TauCeti.Algebra.Group.PowMonoidHom
 
 /-!
 # The maximal elementary-2 quotient of a cyclic group

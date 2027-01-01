@@ -8,6 +8,10 @@ module
 public import Mathlib.LinearAlgebra.RootSystem.Hom
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Coroot
 public import TauCeti.Algebra.GroupAction.TypeTags
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The reflections of a root datum on the points of a split maximal torus

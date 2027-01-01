@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.RiemannSums
+import TauCeti.MeasureTheory.VectorMeasure.RiemannSums
 public import TauCeti.MeasureTheory.VectorMeasure.FiniteHorizon
 
 /-!

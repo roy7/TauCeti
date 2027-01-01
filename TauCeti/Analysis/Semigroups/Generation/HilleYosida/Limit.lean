@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Convergence
+import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Convergence
 public import TauCeti.Analysis.Semigroups.Generation.LimitSemigroup
+import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Approximation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The exponent-zero Hille--Yosida limit semigroup

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.CdIndex.AbIndex
+import TauCeti.Combinatorics.Enumerative.CdIndex.AbIndex
 public import TauCeti.Combinatorics.Enumerative.CdIndex.Basic
 public import TauCeti.Order.PosetJoin.Basic
 import TauCeti.Algebra.BigOperators.Finset.Powerset

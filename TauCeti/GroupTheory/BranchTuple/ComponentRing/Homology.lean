@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
-public import TauCeti.GroupTheory.BranchTuple.ComponentRing.Stability
-public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Orbits
+import TauCeti.GroupTheory.BranchTuple.ComponentRing.Stability
+import TauCeti.GroupTheory.BranchTuple.Hurwitz.Orbits
 public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Stabilization
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Orbits
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Orbits
+public import TauCeti.GroupTheory.BranchTuple.ComponentRing.Basic
+public import TauCeti.GroupTheory.Nonsplitting
+public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The component ring as zeroth braid-group homology

@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Analysis.Green.WindingWeight.Basic
 public import TauCeti.Analysis.Complex.CauchyKernel
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
+import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Trace
 import TauCeti.MeasureTheory.Integral.Kernel.Potential
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # `L¹` bounds for winding weights

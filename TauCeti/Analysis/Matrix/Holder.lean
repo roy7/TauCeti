@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Analysis.Normed.Operator.Holder
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # Entrywise Hölder estimates for matrix fields

@@ -13,6 +13,11 @@ import TauCeti.RingTheory.Perfectoid.Integral.Reduced
 import TauCeti.RingTheory.Valuation.AdicSeparated
 import TauCeti.RingTheory.Valuation.ValuationRing.AdicComplete
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Localizations of integral perfectoid valuation rings

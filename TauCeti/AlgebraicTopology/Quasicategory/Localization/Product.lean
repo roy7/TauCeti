@@ -5,10 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Localization.Composition
-public import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.Localization.Composition
+import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
 import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Pi
+public import TauCeti.AlgebraicTopology.Quasicategory.Localization
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Products of localizations of simplicial sets

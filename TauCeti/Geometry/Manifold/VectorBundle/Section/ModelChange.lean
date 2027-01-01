@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 
 /-!
 # Bundle tests under a linear change of model

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Convolution.CausalExponential
 import TauCeti.Topology.Order.Interval.Basic
@@ -16,6 +16,10 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Exp.RealParameter
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Riccati representation of Dirac scattering

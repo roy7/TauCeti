@@ -5,18 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Quotient
-public import TauCeti.NumberTheory.LocalField.RamificationGroup
-public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Quotient
+import TauCeti.NumberTheory.LocalField.RamificationGroup
+import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 public import TauCeti.NumberTheory.LocalField.Unramified.ZHat
 
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.NumberTheory.LocalField.InertiaDegree
 import TauCeti.NumberTheory.LocalField.Teichmuller
-import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.FieldTheory.Galois.FixedField
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 
 /-!
 # The inertia subgroup of the absolute Galois group of a local field

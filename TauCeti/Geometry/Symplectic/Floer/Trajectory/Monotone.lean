@@ -13,6 +13,10 @@ import TauCeti.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Data.Fin.Chain
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.TotalEnergy
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer trajectories of small index do not bubble in monotone manifolds

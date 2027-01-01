@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.SiegelTransvection
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.InvertibleTwo
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.SiegelTransvection
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
+import TauCeti.NumberTheory.NumberField.Global.Adeles.InvertibleTwo
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Levi
+public import TauCeti.LinearAlgebra.Matrix.SiegelTransvection
 
 /-!
 # Adelic Eichler transformations in the graded coordinates

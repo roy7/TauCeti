@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Projective
 import TauCeti.Algebra.Star.Unitary.Basic
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Scalar stabilizers of split point lattices

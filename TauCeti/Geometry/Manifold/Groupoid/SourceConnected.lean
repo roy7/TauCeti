@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Groupoid.Basic
 public import TauCeti.Topology.CategoryTheory.Groupoid.SourceConnected
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The source-connected component of a Lie groupoid is open

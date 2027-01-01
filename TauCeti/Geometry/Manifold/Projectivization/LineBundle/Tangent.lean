@@ -8,12 +8,13 @@ module
 public import TauCeti.Geometry.Manifold.Projectivization.CoordLine
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Canonical
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Sum
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Pullback
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.LinearAlgebra.FiniteDimensional.Extension
+public import TauCeti.Geometry.Manifold.Projectivization.Map
 
 /-!
 # The tangent bundle of projective space along a line is `𝒪(2) ⊕ 𝒪(1)ᵐ`

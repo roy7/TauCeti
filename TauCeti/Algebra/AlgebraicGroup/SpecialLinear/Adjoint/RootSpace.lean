@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RootDatum
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
 
 /-!
 # Integral adjoint root lines of the special linear group

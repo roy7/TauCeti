@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.Topology.Algebra.Polynomial.Basic
 import Mathlib.Topology.Maps.Proper.Basic
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+public import Mathlib.Topology.Algebra.Ring.Basic
 
 /-!
 # Coefficient loci for roots in a compact set

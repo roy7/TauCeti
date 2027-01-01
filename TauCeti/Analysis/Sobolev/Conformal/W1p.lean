@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
 public import TauCeti.Analysis.Sobolev.Conformal
-public import TauCeti.MeasureTheory.Function.MemLpLoc
+import TauCeti.MeasureTheory.Function.MemLpLoc
 public import TauCeti.Topology.ContinuousMap.ExtendZero
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import Mathlib.Topology.ContinuousMap.CompactlySupported
@@ -23,6 +23,7 @@ import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Sobolev spaces `W^{1,p}` of a conformal metric and their Sobolev embedding for `p > 2`

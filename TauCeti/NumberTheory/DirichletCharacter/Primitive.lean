@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # Comparing primitive characters at different levels

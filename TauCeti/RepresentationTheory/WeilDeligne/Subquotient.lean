@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Filtration.Basic
-public import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import TauCeti.RepresentationTheory.WeilDeligne.Operations
 
 import Mathlib.RingTheory.Nilpotent.Lemmas
+public import TauCeti.RepresentationTheory.WeilDeligne.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Algebra.Monoid.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Subobjects, quotients and graded pieces of Weil–Deligne parameters

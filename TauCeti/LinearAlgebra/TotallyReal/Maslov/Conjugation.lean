@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Phase
 import TauCeti.LinearAlgebra.Determinant.Semilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Maslov phase as a determinant of real-form conjugations

@@ -8,14 +8,16 @@ module
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Irreducible
 public import Mathlib.RepresentationTheory.Stabilizer
-public import TauCeti.GroupTheory.GroupAction.Closure
-public import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
-public import TauCeti.RepresentationTheory.Dual
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariant bilinear forms on a representation

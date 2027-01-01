@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.Algebra.CharP.Invertible
-public import TauCeti.LinearAlgebra.Charpoly.Comp
+import TauCeti.Algebra.CharP.Invertible
+import TauCeti.LinearAlgebra.Charpoly.Comp
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The symmetric representation of the unitary Friedberg–Jacquet pair and its contractions

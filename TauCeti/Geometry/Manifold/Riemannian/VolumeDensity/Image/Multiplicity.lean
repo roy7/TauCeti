@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Image.Bound
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Image.Bound
 import TauCeti.MeasureTheory.Integral.FiberCardinality
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Data.Set.Card
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
 
 /-!
 # Riemannian volume and the multiplicity of a locally injective parametrization

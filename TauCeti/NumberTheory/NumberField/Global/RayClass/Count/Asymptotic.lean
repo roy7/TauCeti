@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Mai
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Count.Reindex
 import TauCeti.RingTheory.Ideal.CoprimeCoset
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
 
 /-!
 # The asymptotic count of the integral ideals of a ray class

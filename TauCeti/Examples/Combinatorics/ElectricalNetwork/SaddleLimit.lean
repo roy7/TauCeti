@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.Dirichlet.ExitTime
-public import TauCeti.Combinatorics.ElectricalNetwork.MeanExitTime
+import TauCeti.Combinatorics.ElectricalNetwork.Dirichlet.ExitTime
+import TauCeti.Combinatorics.ElectricalNetwork.MeanExitTime
 public import TauCeti.Combinatorics.ElectricalNetwork.MetastableSet
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TwoWell
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.ElectricalNetwork.Dirichlet.Eigenvalue
+public import TauCeti.Combinatorics.ElectricalNetwork.Capacity
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Two wells with a vanishing saddle

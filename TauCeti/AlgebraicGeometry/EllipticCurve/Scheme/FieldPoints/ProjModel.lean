@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Pointed
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GroupLaw
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.JInvariant
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Field points of a projective Weierstrass model

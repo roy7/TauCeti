@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Plumbing.Bounded
+import TauCeti.LowDimTopology.Plumbing.Bounded
 import Mathlib.Algebra.Polynomial.Coeff
+public import TauCeti.LowDimTopology.Plumbing.ChainComplex
 
 /-!
 # The lattice complex has no homology in top cubical degree

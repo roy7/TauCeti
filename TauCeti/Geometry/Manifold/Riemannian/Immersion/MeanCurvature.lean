@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten
 import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import Mathlib.Analysis.InnerProductSpace.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Principal curvatures and the mean curvature vector of an immersion

@@ -7,9 +7,14 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import TauCeti.Analysis.Complex.LeviForm.Basic
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Basic
 import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trace of the Levi form is a quarter of the Laplacian

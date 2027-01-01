@@ -10,6 +10,7 @@ import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Geometry.Lie.Subgroup.NormalizerProduct
 import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A local factor in the centralizer modulo the radical

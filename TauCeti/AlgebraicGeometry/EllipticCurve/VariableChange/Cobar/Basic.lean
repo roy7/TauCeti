@@ -8,8 +8,11 @@ module
 public import Mathlib.Algebra.Category.Grp.Preadditive
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.HopfAlgebroid
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Nerve
+public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The cobar construction of the Weierstrass Hopf algebroid

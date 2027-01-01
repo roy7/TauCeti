@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.GorensteinProjective.TotallyReflexive
-public import TauCeti.Algebra.Module.AuslanderReiten.AuslanderBridgerSequence
+import TauCeti.Algebra.Module.AuslanderReiten.AuslanderBridgerSequence
 public import TauCeti.Algebra.Module.Projective.FinitePresentation
+public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Totally reflexive modules and the transpose

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The projected Weitzenböck equations in a flat chart

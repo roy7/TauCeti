@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
 
 import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.Perfectoid.PreTilt.NearZeros
+import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Near-zero ideals in tilts of `p`-adic tests

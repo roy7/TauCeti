@@ -11,6 +11,7 @@ public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.OpenKerHo
 import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Character.Restriction
 import TauCeti.Topology.Algebra.Group.DenseExtension
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Pow.Extension
+import TauCeti.Topology.Algebra.Group.LocallyConstant
 
 /-!
 # Smooth characters of the Weil group and of the multiplicative group

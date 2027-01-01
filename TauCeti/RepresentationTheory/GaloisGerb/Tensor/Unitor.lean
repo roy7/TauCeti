@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GaloisGerb.Category
+import TauCeti.RepresentationTheory.GaloisGerb.Category
 public import TauCeti.RepresentationTheory.GaloisGerb.Tensor.Product
 public import TauCeti.RepresentationTheory.GaloisGerb.Tensor.Unit
 

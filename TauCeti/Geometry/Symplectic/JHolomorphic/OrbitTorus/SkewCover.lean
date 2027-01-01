@@ -8,6 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Lp.lpHolder
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Cover
 import Mathlib.Analysis.Normed.Operator.Prod
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicOrientation
+import TauCeti.Analysis.ODE.Periodic
+import TauCeti.Analysis.Normed.Lp.MapCLM
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-torus operator on the skew covers of an orbit torus

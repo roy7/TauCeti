@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Tangent
-public import TauCeti.Probability.IdentDistrib.Independent
+import TauCeti.Analysis.Normed.Module.UMD.Tangent
+import TauCeti.Probability.IdentDistrib.Independent
+public import TauCeti.Probability.IdentDistrib.Conditional
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Probability.Martingale.OnCover
+public import Mathlib.Probability.Independence.Conditional
 
 /-!
 # UMD comparison for conditionally independent tangent martingales

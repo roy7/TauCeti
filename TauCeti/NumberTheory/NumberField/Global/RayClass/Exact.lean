@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NumberField.Global.RayClass.CongruenceQuotien
 
 import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
 import TauCeti.RingTheory.FractionalIdeal.Operations
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
+public import TauCeti.RingTheory.DedekindDomain.Ideal.UnitsAway
+import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # The ray class exact sequence

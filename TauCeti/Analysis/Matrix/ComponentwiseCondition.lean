@@ -9,6 +9,7 @@ public import Mathlib.Order.Filter.ENNReal
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
 public import TauCeti.Analysis.Matrix.SkeelCondition
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 
 /-!
 # The componentwise condition number of a linear system

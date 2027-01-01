@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The norm-one idele class group

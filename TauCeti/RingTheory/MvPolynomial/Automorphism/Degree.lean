@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Automorphism.Affine
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The degree of a polynomial automorphism

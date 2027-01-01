@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
-public import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
 import TauCeti.MeasureTheory.Integral.ComapSubtype
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Topology.Compactness.Compact
 
 /-!
 # The Laplacian of an integral over a compact parameter space

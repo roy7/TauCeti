@@ -10,6 +10,7 @@ public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
 import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Analysis.CStarAlgebra.MinTensor.Projection
 import TauCeti.Analysis.CStarAlgebra.Multiplier.Idealizer
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The factors of a minimal tensor product as multipliers

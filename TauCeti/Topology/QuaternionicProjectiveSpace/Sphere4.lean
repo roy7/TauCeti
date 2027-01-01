@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Homogeneous
-public import TauCeti.Topology.Algebra.Quaternion.Unitary
+import TauCeti.Topology.Algebra.Quaternion.Unitary
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The quaternionic Hopf map `S⁷ → S⁴` and `HP¹ = S⁴`

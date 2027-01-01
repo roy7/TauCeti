@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.Dual.Basis
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # Hodge–Tate weight multiplicities and Hodge–Tate jumps

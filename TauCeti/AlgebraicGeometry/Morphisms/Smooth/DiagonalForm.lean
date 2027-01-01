@@ -11,6 +11,8 @@ public import Mathlib.RingTheory.Ideal.Cotangent
 public import TauCeti.RingTheory.MvPolynomial.DiagonalForm
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 import TauCeti.RingTheory.RegularLocalRing.DiagonalForm
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Anisotropic forms over the function field of a variety

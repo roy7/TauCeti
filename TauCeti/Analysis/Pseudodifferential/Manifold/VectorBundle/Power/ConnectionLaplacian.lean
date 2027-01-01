@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Equivariant
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Equivariant
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Isometry
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Isometry
+public import TauCeti.MeasureTheory.Function.LpSection.Action
+public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spectral powers of an invariant positive connection Laplacian

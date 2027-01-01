@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Continuation.Matrix.Family
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.OnceBroken
 import Mathlib.Algebra.CharP.Two
 import TauCeti.Analysis.Calculus.ContDiff.Prod
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Matrix
 
 /-!
 # The chain homotopy between two continuation maps

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Gaussian.Concentration
-public import TauCeti.RepresentationTheory.Continuous.Unitary.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.Unitary.StronglyContinuous
 import TauCeti.RepresentationTheory.Continuous.Basic
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 
 /-!
 # Complex-time Gaussian smearing for strongly continuous unitary representations

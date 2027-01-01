@@ -5,12 +5,17 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.ChartAction
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Coordinates
-public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Minimizer
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.ChartAction
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Coordinates
+import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Minimizer
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.MovingMetric
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
+public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+import TauCeti.Analysis.InnerProductSpace.Dual
 
 /-!
 # Weak action minimizers in a Riemannian chart

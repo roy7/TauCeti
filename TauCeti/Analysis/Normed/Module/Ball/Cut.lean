@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Convex
-public import TauCeti.Topology.MetricSpace.Cut
+import TauCeti.Topology.MetricSpace.Cut
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 
 /-!

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The harmonic oscillator as a generated canonical transformation

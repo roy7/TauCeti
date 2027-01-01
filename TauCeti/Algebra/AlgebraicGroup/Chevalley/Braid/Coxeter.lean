@@ -12,6 +12,7 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.Braid.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Braid.DoubleBond
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Braid.TripleBond
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Orthogonal
+import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # The Coxeter braid relations of Chevalley Weyl representatives

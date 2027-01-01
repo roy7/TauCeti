@@ -8,9 +8,9 @@ module
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import TauCeti.NumberTheory.Padics.StandardAddChar
 public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.CompactInduction
-public import TauCeti.Topology.Algebra.Group.Heisenberg.Bilinear
-public import TauCeti.Topology.LocallyConstant.CompactSupport
-public import TauCeti.Topology.MetricSpace.Ultra.CompactOpens
+import TauCeti.Topology.Algebra.Group.Heisenberg.Bilinear
+import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.Topology.MetricSpace.Ultra.CompactOpens
 
 /-!
 # The induced Schrödinger model over `ℚ_p` and the indicator of `ℤ_p`

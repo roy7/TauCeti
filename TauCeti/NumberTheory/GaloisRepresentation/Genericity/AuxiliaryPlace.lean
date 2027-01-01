@@ -5,16 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.DualTwist
-public import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
+import TauCeti.NumberTheory.GaloisRepresentation.Genericity.DualTwist
+import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
 public import TauCeti.NumberTheory.NumberField.CMType.Signature
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.AlgClEmbedding
 import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.LocalDegree
 import TauCeti.NumberTheory.NumberField.ResidueDegree
 import TauCeti.NumberTheory.Padics.Cardinality
 import TauCeti.NumberTheory.RamificationInertia.Splitting
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CharTwist
+public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.DecomposedGeneric
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Auxiliary places for compact unitary Shimura varieties

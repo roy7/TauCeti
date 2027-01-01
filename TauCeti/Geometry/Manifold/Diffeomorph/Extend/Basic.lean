@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Topology.Homeomorph.Extend
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Topology.Homeomorph.Extend
 import TauCeti.Data.Set.Function
 import TauCeti.Geometry.Manifold.Diffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Extending diffeomorphisms by the identity

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.MihlinHormander
+import TauCeti.Analysis.Fourier.MihlinHormander
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 import TauCeti.Analysis.PDE.Ellipticity.ConstantCoefficient
 import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
 import TauCeti.Analysis.Fourier.HessianMultiplier.Basic
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import Mathlib.Analysis.Distribution.TemperedDistribution
 
 /-!
 # The `W^{1,p}` estimate for constant-coefficient divergence-form equations

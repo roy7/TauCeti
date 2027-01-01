@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.LocallyAnalyticRepresentations.CharacterSpace
+import TauCeti.NumberTheory.Padics.LocallyAnalyticRepresentations.CharacterSpace
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Pi
+public import TauCeti.NumberTheory.LocalField.AdditiveCharacter
+import TauCeti.LinearAlgebra.Pi.FunLeft
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Parabolic character directions on a diagonal torus

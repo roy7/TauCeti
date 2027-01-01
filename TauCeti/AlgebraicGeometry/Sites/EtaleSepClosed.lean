@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.EtalePoint
-public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
+import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
-public import TauCeti.CategoryTheory.Sites.Point.InitialElement
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LocalSite
+import TauCeti.CategoryTheory.Sites.Point.InitialElement
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LocalSite
 
 import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Elements
+public import Mathlib.CategoryTheory.Sites.LocalSite
 
 /-!
 # Étale sheaves on a separably closed field

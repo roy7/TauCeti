@@ -8,7 +8,8 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Seven
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.OrthogonalBasis
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # The elementary abelian subgroup of order sixteen in `Spin(7)` lies in no torus

@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 
 /-!
 # Check: the tangential area formula on `ℝ × ℤ`

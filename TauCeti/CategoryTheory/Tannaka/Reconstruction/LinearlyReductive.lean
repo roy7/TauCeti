@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiniteSemisimple
-public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Equivalence
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiniteSemisimple
+import TauCeti.CategoryTheory.Tannaka.Reconstruction.Equivalence
+public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Coalgebra
+public import TauCeti.CategoryTheory.Semisimple.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 
 /-!
 # Linear reductivity of the reconstructed coalgebra

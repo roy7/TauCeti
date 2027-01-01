@@ -10,6 +10,10 @@ public import TauCeti.RepresentationTheory.Compact.HeckeAlgebra.Basic
 public import TauCeti.RepresentationTheory.Compact.PeterWeyl
 public import TauCeti.RingTheory.Idempotented.Basic
 import TauCeti.RepresentationTheory.Compact.UnitaryModel
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The compact-type idempotents of the Hecke algebra of a compact group

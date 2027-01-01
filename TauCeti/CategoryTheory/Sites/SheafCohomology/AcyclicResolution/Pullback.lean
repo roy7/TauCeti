@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
-public import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
+import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
 
 /-!
 # Pullback of classes of sections of resolutions

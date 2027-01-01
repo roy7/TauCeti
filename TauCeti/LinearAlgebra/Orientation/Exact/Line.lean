@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Orientation.Line
 public import TauCeti.LinearAlgebra.Orientation.ShortExact
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Coefficient transports of orientation lines along short exact sequences

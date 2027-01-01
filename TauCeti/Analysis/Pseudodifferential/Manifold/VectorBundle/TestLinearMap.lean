@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Cutoff
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Properly supported operators between bundles on bundle tests

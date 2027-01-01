@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
 import TauCeti.Algebra.AlgebraicGroup.Product.Homomorphism
+public import TauCeti.Algebra.AlgebraicGroup.Product
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Products of smooth unipotent affine groups

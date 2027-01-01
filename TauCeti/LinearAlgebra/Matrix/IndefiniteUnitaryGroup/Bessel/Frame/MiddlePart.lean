@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.HomogeneousCoordinates
 public import TauCeti.LinearAlgebra.Matrix.RowPad
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The part in `X₀` of a Bessel frame, and Eichler moves

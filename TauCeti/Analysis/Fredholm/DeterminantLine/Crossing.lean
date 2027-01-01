@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Reduction
+import TauCeti.Analysis.Fredholm.DeterminantLine.Reduction
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
-public import TauCeti.Analysis.Fredholm.Parametric
+import TauCeti.Analysis.Fredholm.Parametric
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul

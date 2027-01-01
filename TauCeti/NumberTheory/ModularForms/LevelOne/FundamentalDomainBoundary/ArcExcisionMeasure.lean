@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Curve.ExcisionMeasure
+import TauCeti.Analysis.Contour.Curve.ExcisionMeasure
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Basic
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Deriv
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Deriv
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+public import Mathlib.Analysis.Calculus.LogDeriv
 
 /-!
 # The excision leaves the arc's full length in the limit

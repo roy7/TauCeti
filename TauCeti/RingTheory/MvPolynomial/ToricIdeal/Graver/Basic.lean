@@ -8,10 +8,11 @@ module
 public import TauCeti.Combinatorics.GraverBasis
 public import TauCeti.RingTheory.MvPolynomial.Binomial.Move
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
-public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.IntegerProgramming
+import TauCeti.RingTheory.MvPolynomial.ToricIdeal.IntegerProgramming
 import TauCeti.Algebra.Order.Sub.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.LinearCombination
 import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Reduced
+public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
 
 /-!
 # Reduced Gröbner bases of toric ideals consist of Graver binomials

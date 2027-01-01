@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.QuotientRange
+import TauCeti.Analysis.Calculus.QuotientRange
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+import TauCeti.Analysis.Normed.Operator.QuotientRange
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.QuotientRange
+public import Mathlib.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Smooth quotient coordinates over manifold parameters

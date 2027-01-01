@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Metric duals of real one-forms

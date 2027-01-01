@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.FirstOrder
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.FirstOrder
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Geometry.Sphere.LinearIsometry
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The full isometry group of the round sphere

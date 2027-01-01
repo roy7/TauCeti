@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.BallSphere
+import TauCeti.Analysis.Normed.Group.BallSphere
 public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 
 /-!

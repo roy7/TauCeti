@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Polynomial
-public import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
-public import TauCeti.Geometry.RealAlgebraic.SquarefreeBasis
-public import TauCeti.Geometry.RealAlgebraic.OrderInvariant
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.Analysis.Analytic.Submanifold.Polynomial
+import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+import TauCeti.Geometry.RealAlgebraic.SquarefreeBasis
+import TauCeti.Geometry.RealAlgebraic.OrderInvariant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Basic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.RingTheory.Polynomial.SquarefreeBasis
+public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Nonsingular McCallum lifting

@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Basic
 import TauCeti.Analysis.Normed.Ring.CompactMonoid
 import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
 
 /-!
 # The principal radius of a character of `O_pˣ`

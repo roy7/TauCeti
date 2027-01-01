@@ -14,6 +14,7 @@ import TauCeti.Analysis.Fourier.Dilation
 import TauCeti.Analysis.PSeries
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Sinc
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 
 /-!
 # The B-spline window of the nonequispaced fast Fourier transform

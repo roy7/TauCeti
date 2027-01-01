@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Basic
 import TauCeti.Algebra.Star.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The glued basis of an odd graded string

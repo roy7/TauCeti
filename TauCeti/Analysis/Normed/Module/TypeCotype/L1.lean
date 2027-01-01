@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Bochner
-public import TauCeti.Probability.RandomSums.MomentBound.InnerProduct
-public import TauCeti.Probability.RandomSums.MomentBound.Rademacher
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Realification
+import TauCeti.Analysis.Normed.Module.TypeCotype.Bochner
+import TauCeti.Probability.RandomSums.MomentBound.InnerProduct
+import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+import TauCeti.Analysis.Normed.Module.TypeCotype.Realification
 import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
+import TauCeti.Probability.RandomSums.CoefficientLaw
+public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Dimension-free cotype of L¹ and finite ℓ¹ spaces

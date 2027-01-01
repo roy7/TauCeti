@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Euclidean.Inversion
 
 /-!
 # The actual tangent map of closed-ball inclusion

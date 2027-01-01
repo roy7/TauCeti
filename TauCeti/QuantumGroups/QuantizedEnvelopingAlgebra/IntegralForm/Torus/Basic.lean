@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.PowerParameter
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Torus
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.PowerParameter
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Torus
 public import TauCeti.Algebra.MonoidAlgebra.LaurentEval
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.Straightening
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 /-!
 # The toral subalgebra of Lusztig's integral form

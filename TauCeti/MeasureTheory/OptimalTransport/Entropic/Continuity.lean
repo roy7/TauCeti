@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.OptimalTransport.Entropic.SchroedingerSystem
 import TauCeti.Topology.Instances.ENNReal
 import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Topology.MetricSpace.Equicontinuity
+import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Potential regularity and weak continuity of entropic optimal transport

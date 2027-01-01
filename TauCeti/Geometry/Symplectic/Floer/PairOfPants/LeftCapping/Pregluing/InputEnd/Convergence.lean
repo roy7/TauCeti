@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.InputEnd
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.InputEnd
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Convergence
 import TauCeti.Analysis.Calculus.FDeriv.UniformConvergence
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cutoff
 import TauCeti.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Congr
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Near a capped surface broken at its input end, the jets of `w_k - w_{R_k}` tend to zero

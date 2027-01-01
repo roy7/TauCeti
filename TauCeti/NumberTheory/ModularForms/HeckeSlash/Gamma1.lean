@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.ModularForm
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.ModularForm
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+public import Mathlib.NumberTheory.ModularForms.Basic
 
 /-!
 # The Hecke operators of level `Γ₁(N)`

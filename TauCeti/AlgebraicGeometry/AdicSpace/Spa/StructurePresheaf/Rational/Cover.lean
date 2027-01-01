@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.SheafCriterion
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StandardCover.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Empty
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.SheafCriterion
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StandardCover.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Empty
 
 import Mathlib.CategoryTheory.Functor.KanExtension.Preserves
 import Mathlib.CategoryTheory.Sites.Coverage
@@ -15,6 +15,13 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.OpenEmbedding
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Refinement
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.KanExtension
 import TauCeti.CategoryTheory.Sites.IsSheafFor
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Sheaf
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.IsSheafFor
+import TauCeti.RingTheory.Huber.Henselian.Basic
+import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+import TauCeti.Topology.Category.TopCommRingCat.Limits
+public import Mathlib.CategoryTheory.Sites.Spaces
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The sheaf condition for rational covers of rational subsets, and on all opens

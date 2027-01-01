@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.CoefficientMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Formation
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 
 /-!
 # The obstruction to lifting idele-class cohomology to the ideles

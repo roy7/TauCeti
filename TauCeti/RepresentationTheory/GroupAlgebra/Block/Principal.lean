@@ -11,6 +11,9 @@ public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
 public import Mathlib.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.GroupAlgebra.Average
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The principal block of a group algebra

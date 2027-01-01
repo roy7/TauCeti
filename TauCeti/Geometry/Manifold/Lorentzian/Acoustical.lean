@@ -10,6 +10,31 @@ public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.AcousticalBilinear
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import TauCeti.Analysis.Normed.Algebra.SquareRoot
+import TauCeti.Analysis.Analytic.Binomial
+import TauCeti.LinearAlgebra.QuadraticForm.Real
+import TauCeti.Data.SignType.Cardinality
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
+import TauCeti.Analysis.InnerProductSpace.Gram.Basic
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.Submodule.Prod.Basic
+import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.LinearAlgebra.PerfectPairing.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 
 /-!
 # Acoustical metrics on open subsets of `ℝ × N`

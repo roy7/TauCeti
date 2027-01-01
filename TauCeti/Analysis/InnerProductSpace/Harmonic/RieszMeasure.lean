@@ -22,6 +22,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
 import TauCeti.Analysis.InnerProductSpace.Laplacian.MeanValueInequality
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Riesz measure of a function with the sub-mean-value property

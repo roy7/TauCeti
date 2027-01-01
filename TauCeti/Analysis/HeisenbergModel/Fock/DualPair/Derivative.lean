@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Basic
-public import TauCeti.Analysis.HeisenbergModel.Fock.WeilDerivative
+import TauCeti.Analysis.HeisenbergModel.Fock.WeilDerivative
 import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Kronecker
 import Mathlib.Analysis.Calculus.Deriv.ZPow
 import TauCeti.Analysis.Calculus.Deriv.Matrix
 import TauCeti.Analysis.Calculus.FDeriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Prod
+public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 
 /-!
 # Derivatives of the unitary pair action on matrix Fock space

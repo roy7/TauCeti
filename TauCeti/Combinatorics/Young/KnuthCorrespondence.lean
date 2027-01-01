@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Order.Prod.Lex.Basic
 public import TauCeti.Combinatorics.Young.RobinsonSchensted
-public import TauCeti.Combinatorics.Young.Schensted.Bumping
-public import TauCeti.Data.List.Sort
+import TauCeti.Combinatorics.Young.Schensted.Bumping
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.GetD
+import Mathlib.Tactic.SetLike
 
 /-!
 # The Robinson--Schensted--Knuth correspondence for two-line arrays

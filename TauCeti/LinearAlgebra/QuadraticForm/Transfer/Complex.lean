@@ -8,13 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Analysis.Complex.Euclidean.Space
 public import TauCeti.LinearAlgebra.Matrix.Realify
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
 import Mathlib.RingTheory.Complex
 import TauCeti.Analysis.Complex.Euclidean.DotProduct
 import TauCeti.Analysis.Complex.Euclidean.Matrix
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Matrix
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # Trace transfer from `ℂ` to `ℝ` in real coordinates

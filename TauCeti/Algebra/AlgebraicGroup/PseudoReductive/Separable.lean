@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Smooth.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Descent
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Separable base change and descent obstruction for pseudo-reductive groups

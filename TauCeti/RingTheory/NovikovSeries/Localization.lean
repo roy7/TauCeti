@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Order.Monoid.Submonoid
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.RingTheory.NovikovSeries.Field
+import TauCeti.RingTheory.NovikovSeries.Field
+public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
 
 /-!
 # Novikov series as a localization of the nonnegative subring

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
 public import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # Locally constant multiplication on singular chains

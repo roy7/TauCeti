@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Coaction
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # The action of points on functions by conjugation

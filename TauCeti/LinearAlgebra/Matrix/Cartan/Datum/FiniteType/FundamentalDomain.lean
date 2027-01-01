@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Weyl
-public import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Weyl
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Dominant weights and the positive cone of a Cartan datum of finite type

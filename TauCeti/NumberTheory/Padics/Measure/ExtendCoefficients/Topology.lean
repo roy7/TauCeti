@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Basic
-public import TauCeti.NumberTheory.Padics.Measure.Topology.Basic
+import TauCeti.NumberTheory.Padics.Measure.Topology.Basic
 
 /-!
 # Weakly closed ranges of coefficient extensions

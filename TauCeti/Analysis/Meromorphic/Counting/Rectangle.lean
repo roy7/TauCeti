@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.ReProdIm
 import TauCeti.Topology.Order.Interval.Basic
 import Mathlib.Topology.Algebra.Group.Order
+import TauCeti.Analysis.Meromorphic.Divisor
 
 /-!
 # Height additivity, monotonicity, and right-continuity of rectangle counts

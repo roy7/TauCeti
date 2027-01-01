@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Index
 public import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Leray.Reduction
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Comparison of the inertia index and Leray form

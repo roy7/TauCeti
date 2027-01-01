@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.LowPass
-public import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.MeasureTheory.Function.Holder
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Normed.Lp.Holder
 import TauCeti.Analysis.Normed.Lp.Reindex
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.SpecificLimits.DyadicSum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Normed.Lp.Basic
+public import Mathlib.MeasureTheory.Function.Holder
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bony's paraproducts and resonant term on the torus

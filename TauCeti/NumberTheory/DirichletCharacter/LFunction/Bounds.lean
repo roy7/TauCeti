@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
-public import TauCeti.NumberTheory.LSeries.SumCoeff
-public import TauCeti.NumberTheory.DirichletCharacter.PartialSum
+import TauCeti.NumberTheory.LSeries.SumCoeff
+import TauCeti.NumberTheory.DirichletCharacter.PartialSum
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.MellinTransform.UpperTail
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire

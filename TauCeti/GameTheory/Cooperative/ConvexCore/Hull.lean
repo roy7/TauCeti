@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GameTheory.Cooperative.ConvexCore.Basic
-public import TauCeti.GameTheory.Cooperative.ExtremePoints
+import TauCeti.GameTheory.Cooperative.ConvexCore.Basic
+import TauCeti.GameTheory.Cooperative.ExtremePoints
 public import TauCeti.GameTheory.Cooperative.Shapley.Basic
-public import TauCeti.GameTheory.Cooperative.Weber
+import TauCeti.GameTheory.Cooperative.Weber
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
+public import TauCeti.GameTheory.Cooperative.Core
+public import TauCeti.Order.Lattice.Submodular
+public import Mathlib.Analysis.Convex.Extreme
 
 /-!
 # Convex-game core hull, extreme points, and Shapley value membership

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ConjInvariants
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ConjInvariants
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.DiscreteTransgression
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extending characters through the transgression

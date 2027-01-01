@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Module.RademacherSum.FiniteType
 public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
 import Mathlib.Analysis.Normed.Module.HahnBanach
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Almost isometric ℓ¹ blocks from extremal Rademacher type constants

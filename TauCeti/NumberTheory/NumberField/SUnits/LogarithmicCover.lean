@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.SUnits.Height
+import TauCeti.NumberTheory.NumberField.SUnits.Height
 import Mathlib.Analysis.Normed.Lp.PiLp
 import TauCeti.Algebra.Order.BigOperators.Sum.PosPart
 import TauCeti.Analysis.Normed.Module.CoveringNumber
+public import TauCeti.NumberTheory.Height.ProjectiveTuple
+public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # Finite covers by local logarithmic patterns

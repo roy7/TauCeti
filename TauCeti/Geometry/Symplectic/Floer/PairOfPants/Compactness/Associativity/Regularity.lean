@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.MovingDomain
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Global
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.Compactness.MovingDomain
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
 import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
 import TauCeti.Topology.Separation.Basic
 import TauCeti.Topology.Separation.Hausdorff
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limit of the associativity family is a Floer solution

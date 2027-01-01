@@ -22,6 +22,9 @@ import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Module.DiamFrontier
 import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
 import TauCeti.Topology.MetricSpace.Thickening
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Convex.Measure
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The surface area of convex bodies and the derivative of parallel volume

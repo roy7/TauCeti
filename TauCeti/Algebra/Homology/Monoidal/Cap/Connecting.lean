@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologySequence
 public import Mathlib.CategoryTheory.Abelian.Refinements
 public import TauCeti.Algebra.Homology.Monoidal.Cap.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Cap products and connecting morphisms

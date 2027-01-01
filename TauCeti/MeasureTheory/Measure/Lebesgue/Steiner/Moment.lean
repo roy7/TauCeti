@@ -10,6 +10,9 @@ import TauCeti.MeasureTheory.Function.Monotone
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.SecondMoment
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
 
 /-!
 # Radial moments under Steiner symmetrization

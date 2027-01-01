@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Deligne Eisenstein congruence on `q`-expansions

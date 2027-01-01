@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Star.StarProjection
 public import Mathlib.Topology.Algebra.Module.Complement
-public import TauCeti.Analysis.CStarAlgebra.Module.AdjointPair
+import TauCeti.Analysis.CStarAlgebra.Module.AdjointPair
 public import TauCeti.Analysis.CStarAlgebra.Module.Orthogonal
 
 import TauCeti.Analysis.CStarAlgebra.Module.Action
+public import TauCeti.Analysis.CStarAlgebra.Module.Self
 
 /-!
 # Orthogonally complemented submodules of Hilbert C⋆-modules

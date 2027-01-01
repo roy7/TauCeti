@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Zeta
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Zeta
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
 public import Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn
@@ -15,6 +15,8 @@ import Mathlib.Analysis.Calculus.LogDerivUniformlyOn
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Algebra.Group.Int.Even
 import TauCeti.Analysis.Complex.CanonicalProduct.PrimaryProduct
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weierstrass `σ` function

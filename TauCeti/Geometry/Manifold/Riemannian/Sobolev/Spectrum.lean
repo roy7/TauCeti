@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Laplacian
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The spectrum of the Laplacian of a closed manifold

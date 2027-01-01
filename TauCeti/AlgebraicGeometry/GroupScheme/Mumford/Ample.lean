@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Class
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
-public import TauCeti.AlgebraicGeometry.LineBundle.Finite.Pullback
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
+import TauCeti.AlgebraicGeometry.LineBundle.Finite.Pullback
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Ample classes in the kernel of the Mumford correspondence

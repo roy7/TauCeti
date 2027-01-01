@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CrossedProduct.Cyclic.Basic
-public import TauCeti.Algebra.CrossedProduct.Opposite
+import TauCeti.Algebra.CrossedProduct.Opposite
 import TauCeti.Algebra.Group.Semiconj
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The generator of a cyclic algebra

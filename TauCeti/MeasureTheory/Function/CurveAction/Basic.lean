@@ -9,6 +9,8 @@ public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
 import TauCeti.Algebra.Order.Interval.Set.Ring
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.SlidingWindow
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `p`-action of a curve and its lower semicontinuity

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Breaking
+import TauCeti.Geometry.Manifold.Morse.Bott.Breaking
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Geometry.Manifold.Metrizable
 import Mathlib.Topology.Sequences
+public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sequential compactness of Morse–Bott trajectories

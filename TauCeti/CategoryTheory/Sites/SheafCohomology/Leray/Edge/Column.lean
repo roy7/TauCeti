@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralObject.ColumnEdge
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Degeneration
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.SpectralSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Degeneration
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.SpectralSequence
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.SpectralSequence
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.Basic
 
 /-!
 # The edge map of the Leray spectral sequence onto the column `p = 0`

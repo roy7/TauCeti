@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.AlgebraicTopology.Singular.DiskSphere
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 import TauCeti.Topology.Constructions.SumProd
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # The cellular chain group is a coproduct of copies of the coefficients, one per cell

@@ -5,8 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.FieldPoints
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Two
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.FieldPoints
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Two
+public import TauCeti.AlgebraicGeometry.RationalPoint.ClosedPoint.Smooth
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 
 /-!
 # Degree-two divisor points on smooth curves

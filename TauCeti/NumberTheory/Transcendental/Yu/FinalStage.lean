@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.NumberTheory.Transcendental.Yu.Vanishing
+import TauCeti.NumberTheory.Transcendental.Yu.Vanishing
 import TauCeti.NumberTheory.Transcendental.Baker.Delta
 import Mathlib.Algebra.Algebra.Field
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.RingTheory.Polynomial.Tower
+public import Mathlib.RingTheory.Binomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Polynomial.HasseDeriv
 
 /-!
 # The last stage of Yu's main induction

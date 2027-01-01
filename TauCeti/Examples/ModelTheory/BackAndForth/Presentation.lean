@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.ModelTheory.Scott.PotentialIso
+import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Regression examples for the presentations of back-and-forth systems

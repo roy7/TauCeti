@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
-public import TauCeti.MeasureTheory.Measure.NewtonMoments
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
+import TauCeti.MeasureTheory.Measure.NewtonMoments
 public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
@@ -14,6 +14,11 @@ import TauCeti.Basic.ENNReal.Real
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The slice measures of the cutoff current on a disc

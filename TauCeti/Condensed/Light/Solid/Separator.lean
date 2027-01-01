@@ -15,6 +15,8 @@ import TauCeti.Condensed.Light.NullSequence.Projective
 import TauCeti.Condensed.Light.NullSequence.Sections
 import TauCeti.Topology.Category.LightProfinite.Approximation
 import TauCeti.Topology.Category.LightProfinite.Cell
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # The solidified null sequence is a separator of light solid modules

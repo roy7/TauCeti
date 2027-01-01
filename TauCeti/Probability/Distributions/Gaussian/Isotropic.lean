@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.MeasureTheory.Measure.Tilted
-public import TauCeti.Probability.Distributions.Gaussian.Projection
+import TauCeti.Probability.Distributions.Gaussian.Projection
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Integral.NormRpow
@@ -14,6 +14,11 @@ import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Probability.Distributions.Gaussian.HeatKernel
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Independence.Map
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Isotropic Gaussian vectors

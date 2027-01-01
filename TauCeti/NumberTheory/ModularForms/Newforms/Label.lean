@@ -7,6 +7,11 @@ module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Galois.OrbitLabel
 public import TauCeti.NumberTheory.ModularForms.Newforms.Galois.Orbit
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.NumberTheory.MulChar.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The prefix `N.k.a` of the label of a newform

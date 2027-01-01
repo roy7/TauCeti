@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.W1p.Divergence.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.InnerProductSpace.ObliqueProjection
 import TauCeti.Analysis.PDE.EllipticSystem.Divergence
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stokes pressure comparison

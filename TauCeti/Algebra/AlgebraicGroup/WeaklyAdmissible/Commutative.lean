@@ -10,6 +10,10 @@ import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Basic
 import TauCeti.Algebra.Coalgebra.Cocommutative
 import TauCeti.Algebra.Coalgebra.GroupLike.BaseChange
 import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Invariant
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weakly admissible pairs for commutative groups

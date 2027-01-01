@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.JetOperator.DetLine
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Kernel
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.DetLine
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.BandChart.DetLine
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Kernel
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.DetLine
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.BandChart.DetLine
 import TauCeti.Analysis.Fredholm.DeterminantLine.Surjective
 import TauCeti.Analysis.Fredholm.DeterminantLine.SurjectiveGluing
 import TauCeti.Analysis.Normed.Operator.Prod
@@ -19,6 +19,10 @@ import TauCeti.Geometry.Symplectic.Floer.Pregluing.Rotation
 import TauCeti.LinearAlgebra.Determinant.DirectSum.Bijective
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Index
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart.Gluing
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
 
 /-!
 # The determinant line along the pre-glued PSS plane

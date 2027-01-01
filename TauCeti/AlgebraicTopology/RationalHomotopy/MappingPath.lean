@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Homology.DG.Algebra.Pullback
 
 import TauCeti.AlgebraicTopology.RationalHomotopy.PathObject
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.TensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The mapping path factorization of a morphism of differential graded algebras

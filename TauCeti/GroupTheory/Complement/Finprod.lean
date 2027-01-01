@@ -10,6 +10,9 @@ public import Mathlib.GroupTheory.Complement
 import TauCeti.Algebra.GroupAction.CosetRepresentation
 import TauCeti.GroupTheory.Complement.Basic
 import TauCeti.GroupTheory.Coset.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Products over a right transversal

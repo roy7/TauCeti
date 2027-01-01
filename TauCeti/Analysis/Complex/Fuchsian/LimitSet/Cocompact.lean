@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Complex.Fuchsian.LimitSet
 public import TauCeti.Topology.Algebra.GroupAction.Cocompact.Basic
 import TauCeti.Topology.Algebra.GroupAction.Geometric
 import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Limit sets of cocompact Fuchsian actions

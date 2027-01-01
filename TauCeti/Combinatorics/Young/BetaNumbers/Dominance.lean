@@ -7,9 +7,17 @@ module
 
 public import TauCeti.Algebra.Order.BigOperators.Majorization
 public import TauCeti.Combinatorics.Young.BetaNumbers
-public import TauCeti.Combinatorics.Young.Partitions.Dominance
+import TauCeti.Combinatorics.Young.Partitions.Dominance
 import TauCeti.Algebra.Order.BigOperators.Dominance.Rearrangement
 import TauCeti.Data.Fin.StrictAnti
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Sorting shifted rearrangements of a partition

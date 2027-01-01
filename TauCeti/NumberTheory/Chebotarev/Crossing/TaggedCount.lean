@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Data.Rat.Cast.Lemmas
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.OrderCount
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.OrderCount
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Nat.Totient
 
 /-!
 # Elements with a prescribed divisibility condition on their order

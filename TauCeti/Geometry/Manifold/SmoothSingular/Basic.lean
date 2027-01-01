@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Convex.FullSimplex
 public import TauCeti.Geometry.Manifold.ContMDiff.OnSubset
 
 import Mathlib.Topology.Category.TopCat.EpiMono
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Smooth singular simplices

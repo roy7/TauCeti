@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.Convolution.GelfandPair
-public import TauCeti.RepresentationTheory.SU2.MatrixElement.Orthogonality
+import TauCeti.RepresentationTheory.SU2.MatrixElement.Orthogonality
 
 public import TauCeti.MeasureTheory.Group.Convolution.SphericalFunction
 
@@ -14,6 +14,8 @@ import TauCeti.MeasureTheory.Group.Circle
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.RepresentationTheory.SU2.Euler.Basic
 import TauCeti.RepresentationTheory.SU2.MatrixElement.TorusAverage
+public import TauCeti.RepresentationTheory.SU2.MatrixElement.Basic
+public import TauCeti.RepresentationTheory.SU2.Borel
 
 /-!
 # The Gel'fand pair `(SU(2), T)` and its zonal spherical functions

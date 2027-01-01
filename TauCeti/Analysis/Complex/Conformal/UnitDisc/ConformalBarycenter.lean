@@ -11,6 +11,11 @@ public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 import TauCeti.AlgebraicTopology.Singular.BrouwerFixedPoint
 import TauCeti.Analysis.Complex.Conformal.BlaschkeProduct
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.Complex.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Conformal barycenters of measures on the circle

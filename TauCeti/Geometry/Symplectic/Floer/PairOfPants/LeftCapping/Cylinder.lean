@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # The capped surface read as a cylinder

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Derivation.Basic
 public import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.RingTheory.TensorProduct.Maps
-import TauCeti.RingTheory.Derivation.Basic
+public import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
 
 /-!

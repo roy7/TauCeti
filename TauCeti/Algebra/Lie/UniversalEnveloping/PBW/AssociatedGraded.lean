@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
 public import TauCeti.Algebra.WordFiltration.AssociatedGraded
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic
 
 /-!
 # The symmetric-algebra map to the associated graded of an enveloping algebra

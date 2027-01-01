@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Radical.Genus
-public import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.FunctionField.Radical.Genus
+import TauCeti.FieldTheory.RatFunc.Transcendental
 -- Proof-only: separability of a radical extension.
 import TauCeti.FieldTheory.Kummer.Extension
 -- Proof-only: the degree of `y ^ n = f(x)` for `n` prime to `deg f`.
 import TauCeti.FieldTheory.FunctionField.Radical.Infinity
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The curve `y ^ 2 = x ^ 3 + a`

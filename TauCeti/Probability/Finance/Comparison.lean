@@ -14,6 +14,9 @@ import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeLine
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Probability.Finance.LogSpot
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Comparison and uniqueness for the pricing equation

@@ -7,12 +7,15 @@ module
 
 public import Mathlib.GroupTheory.Presentation
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Cellular
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
+import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
-public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
-public import TauCeti.AlgebraicTopology.Homotopy.Whitehead
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.CWComplex
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.CWComplex
 import TauCeti.AlgebraicTopology.EilenbergMacLane.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Homotopic
+import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cellular and the simplicial classifying spaces agree

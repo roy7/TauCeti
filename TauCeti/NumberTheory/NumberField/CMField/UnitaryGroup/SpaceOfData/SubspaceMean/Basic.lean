@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.IsotropicMean
+import TauCeti.Analysis.HeisenbergModel.IsotropicMean
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Subspace
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Subspace
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure

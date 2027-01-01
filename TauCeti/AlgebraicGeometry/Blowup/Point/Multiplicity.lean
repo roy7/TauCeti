@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Point.Order
+import TauCeti.AlgebraicGeometry.Blowup.Point.Order
 public import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
 import TauCeti.AlgebraicGeometry.Blowup.Regular
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.GenericPoint
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
+import TauCeti.AlgebraicGeometry.IdealSheaf.GenericPoint
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.RingTheory.LocalRing.MaximalIdeal.Square
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Multiplicity along the exceptional curve of a point blowup

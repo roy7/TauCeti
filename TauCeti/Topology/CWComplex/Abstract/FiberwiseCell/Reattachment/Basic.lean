@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Disk.Reattachment
 public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Attachment
 import TauCeti.Topology.Homotopy.Homotopic.Rel
 import TauCeti.Topology.Homotopy.Trans
+import TauCeti.AlgebraicTopology.Disk
 
 /-!
 # Fiberwise cell reattachment maps

@@ -7,12 +7,15 @@ module
 
 public import TauCeti.NumberTheory.Padics.Complex.WittCFlat
 public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
-public import TauCeti.RingTheory.WittVector.Ideal.Topology
+import TauCeti.RingTheory.WittVector.Ideal.Topology
 public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 import TauCeti.NumberTheory.Padics.Complex.PreTilt.Continuity
 import Mathlib.RingTheory.Valuation.Integers
 import TauCeti.Topology.Algebra.Valued.Integer
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import TauCeti.RingTheory.WittVector.Ideal.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The valuation topology on `C♭` and the Galois action

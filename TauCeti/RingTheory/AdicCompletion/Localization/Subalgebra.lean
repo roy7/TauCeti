@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Algebra
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.Algebra.Regular.SMul
 import TauCeti.RingTheory.Ideal.Maps
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Maps from completed subalgebras of a localization

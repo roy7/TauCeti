@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SkewLaurent.Ext.Basic
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.BirkhoffGuenther
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PositiveSlope
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.PositiveSlope
 import Mathlib.LinearAlgebra.Matrix.Vec
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.LinearAlgebra.Matrix.Vec

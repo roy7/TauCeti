@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.CartanChart
+import TauCeti.Geometry.Lie.Subgroup.CartanChart
 import Mathlib.Topology.Algebra.Group.ClosedSubgroup
 import Mathlib.Topology.Algebra.OpenSubgroup
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 /-!
 # Open subgroups and subgroups of finite index through their Lie algebras

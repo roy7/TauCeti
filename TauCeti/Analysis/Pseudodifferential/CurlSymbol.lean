@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.CrossProduct
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.CrossProduct
 public import TauCeti.Analysis.Pseudodifferential.DeRham.Symbol
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
 
 /-!
 # The principal symbol of the curl

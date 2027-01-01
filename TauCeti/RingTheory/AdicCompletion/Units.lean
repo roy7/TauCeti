@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Exactness
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.AdicCompletion.Exactness
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Adic completion of the units of an integrally closed subring

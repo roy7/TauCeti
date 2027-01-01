@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Finite
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
+import TauCeti.NumberTheory.LocalField.MassFormula.Finite
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.FieldTheory.IntermediateField.Quadratic
@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.LocalField.MultiplicativeGroup
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 import TauCeti.NumberTheory.LocalField.SquareClass
 import TauCeti.NumberTheory.LocalField.SquareClasses
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
+public import Mathlib.NumberTheory.Padics.LocalField
 
 /-!
 # The totally ramified quadratic extensions in odd residue characteristic

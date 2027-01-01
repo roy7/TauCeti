@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.OMinimal.OrderDual
-public import TauCeti.Topology.Order.NeighborhoodBasis
+import TauCeti.ModelTheory.OMinimal.OrderDual
+import TauCeti.Topology.Order.NeighborhoodBasis
 import Mathlib.Order.Interval.Set.Infinite
 import TauCeti.Topology.Connected.Clopen
+public import TauCeti.ModelTheory.OMinimal.Basic
+public import Mathlib.Topology.Order.Basic
 
 /-!
 # Definable subsets of the line

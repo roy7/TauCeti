@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Coleman
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Coleman
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+public import TauCeti.RingTheory.Polynomial.Resultant.Coleman
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Polynomial spectral mapping on modules with property (Pr)

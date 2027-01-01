@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.SaksHenstock
+import TauCeti.Analysis.BoxIntegral.Oriented.SaksHenstock
 public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
+import TauCeti.Analysis.BoxIntegral.Basic
 
 /-!
 # Continuity and differentiability of the indefinite Henstock integral

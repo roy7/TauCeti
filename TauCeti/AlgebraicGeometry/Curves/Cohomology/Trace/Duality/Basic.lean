@@ -6,10 +6,18 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Trace.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Trace.Duality.Connected
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.CupDuality
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.Trace.Duality.Connected
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.CupDuality
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.Disconnected.Basic
 import TauCeti.LinearAlgebra.Dual.Pi
+import TauCeti.AlgebraicGeometry.Modules.Clopen
+public import TauCeti.AlgebraicGeometry.Cohomology.CupProduct
+public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.DualCohomology
+public import TauCeti.AlgebraicGeometry.Cohomology.Pairing
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Serre duality through the ground-field residue trace

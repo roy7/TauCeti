@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Content.DisjointColours
+import TauCeti.RepresentationTheory.KLR.Content.DisjointColours
 import TauCeti.RepresentationTheory.KLR.DisconnectedColours
 import TauCeti.RepresentationTheory.KLR.Content.Induction.Exact
 import TauCeti.RingTheory.Idempotents.Corner.MatrixUnits
+public import TauCeti.RepresentationTheory.KLR.Content.Induction
+import TauCeti.RepresentationTheory.KLR.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Quiver Hecke algebras of disconnected contents are matrix algebras

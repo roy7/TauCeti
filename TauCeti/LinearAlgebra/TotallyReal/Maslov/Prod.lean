@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Prod
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Path
 import TauCeti.LinearAlgebra.Determinant.Prod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Maslov index is additive under the direct sum

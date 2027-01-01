@@ -7,6 +7,7 @@ module
 
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 
 /-!
 # Towers of square roots

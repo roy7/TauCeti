@@ -7,13 +7,23 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.FixedPoint
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.FixedPoint
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.FixedPoint
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.RingTheory.TensorProduct.LiftEquiv
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The centralizer of a set of rational points

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Basic
-public import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.Analysis.Polynomial.SymmetricPower
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Analytic.Linear
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.FieldTheory.Separable
 import TauCeti.Analysis.Analytic.Inverse
+public import TauCeti.RingTheory.Polynomial.SymmetricPower
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Simple roots depend analytically on the coefficients

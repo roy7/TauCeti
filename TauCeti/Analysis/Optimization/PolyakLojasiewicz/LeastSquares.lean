@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Optimization.PolyakLojasiewicz.Basic
 public import Mathlib.Analysis.InnerProductSpace.SingularValues
-public import TauCeti.Analysis.Optimization.LeastSquares
+import TauCeti.Analysis.Optimization.LeastSquares
 import TauCeti.Analysis.InnerProductSpace.SingularValues.Range
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Gradient domination for least squares

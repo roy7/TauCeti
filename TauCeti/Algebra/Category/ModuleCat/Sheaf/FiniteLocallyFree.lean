@@ -7,12 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
-public import TauCeti.CategoryTheory.Monoidal.Closed.Basic
-public import TauCeti.CategoryTheory.Sites.CoversTop
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+import TauCeti.CategoryTheory.Sites.CoversTop
 
 /-!
 # Finite locally free sheaves have finite local bases

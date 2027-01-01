@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.GaltonWatson.GenerationSize
-public import TauCeti.Probability.GaltonWatson.Percolation
+import TauCeti.Examples.Probability.GaltonWatson.GenerationSize
+import TauCeti.Probability.GaltonWatson.Percolation
 
 /-!
 # Percolation probabilities of some Bienaymé–Galton–Watson trees

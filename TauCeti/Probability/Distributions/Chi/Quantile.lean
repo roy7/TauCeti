@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Chi.Basic
-public import TauCeti.Probability.Distributions.ChiSquared.Quantile
+import TauCeti.Probability.Distributions.ChiSquared.Quantile
 import TauCeti.Probability.Quantile.Map
+public import TauCeti.Probability.Distributions.Gamma.Quantile
 
 /-!
 # Quantiles of chi laws

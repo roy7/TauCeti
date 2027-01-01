@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Complete
 import TauCeti.Topology.Algebra.Group.Baire
+import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
 
 /-!
 # The Fréchet space of uniform symbols

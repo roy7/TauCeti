@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.LinearMap.Index
-public import TauCeti.LinearAlgebra.LinearEquiv.Basic
-public import TauCeti.LinearAlgebra.Prod
-public import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Quotient.Prod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 
 /-!

@@ -14,6 +14,12 @@ import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Analysis.Matrix.Cayley
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Complex.RealDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gradient graphs and the special Lagrangian equation

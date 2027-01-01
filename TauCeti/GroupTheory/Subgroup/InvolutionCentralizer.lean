@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FixedPointFree
-public import TauCeti.GroupTheory.Subgroup.Simple
+import TauCeti.GroupTheory.FixedPointFree
+import TauCeti.GroupTheory.Subgroup.Simple
+public import Mathlib.GroupTheory.Subgroup.Simple
+public import Mathlib.GroupTheory.Subgroup.Centralizer
+public import Mathlib.Basic.Finite.Defs
 
 /-!
 # Simplicity from the centralizer of an involution

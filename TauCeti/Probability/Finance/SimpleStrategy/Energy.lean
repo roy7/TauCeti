@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.Finance.SimpleStrategy.Basic
 public import TauCeti.Probability.Process.Predictable.Measure
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Order.Interval.Set.Subdivision
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Square energy of elementary holdings

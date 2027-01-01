@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.CentralExtension
-public import TauCeti.Algebra.Lie.Current.Coefficient
+import TauCeti.Algebra.Lie.Current.Coefficient
 
 /-!
 # Smooth actions of polynomial and formal currents

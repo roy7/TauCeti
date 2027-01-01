@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Globular
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Pasting
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Pasting
+public import TauCeti.CategoryTheory.DoubleCategory.Representation.Concatenation
+import TauCeti.CategoryTheory.Bicategory.Adj.Basic
 
 /-!
 # Pasting vertical globular adjunction squares

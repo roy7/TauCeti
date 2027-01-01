@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.IdentityComponent
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.PolynomialAction
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Stabilizer
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Stabilizers of closed subsets of projective space in `GLₙ`

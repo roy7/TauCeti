@@ -10,6 +10,9 @@ public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Concentration
 import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
 import Mathlib.Topology.Order.AtTopBotIxx
+import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian limits of multivariate t laws

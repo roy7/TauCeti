@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Beltrami.Isothermal
+import TauCeti.Analysis.Complex.Beltrami.Isothermal
 import all TauCeti.Analysis.Complex.Beltrami.Isothermal
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
@@ -22,6 +22,8 @@ import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import TauCeti.Analysis.Complex.Beltrami.Linear
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Isothermal charts for converging almost complex structures

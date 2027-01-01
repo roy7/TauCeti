@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DiscreteValuationRing.FierceBiquadratic.Basic
-public import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
+import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
 public import Mathlib.RingTheory.OrderOfVanishing.Basic
 import TauCeti.FieldTheory.Separable.SimpleRoot
 import TauCeti.RingTheory.AdjoinRoot.Minpoly
 import TauCeti.RingTheory.DedekindDomain.Different.Length
 import TauCeti.RingTheory.Trace.Length
+import TauCeti.RingTheory.DiscreteValuationRing.AdjoinRoot
+import TauCeti.RingTheory.DiscreteValuationRing.Length
+public import Mathlib.RingTheory.DedekindDomain.Different
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 
 /-!
 # The different of a fierce biquadratic extension

@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
 public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The energy of the energy-critical equations on `\dot H^1`

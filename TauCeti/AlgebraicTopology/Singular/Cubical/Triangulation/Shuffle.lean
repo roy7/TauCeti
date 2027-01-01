@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Chains
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Literal integral iterated shuffle

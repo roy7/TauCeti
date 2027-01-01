@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.PoissonIntegral.Superharmonic
+import TauCeti.Analysis.PDE.PoissonIntegral.Superharmonic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.MinimumPrinciple
 import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.SmallBalls
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
+public import TauCeti.Analysis.PDE.PoissonIntegral.Rescaled
+public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Poisson modification of superharmonic functions

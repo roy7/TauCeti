@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.Quotient
-public import TauCeti.Algebra.Coalgebra.BaseChange
-public import TauCeti.Algebra.HopfAlgebra.BaseChange
-public import TauCeti.RingTheory.Grassmannian.ClosedCondition
+import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.HopfAlgebra.BaseChange
+import TauCeti.RingTheory.Grassmannian.ClosedCondition
 
-import TauCeti.Algebra.Bialgebra.BaseChange
+public import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
+public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.FittingIdeal.Content
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 
 /-!
 # The closed locus of Hopf ideals in the Grassmannian

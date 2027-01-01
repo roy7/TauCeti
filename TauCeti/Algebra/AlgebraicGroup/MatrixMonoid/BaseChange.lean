@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.Homogeneous
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Hom
+import TauCeti.Algebra.Coalgebra.Hom
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

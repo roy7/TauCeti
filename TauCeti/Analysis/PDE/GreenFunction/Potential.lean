@@ -10,6 +10,7 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Distribution
 import TauCeti.Analysis.PDE.GreenFunction.Superharmonic
 import TauCeti.MeasureTheory.Integral.Kernel.Potential
 import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Green potentials of a ball: integrability and the Green kernel

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.AuxiliaryMarks
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Manifold.Diffeomorph.Sigma
+import TauCeti.Geometry.Manifold.Diffeomorph.Sigma
 
 /-!
 # Componentwise automorphisms of a marked nodal curve

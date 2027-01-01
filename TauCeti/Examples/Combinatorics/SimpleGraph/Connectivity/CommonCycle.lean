@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Forest
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Forest
 public import TauCeti.Examples.Combinatorics.Graph.BlockCut
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Common cycles in two triangles sharing a vertex

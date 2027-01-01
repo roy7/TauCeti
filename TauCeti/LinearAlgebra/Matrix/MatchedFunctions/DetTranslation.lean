@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Block
-public import TauCeti.RepresentationTheory.FunLeft
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.FunLeft
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Twisted translations of functions of matrices

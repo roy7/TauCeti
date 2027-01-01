@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.Dirichlet.Problem
+import TauCeti.Combinatorics.ElectricalNetwork.Dirichlet.Problem
 public import TauCeti.Combinatorics.WeightedGraph.Laplacian.Basic
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import TauCeti.Combinatorics.ElectricalNetwork.Harmonic
 
 /-!
 # Voltages and effective resistance of an electrical network

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.GaussPoint
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
 public import TauCeti.RingTheory.WittVector.IntervalRing.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The adic spectrum of an interval ring lies over a window

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors, Riccardo Brasca
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # Local Riemannian isometries

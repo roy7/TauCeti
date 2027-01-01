@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Completion
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
-public import TauCeti.Analysis.Normed.Ring.Completion
-public import TauCeti.RingTheory.Huber.Completion.Basic
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Valuation.ExtendToLocalization
+import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Valuation.ExtendToLocalization
 public import TauCeti.RingTheory.WittVector.GaussValuation
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
+public import TauCeti.RingTheory.Huber.Uniform
+import TauCeti.RingTheory.Valuation.Integers
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.Topology.Algebra.UniformRing
 
 /-!
 # The interval rings `B^I` of the Fargues–Fontaine curve

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TriangleCount
-public import TauCeti.Probability.Distributions.Gaussian.Stein.DependencyGraph
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TriangleCount
+import TauCeti.Probability.Distributions.Gaussian.Stein.DependencyGraph
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Combinatorics.SetFamily.ConstantWeight
@@ -15,6 +15,12 @@ import TauCeti.Data.Finset.Sym
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Clique
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Clique.Triangle.Count
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Normal approximation of the triangle count of `G(n, p)`

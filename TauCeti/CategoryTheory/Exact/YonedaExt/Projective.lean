@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteLength
-public import TauCeti.CategoryTheory.Exact.YonedaExt.LongExact
-public import TauCeti.CategoryTheory.Exact.YonedaExt.TrivialIdeal
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Exact.YonedaExt.LongExact
+import TauCeti.CategoryTheory.Exact.YonedaExt.TrivialIdeal
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+public import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
+public import TauCeti.CategoryTheory.Exact.Stable.Basic
 
 /-!
 # `Ext¹` and the projective stable category through a conflation with projective middle term

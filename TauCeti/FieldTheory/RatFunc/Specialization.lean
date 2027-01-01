@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
-public import TauCeti.FieldTheory.RatFunc.NumDenom
-import TauCeti.FieldTheory.RatFunc.Map
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.RatFunc.NumDenom
+public import TauCeti.FieldTheory.RatFunc.Map
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 /-!
 # Specializing the parameter of polynomials over `K(T)`

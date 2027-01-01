@@ -9,6 +9,9 @@ public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
 import TauCeti.Combinatorics.Tiling.Rectangle.Connected
 import TauCeti.Combinatorics.Tiling.Rectangle.Kirchhoff
+import TauCeti.Combinatorics.Tiling.Rectangle.Poles
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A tiled rectangle as a resistor

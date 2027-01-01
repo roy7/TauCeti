@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Preservation.Lax
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Preservation.Oplax
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Sliding.Basic

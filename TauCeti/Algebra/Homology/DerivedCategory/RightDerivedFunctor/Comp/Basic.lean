@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Functor.Derived.RightDerivedComposition
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Homology
-public import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
 public import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
 
 /-!

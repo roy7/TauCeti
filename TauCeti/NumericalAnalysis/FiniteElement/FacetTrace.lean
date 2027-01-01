@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Restriction
 public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
+public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Traces of Sobolev functions on the facets of a mesh

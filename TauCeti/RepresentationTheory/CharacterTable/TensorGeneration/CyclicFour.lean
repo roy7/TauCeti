@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.Four
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Character
+import TauCeti.Data.ZMod.Four
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Character
 public import TauCeti.RepresentationTheory.CharacterTable.TensorGeneration
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Determined
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Tensor powers of the faithful two-dimensional representation of `C₄`

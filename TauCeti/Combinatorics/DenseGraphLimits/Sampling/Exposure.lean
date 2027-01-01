@@ -6,9 +6,10 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Oscillation
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Oscillation
 public import TauCeti.Probability.Distributions.Uniform.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
 
 /-!
 # The padded vertex exposure of a sampled graph

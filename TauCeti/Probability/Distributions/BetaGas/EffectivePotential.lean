@@ -13,6 +13,8 @@ import TauCeti.Probability.ConditionalProbability
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
 import TauCeti.MeasureTheory.Measure.Prod.Diagonal
+import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The effective potential of a logarithmic energy minimizer

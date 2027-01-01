@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.JLine
 public import TauCeti.AlgebraicGeometry.ModularCurve.Legendre.Line
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.OfWeierstrass
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # The `j`-invariant of the Legendre family

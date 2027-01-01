@@ -10,14 +10,15 @@ public import Mathlib.GroupTheory.Index
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 public import Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate
 public import Mathlib.LinearAlgebra.RootSystem.IsValuedIn
-public import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.LinearAlgebra.BilinearForm.SumSelf
 import TauCeti.LinearAlgebra.Dual.Basic
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
 import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.RootSpan
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # The coweight lattice and the coroot lattice of a root datum

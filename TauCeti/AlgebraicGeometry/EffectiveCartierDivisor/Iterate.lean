@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Iterate
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Effective Cartier divisors under iterated pullback

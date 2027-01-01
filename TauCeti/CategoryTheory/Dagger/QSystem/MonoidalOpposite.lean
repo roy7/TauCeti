@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Dagger.Frobenius.MonoidalOpposite
+import TauCeti.CategoryTheory.Dagger.Frobenius.MonoidalOpposite
 public import TauCeti.CategoryTheory.Dagger.QSystem.Hom
+public import TauCeti.CategoryTheory.Dagger.Monoidal.Opposite
+import TauCeti.CategoryTheory.Monoidal.Opposite.Mon
+public import Mathlib.CategoryTheory.Monoidal.Opposite.Mon
 
 /-!
 # Opposite Q-systems

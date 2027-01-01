@@ -5,7 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Construction.Examples
+import TauCeti.Combinatorics.Graph.Stallings.Construction.Examples
+import TauCeti.Combinatorics.Graph.Stallings.Certificate
+public import TauCeti.Combinatorics.Graph.Stallings.Construction
+public import TauCeti.Combinatorics.Graph.Stallings.Isomorphism
+public import TauCeti.Combinatorics.Graph.Stallings.OfDigraph
+public import Mathlib.GroupTheory.Rank
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Ranks of subgroups of free groups read off their Stallings graphs

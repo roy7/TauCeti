@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
-public import TauCeti.Topology.Compactness.Compact
-public import TauCeti.Topology.Compactness.Normed
+import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.Compactness.Normed
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.ContDiff.IsOpen
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod

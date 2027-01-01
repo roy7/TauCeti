@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Regular.IsSMulRegular
-public import TauCeti.RingTheory.Artinian.Module
+import TauCeti.RingTheory.Artinian.Module
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Regularity on quotients by divisible and Artinian submodules

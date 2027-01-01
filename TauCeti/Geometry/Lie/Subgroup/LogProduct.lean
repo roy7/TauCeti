@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Lie.Subgroup.Units
 import TauCeti.Analysis.Normed.Algebra.BCH.Local
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Normed.Group.Quotient
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A common domain for logarithms of products

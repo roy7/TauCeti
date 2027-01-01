@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.RightEquiv
+import Mathlib.Tactic.SetLike
 
 /-!
 # Changing the right leg of a site-level 2-fibre product

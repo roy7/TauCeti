@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.AlgCat.MonoidObject
+import TauCeti.Algebra.Category.AlgCat.MonoidObject
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.SheafAlgebra.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.GlobalSections
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 
 /-!
 # Quasi-coherent sheaves of algebras on an affine scheme

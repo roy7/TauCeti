@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Monoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Monoidal
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Convolution
 public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
 public import TauCeti.QuantumGroups.OqSL2.Pairing
+public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # `O_q(SL₂)`-comodules as `U_q(sl₂)`-modules

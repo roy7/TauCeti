@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Time
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Module
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the space-time interpolant

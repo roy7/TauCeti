@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Class
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Defect groups from a defect class

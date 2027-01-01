@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
-public import TauCeti.Geometry.Symplectic.FrameTrivialization
+import TauCeti.Geometry.Symplectic.FrameTrivialization
 public import TauCeti.Geometry.Manifold.Flow.Periodic
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LinearFamily
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+public import TauCeti.Analysis.ODE.FrameTrivialization
 
 /-!
 # Unitary frames near a periodic orbit

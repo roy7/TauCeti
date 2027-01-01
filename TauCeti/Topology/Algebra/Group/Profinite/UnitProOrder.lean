@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
-public import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.Algebra.Algebra.NatCast
 public import TauCeti.Topology.Algebra.Group.Profinite.Order
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import Mathlib.Topology.Separation.Connected
@@ -16,6 +16,13 @@ import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Data.Nat.Cast.IsUnit
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Algebra.Defs
 
 /-!
 # Profinite groups of invertible pro-order

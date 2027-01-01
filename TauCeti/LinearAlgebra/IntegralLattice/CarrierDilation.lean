@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Basic
 
 /-!
 # Dilating the carrier of an integral lattice

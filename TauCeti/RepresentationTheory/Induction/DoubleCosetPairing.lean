@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.FixedPoints
-public import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.DoubleCoset.Orbits
 public import TauCeti.RepresentationTheory.CharacterTable.Pairing
-public import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.Permutation
 import TauCeti.Algebra.GroupAction.DiagonalOrbits
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Algebra.MonoidAlgebra.Trace
@@ -16,6 +16,10 @@ import TauCeti.GroupTheory.GroupAction.Burnside
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Index.Basic
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # The pairing of two permutation characters counts double cosets

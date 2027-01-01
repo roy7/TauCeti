@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ThetaLift.Path.Datum
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
 public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Basic
-public import TauCeti.LinearAlgebra.Matrix.Trace.ColumnFourier
+import TauCeti.LinearAlgebra.Matrix.Trace.ColumnFourier
 import TauCeti.Data.Matrix.ColumnRowPartitioned
 import TauCeti.Analysis.Fourier.FiniteAbelian.TorsionCoefficients
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Frame
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.NumberTheory.MulChar.Lemmas
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Semilocal
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Turning a path datum at a square

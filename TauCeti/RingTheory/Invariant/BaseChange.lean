@@ -19,6 +19,7 @@ import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.Invariant.Trace
 import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariants under base change

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
 import TauCeti.Analysis.Calculus.ContDiff.Prod
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
 
 /-!
 # Transversality and local uniqueness at the positive end of domain-dependent data

@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.TrivSqZeroExt.Ideal
 public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.AffineSpace
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.AffineSpace
+import TauCeti.RingTheory.MvPolynomial.Ideal
 import Mathlib.RingTheory.Noetherian.Nilpotent
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
+public import Mathlib.AlgebraicGeometry.AffineSpace
 
 /-!
 # Examples for thickenings and the infinitesimal lifting properties

@@ -6,9 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.VectorSpace
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Curvature operators of Riemannian products

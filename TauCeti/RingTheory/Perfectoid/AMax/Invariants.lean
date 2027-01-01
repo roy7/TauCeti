@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Subring.EqLocus
+import TauCeti.Algebra.Ring.Subring.EqLocus
 public import TauCeti.RingTheory.Perfectoid.AMax.ACris
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius-fixed subrings of `A_max`, `B⁺_max`, and their localizations

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Dual.Frame
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
-import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Dual.Frame
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Isometry
 public import TauCeti.Analysis.Matrix.Hermitian.Gram
 public import TauCeti.MeasureTheory.Measure.FiberMeasure
@@ -17,6 +17,12 @@ import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Fiber
 import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Lebesgue
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
+public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Data.Matrix.Basis
 
 /-!
 # The Gram section measure

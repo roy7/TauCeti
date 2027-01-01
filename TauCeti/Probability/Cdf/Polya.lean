@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 public import TauCeti.Probability.Cdf.KolmogorovDist
-public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Quantile
 
 /-!
 # Pólya's theorem

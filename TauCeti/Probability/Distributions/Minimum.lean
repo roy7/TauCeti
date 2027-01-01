@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Hazard
-public import TauCeti.Probability.Distributions.Relations
+import TauCeti.Probability.Hazard
+import TauCeti.Probability.Distributions.Relations
 import Mathlib.Analysis.Calculus.LogDeriv
+import TauCeti.Probability.Cdf.Density
+public import Mathlib.Probability.CDF
+public import Mathlib.Probability.HasLaw
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Hazards of independent minima

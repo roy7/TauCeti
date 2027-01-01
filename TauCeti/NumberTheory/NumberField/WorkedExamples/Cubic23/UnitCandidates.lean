@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Units
-public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Units
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import Mathlib.RingTheory.Polynomial.Selmer
 import TauCeti.Algebra.Polynomial.Cubic.Basic
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
+public import TauCeti.NumberTheory.NumberField.Units.Candidates
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # The 98 unit candidates of the cubic field of discriminant −23

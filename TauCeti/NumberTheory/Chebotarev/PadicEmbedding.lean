@@ -7,11 +7,17 @@ module
 
 public import Mathlib.FieldTheory.AlgebraicClosure
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
+import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
 import Mathlib.FieldTheory.Normal.Closure
 import TauCeti.GroupTheory.Subgroup.ConjugatesOfSet
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.Padics.NumberFieldEmbedding
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Rationality from embeddings into almost all `ℚ_[ℓ]`

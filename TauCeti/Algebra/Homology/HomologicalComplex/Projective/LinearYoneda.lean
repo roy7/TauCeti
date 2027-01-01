@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearYoneda
+import TauCeti.Algebra.Homology.LinearYoneda
+public import Mathlib.Algebra.Homology.LinearYonedaObj
 
 /-!
 # Morphisms out of a complex of projectives that is exact in low degrees

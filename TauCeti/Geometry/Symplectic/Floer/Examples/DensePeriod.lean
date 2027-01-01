@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Grading
+import TauCeti.Geometry.Symplectic.Floer.Grading
 public import Mathlib.NumberTheory.Real.Irrational
 import TauCeti.NumberTheory.Real.Irrational
 import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
 import Mathlib.Tactic.Ring
+import TauCeti.Topology.Algebra.Torsor.DiscretePeriod
+public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
 
 /-!
 # Dense periods and the support of Floer kernels

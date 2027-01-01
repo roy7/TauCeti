@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cup pairing on the total coinduced resolution

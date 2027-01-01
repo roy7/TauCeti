@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Restriction
+import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Restriction
 public import TauCeti.CategoryTheory.Sites.Descent.Neutralization
-public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Equivalence
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Banding
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Functor
+import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
 
 /-!
 # Neutralization by Isom torsors

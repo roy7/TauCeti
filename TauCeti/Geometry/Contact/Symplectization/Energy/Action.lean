@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Reeb
-public import TauCeti.Geometry.Contact.Symplectization.Energy.Stokes
+import TauCeti.Geometry.Contact.Symplectization.Energy.Stokes
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path.Convergence
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path.IntegralCurve
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+public import TauCeti.Geometry.Contact.Symplectization.Energy
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 
 /-!
 # The end energy and the actions at the ends of a cylinder

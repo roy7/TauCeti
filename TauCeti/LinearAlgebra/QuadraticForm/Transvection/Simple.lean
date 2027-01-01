@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Iwasawa
+import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Iwasawa
 import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Commutator
 import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Primitive
 import TauCeti.LinearAlgebra.QuadraticForm.UInvariant.TotallyIsotropic
+public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Elementary
 
 /-!
 # Simplicity of the central quotient of the elementary orthogonal group

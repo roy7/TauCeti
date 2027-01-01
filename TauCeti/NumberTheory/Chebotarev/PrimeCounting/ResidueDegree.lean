@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
-public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
+import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
+public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
+public import Mathlib.Algebra.Group.ConjFinite
 
 /-!
 # Natural density of residue degrees in nonnormal subfields

@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.LinearAlgebra.ExteriorAlgebra.End
 import Mathlib.Algebra.Central.End
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Spin-group representation on the exterior model

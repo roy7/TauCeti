@@ -6,11 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.MotionGroup.CircleModel
-public import TauCeti.RepresentationTheory.Multiplier.Rep
-public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.RepresentationTheory.Multiplier.Rep
+import TauCeti.Analysis.Fourier.AddCircle
 public import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+public import Mathlib.Analysis.Fourier.AddCircle
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 
 /-!
 # Realization of the circle model on L²

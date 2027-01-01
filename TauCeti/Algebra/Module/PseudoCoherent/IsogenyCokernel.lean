@@ -13,6 +13,7 @@ import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.LinearAlgebra.TensorProduct.Range
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
 import TauCeti.RingTheory.Finiteness.Projective
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 
 /-!
 # Cokernels of isogenies of finite projective modules

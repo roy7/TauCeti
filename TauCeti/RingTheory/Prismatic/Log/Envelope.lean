@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Prismatic.Log.PrelogPrism
 import TauCeti.Algebra.Ring.Hom
 import TauCeti.RingTheory.Prismatic.Log.ULift
 import TauCeti.RingTheory.Prismatic.Reduction
+import TauCeti.RingTheory.Prismatic.Orientation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Prelog prismatic envelopes

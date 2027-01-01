@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Extension
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Extension
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
 import TauCeti.Analysis.Calculus.Deriv.Slope
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
+public import TauCeti.Geometry.Manifold.Boundary.Orientation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Geodesics of a regular sublevel

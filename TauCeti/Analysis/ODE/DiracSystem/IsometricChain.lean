@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.DeBranges
+import TauCeti.Analysis.ODE.DiracSystem.DeBranges
 import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Weight
 import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
 import TauCeti.Analysis.ODE.DiracSystem.RealAxis
@@ -13,6 +13,11 @@ import TauCeti.Analysis.Complex.DeBranges.Boundary
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
+public import TauCeti.Analysis.Fourier.PaleyWiener.Space
+public import TauCeti.Analysis.Complex.DeBranges.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The isometric chain of Dirac de Branges spaces

@@ -16,6 +16,10 @@ import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ConjClasses
 import TauCeti.RingTheory.FiniteType.EqualizerIdeal
 import TauCeti.RingTheory.Smooth.SeparablePoint
+import TauCeti.Algebra.Group.Subgroup.Ker
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The transporter between two rational points

@@ -8,13 +8,19 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
-public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
-public import TauCeti.RepresentationTheory.BrauerNesbitt
+import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+import TauCeti.RepresentationTheory.BrauerNesbitt
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InvariantWord.Points
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Charpoly
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Semisimplification
+public import TauCeti.RepresentationTheory.Semisimplification
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariant functions determine a representation up to semisimplification

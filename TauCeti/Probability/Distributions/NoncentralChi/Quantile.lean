@@ -6,7 +6,9 @@ Authors: Claude
 module
 
 public import TauCeti.Probability.Distributions.NoncentralChi.Basic
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Quantile
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Quantile
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Cdf
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of noncentral chi laws

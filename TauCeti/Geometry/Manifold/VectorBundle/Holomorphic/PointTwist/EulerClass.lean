@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Smul
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.PreferredChartReading
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Comparison
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Comparison
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.LinearAlgebra.Complex.Determinant
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Euler number of a point twist

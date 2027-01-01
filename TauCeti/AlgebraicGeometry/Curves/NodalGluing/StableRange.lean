@@ -10,6 +10,13 @@ public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.MapGroupoid
 public import TauCeti.AlgebraicTopology.Singular.SurfaceGenus
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.Genus
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.FiniteAutomorphisms
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+public import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The stable range of marked nodal curves

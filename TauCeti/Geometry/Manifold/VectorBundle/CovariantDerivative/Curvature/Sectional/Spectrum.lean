@@ -6,8 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.ThreeDimensional
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Regularity
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Spectrum
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Spectrum
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.OperatorTrace
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Sectional
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ExteriorSquare.Basic
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Basic
 
 /-!
 # The curvature spectrum in dimension three

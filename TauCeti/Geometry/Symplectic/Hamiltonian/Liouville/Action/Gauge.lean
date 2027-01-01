@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Uniqueness
-public import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Uniqueness
+import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Angle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
+public import TauCeti.LinearAlgebra.Matrix.TransposeLattice
+import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The angle gauge of action-angle coordinates

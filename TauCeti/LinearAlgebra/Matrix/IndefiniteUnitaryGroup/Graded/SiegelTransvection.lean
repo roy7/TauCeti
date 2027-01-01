@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.SiegelTransvection
 public import Mathlib.Topology.Algebra.Star
 public import Mathlib.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Siegel (Eichler) transformations in the unipotent group of the grades

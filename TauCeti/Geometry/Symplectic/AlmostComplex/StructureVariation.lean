@@ -9,10 +9,10 @@ public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-public import TauCeti.Analysis.SpecialFunctions.Exponential
-public import TauCeti.Analysis.SpecialFunctions.Exponential.BilinForm
+import TauCeti.Analysis.SpecialFunctions.Exponential
+import TauCeti.Analysis.SpecialFunctions.Exponential.BilinForm
 public import TauCeti.Analysis.Normed.Operator.Exponential
-public import TauCeti.Analysis.Normed.Algebra.Basic
+import TauCeti.Analysis.Normed.Algebra.Basic
 
 /-!
 # Exponential paths of tame and compatible almost complex structures

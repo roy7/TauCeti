@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.ConjugationTransfer
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Identity
+import TauCeti.GroupTheory.ConjugationTransfer
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Identity
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Basic
 
 /-!
 # Peripheral automorphisms of every exponent

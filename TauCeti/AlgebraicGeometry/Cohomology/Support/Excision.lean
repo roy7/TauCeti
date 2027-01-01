@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.Pullback
 import Mathlib.Algebra.FiveLemma
 import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Opens
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Excision for cohomology with supports on a scheme

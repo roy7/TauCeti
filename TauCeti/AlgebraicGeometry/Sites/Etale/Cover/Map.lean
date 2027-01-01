@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Action
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Unit
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cover.Map
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Unit
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cover.Map
 
 /-!
 # Morphisms of covers act on étale cohomology

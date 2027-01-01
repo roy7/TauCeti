@@ -7,9 +7,13 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.BasepointChange
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.Topology.Homotopy.Extension.Cube
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+import TauCeti.Topology.Category.TopPair
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Relative cubes homotopic through maps of pairs

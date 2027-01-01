@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.WeberEquation
+import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.WeberEquation
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+public import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Basic
 
 /-!
 # Weber's parabolic cylinder functions `U`, `V` and `D`

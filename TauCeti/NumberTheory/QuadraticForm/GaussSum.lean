@@ -16,6 +16,7 @@ import TauCeti.Data.ZMod.MulCastHom.Sum
 import TauCeti.InformationTheory.Coding.CharacterSum
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Quadric
+public import TauCeti.Data.ZMod.MulCastHom
 
 /-!
 # Gauss sums of quadratic forms in even rank

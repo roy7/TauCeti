@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Gram
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minkowski
+import TauCeti.LinearAlgebra.IntegralLattice.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minkowski
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Reduction
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The entries of a reduced Gram matrix are bounded by the determinant

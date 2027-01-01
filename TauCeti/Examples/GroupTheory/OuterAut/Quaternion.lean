@@ -7,10 +7,12 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Quaternion
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.Discrete
+import TauCeti.Topology.Algebra.Group.ContinuousAut.Discrete
 
 import Mathlib.Data.Finite.Perm
 import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import TauCeti.Algebra.Group.End
 
 /-!
 # The outer automorphism group of the quaternion group

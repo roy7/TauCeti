@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.SurjectiveDescent

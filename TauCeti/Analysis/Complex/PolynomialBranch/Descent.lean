@@ -11,6 +11,8 @@ import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Analysis.Complex.PolynomialBranch.Average
 import TauCeti.Analysis.Complex.PowSubstitution
 import TauCeti.RingTheory.RootsOfUnity.Averaging
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A common correction for branches of different orders with the same tangent

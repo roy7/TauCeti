@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
 
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 
 /-!
 # Restriction to a comaximal part as a localization

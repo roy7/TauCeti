@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CocharacterClass.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Cocharacter
 public import TauCeti.Geometry.Shimura.ShimuraData.Pure
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cocharacter class of a Deligne torus conjugacy class

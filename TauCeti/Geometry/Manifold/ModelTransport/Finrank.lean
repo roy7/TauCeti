@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
+import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
 
 /-!
 # Recharting a topological manifold between finite-dimensional model spaces of equal dimension

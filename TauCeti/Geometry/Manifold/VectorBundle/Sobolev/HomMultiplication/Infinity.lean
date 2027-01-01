@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
 import TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AEZeroOff
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.ContinuousMultilinearMap
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bilinear
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multiplication by `W^{k,∞}` sections

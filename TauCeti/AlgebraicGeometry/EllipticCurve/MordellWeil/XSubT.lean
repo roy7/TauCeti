@@ -14,10 +14,10 @@ public import Mathlib.Tactic.Algebra.Basic
 public import Mathlib.Tactic.ComputeDegree
 public import Mathlib.Tactic.Field
 public import Mathlib.Tactic.LinearCombination
-public import TauCeti.Algebra.Group.MapMulMulEqOne
-public import TauCeti.Algebra.Polynomial.LinearFactor.Basic
-public import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.Algebra.Group.MapMulMulEqOne
+import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
+import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.Algebra.Group.PowMonoidHom
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Collinear
 import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot

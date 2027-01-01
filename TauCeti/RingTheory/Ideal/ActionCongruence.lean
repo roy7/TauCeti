@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Algebra.Algebra.Basic
 public import Mathlib.RingTheory.Ideal.Operations
-public import TauCeti.Algebra.Module.LinearMap.ActionCongruence
+import TauCeti.Algebra.Module.LinearMap.ActionCongruence
 
 import Mathlib.Tactic.Ring
-import TauCeti.Algebra.Algebra.Hom
+public import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Ideal and action congruences across denominators

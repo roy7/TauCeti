@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.Intrinsic
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
+import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
 
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import TauCeti.Analysis.Convex.Continuous
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Convex.NormalCone.Basic
 import TauCeti.Analysis.Convex.Subdifferential.Sum.Basic
 import TauCeti.Analysis.InnerProductSpace.Adjoint.Functional
 import TauCeti.Analysis.Normed.Module.Annihilator
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.Convex.Intrinsic
 
 /-!
 # The subdifferential sum and chain rules under the relative-interior qualification

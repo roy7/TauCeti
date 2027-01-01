@@ -8,12 +8,13 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
-public import TauCeti.FieldTheory.RealClosure.Root
+import TauCeti.FieldTheory.RealClosure.Root
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Polynomial.RealClosed.SumTwoSquares
 import TauCeti.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import Mathlib.FieldTheory.IsRealClosed.Basic
 
 /-!
 # The spectral theorem over a real closed field

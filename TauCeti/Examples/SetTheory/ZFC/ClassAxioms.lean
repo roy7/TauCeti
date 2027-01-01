@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Class.Axioms
+import TauCeti.ModelTheory.SetTheory.Class.Axioms
+public import TauCeti.ModelTheory.SetTheory.Class
+import TauCeti.SetTheory.ZFC.Ordinal
 
 /-!
 # Examples: the axioms of ZFC in a transitive class

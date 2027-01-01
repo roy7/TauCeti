@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Calculus.WittenLaplacian.Quadratic
 import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Pi.SpectralGap
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Lower bounds for the quadratic form of the Euclidean Witten Laplacian

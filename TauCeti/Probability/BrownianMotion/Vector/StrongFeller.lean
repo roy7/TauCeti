@@ -10,6 +10,8 @@ public import TauCeti.Probability.BrownianMotion.Vector.InnerProduct
 public import Mathlib.Analysis.Convolution
 import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 import TauCeti.Probability.Distributions.Gaussian.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The strong Feller property of Brownian motion

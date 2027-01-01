@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.FlatChart
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.UpperDensity
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.FlatChart
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.UpperDensity
 import TauCeti.Analysis.InnerProductSpace.Comass
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
 import TauCeti.Analysis.PDE.SeibergWitten.GradientBound
 import TauCeti.MeasureTheory.Covering.ChartDensity
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Monotonicity
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Covering
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.CoveringNumbers
 
 /-!
 # Density of the defect energy for large-parameter solutions in a Darboux chart

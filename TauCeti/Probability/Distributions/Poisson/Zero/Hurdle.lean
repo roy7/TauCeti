@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Zero.Truncated
-public import TauCeti.Probability.Distributions.Zero.Hurdle
+import TauCeti.Probability.Distributions.Poisson.Zero.Truncated
+import TauCeti.Probability.Distributions.Zero.Hurdle
+import TauCeti.Probability.Distributions.Poisson.Tail
+public import TauCeti.MeasureTheory.Measure.AtomMixture
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Quantile
 
 /-!
 # The Poisson hurdle distribution

@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Examples.Circle.Basic
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stable and unstable sets of the height function of the circle

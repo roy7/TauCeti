@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Star.Orthogonal
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.Algebra.Star.PartialIsometry
 public import TauCeti.Data.Matrix.Basis
-public import TauCeti.Data.Matrix.Block
-public import TauCeti.Data.Matrix.Composition
-public import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
-public import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Composition
+import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
+import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+public import Mathlib.Algebra.Star.PartialIsometry
 
 /-!
 # Murray–von Neumann equivalence of matrix projections

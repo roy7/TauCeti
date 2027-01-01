@@ -13,6 +13,32 @@ import TauCeti.GroupTheory.GroupAlgGeom.FreeDiscrimination
 import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.FreeProduct
 import TauCeti.GroupTheory.NoncommPiCoprod.Basic
 import TauCeti.Topology.NoetherianSpace.Decomposition
+import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Order.CompletePartialOrder
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.FreeGroup.Discrimination
+import TauCeti.GroupTheory.FreeGroup.Coprod
+import TauCeti.GroupTheory.FreeGroup.BigPowers
+import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
+import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.GroupAlgGeom.VarSubgroup
+import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.FreeGroup.ConjugateBasis
+import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+import TauCeti.Algebra.Group.Hom.Defs
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Finite covers of solution sets by normalized towers

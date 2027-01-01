@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
-public import TauCeti.Dynamics.OrbitWindow
+import TauCeti.Dynamics.OrbitWindow
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked example: orbit labels of the fair Bernoulli shift

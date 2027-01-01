@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Basic
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NumeratorLimit
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Limit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.NumeratorLimit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Limit
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.BoundaryTransmission
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The defect of the non-linear Fourier transform on the boundary

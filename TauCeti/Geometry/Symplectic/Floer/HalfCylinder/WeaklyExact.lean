@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Breaking
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Breaking
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.WeaklyExact
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.Geometry.Symplectic.Floer.Rotation
 import TauCeti.Geometry.Symplectic.Floer.Tameness
 import TauCeti.MeasureTheory.Integral.Bochner.PeriodicStrip
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.LimitOrbit
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer half-cylinders in a closed weakly exact manifold break off without bubbling

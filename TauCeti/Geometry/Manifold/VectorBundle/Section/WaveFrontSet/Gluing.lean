@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Microlocal smoothness of glued functionals

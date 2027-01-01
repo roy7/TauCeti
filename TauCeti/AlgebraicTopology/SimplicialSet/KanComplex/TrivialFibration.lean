@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
 import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
 import TauCeti.AlgebraicTopology.SimplicialSet.Horn.Boundary
+public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopyGroup
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The homotopy-group criterion for trivial Kan fibrations

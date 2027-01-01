@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.Ideal.Operations
 public import Mathlib.RingTheory.NonUnitalSubring.Defs
-public import TauCeti.LinearAlgebra.Basis.OfTriangular
+import TauCeti.LinearAlgebra.Basis.OfTriangular
 import TauCeti.LinearAlgebra.Basis.CoordinateSubring
 import TauCeti.LinearAlgebra.Basis.RangeSpan
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.Span.Unitriangular
+public import Mathlib.LinearAlgebra.Basis.Defs
 
 /-!
 # Bases fixed by a unitriangular semilinear map

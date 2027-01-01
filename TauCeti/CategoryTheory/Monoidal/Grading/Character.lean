@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Monoidal.Linear
 public import TauCeti.CategoryTheory.Monoidal.Grading.Universal
 public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 public import TauCeti.CategoryTheory.Preadditive.Schur
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Characters of the universal grading group from monoidal automorphisms

@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
 public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
 import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.IndexLocalization
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index of the trajectory operator between limits joined by invertible operators

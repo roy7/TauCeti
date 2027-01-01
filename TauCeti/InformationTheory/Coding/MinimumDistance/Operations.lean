@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
 public import TauCeti.InformationTheory.Coding.Additive.SingleCoordinate
 public import TauCeti.InformationTheory.Coding.Additive.DirectSum
-public import TauCeti.InformationTheory.Coding.Duality
+import TauCeti.InformationTheory.Coding.Duality
+public import TauCeti.InformationTheory.Coding.EuclideanDual
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Minimum distance under coordinate operations

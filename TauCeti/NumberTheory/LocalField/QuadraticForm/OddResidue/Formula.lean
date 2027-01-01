@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Symbol
 import TauCeti.NumberTheory.HilbertSymbol.Henselian
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.NumberTheory.LocalField.NatCastValuation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # The Hilbert symbol in odd residue characteristic

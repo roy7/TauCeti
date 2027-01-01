@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Coleman.Entire
+import TauCeti.Analysis.Polynomial.Coleman.Entire
 public import TauCeti.RingTheory.PowerSeries.Entire.Resultant
+public import TauCeti.RingTheory.Polynomial.Resultant.Coleman
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
 
 /-!
 # Coleman's transform detects coprime polynomial factors of entire series

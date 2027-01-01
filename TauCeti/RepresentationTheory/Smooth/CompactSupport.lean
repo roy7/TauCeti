@@ -11,6 +11,7 @@ public import Mathlib.Data.Set.Pointwise.Support
 public import Mathlib.Topology.Algebra.ConstMulAction
 public import TauCeti.Topology.Algebra.Group.CompactOpens
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The translation representation on locally constant functions with compact support

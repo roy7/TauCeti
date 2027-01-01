@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
 public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Error
-public import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Cohomology
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cohomology
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
 public import TauCeti.Algebra.Homology.Curved.Module.Right.SecondKind
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Submodule
 public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
+public import TauCeti.Algebra.Homology.Curved.Module.Right.ZeroCurvature
+public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Localization.Triangulated
 
 /-!
 # The triangulated derived category of the first kind

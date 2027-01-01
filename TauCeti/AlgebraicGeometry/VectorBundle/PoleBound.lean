@@ -7,9 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.PoleBound
 public import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Restriction
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of vector bundles with bounded poles

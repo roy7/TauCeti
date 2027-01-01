@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.Clipped
+import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.Clipped
 public import TauCeti.NumberTheory.LSeries.Quadratic.PrimeWindowDensity
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.ZeroFreeBox
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
+public import TauCeti.MeasureTheory.Integral.IntervalIntegral.ClippedSum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Selecting good Legendre twists on a power window

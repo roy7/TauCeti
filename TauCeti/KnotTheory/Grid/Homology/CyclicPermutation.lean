@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Differential.CyclicPermutation
-public import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
 public import TauCeti.KnotTheory.Grid.Homology.Unblocked
 
 /-!

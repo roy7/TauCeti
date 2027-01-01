@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Length
 public import Mathlib.RingTheory.Valuation.ValuationRing
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
 import Mathlib.Order.KrullDimension
 import TauCeti.Algebra.GroupWithZero.Range
 import TauCeti.RingTheory.Length

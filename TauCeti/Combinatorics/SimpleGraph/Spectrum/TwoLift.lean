@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.TwoLift
-public import TauCeti.Combinatorics.SimpleGraph.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.Spectrum
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Multiplicity
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
 

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Algebra.BigOperators.Finset.Pairs
 public import TauCeti.Combinatorics.VectorPartition.Basic
-public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.TypeA
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Weight
+import TauCeti.LinearAlgebra.RootSystem.KostantPartition.TypeA
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Weight
+public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.IntervalMatrix
+public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basic
+public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 
 /-!
 # Gelfand–Tsetlin patterns near the highest weight and the Kostant partition function

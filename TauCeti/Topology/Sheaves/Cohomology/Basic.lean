@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
-public import TauCeti.Topology.Sheaves.ClosedEmbedding
+import TauCeti.Topology.Sheaves.ClosedEmbedding
 public import TauCeti.Topology.Sheaves.Cohomology.Instances
 public import TauCeti.Topology.Sheaves.Functors
 

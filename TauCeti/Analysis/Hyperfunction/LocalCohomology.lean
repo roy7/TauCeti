@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Hyperfunction.OneDimensional
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Module
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Leray
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 
 /-!
 # One-dimensional hyperfunctions as local cohomology of holomorphic functions

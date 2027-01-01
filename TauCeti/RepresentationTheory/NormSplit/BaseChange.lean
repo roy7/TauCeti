@@ -5,11 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Algebra.Module.LinearMap.EndQuotient
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.Algebra.Module.LinearMap.EndQuotient
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.NormSplit.Basic
+import TauCeti.RepresentationTheory.NormSplit.Basic
 import TauCeti.RingTheory.Ideal.Operations
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting a norm decomposition of the identity from `k/pk`

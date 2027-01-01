@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import TauCeti.Analysis.Analytic.Inverse
 import TauCeti.Analysis.Calculus.FDeriv.Analytic
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The constant rank theorem

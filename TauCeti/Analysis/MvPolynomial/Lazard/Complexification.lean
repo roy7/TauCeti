@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Lazard.Basic
-public import TauCeti.Analysis.Analytic.Complexification.Basic
+import TauCeti.Analysis.MvPolynomial.Lazard.Basic
+import TauCeti.Analysis.Analytic.Complexification.Basic
 import Mathlib.Analysis.Analytic.Polynomial
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Complex preparation of constant real Lazard valuations

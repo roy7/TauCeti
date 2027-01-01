@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.MeasurePreserving
-public import TauCeti.MeasureTheory.Measure.Lebesgue.HalfSqRadius
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.MeasurePreserving
+import TauCeti.MeasureTheory.Measure.Lebesgue.HalfSqRadius
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Analysis.Matrix.GramFactorization.Uniqueness
 import TauCeti.MeasureTheory.Group.Measure
@@ -14,6 +14,16 @@ import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Topology.Algebra.Star.Unitary
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polar coordinates on `ℂ^κ` through the unitary group

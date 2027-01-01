@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Cheeger
+import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Cheeger
 public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.ExpanderFamily
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 
 /-!
 # The spectral characterization of expander families

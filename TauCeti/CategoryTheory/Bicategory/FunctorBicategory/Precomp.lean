@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.LocallyDiscrete
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 
 /-!
 # Precomposition as a pseudofunctor between bicategories of pseudofunctors

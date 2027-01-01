@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Topology.VectorBundle.ContinuousAlternatingMap
 public import TauCeti.Topology.Algebra.Module.Alternating.ExteriorPowerDual
-public import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
 public import TauCeti.Topology.VectorBundle.Determinant
-public import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The determinant line of a dual bundle

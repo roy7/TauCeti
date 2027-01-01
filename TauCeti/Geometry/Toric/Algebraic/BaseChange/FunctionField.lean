@@ -9,14 +9,17 @@ public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
-public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
+import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.FieldFibres
-public import TauCeti.Geometry.Toric.Algebraic.DenseTorus
-import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import TauCeti.Geometry.Toric.Algebraic.DenseTorus
+public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 import TauCeti.Algebra.MonoidAlgebra.Units
 import TauCeti.AlgebraicGeometry.Scheme.Regular
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.Geometry.Toric.Algebraic.Normal
+import TauCeti.Geometry.Convex.Cone.Face.Basic
+public import TauCeti.Algebra.Group.UniqueProds.Submonoid
+public import TauCeti.Algebra.Module.Torsion.Hom
 
 /-!
 # Rational characters of toric schemes

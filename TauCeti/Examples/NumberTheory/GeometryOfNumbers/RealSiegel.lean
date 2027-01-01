@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GeometryOfNumbers.RealSiegel.Overlap
+import TauCeti.NumberTheory.GeometryOfNumbers.RealSiegel.Overlap
 public import TauCeti.NumberTheory.GeometryOfNumbers.RealSiegel.Reduced
+public import TauCeti.NumberTheory.GeometryOfNumbers.RealSiegel.Domain
+public import Mathlib.LinearAlgebra.Matrix.Integer
 
 /-!
 # Reduced forms and Siegel domains in small rank

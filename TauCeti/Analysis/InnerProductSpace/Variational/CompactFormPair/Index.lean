@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer
+import TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer
 public import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
 import TauCeti.Analysis.InnerProductSpace.Variational.Form.Index
+public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index of a compact form pair on a core

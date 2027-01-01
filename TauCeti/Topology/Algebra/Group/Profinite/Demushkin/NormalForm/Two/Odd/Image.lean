@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Exact
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Exact
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Existence
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The orientation image pins the odd dyadic normal form

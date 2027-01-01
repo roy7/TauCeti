@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.MetricChange
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks: the Grassmann bundle of `ℝ²` for the metrics `diag(1, 4)` and `4 g`

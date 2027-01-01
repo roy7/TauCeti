@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Composition
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Identity
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Composition
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Identity
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
-public import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Quasi-coherent sheaves of algebras

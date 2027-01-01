@@ -6,21 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Analysis.CStarAlgebra.Basic
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.CStarAlgebra.Basic
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.AutomaticSmoothness
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
-public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
-public import TauCeti.Geometry.Lie.Submersion
+import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import TauCeti.Geometry.Lie.Submersion
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
-public import TauCeti.Geometry.Manifold.Instances.Unitary
+import TauCeti.Geometry.Manifold.Instances.Unitary
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Submersion
 import TauCeti.GroupTheory.Coset.Fiber
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+public import TauCeti.Geometry.Lie.Functor
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The quotient `U(n) ⧸ SU(n)` is the circle group

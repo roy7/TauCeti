@@ -7,11 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
 public import TauCeti.Topology.Algebra.GroupAction.TypeTags
 
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Inflation
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Abelian coefficients in continuous nonabelian cohomology

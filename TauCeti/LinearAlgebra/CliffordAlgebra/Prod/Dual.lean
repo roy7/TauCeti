@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Dual
-public import TauCeti.LinearAlgebra.TensorProduct.Dual
+import TauCeti.LinearAlgebra.TensorProduct.Dual
+public import Mathlib.LinearAlgebra.Contraction
 
 /-!
 # Reverse duality of graded Clifford tensor products

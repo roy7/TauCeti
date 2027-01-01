@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
-public import TauCeti.Topology.Circle.Loop
+import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Topology.Circle.Loop
 import TauCeti.Topology.Homotopy.Extension.Square
 import TauCeti.Topology.Homotopy.Path
 import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.VectorBundle.Contractible
 import TauCeti.Topology.VectorBundle.PointwiseContinuity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The space of symplectic frames of a manifold

@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Symplectic.Liouville.VectorField.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Contraction
 import TauCeti.Geometry.Manifold.Flow.RestPoint
 import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Geometry.Symplectic.Liouville.Scaling
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Morse index at a zero of a Liouville field

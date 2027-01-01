@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
+import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
 public import TauCeti.RepresentationTheory.GKModule.Twist
-public import TauCeti.RepresentationTheory.GL2.CompactCartan.Orthogonal
+import TauCeti.RepresentationTheory.GL2.CompactCartan.Orthogonal
 public import TauCeti.RepresentationTheory.GL2.CompactWeight.Module
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
+public import TauCeti.Algebra.Lie.Orthogonal.ComplexAd
+import TauCeti.LinearAlgebra.Finsupp.Supported
 
 /-!
 # The action of `O(2)` on the module of compact weights

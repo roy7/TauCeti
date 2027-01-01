@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Kaehler.Map
+import TauCeti.RingTheory.Huber.Kaehler.Map
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Topology.Discrete
+import TauCeti.Topology.Discrete
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
 
 /-!
 # Using change of rings for continuous differentials

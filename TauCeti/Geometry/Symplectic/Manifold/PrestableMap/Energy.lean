@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.ClassArea
+import TauCeti.Geometry.Symplectic.Manifold.Energy.ClassArea
 public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap
+public import TauCeti.Geometry.Symplectic.Manifold.Energy.Surface
+public import TauCeti.Geometry.Manifold.SmoothSingular.Area
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Energy of a pseudoholomorphic map on a nodal curve

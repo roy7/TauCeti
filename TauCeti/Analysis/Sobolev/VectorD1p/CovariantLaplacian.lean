@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.TestFunction
-public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
 public import TauCeti.Analysis.Sobolev.VectorD1p.CovariantDeriv
 import TauCeti.Analysis.InnerProductSpace.Renorming
@@ -14,6 +14,9 @@ import TauCeti.Analysis.InnerProductSpace.Variational.Forcing
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Matrix
 import TauCeti.Analysis.Variational.QuadraticEnergy
 import TauCeti.MeasureTheory.Function.Lp.HilbertSchmidt
+import TauCeti.Analysis.Sobolev.VectorD1p.Embedding
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The covariant Laplacian on the homogeneous Sobolev space

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
 import Mathlib.Algebra.Lie.Weights.Killing
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.Algebra.Module.Submodule.AddSubMem
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
 
 /-!
 # The maximally split Cartan subalgebra `𝔞 ⊕ 𝔱`

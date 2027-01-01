@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Localization.LocalizationLocalization
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
-public import TauCeti.RingTheory.Spectrum.Prime.RingHom
+import TauCeti.RingTheory.Spectrum.Prime.RingHom
 
 /-!
 # Rings of closed intervals in the prime spectrum

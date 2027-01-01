@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Quaternion.QuotientDeriv
 import TauCeti.Analysis.Quaternion.PartialDeriv
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Quotient derivatives of real-valued quaternionic functions

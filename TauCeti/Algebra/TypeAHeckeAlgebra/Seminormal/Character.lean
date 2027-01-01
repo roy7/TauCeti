@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.BaseChange
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.SchurElement
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Specht
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.BaseChange
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.SchurElement
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Specht
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+public import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The seminormal characters at parameter one

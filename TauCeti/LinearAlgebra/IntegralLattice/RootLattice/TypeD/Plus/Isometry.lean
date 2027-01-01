@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Signed
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Signed
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeD.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The isometry group of `Dₙ⁺` beyond rank eight

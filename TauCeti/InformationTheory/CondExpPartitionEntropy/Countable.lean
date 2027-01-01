@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.CondExpPartitionEntropy.CountableLabel
+import TauCeti.InformationTheory.CondExpPartitionEntropy.CountableLabel
+public import TauCeti.InformationTheory.CondExpPartitionEntropy
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Conditional entropy of a countable label given a sub-σ-algebra

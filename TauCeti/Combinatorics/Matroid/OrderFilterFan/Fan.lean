@@ -9,6 +9,7 @@ public import Mathlib.Combinatorics.Matroid.Rank.ENat
 public import TauCeti.Combinatorics.Matroid.OrderFilterFan.Basic
 import TauCeti.Algebra.Order.BigOperators.Sum.Indicator
 import TauCeti.Order.Chain
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
 
 /-!
 # The fan of a matroid order filter

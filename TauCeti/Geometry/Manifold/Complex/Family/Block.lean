@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.Family.Nijenhuis
 public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Block almost complex structures in a product trivialization

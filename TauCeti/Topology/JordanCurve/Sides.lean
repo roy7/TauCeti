@@ -8,6 +8,9 @@ module
 public import Mathlib.Topology.Sets.Opens
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Sides of a Jordan curve and spaces with Jordan separation

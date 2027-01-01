@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MatrixPolynomialAlgebra
-public import TauCeti.Algebra.Polynomial.OfFn
+import TauCeti.Algebra.Polynomial.OfFn
 public import TauCeti.RingTheory.Polynomial.MulRightAction
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.Algebra.Polynomial.OfFn
 
 /-!
 # Algebra homomorphisms and actions of polynomial matrices

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinIdeal.FullHeckeAlgebra
+import TauCeti.NumberTheory.ModularForms.EisensteinIdeal.FullHeckeAlgebra
 public import TauCeti.NumberTheory.ModularForms.Newforms.Fricke
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
+public import TauCeti.NumberTheory.ModularForms.EisensteinIdeal.Basic
 
 /-!
 # The weight-two Eisenstein system of level `N`

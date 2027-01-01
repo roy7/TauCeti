@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The field of modular functions of level `N` with cyclotomic Fourier coefficients

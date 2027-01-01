@@ -21,6 +21,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Analysis.Calculus.FDeriv.Adjugate
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 
 /-!
 # Derivatives of inversion and maps precomposed with inversion

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.RingTheory.DedekindDomain.ModuleDecomposition
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.RingTheory.DedekindDomain.ModuleDecomposition
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.LinearAlgebra.ExteriorPower.Prod.Top
 import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
 import TauCeti.RingTheory.FractionalIdeal.Projective
 import TauCeti.RingTheory.Ideal.Operations.FinsetProd
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Steinitz's theorem for finite projective modules over a Dedekind domain

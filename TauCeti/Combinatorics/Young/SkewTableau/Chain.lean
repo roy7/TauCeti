@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.SkewTableau.Interlacing
+import TauCeti.Combinatorics.Young.SkewTableau.Interlacing
+public import TauCeti.Combinatorics.Young.SkewTableau.Basic
+public import TauCeti.Combinatorics.Young.Interlacing
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Semistandard skew tableaux are chains of horizontal strips

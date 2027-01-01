@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Amplitude.Classical
-public import TauCeti.Analysis.Pseudodifferential.Amplitude.LeftSymbol
+import TauCeti.Analysis.Pseudodifferential.Amplitude.LeftSymbol
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
 import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Cutoff
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Prod
+import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Integrals of compact parameter families of amplitudes

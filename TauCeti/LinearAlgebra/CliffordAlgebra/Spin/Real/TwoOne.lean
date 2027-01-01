@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.TwoOne
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
 import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
 
 /-!
 # The split real Spin group in dimension three

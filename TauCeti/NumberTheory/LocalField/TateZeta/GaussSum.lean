@@ -11,6 +11,14 @@ import TauCeti.NumberTheory.LocalField.AddChar.Fourier
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
 import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.NumberTheory.LocalField.Units.Shell
+import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
+import TauCeti.Analysis.Fourier.CharacterAnnihilator
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # The local Gauss sum and explicit epsilon factors at a nonarchimedean place

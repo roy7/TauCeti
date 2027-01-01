@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
 import TauCeti.NumberTheory.LocalField.GaloisAction
 import TauCeti.RingTheory.Norm.PrimeDegree
+public import Mathlib.NumberTheory.LocalField.Basic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.FieldTheory.Galois.Basic
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # The norm of `1 + x` in a Galois extension of prime degree

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.Grp.Ulift
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Basic
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.FiniteLocallyFree
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
+public import TauCeti.Algebra.Category.CommAlgCat.Fppf
+public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 
 /-!
 # Flat cohomology with finite locally free commutative coefficients

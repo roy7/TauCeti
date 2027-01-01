@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.CategoryTheory.Sites.Hypercover.Zero
+import TauCeti.CategoryTheory.Sites.Hypercover.Zero
 import TauCeti.CategoryTheory.Monoidal.Grp.Basic
 import TauCeti.CategoryTheory.Monoidal.Grp.OfMap
+public import Mathlib.CategoryTheory.MorphismProperty.Local
+public import Mathlib.CategoryTheory.Sites.PrecoverageToGrothendieck
+public import Mathlib.CategoryTheory.Sites.Canonical
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Checking monoid and group homomorphisms on a zero hypercover

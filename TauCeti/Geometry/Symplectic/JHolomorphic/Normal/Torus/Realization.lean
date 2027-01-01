@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LineFrame
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.LineFrame
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
-public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Symplectic.Manifold.Flat
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Smul
@@ -18,6 +18,8 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Generic
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ZerothOrder
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Cutoff
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineFrame
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Realizing normal operators of an embedded torus by compatible almost complex structures

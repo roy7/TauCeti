@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.NumberField.AdjoinPair
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
 import TauCeti.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 
 /-!
 # The house of an algebraic number

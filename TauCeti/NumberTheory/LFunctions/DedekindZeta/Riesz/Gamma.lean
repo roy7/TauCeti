@@ -10,6 +10,8 @@ public import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv.Riesz
 public import TauCeti.NumberTheory.LFunctions.Data.DedekindZeta
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.TrivialZeros
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
 
 /-!
 # The negative gamma contribution to the first Dedekind zeta Riesz formula

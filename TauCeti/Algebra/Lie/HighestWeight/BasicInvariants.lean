@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Rank
-public import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
+import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
 public import TauCeti.Algebra.Lie.Killing.Basic
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Coroot
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Coroot
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.Weights.Dimension
 import TauCeti.Algebra.Lie.Weights.Rank
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Invariants
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Basic invariants of a Lie algebra with nondegenerate Killing form

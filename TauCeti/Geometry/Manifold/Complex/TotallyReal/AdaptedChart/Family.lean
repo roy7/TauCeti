@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.AdaptedChart.Family
+import TauCeti.Analysis.Calculus.AdaptedChart.Family
 public import TauCeti.Geometry.Manifold.Complex.TotallyReal.AdaptedChart
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Converging families of adapted charts along a totally real embedding

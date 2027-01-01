@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Face.Exposed
+import TauCeti.Geometry.Convex.Cone.Face.Exposed
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Barycenter
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+public import Mathlib.Geometry.Convex.Cone.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
 
 /-!
 # The cone over a square

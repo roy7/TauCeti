@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Henselian.Teichmuller.Basic
 public import TauCeti.RingTheory.Henselian.Integral
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.KerProdEquiv
 import Mathlib.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # Teichmüller splitting of norm-compatible cyclotomic units

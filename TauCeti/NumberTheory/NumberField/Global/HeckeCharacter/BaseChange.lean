@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
 public import TauCeti.NumberTheory.NumberField.Global.InfinityType.BaseChange
 
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Base change of Hecke characters

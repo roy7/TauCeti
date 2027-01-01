@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Approximation
-public import TauCeti.Analysis.BoundedVariation.RegularLevel
+import TauCeti.Analysis.BoundedVariation.Approximation
+import TauCeti.Analysis.BoundedVariation.RegularLevel
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.LayerCake
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # Relative smooth approximation of sets in perimeter

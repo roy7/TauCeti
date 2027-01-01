@@ -16,13 +16,14 @@ public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
 public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 public import Mathlib.Data.Matrix.Block
-public import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.LinearAlgebra.Matrix.Module
 public import TauCeti.LinearAlgebra.Matrix.Triangular.Coordinates
 public import Mathlib.LinearAlgebra.Matrix.Bilinear
 public import Mathlib.Topology.Algebra.Ring.Real
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.Topology.Discrete
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Continuous matrix actions and block maps over a topological module

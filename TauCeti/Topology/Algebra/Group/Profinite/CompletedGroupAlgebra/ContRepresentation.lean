@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Continuous.Basic
-import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
+import TauCeti.Algebra.MonoidAlgebra.Basic
+public import TauCeti.Topology.Algebra.Module.Compact
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Continuous representations on compact modules over the completed group algebra

@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.ModularForms.ModularLambda.Basic
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.Two
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The modular `λ` function is a weak modular function on `Γ(2)`

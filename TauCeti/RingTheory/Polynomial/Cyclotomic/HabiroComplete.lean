@@ -7,11 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Linear
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.DerivedLimit
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.DerivedLimit
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.IndexMonoid
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Localization.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.IndexMonoid
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Localization.Basic
 public import TauCeti.RingTheory.Polynomial.FamilyLimit.Module
 import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Telescope
 import TauCeti.Algebra.Homology.DerivedCategory.Linear
@@ -21,6 +21,8 @@ import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Sequence
 import TauCeti.RingTheory.Coprime.Lemmas
 import TauCeti.RingTheory.QuotSMulTop
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Localization.Denominators
+public import TauCeti.Algebra.Category.ModuleCat.Tower.DerivedQuotient
 
 /-!
 # Habiro-complete modules and complexes

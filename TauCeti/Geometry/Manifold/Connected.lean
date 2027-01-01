@@ -12,6 +12,7 @@ import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Topology.ConnectedComponents
 import Mathlib.Geometry.Manifold.HasGroupoid
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Removing a discrete set from a connected manifold

@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.Matrix.Notation
 public import TauCeti.Analysis.ODE.Propagator
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import Mathlib.Tactic.FinCases
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples of the propagator: time ordering and continuous dependence on the coefficient

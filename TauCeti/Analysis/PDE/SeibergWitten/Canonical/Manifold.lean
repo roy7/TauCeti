@@ -5,16 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Dirac
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.ExteriorDerivative
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Dirac
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.ExteriorDerivative
 public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.CliffordCompatible
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.CliffordCompatible
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.DBar
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Summand
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
 import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
@@ -25,6 +25,11 @@ import TauCeti.Analysis.PDE.SeibergWitten.Canonical.ProjectedDirac
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.EndomorphismForm
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's identity `D_{A₀} u₀ = 0` and the projected Dirac equation on a manifold

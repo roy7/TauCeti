@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Independence
-public import TauCeti.RepresentationTheory.KLR.Sequence
+import TauCeti.RepresentationTheory.KLR.Polynomial.Independence
+import TauCeti.RepresentationTheory.KLR.Sequence
+public import TauCeti.RepresentationTheory.KLR.Polynomial.CrossingWord.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Independent polynomial normal forms of fixed content

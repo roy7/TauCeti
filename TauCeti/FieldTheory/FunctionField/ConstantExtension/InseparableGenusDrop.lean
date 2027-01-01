@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.GeometricDegree
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
-public import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.RatFunc.PowerTower
 public import TauCeti.FieldTheory.RatFunc.Transcendental
 -- Proof-only: irreducibility of `X ^ p - C a` for prime `p` when `a` is not a `p`-th power.
 import Mathlib.FieldTheory.KummerPolynomial
 -- Proof-only: a compositum inside `k'(X)` containing `X` is everything.
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The genus can drop under an inseparable constant field extension

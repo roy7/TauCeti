@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.GL2Coefficient
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.SymmetricPower
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
+public import TauCeti.LinearAlgebra.SymmetricPower.Basis
 
 /-!
 # The monomial basis of the coefficients `V_(a,b)` of `GL₂`

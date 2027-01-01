@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Associated.Homotopy
+import TauCeti.Topology.FiberBundle.Associated.Homotopy
+public import TauCeti.Topology.FiberBundle.Associated.Map
 
 /-!
 # Fibrewise actions on associated bundles

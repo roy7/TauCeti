@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Probability.Martingale.Convergence
 public import TauCeti.Combinatorics.DenseGraphLimits.Kernel.CutNorm
-public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.ConditionalExpectation
-public import TauCeti.Probability.Process.PartitionFiltration
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.ConditionalExpectation
+import TauCeti.Probability.Process.PartitionFiltration
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Average
 
 /-!
 # Approximation by block-average step graphons

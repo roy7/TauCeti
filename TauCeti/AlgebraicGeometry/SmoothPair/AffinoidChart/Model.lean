@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Pair
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.PuncturedDisc
 import TauCeti.RingTheory.Huber.Restricted.Coordinate
 import TauCeti.RingTheory.Huber.Restricted.Gauss.Polydisc
+import TauCeti.RingTheory.Huber.Restricted.TateAlgebra
 
 /-!
 # The coordinate boundary on a closed polydisc

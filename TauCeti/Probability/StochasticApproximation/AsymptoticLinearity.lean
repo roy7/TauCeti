@@ -7,10 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 public import Mathlib.Probability.Process.Filtration
-public import TauCeti.Probability.StochasticApproximation.Gain.Cesaro
+import TauCeti.Probability.StochasticApproximation.Gain.Cesaro
 public import TauCeti.Probability.StochasticApproximation.IterateAverage
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Probability.StochasticApproximation.AveragedNoise
+public import TauCeti.Probability.StochasticApproximation.StepSize
+public import TauCeti.Probability.StochasticApproximation.Gain.Basic
 
 /-!
 # Asymptotic linearity of the averaged stochastic approximation iterate

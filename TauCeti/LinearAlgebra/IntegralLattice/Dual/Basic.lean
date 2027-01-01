@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 
 /-!
 # Duals of integral lattices

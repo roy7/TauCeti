@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.Modules.Derived.ExtensionByZero.Compact
 import TauCeti.AlgebraicGeometry.Modules.Derived.ExtensionByZero.MayerVietoris
 import TauCeti.AlgebraicGeometry.Scheme.Induction
 import TauCeti.Order.SupClosed
+import Mathlib.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Perfect objects are compact in `D_QCoh`

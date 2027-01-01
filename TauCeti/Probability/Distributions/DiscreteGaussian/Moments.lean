@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.DiscreteGaussian.Transforms
+import TauCeti.Probability.Distributions.DiscreteGaussian.Transforms
 public import Mathlib.Probability.Moments.MGFAnalytic
 public import Mathlib.Probability.Moments.Variance
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+public import TauCeti.Probability.Distributions.DiscreteGaussian.Basic
 
 /-!
 # Moments of the discrete Gaussian

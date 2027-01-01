@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
 public import TauCeti.Analysis.Sobolev.Circle.SpectralPower
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
+import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
 
 /-!
 # The self-adjoint Laplacian on the circle and its Green operator

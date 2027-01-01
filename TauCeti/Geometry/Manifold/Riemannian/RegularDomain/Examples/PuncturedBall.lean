@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
-public import TauCeti.Geometry.Manifold.RegularValue.NormSq
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.ConcaveLevelSet.Basic
+import TauCeti.Geometry.Manifold.RegularValue.NormSq
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.ConcaveLevelSet.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Sublevel
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
 import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.DistanceLevelSet
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The punctured ball: a non-compact regular domain

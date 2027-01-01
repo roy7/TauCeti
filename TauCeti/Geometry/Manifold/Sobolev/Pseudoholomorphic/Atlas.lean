@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Locality
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.TargetChange
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chart independence of the weak pseudoholomorphic equation

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
 import TauCeti.Geometry.Manifold.Degree.ModTwo
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Maxima
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct map after the Umkehr map is the mod 2 degree

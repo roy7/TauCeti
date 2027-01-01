@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
-public import TauCeti.GroupTheory.Coxeter.ExchangeCondition
-public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
 import Mathlib.Data.Set.List
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+public import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # Standard parabolic subgroups are Coxeter groups

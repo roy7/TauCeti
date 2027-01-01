@@ -11,6 +11,8 @@ import Mathlib.Order.Interval.Set.Infinite
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Analysis.Convex.SecantEstimate
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyCompact
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 
 /-!
 # The differential of a smooth triangulation is injective on stars

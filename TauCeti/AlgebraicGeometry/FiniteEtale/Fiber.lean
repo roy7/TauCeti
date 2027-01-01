@@ -8,9 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
 public import TauCeti.AlgebraicGeometry.ResidueField
-public import TauCeti.CategoryTheory.Comma.Over.Pullback
+import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Base change and geometric fibres of finite étale schemes

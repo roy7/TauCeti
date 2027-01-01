@@ -11,6 +11,7 @@ import TauCeti.Geometry.Lie.Exponential.Classification
 import TauCeti.Geometry.Lie.Exponential.OneParameter
 import TauCeti.Geometry.Lie.Subgroup.Conjugation
 import TauCeti.Geometry.Lie.Subgroup.Torus.Stabilizer
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Centralizers of elements of the Lie algebra of a compact connected group of units

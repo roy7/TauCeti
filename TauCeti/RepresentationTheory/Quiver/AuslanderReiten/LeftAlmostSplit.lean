@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
 import TauCeti.CategoryTheory.Preadditive.Radical.Approximation
 import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Quiver
 import TauCeti.RepresentationTheory.Quiver.Representation.KrullSchmidt
+import TauCeti.RepresentationTheory.Quiver.Representation.Fitting
+import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
 
 /-!
 # Left almost-split morphisms for quivers of finite representation type

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.RadicalSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.InflatedTestFunction
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.RadicalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.InflatedTestFunction
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Cuspidal
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Idempotent
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 
 /-!
 # Inflated idempotents of irreducible labels are cuspidal

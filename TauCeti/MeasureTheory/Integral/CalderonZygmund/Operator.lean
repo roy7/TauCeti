@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.InnerProductSpace
-public import TauCeti.MeasureTheory.Function.L2Space
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Adjoint
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.InnerProductSpace
+import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Adjoint
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Function.Lp.Exhaustion
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Calderón–Zygmund operators

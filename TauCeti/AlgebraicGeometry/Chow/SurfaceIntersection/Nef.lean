@@ -11,6 +11,10 @@ import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
 import TauCeti.AlgebraicGeometry.Chow.TopDimension
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Subtraction
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Nef classes on surfaces

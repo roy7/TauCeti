@@ -15,6 +15,7 @@ import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.FieldTheory.Frobenius.Range
 import TauCeti.RingTheory.AdicCompletion.Frobenius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Frobenius degree of a complete discretely valued field

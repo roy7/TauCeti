@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.DFinite.PRecursive
+import TauCeti.RingTheory.PowerSeries.DFinite.PRecursive
 public import TauCeti.RingTheory.PowerSeries.DFinite.Subalgebra
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.Polynomial.Roots

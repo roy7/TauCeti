@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Equiv
+import TauCeti.Geometry.Toric.Delzant.Equiv
 public import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
 
 /-!

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
 import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Fatou's theorem for Poisson integrals of measures

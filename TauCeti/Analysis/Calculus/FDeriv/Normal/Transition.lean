@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Continuity
-public import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.LinearAlgebra.Prod
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Normal derivative of a plane-preserving change of coordinates

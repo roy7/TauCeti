@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Basic
-public import TauCeti.NumberTheory.QuadraticOrder.CyclicQuotient
+import TauCeti.NumberTheory.QuadraticOrder.CyclicQuotient
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Form ideals of cyclic quotient

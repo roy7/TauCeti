@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.GramianTruncation
+import TauCeti.Analysis.Matrix.Exponential.GramianTruncation
 public import TauCeti.Analysis.Matrix.PositivelyStable
-public import TauCeti.Analysis.Matrix.TransferError
+import TauCeti.Analysis.Matrix.TransferError
 public import TauCeti.LinearAlgebra.Matrix.Control.BalancedTruncation
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Control.ObservableLyapunov
 import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.LinearAlgebra.Matrix.SecularEquation
+public import TauCeti.LinearAlgebra.Matrix.Control.Observability
+public import TauCeti.LinearAlgebra.Matrix.Control.TransferFunction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Stability and error bound of square-root balanced truncation

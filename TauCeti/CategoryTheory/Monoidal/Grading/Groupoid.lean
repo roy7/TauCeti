@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Groupoid.VertexGroup
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.CategoryTheory.Groupoid.FreeGroupoid
+import TauCeti.CategoryTheory.Groupoid.FreeGroupoid
 public import TauCeti.CategoryTheory.Monoidal.Grading.Universal
 public import TauCeti.CategoryTheory.Semisimple.Monoidal.Unit
+public import Mathlib.CategoryTheory.Groupoid.FreeGroupoid
 
 /-!
 # The universal grading groupoid

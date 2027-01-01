@@ -12,6 +12,9 @@ import TauCeti.Analysis.Calculus.LadderSum
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Schwartz.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hermite kernel as an integral along the diagonal

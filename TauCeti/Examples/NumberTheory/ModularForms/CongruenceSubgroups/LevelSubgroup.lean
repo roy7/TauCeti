@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.LevelSubgroup
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.LevelSubgroup
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+public import TauCeti.NumberTheory.ModularForms.ArithmeticSubgroups
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Mirabolic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for levels: `Γ₁(5)`, `Γ₁^μ(5)` and change of modulus

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MixingOfOrder
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import TauCeti.Probability.BrownianMotion.Vector.Basic
-public import TauCeti.Probability.BrownianMotion.WienerMeasure
+import TauCeti.Probability.BrownianMotion.WienerMeasure
 public import TauCeti.Topology.MappingSpace.IncrementShift
 
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Measure.ContinuousMap
 import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.Probability.RandomField.GaussianField.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # Two-sided Wiener measure and its shift

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Semiconj
+import TauCeti.Algebra.Polynomial.Semiconj
 public import TauCeti.RingTheory.DividedPowers.Associative
+public import Mathlib.RingTheory.Binomial
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Commuting binomial coefficients with divided powers

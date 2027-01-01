@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.NegativeNormal
-public import TauCeti.LinearAlgebra.Projection.SplittingEquiv
+import TauCeti.Geometry.Manifold.Morse.Bott.NegativeNormal
+import TauCeti.LinearAlgebra.Projection.SplittingEquiv
+public import TauCeti.Geometry.Manifold.Morse.Bott.Splitting
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changing the fibre metric of the negative and positive normal spaces

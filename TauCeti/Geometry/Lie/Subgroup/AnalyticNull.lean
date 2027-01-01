@@ -8,9 +8,10 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
 public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Analytic.ZeroSet.Lines
+import TauCeti.Analysis.Analytic.ZeroSet.Lines
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Topology.Algebra.MvPolynomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Avoiding algebraic sets under left translation

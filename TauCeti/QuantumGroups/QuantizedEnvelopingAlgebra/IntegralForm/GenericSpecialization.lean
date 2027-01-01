@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Localized.DividedPower
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Localized.DividedPower
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Localized.Specialization
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Presentation
 
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Basic
 

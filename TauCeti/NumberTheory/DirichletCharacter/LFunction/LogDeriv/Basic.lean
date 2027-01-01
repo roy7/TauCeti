@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.PrimesInAP
-public import TauCeti.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.NumberTheory.ArithmeticFunction.VonMangoldt
 import Mathlib.NumberTheory.LSeries.Linearity
 import TauCeti.Algebra.Order.GroupWithZero.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne

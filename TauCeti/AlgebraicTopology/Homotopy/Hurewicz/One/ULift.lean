@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.IsPerfect
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Hurewicz theorem in degree one in an arbitrary universe

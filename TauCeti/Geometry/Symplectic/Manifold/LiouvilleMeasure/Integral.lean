@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Integral
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Integral
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Liouville measure and the integral of the symplectic volume form

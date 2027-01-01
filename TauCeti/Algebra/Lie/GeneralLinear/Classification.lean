@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
-public import TauCeti.Algebra.Lie.GeneralLinear.Existence
+import TauCeti.Algebra.Lie.GeneralLinear.Existence
+import TauCeti.Algebra.Lie.GeneralLinear.Uniqueness
+import Mathlib.Algebra.Lie.Semisimple.Basic
 
 /-!
 # The classification of the finite-dimensional irreducible `gl N`-modules

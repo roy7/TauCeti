@@ -6,17 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
-public import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
-public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
-public import TauCeti.Geometry.Manifold.Morse.Bott.Homology
+import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
+import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
+import TauCeti.Geometry.Manifold.Morse.Bott.Homology
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.CharacteristicMap
-public import TauCeti.Topology.VectorBundle.Attachment
-public import TauCeti.Topology.VectorBundle.Subbundle
-public import TauCeti.Topology.Order.Sublevel
+import TauCeti.Topology.VectorBundle.Attachment
+import TauCeti.Topology.VectorBundle.Subbundle
+import TauCeti.Topology.Order.Sublevel
 import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Family
 import TauCeti.Geometry.Manifold.Morse.Deformation.Cohomology
 import TauCeti.Topology.VectorBundle.Riemannian.FiniteDimensional
 import TauCeti.Topology.VectorBundle.Thom.Attachment.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+import TauCeti.Geometry.Manifold.Morse.Bott.Tubular
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The negative disc bundle and the Thom pair of the negative normal bundle

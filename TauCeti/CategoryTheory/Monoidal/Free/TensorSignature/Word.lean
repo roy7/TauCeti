@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.InducedCategory
-public import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.CategoryTheory.Monoidal.EqToHom
 public import TauCeti.CategoryTheory.Monoidal.Free.TensorSignature.Basic
 public import TauCeti.CategoryTheory.Monoidal.Free.Word
 public import TauCeti.CategoryTheory.Monoidal.ListTensor.Category

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
 import TauCeti.Analysis.Holder.Examples
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
 import TauCeti.Analysis.Sobolev.W1p.NormRpow
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Morrey's embedding on `(-1, 1)` for the cusps `|x|^{3/4}` and `|x|^{1/4}`

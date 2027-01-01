@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.Distribution.Submersion
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Vertical
+import TauCeti.Geometry.Manifold.Distribution.Submersion
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Vertical
 public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+public import TauCeti.Geometry.Manifold.Distribution
+import TauCeti.Geometry.Manifold.Immersion.Basic
 
 /-!
 # The mapping torus fibres over the circle

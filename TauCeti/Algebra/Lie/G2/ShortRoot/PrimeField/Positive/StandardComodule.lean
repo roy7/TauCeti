@@ -5,12 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
 public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
 import Mathlib.Order.Preorder.Finite
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Basic
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Invariant subspaces of the positive short-root G₂ subgroup

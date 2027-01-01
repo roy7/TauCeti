@@ -5,10 +5,11 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Algebra.Module.Basic
 public import Mathlib.Topology.Algebra.Ring.Ideal
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # A quotient of a nonarchimedean group is nonarchimedean

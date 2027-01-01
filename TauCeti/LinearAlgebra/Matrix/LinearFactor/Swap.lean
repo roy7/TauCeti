@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.Matrix.SylvesterMap.Solution
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Sylvester
+import TauCeti.Algebra.Algebra.Sylvester
 
 /-!
 # Swapping two linear matrix factors

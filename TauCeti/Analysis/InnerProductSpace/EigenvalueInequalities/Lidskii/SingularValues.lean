@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.FanDominance
+import TauCeti.Analysis.InnerProductSpace.FanDominance
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Lidskii.Basic
 import TauCeti.Analysis.InnerProductSpace.HermitianDilation.KyFan
 import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Spectrum
+public import TauCeti.Analysis.InnerProductSpace.KyFan
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Lidskii's inequality for singular values

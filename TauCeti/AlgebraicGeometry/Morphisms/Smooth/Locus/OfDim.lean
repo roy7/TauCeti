@@ -6,15 +6,29 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
-public import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
-public import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.PureDimensional
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.Topology.Sober
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFree
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.Topology.KrullDimension.Local
+public import TauCeti.Topology.PureDimension
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The smooth locus of dimension `d`

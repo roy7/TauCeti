@@ -8,6 +8,12 @@ module
 public import TauCeti.Combinatorics.CombinatorialMap.DeleteEdge.Genus
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
 import TauCeti.Combinatorics.PermutationTriple.Decidable
+import TauCeti.Combinatorics.CombinatorialMap.DeleteEdge.Component
+import TauCeti.Dynamics.Ergodic.InducedMap.PeriodicPts
+import TauCeti.GroupTheory.Perm.Centralizer.Basic
+import TauCeti.GroupTheory.Perm.SwapFactors
+import TauCeti.Data.Finset.Iterate
+import TauCeti.Data.Int.Cast.Basic
 
 /-!
 # Examples of the deletion of an edge

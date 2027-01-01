@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.AlmostCycle
-public import TauCeti.Algebra.Homology.TotalComplex.UpNat.ModuleCat
+import TauCeti.Algebra.Homology.TotalComplex.UpNat.ModuleCat
+import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
+public import TauCeti.Algebra.Homology.TotalComplex.Product
+public import TauCeti.Algebra.Homology.TotalComplex.UpNat
 
 /-!
 # The column filtration of a bicomplex of modules

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Corestriction
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Lifting
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Corestriction
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Lifting
 import Mathlib.GroupTheory.Nilpotent
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.CoefficientMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.InflationRestriction
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Classes with invariant zero, from the layers of prime degree

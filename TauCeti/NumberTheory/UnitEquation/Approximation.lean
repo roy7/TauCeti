@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.GeneralProd
-public import TauCeti.NumberTheory.Height.SInteger
+import TauCeti.NumberTheory.Height.SInteger
 
 import TauCeti.NumberTheory.Height.Primitive
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # The approximation product of an S-unit solution

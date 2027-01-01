@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.BalancedEvaluation
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.FiniteDimensional
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.FiniteDimensional
 public import TauCeti.RepresentationTheory.FDRep.Basic
 public import Mathlib.RingTheory.SimpleModule.Isotypic
 import Mathlib.RepresentationTheory.Rep.Iso

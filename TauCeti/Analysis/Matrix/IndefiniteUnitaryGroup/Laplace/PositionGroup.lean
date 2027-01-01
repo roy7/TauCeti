@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 public import TauCeti.LinearAlgebra.Matrix.Diagonal
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Group
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Diagonal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Laplace datum of a stationary position group

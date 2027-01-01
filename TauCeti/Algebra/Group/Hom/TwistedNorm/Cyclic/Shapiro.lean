@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Cyclic.TwistedConj
-public import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Cyclic.TwistedConj
+import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
 import TauCeti.Data.Fin.PartialProd
+public import TauCeti.GroupTheory.TwistedConjClasses
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Shapiro's lemma for twisted conjugacy

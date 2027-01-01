@@ -8,12 +8,14 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Pairing
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.SelfDual.Quotient
+import TauCeti.CategoryTheory.Monoidal.TensorPow.SelfDual.Quotient
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.ClebschGordan
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.ConstantForms
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.LinearForms
 import TauCeti.Algebra.Coalgebra.Comodule.DescOfSurjective
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Iso
+public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.SelfDual.Basic
 
 /-!
 # The binary forms are the image of the Jones–Wenzl projection

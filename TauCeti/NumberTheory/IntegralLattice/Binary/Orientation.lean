@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.BinaryQuadraticForm.Reflection
 public import Mathlib.LinearAlgebra.Orientation
 public import Mathlib.GroupTheory.GroupAction.Defs
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Oriented proper classes of binary lattices

@@ -11,6 +11,9 @@ public import TauCeti.Topology.Sheaves.KSheaf.Cech.Basic
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Kernels
 import TauCeti.Topology.Sheaves.KSheaf.Cech.Stalk
 import TauCeti.Topology.Sheaves.KSheaf.Kernel
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
+public import Mathlib.CategoryTheory.Abelian.Exact
 
 /-!
 # The long exact sequence of compact-cover Čech cohomology for stalkwise exact sequences

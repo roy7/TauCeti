@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.GeneralizedPareto.Basic
 import TauCeti.Probability.Cdf
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Cumulative distribution functions of generalized Pareto laws

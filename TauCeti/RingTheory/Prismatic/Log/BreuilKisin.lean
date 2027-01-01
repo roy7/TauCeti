@@ -8,7 +8,8 @@ module
 public import TauCeti.RingTheory.Prismatic.BreuilKisin.Prism
 public import TauCeti.RingTheory.Prismatic.Crystalline
 public import TauCeti.RingTheory.Prismatic.Log.Teichmuller
-public import TauCeti.RingTheory.WittVector.KisinMap
+import TauCeti.RingTheory.WittVector.KisinMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Breuil–Kisin prelog prism

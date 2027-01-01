@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
-public import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedMeasure
+import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedMeasure
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.Partial.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
+import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
 
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import TauCeti.MeasureTheory.OptimalTransport.Cost.Partial.Truncation
 import TauCeti.MeasureTheory.OptimalTransport.Duality.Borel
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Partial.Integrable
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
+import TauCeti.Data.EReal.Operations
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Kantorovich duality for the relaxed transport value

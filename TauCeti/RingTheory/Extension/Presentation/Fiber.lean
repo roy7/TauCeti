@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Extension.Presentation.Basic
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.Ideal
 import Mathlib.RingTheory.Smooth.Quotient
 import Mathlib.RingTheory.Support
 import Mathlib.RingTheory.TensorProduct.MvPolynomial

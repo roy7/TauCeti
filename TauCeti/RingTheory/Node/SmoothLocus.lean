@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Node.Basic
 import TauCeti.RingTheory.Node.Differential
 import TauCeti.RingTheory.Node.Syntomic
 import TauCeti.RingTheory.Syntomic.FittingIdeal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The smooth locus of the local model of a node

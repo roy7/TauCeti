@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Order.Monoid.Prod
 public import Mathlib.RingTheory.Valuation.Basic
 public import TauCeti.RingTheory.PowerSeries.GaussNorm
 import Mathlib.RingTheory.Polynomial.GaussNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Gauss valuation and its lexicographic refinements

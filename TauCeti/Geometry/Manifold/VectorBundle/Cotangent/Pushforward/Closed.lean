@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pushforward
-public import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Topology.Maps.Proper.CompactlyGenerated
 

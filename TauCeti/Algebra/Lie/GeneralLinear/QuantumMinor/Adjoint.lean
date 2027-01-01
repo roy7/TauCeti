@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.Module
-public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Row
+import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Row
 import Mathlib.LinearAlgebra.Multilinear.Basic
 import Mathlib.Tactic.Abel
 import TauCeti.Algebra.Star.BigOperators
+public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Alternating
 
 /-!
 # Adjoints of quantum minors

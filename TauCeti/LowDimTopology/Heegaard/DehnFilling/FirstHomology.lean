@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.DehnSurgery.LensSpace
+import TauCeti.LowDimTopology.DehnSurgery.LensSpace
 public import TauCeti.LowDimTopology.Heegaard.DehnFilling.Basic
 public import TauCeti.LowDimTopology.Heegaard.FirstHomology
 import Mathlib.Data.ZMod.Units
+public import TauCeti.LowDimTopology.DehnSurgery.Unknot
+import TauCeti.Geometry.Manifold.Instances.LensSpace
+public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.Basic
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 
 /-!
 # The first homology of a Dehn filling of a solid torus

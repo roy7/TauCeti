@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Seminormal
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Induction
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Seminormal
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Induction
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.AddableBranching
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Cellular
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Branching and one-box induction of Murphy's Specht modules

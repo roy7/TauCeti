@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Antipode
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Antipode
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Comultiplication
 
 /-!

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.CircleResolution
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Covering
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TwoGenerators
-public import TauCeti.LinearAlgebra.Prod.Swap
+import TauCeti.AlgebraicTopology.DGLocalSystem.Covering
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TwoGenerators
+import TauCeti.LinearAlgebra.Prod.Swap
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.EssImage
+public import TauCeti.Topology.Covering.AddCircle
+public import TauCeti.Topology.PathSpace.Moore.Covering
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The circle with coefficients in a DG local system concentrated in degree zero

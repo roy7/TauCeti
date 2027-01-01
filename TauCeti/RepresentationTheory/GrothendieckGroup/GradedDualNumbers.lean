@@ -6,14 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Matrix
-public import TauCeti.Algebra.Category.GradedModuleCat.Free
-public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.Algebra.DualNumber.Grading
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ModuleResolution
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Matrix
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.DualNumber.Grading
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ModuleResolution
 public import TauCeti.Algebra.Homology.Ext.GradedDualNumbers
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Matrix
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded Cartan matrix of the dual numbers

@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Detection
+import TauCeti.RingTheory.FormalGlueing.Detection
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.Algebra.Module.FinitePresentation
 import TauCeti.Algebra.Module.LocalizedModule.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.Localization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finiteness on the pieces of formal glueing

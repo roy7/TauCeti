@@ -12,6 +12,8 @@ public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 public import TauCeti.MeasureTheory.Measure.IntegerValued.Basic
 public import Mathlib.Topology.DiscreteSubset
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.MeasureTheory.Measure.Sub
+import TauCeti.MeasureTheory.Measure.Dirac
 
 /-!
 # Atomic decomposition of integer-valued measures

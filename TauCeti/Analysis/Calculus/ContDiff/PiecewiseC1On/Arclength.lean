@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.ContDiff.ClosedInterval
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Order.Interval.Finite
 import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
 
 /-!
 # The arclength parametrization of a piecewise `C¹` curve

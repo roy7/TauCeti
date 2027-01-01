@@ -10,12 +10,15 @@ public import Mathlib.Topology.Compactness.SigmaCompact
 public import Mathlib.Topology.Algebra.Group.Subgroup
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.ConnectedComponents
 
 import Mathlib.Data.Fintype.Pigeonhole
 import Mathlib.Topology.Connected.Clopen
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Compactness.Compact
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Connected.LocallyPathConnected
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connectedness of topological groups

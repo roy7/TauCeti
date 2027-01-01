@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Yamabe.Quotient
 import TauCeti.MeasureTheory.Integral.AbsRpow
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # A lower bound for the Yamabe quotient

@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Measure
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Splitting
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.SpecialLinearGroup
-public import TauCeti.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.MeasureTheory.Measure.Haar.Basic
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 import TauCeti.MeasureTheory.Group.HomogeneousSpace
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # Haar measure on `SL(2, ℝ)`

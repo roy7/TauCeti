@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Potential
-public import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import TauCeti.Analysis.Complex.Wirtinger.Potential
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 public import Mathlib.Analysis.Analytic.IsolatedZeros
 import TauCeti.Analysis.Complex.ContinuousLog.ArgumentPrinciple
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Topology.Algebra.Module.LocalFactorization
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The scalar similarity principle

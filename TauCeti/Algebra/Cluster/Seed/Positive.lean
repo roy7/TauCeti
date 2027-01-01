@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.PositiveRational
-public import TauCeti.Algebra.Cluster.Seed.Normalized
+import TauCeti.Algebra.Cluster.Seed.Normalized
 public import TauCeti.Algebra.Cluster.Seed.Regular
+public import TauCeti.Algebra.Cluster.ExchangeData.Normalized
+public import TauCeti.Algebra.Cluster.YSeed.Points
 
 /-!
 # Seeds in the positive rational-function semifield

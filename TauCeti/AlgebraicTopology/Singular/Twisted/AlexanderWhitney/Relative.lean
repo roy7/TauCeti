@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.AlexanderWhitney.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The relative Alexander–Whitney diagonal with local coefficients

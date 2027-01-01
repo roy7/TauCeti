@@ -9,6 +9,10 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Straightening
 import Mathlib.RingTheory.PowerSeries.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.AdjacentColumns
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bernstein's creation operators

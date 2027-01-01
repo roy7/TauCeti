@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Optimization.Online.LowerBound
+import TauCeti.Analysis.Optimization.Online.LowerBound
+public import TauCeti.Analysis.Optimization.Online.Regret
+import TauCeti.Analysis.Normed.Module.RademacherSum.SimpleRandomWalk
+public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 
 /-!
 # The minimax regret of online linear optimization on `[-1, 1]`

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separable
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+public import TauCeti.FieldTheory.FunctionField.Basic
+public import TauCeti.FieldTheory.RatFunc.Transcendental
 
 /-!
 # Function-field embeddings at a solution of the Weierstrass equation

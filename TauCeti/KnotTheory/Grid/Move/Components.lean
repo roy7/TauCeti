@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Components
+import TauCeti.KnotTheory.Grid.Commutation.Components
 public import TauCeti.KnotTheory.Grid.Move.Basic
-public import TauCeti.KnotTheory.Grid.Stabilization.Components
+import TauCeti.KnotTheory.Grid.Stabilization.Components
 public import TauCeti.KnotTheory.Grid.TorusLink.Basic
 
 /-!

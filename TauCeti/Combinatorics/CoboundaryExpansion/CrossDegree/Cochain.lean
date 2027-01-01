@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.CheegerConstant
-public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Invariance
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Invariance
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Basic
+import TauCeti.GroupTheory.Perm.DistErr.Invariance
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Invariance
 
 /-!
 # Attainment, invariance, and unoriented edge sums for `costErr`, `gaugeDistErr`, and `h1Err`

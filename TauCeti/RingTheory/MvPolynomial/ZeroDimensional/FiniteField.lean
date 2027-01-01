@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.FrobeniusFixed
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PointCount
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PrimitiveElement
+import TauCeti.FieldTheory.Finite.FrobeniusFixed
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PointCount
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.PrimitiveElement
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.RingTheory.Etale.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Zero-dimensional ideals containing the field equations

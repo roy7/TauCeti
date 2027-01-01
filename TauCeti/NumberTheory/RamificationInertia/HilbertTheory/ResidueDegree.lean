@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors, Xavier Roblot
 module
 
 public import Mathlib.NumberTheory.RamificationInertia.HilbertTheory
-public import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
+import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
 import TauCeti.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
 import TauCeti.NumberTheory.RamificationInertia.Galois
 import TauCeti.RingTheory.IsGaloisGroup.FractionRing
+import TauCeti.RingTheory.Invariant.Basic
 
 /-!
 # Hilbert theory over arbitrary residue fields

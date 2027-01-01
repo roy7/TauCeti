@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Lp.PiLp.Matrix.CLM
-public import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
+import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand
 import Mathlib.Analysis.Normed.Lp.LpEquiv
 import TauCeti.Analysis.Normed.Lp.Diagonal.Basic

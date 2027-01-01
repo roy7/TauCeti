@@ -5,11 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Isomorphism
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.RationalPoint
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.RationalPoint
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Connected.Finite
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Solvable radicals of normal closed subgroups

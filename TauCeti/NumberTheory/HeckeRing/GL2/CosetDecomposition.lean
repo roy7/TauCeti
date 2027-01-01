@@ -6,6 +6,10 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.CosetDecomposition
+import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `T_p` coset representatives at `n = 2`

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.CategoryTheory
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Germ
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Germ
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Skyscraper
 import TauCeti.CategoryTheory.Abelian.Exact
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
 
 /-!
 # Flatness of sheaves of modules on stalks

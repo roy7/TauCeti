@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inverse and power maps on numbered conjugacy classes

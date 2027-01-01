@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Artin
-public import TauCeti.RepresentationTheory.Induction.Artin.Modular
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Artin
+import TauCeti.RepresentationTheory.Induction.Artin.Modular
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.InducedClasses
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Modular Artin induction with uniform coefficients

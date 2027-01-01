@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Correction
-public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Correction.Meridian
-public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.DefectCochain.Coboundary
+import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Correction.Meridian
+import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.DefectCochain.Coboundary
 import TauCeti.Combinatorics.Quiver.Path.Weight
 import TauCeti.Geometry.Convex.PolyhedralCochain.Sweep.Homotopy
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Sum
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
+public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Correction.Sweep
+public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.DefectCochain.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.Basic
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Cancellation of joint loop obstructions by swept walls

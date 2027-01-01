@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Bialgebra.Hom
-public import TauCeti.Algebra.CharP.Frobenius.TensorProduct
+import TauCeti.Algebra.CharP.Frobenius.TensorProduct
 
 /-!
 # The Frobenius endomorphism of a commutative bialgebra over a finite field

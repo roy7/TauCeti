@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.RingTheory.Perfectoid.ACris.Basic
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Equivariance
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Equivariance
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Basic
 
 /-!
 # The crystalline cyclotomic period under Galois

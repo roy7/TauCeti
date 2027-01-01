@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Tangent.Basic
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Tangent
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weights of the tangent space of the loop Grassmannian at `t^λ`

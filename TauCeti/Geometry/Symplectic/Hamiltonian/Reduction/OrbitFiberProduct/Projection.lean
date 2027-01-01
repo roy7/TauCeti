@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitLevel
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitLevel
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
 import TauCeti.Topology.Constructions.Basic
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit fibre product as a coisotropic immersed submanifold of `M`

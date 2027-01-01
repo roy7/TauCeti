@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Norm
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Norm
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FirstInequality
 import TauCeti.NumberTheory.NumberField.Kummer.SUnitRadical
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.AuxiliaryIdeles
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Ideles
+public import TauCeti.NumberTheory.NumberField.Units.LocalPowerClass
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The index of the auxiliary Kummer idele classes

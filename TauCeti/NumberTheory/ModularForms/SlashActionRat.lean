@@ -6,7 +6,10 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.Basic
-public import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.SlashInvariantForms
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 
 /-!
 # The weight-`k` slash action of `GL(2, ℚ)`

@@ -9,6 +9,8 @@ public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Local
 public import TauCeti.Probability.Distributions.Gaussian.Planar.Deformation
 import Mathlib.Analysis.Convex.Continuous
 import TauCeti.Analysis.Convex.Quasiconvex
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # From the planar deformation to the Gaussian perimeter comparison

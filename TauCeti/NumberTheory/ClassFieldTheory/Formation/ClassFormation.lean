@@ -5,11 +5,16 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Conjugation
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Corestriction
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Class formations and fundamental classes

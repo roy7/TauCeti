@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Dynamics.Flow.TimeSlice
-public import TauCeti.Geometry.Manifold.Flow.Complete
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
-public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
-public import TauCeti.Geometry.Manifold.VectorField.ModelChart
-public import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Dynamics.Flow.TimeSlice
+import TauCeti.Geometry.Manifold.Flow.Complete
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
+import TauCeti.Geometry.Manifold.VectorField.ModelChart
+import TauCeti.Topology.Maps.Proper.Basic
+public import Mathlib.Dynamics.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A proper real function without critical points is a product projection

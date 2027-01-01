@@ -7,8 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete.Stage
 public import TauCeti.CategoryTheory.Comma.Arrow.StageColimits
-public import TauCeti.CategoryTheory.Elements.WeightedColimit.Diagram
+import TauCeti.CategoryTheory.Elements.WeightedColimit.Diagram
 public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
+public import TauCeti.CategoryTheory.Elements.WeightedColimit.BaseChange
 
 /-!
 # Hom weights for arrows between stages

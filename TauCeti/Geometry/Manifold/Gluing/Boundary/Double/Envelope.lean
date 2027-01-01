@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Gluing.Boundary.Double.Basic
+import TauCeti.Geometry.Manifold.Gluing.Boundary.Double.Basic
 import TauCeti.Geometry.Manifold.Boundary.Collar.Existence
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.RegularDomain
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Compact envelopes of compact sets

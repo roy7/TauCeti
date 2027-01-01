@@ -7,6 +7,9 @@ module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Quotient.SkewCommutator
 public import TauCeti.QuantumGroups.QuantumInteger.CommutatorString
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Commutator strings in quotients of the free algebra

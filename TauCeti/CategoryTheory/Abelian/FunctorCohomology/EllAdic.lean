@@ -15,6 +15,9 @@ import TauCeti.Topology.LocallyConstant.Basic
 
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Finiteness
 import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.Topology.LocallyConstant.CharP
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 /-!
 # The coefficient `ℤ_ℓ` on test rings
 

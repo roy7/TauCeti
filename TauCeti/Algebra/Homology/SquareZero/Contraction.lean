@@ -9,6 +9,12 @@ public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LinearAlgebra.End.LocallyNilpotent
 public import TauCeti.LinearAlgebra.Finsupp.Supported
 import TauCeti.Algebra.Group.Semiconj
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.Finsupp.SMul
+public import Mathlib.Algebra.Module.Submodule.Range
 
 /-!
 # Exactness from a contracting homotopy up to lower-order terms

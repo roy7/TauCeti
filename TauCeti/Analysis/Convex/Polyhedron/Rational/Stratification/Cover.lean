@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Stratification.Basic
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Stratification.Basic
 import TauCeti.Analysis.Convex.Intrinsic.Closure
+public import TauCeti.Analysis.Convex.Polyhedron.Rational.LocallyClosed
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Closed charts subordinate to finite semilinear covers

@@ -18,6 +18,8 @@ import TauCeti.Probability.Martingale.Convergence.Generated
 import TauCeti.Probability.Martingale.Convergence.RadonNikodym
 import TauCeti.Probability.Martingale.MaximalInequality.Lp
 import TauCeti.Topology.UniformSpace.Cauchy
+import TauCeti.Probability.Martingale.MaximalInequality.Basic
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Closed and uniformly integrable martingales on a general time set

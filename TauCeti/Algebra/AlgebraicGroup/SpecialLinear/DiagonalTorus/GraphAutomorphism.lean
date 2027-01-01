@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.GraphAutomorphism
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Relabel
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Relabel
 
 /-!
 # The type-A graph automorphism on the standard torus

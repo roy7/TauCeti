@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Locality
+import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Locality
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Fin.VecNotation
+public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Basic
+public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Crossing compatibility of resolution intertwiners

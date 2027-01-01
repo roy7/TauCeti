@@ -7,16 +7,21 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Sum
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Section
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Restrict
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.RingTheory.Localization.Ideal
-public import TauCeti.RingTheory.Smooth.Section
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Sum
+import TauCeti.AlgebraicGeometry.IdealSheaf.Section
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Restrict
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.RingTheory.Localization.Ideal
+import TauCeti.RingTheory.Smooth.Section
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
 
 /-!
 # Sections of smooth relative curves are effective Cartier divisors

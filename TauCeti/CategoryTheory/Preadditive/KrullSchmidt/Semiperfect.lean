@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
-public import TauCeti.RingTheory.Idempotents.Semiperfect
+import TauCeti.RingTheory.Idempotents.Semiperfect
 public import Mathlib.CategoryTheory.Idempotents.Basic
 public import Mathlib.CategoryTheory.Linear.Basic
 import TauCeti.CategoryTheory.Idempotents.OrthogonalFamily
+public import TauCeti.RingTheory.Jacobson.Semiperfect
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import Mathlib.RingTheory.LocalRing.RingHom.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Krull-Schmidt categories and semiperfect endomorphism rings

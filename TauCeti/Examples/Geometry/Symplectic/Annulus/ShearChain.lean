@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Annulus.CupModule
+import TauCeti.Geometry.Symplectic.Annulus.CupModule
 public import TauCeti.Geometry.Symplectic.Annulus.Gradient
 public import TauCeti.Geometry.Symplectic.Annulus.TwistBand
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Data.ZMod.Two
 import TauCeti.Geometry.Symplectic.Annulus.Block.AreaPreserving
+public import TauCeti.Geometry.Symplectic.Annulus.PairDeformation
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: the cyclic action of a chain of two shears

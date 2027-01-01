@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 public import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
 public import TauCeti.Algebra.Module.GradedModule.Quotient
 public import TauCeti.RingTheory.Idempotents.Corner.Grading
-public import TauCeti.RingTheory.Morita.Corner.Exact
+import TauCeti.RingTheory.Morita.Corner.Exact
+public import TauCeti.RingTheory.Morita.Corner.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
 
 /-!
 # The graded corner functor

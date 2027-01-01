@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.CategoryTheory.Abelian.SerreClass.Artinian
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.Abelian.SerreClass.Artinian
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import Mathlib.Algebra.Category.ModuleCat.Subobject
+public import Mathlib.CategoryTheory.Subobject.ArtinianObject
 
 /-!
 # Artinian modules as an object property of `ModuleCat`

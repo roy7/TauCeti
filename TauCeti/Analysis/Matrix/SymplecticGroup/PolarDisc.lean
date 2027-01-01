@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Analysis.Matrix.Cartan.Realify.Basic
+import TauCeti.Analysis.Matrix.Cartan.Realify.Basic
 public import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
+import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import TauCeti.Algebra.Lie.Symplectic.Basic
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Polar coordinates on `Sp(2, ℝ)`: an open disc times a circle

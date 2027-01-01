@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Homology.ExactSequence
 public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
 public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
-public import TauCeti.Algebra.Homology.SpectralSequence.NextPage
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.SpectralSequence.NextPage
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.CategoryTheory.Filtration.Concentrated
+public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 
 /-!
 # Converging spectral sequences with two rows

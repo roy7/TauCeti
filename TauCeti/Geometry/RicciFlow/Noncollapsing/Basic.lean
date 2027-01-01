@@ -5,10 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
 public import TauCeti.Geometry.RicciFlow.ParabolicRescale
 import Mathlib.Analysis.Real.Sqrt
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
 
 /-!
 # Parabolic noncollapse

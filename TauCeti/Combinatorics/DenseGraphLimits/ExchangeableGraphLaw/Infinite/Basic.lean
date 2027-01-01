@@ -5,12 +5,14 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Coordinates
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Coordinates
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Defs
 import Mathlib.Logic.Equiv.Fintype
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import TauCeti.Data.Fin.ValComp
 import TauCeti.MeasureTheory.Measure.ProjectiveLimit.StandardBorel
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Exchangeable laws on infinite graphs

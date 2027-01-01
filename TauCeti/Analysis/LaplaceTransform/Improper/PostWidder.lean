@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LaplaceTransform.Improper.Abscissa
+import TauCeti.Analysis.LaplaceTransform.Improper.Abscissa
 import TauCeti.Analysis.Calculus.HalfLinePrimitive
 import TauCeti.Analysis.Complex.IteratedDeriv
 import TauCeti.Analysis.LaplaceTransform.Improper.Holomorphy
@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+public import TauCeti.Analysis.LaplaceTransform.Improper.Basic
 
 /-!
 # The Post–Widder inversion formula for improper Laplace transforms

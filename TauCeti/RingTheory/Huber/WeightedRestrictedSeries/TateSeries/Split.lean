@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Equiv
 
 import TauCeti.Data.Fin.Basic
 import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.RingTheory.MvPowerSeries.Basic
+public import TauCeti.Data.Finsupp.Fin
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Splitting the variables of `A⟨X₁, …, X_N, Y₁, …, Y_M⟩`

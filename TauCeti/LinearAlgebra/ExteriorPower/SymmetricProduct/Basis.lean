@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 public import TauCeti.LinearAlgebra.ExteriorPower.SymmetricProduct.Basic
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Order.Hom.PowersetCard
 
 /-!
 # Basis matrix entries and trace of the symmetric exterior product

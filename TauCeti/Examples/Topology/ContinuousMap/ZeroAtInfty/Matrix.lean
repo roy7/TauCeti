@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.InputFirst
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Reindex
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Shift
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.InputFirst
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Reindex
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Shift
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Matrices of operators on null families: worked examples

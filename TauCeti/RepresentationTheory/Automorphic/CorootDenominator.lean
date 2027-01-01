@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Algebra.Module.ZLattice.Prod.Splitting
-public import TauCeti.LinearAlgebra.Basis.Submodule
+import TauCeti.Algebra.Module.ZLattice.Prod.Splitting
+import TauCeti.LinearAlgebra.Basis.Submodule
 public import TauCeti.LinearAlgebra.Span.Range
 import TauCeti.Data.Finset.Equiv
 import TauCeti.LinearAlgebra.Basis.Block
 import TauCeti.LinearAlgebra.Determinant.Update
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.MeasureTheory.Measure.Haar.Prod.Splitting
+import TauCeti.Algebra.Module.ZLattice.Haar
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # Arthur's coroot denominator and the splitting coefficient

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Submonoid.Pointwise
-public import TauCeti.NumberTheory.HeckeRing.Inversion
+import TauCeti.NumberTheory.HeckeRing.Inversion
 public import TauCeti.RepresentationTheory.LevelForms.Hecke
-import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
+public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weighted Hecke operators on level forms

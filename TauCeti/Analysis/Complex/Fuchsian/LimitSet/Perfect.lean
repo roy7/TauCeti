@@ -10,6 +10,9 @@ public import Mathlib.Topology.DerivedSet
 public import Mathlib.Topology.GDelta.Basic
 public import TauCeti.Analysis.Complex.Fuchsian.LimitSet
 import TauCeti.Analysis.Complex.UpperHalfPlane.ConvexHull
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Perfection of Fuchsian limit sets

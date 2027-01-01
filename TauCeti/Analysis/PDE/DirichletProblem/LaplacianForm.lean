@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SolutionMap
-public import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
 public import TauCeti.Analysis.PDE.Spectrum.Basic
 import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
+import TauCeti.Analysis.Sobolev.RellichKondrachov
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet form of the Laplacian

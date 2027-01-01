@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Invariants
+import TauCeti.Geometry.Symplectic.Invariants
 public import TauCeti.Geometry.Symplectic.Lagrangian.CoisotropicModel
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Analysis.RCLike.Lemmas
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The equivariant linear coisotropic embedding model

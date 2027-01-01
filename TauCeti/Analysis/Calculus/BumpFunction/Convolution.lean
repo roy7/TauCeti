@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
 import TauCeti.MeasureTheory.Measure.Haar.Unimodular
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.Analysis.Convolution.Basic
 
 /-!
 # Uniform approximation by normalized bumps

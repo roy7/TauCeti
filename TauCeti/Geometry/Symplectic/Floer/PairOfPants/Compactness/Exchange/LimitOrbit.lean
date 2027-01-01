@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The limit of the input-exchange family converges to an orbit at each end

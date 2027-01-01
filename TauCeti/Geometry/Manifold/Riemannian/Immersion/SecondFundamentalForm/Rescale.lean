@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Homothety
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Homothety
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Bilinear
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.SourceIsometry
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The squared norm of the second fundamental form under rescaling

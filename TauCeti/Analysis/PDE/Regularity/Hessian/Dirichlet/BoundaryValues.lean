@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence
 
 import TauCeti.Analysis.Sobolev.Wkp.Chain
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Regularity
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `W^{2,p}` Dirichlet problem with boundary values

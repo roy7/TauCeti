@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
-public import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.LinearAlgebra.Trace.Basic
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
+public import Mathlib.CategoryTheory.Monoidal.Linear
 
 /-!
 # Frobenius–Schur indicators of pivotal categories

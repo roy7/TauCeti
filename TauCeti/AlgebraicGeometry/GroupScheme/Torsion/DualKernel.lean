@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.FactorisationDual
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 -- The restriction and its inclusion formula use the kernel presentations of torsion and torsionι.
 import all TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 
 /-!
 # Torsion and the kernel of the factorisation dual

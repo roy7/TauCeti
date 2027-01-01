@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Divisor.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FormalPoint
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The zero-section divisor in the formal parameter

@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.Parameters.Basic
 public import Mathlib.Algebra.Polynomial.Monic
 public import Mathlib.Algebra.Polynomial.BigOperators
 public import Mathlib.Data.Fin.VecNotation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Specialization and monicity of parameter products

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Archimedean.SelfDual
-public import TauCeti.Topology.Algebra.PontryaginDual.Pairing
+import TauCeti.Topology.Algebra.PontryaginDual.Pairing
 import TauCeti.Analysis.SpecialFunctions.Complex.UnitaryAddChar
 import TauCeti.LinearAlgebra.BilinearForm.Transfer
+public import Mathlib.Topology.Algebra.PontryaginDual
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Pontryagin self-duality of `ℝ` and `ℂ`

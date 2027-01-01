@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.LambdaTree.GromovProduct
+import TauCeti.GroupTheory.LambdaTree.GromovProduct
 public import TauCeti.GroupTheory.LyndonLength.Basic
+public import TauCeti.GroupTheory.LambdaTree.Basic
 
 /-!
 # Isometric actions on `Λ`-trees and their based length functions

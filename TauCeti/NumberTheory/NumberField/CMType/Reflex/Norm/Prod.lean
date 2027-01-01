@@ -8,7 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Basis.ProdRing
 public import TauCeti.NumberTheory.NumberField.CMType.Prod
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
 public import TauCeti.RingTheory.Etale.Idempotent
 import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Quotient
 import TauCeti.RingTheory.TensorProduct.Pi

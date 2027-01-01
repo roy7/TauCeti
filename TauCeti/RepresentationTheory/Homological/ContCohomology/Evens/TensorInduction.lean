@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
 public import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Explicit
 import Mathlib.GroupTheory.IndexNormal
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The tensor-induced character class and the index-two graph cocycle

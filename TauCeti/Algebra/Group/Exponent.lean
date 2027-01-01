@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.GroupTheory.Exponent
 public import Mathlib.LinearAlgebra.FreeModule.ModN
-public import TauCeti.Algebra.Group.Coprime
+import TauCeti.Algebra.Group.Coprime
 import TauCeti.Data.ZMod.CoprimeInverse
 
 /-!

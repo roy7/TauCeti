@@ -5,11 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Product
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Euclidean.Volume
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Product
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Euclidean.Volume
 public import TauCeti.Geometry.RicciFlow.Einstein
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Family
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.VectorSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 
 /-!
 # Reduced volume with a flat factor

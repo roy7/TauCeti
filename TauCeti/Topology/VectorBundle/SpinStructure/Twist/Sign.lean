@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.MulSign
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist.Free
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist.Free
 public import TauCeti.Topology.VectorBundle.SpinStructure.Orientation
+public import TauCeti.Topology.FiberBundle.Principal.Trivialization.Basic
 
 /-!
 # Twisting a Spin structure by a principal `ℤ/2`-bundle

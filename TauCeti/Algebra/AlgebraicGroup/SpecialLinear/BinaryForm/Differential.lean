@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Smooth.Flat
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 public import TauCeti.Algebra.Lie.Sl2.Standard
-public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
+import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
 import TauCeti.Algebra.AlgebraicGroup.Representation.ComoduleAlgebra
 
 /-!

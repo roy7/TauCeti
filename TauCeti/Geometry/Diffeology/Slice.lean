@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Algebra.SMul
-public import TauCeti.Geometry.Diffeology.Induced
+import TauCeti.Geometry.Diffeology.Induced
 public import TauCeti.Geometry.Diffeology.Manifold
-public import TauCeti.Geometry.Diffeology.Quotient
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
-public import TauCeti.Topology.Algebra.ProperAction.Slice
+import TauCeti.Geometry.Diffeology.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.ProperAction.Slice
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Slice charts of orbit-space diffeologies

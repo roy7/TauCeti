@@ -8,11 +8,13 @@ module
 public import TauCeti.Analysis.PDE.Incompressible.PressureOperator
 public import TauCeti.Analysis.PDE.Incompressible.WeakSolution
 public import TauCeti.Analysis.Sobolev.GagliardoNirenberg.SpaceTime
-public import TauCeti.Data.ENNReal.Holder
+import TauCeti.Data.ENNReal.Holder
 import TauCeti.Analysis.PDE.Incompressible.HelmholtzWeyl
 import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Sobolev
 import TauCeti.Analysis.PDE.Incompressible.LinearStokes.Pressure
 import TauCeti.MeasureTheory.Function.Lp.Curry
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The pressure of the convective term in the energy class

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Basic
 public import TauCeti.Geometry.Symplectic.Complex.Module.Hermitian
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The Hermitian form of a Riemann form

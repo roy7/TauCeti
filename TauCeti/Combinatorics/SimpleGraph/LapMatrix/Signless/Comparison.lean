@@ -11,6 +11,7 @@ import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Irreducible
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The largest Laplacian and signless Laplacian eigenvalues

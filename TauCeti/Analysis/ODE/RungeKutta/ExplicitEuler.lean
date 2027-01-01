@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.ODE.OneStep.EulerPolygon
 public import TauCeti.Analysis.ODE.RungeKutta.Basic
 import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
+import TauCeti.Analysis.ODE.OneStep.Consistency
+import TauCeti.Analysis.ODE.OneStep.Convergence
 
 /-!
 # The explicit Euler method

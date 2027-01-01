@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
 public import Mathlib.RepresentationTheory.FDRep
-public import TauCeti.LinearAlgebra.CliffordAlgebra.GeneratorAutomorphisms.ZeroForm.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.GeneratorAutomorphisms.ZeroForm.Basic
 public import TauCeti.LinearAlgebra.TensorAlgebra.Functoriality
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 

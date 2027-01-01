@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Tits.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Steinberg map and candidate group of every valid Lie-type index

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
 import Mathlib.CategoryTheory.Functor.OfSequence
 import TauCeti.Topology.MetricSpace.Lebesgue
 import TauCeti.Topology.Path.Basic
 import TauCeti.Topology.UnitInterval.Contractible
+public import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Gluing functors out of the fundamental groupoid

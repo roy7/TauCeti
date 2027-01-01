@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
 public import TauCeti.CategoryTheory.Groupoid.Bibundle
-public import TauCeti.Geometry.Toric.Delzant.Isotropy
+import TauCeti.Geometry.Toric.Delzant.Isotropy
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
 import TauCeti.Algebra.GroupAction.TypeTags
 import TauCeti.CategoryTheory.Groupoid.Bibundle.Morita
+public import Mathlib.CategoryTheory.Action
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The facet labels of a toric orbifold are Morita invariants

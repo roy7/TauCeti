@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Torus
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.FrameChange
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local diffeomorphisms of tori acting on the realizations of the normal operator

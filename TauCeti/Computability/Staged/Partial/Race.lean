@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Staged.Partial
-public import TauCeti.Computability.Staged.Race.Relative
+import TauCeti.Computability.Staged.Race.Relative
+public import TauCeti.Computability.Staged.Race
 
 /-!
 # Earliest-discovery races of staged partial functions

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
-public import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
+import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
 import TauCeti.NumberTheory.BinaryQuadraticForm.Reduction
+import TauCeti.NumberTheory.IntegralLattice.Binary.Orientation
+public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The even binary lattice of determinant three

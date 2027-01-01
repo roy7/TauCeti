@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Measure
-public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Basic
+import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Basic
 
 /-!
 # Checks: uniform measures on torus tilings

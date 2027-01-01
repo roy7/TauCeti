@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.PathAlgebra
 public import TauCeti.RingTheory.GradedAlgebra.PieceActions
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
 
 /-!
 # The reverse-arrow grading on the preprojective algebra

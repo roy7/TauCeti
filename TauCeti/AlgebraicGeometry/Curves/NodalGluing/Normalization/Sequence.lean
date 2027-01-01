@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Kernels
-public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Coboundary
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.DualGraph
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Sigma
+import TauCeti.Algebra.Category.ModuleCat.Kernels
+import TauCeti.AlgebraicGeometry.Curves.DualGraph.Coboundary
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.DualGraph
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Sigma
 public import TauCeti.Geometry.Manifold.Instances.Sigma
-public import TauCeti.Topology.Sheaves.Cech.OneVanishing
-public import TauCeti.Topology.Sheaves.Cech.Pushforward
+import TauCeti.Topology.Sheaves.Cech.OneVanishing
+import TauCeti.Topology.Sheaves.Cech.Pushforward
 public import TauCeti.Topology.Category.TopCat.Quotient
 public import TauCeti.Topology.Sheaves.PointValues
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Basic
+public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Topology.Sheaves.Limits
 
 /-!
 # The normalization sequence of a vector bundle on a glued nodal curve

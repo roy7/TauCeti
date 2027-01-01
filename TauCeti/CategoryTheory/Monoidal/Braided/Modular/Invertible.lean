@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 public import TauCeti.CategoryTheory.Monoidal.Braided.Modular.Character
-public import TauCeti.FieldTheory.ConjugateMatrix
+import TauCeti.FieldTheory.ConjugateMatrix
 
 /-!
 # Invertibility of the S-matrix and the characters of the fusion algebra

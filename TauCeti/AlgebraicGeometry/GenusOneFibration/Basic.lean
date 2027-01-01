@@ -9,12 +9,17 @@ public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
-public import TauCeti.AlgebraicGeometry.MarkedModel.BaseChange
+import TauCeti.AlgebraicGeometry.MarkedModel.BaseChange
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
 import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Localization
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+public import TauCeti.AlgebraicGeometry.MarkedModel.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Genus-one fibrations

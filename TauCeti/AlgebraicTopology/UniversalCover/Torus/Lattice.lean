@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
 public import TauCeti.Topology.Covering.Quotient
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Topology.Homotopy.Monodromy.BasepointChange
+public import Mathlib.Topology.Covering.Deck
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The universal cover and fundamental group of a lattice quotient

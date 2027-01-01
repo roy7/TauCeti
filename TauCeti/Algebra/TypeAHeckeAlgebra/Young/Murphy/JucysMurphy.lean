@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Content
 public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.BaseChange
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.BaseChange
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Units
 import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Seminormal
 import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Polynomial
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Cellular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Jucys–Murphy elements on Murphy's Specht modules

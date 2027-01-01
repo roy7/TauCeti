@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.OrdinalSum
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.OrdinalSum
 import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Action
 import TauCeti.CategoryTheory.EqToHom
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.OrdinalSum
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction
 
 /-!
 # Endpoint gluing with an adjoined bottom vertex as ordinal sum

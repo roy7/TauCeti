@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.LocalOrder
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.FunctionField.Differential.LocalOrder
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+public import TauCeti.FieldTheory.FunctionField.Differential.LocalComponent
+public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import TauCeti.FieldTheory.FunctionField.Differential.Dimension
+public import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical Weil differential of the rational function field

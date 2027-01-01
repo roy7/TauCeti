@@ -12,6 +12,7 @@ public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.Basic
 import TauCeti.LinearAlgebra.TensorProduct.IntegralRay
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Ray multipliers and integral normals of a skew lattice datum

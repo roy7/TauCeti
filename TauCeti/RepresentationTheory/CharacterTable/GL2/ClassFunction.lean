@@ -10,7 +10,9 @@ public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
 -- `TauCeti.exists_isConj_normalForm` is what the principle runs on, and
 -- `Matrix.GeneralLinearGroup.diagonal`,
 -- `TauCeti.jordanGL` and `TauCeti.GL2NonSplitTorusHom` occur in its hypotheses.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NormalForm
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NormalForm
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
 
 /-!
 # Class functions on `GL₂(𝔽_q)` are determined by the four normal forms

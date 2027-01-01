@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Basic
+import TauCeti.AlgebraicGeometry.Cover.Open
 
 /-!
 # Forgetting steps of flags in flag bundles

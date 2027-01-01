@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Gram.Determinant
+import TauCeti.LinearAlgebra.Matrix.Gram.Determinant
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.Algebra.Order.Ring.NonZeroDivisors
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Basic
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # The Gram matrix of a Stiefel tangent step

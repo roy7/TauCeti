@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.DecompositionRestrict
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.DecompositionRestrict
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Basic
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.DecompositionGroup
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The local Artin symbols at the infinite places in a finite Galois extension

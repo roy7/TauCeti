@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
-public import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.CategoryTheory.Triangulated.FullSubcategory
 
 /-!
 # Triangulated `K₀` of a pretriangulated category

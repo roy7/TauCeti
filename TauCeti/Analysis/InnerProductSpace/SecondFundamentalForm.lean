@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
-public import TauCeti.Analysis.Calculus.SecondDerivative
-public import TauCeti.Analysis.InnerProductSpace.Projection.RestrictScalars
+import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Analysis.InnerProductSpace.Projection.RestrictScalars
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # The second fundamental form of a map into an inner product space

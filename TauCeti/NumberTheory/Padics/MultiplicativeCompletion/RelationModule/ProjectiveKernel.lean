@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Cohomology
-public import TauCeti.NumberTheory.Padics.GroupAlgebra.RelationModule
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Cohomology
+import TauCeti.NumberTheory.Padics.GroupAlgebra.RelationModule
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Rational
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Projective.Kernel
 import TauCeti.RepresentationTheory.Homological.TateCohomology.RelationModule
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.FieldTheory.Galois.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relation-module surjections onto `A(L)` that are onto on `H²`

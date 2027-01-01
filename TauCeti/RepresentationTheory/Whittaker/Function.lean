@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Coinduced
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Stable
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Stable
 public import TauCeti.MeasureTheory.Measure.Haar.DistribChar.AbsDet
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.RegularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Whittaker functions on the general linear group

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
+import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
 
 import Mathlib.Topology.Algebra.InfiniteSum.Module
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Quotient
+import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 
 /-!
 # Completion along left ideals and a central parameter

@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Sobolev
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Norm
 import TauCeti.MeasureTheory.Function.LpSection.LpSMul
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multiplying a smooth section by an `H¹` function

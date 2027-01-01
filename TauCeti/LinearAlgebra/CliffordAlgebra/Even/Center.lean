@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.Algebra.Subalgebra.Center.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Center
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Center
 
 import Mathlib.Algebra.Algebra.Prod
 import Mathlib.Algebra.Polynomial.FieldDivision
@@ -17,6 +17,10 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Even
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
 
 /-!
 # The centre of the even Clifford algebra in even dimension

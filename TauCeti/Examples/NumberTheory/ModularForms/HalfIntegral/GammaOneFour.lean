@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HalfIntegral.LevelFour
+import TauCeti.NumberTheory.ModularForms.HalfIntegral.LevelFour
+public import TauCeti.NumberTheory.ModularForms.HalfIntegral.Basic
+import Mathlib.RingTheory.Radical.NatInt
 
 /-!
 # Checks for forms of half-integral weight on `Γ₁(4)`

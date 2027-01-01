@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Error
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.OutputEnd
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.OutputEnd
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # The Newton estimates at the ends of the capped input-exchange family

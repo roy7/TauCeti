@@ -9,6 +9,9 @@ public import TauCeti.Analysis.InnerProductSpace.KyFan
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry.FixedVector
 import TauCeti.Analysis.InnerProductSpace.Polar.Finite
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The trace of an operator of nonpositive determinant

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Invariant
-public import TauCeti.RingTheory.Perfectoid.RationalLocalization.CharP
+import TauCeti.RingTheory.Perfectoid.RationalLocalization.CharP
 import TauCeti.Data.Nat.Choose.Factorization
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.Huber.Perfect
@@ -15,6 +15,8 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.Perfect.Action
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfectoid.PerfectRing
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Invariants of rational localisations in characteristic `p`

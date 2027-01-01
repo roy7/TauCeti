@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.FiberVanishing
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
-public import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.Algebra.Homology.ModuleCat.FiberVanishing
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.FiniteProjective
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 
 /-!
 # Cohomology vanishing on every fibre

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.DerivativeSelection
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.ValueBounds
-public import TauCeti.NumberTheory.Height.Rat
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.DerivativeSelection
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.ValueBounds
+import TauCeti.NumberTheory.Height.Rat
 import TauCeti.Algebra.MvPolynomial.Degrees
+public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
+public import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The key inequality in the proof of Roth's theorem

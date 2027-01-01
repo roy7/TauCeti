@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.Rat
-public import TauCeti.Algebra.CubicAlgebra.Domain
+import TauCeti.Algebra.CubicAlgebra.Domain
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Tactic.FinCases
 import TauCeti.Algebra.Polynomial.Cubic.Basic
 import TauCeti.Algebra.Polynomial.Cubic.BinaryForm
+public import TauCeti.Algebra.CubicAlgebra.Basic
 
 /-!
 # Checks for the domain and field criteria for cubic algebras

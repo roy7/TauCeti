@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Support
-public import TauCeti.Geometry.Manifold.DifferentialForm.Chart
-public import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
+import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import TauCeti.Geometry.Manifold.DifferentialForm.Chart
+import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
@@ -16,6 +16,15 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.ExtChartAt
 public import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Regularity of differential forms in charts

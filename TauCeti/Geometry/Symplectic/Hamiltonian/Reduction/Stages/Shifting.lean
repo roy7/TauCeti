@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct.Shifting
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Normal
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Normal
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Reduction in stages at an arbitrary value

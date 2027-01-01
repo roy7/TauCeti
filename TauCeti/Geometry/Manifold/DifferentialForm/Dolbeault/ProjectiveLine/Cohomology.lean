@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Cohomology
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ProjectiveLine.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Cohomology
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ProjectiveLine.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Calculus.ContDiff.Removable
 import TauCeti.Analysis.Complex.Pompeiu.Basic
 import TauCeti.Analysis.Complex.RemovableSingularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ModelSpace
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Complex
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Dolbeault cohomology of the projective line

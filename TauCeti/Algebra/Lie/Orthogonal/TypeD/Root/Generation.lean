@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.PositiveSpan
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Coordinates
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.CartanBasis
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.PositiveSpan
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Coordinates
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.CartanBasis
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
+import TauCeti.Algebra.Ring.Invertible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generation of the split even orthogonal Lie algebra

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.SmoothMap
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.SmoothMap
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pushforward
 import TauCeti.Analysis.Normed.Module.Cone
+public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pushforward along a map proper on a fixed support

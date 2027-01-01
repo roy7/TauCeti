@@ -23,6 +23,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.Normalization.Finite
 import TauCeti.AlgebraicGeometry.Normalization.Modification
 import TauCeti.AlgebraicGeometry.Normalization.Regular
+import TauCeti.AlgebraicGeometry.ResidueDegree
 
 /-!
 # The first Chern class of a line bundle on Chow groups

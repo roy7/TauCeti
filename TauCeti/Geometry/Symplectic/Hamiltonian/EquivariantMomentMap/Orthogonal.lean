@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Adjoint
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Adjoint
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Shifted moment maps of the orthogonal group of a plane

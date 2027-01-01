@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.CoherentSheaf.LineBundle
+import TauCeti.FieldTheory.FunctionField.CoherentSheaf.LineBundle
 public import TauCeti.FieldTheory.FunctionField.Zeta.Value
 import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.CategoryTheory.Functor.Basic
@@ -14,6 +14,8 @@ import TauCeti.CategoryTheory.Pi.Basic
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.LocalRing.Card
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.FieldTheory.FunctionField.CoherentSheaf.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The mass of coherent sheaves on a curve over a finite field

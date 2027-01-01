@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.AddCircle
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import TauCeti.Analysis.Fourier.FourierCoeffOn
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Fourier coefficients of absolutely continuous functions

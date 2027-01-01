@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.ScoreBasedDiffusion.FokkerPlanck
+import TauCeti.Probability.ScoreBasedDiffusion.FokkerPlanck
 public import TauCeti.Probability.ScoreBasedDiffusion.TwoTimeLaw
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.ParametricIntegral
@@ -16,6 +16,9 @@ import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
 import TauCeti.Analysis.PDE.HeatKernel.Derivatives
 import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 import TauCeti.Probability.Distributions.Gaussian.HeatKernel
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reverse-time generator of Gaussian noising paths

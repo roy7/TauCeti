@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Separation.CompletelyRegular
 public import Mathlib.Topology.Subpath
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair
 public import TauCeti.Topology.Category.TopPair.Quotient
-public import TauCeti.Topology.Homotopy.Quotient
+import TauCeti.Topology.Homotopy.Quotient
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The reduced suspension

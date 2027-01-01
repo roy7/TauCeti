@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import TauCeti.RingTheory.CompositionSeries.Additivity
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Detecting composition factors with projective covers

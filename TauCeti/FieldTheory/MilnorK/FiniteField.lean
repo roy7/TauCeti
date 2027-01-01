@@ -9,7 +9,7 @@ public import Mathlib.Algebra.CharP.Defs
 public import Mathlib.Algebra.Field.Defs
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import TauCeti.RingTheory.MilnorK.Basic
-public import TauCeti.RingTheory.MilnorK.SteinbergPairing
+import TauCeti.RingTheory.MilnorK.SteinbergPairing
 
 import Mathlib.Algebra.Ring.Parity
 import Mathlib.RingTheory.IntegralDomain

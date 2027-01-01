@@ -5,16 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
-public import TauCeti.Algebra.Lie.HighestWeight.Weight.Lattice
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Dimension
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+import TauCeti.Algebra.Lie.HighestWeight.Weight.Lattice
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Dimension
 public import Mathlib.Algebra.Lie.Rank
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.Algebra.Lie.HighestWeight.Trivial
 import TauCeti.Algebra.Lie.Weights.Diagonalizable
 import TauCeti.Algebra.Lie.Weights.Dimension
 import TauCeti.Algebra.Lie.Weights.Rank
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+public import TauCeti.Algebra.Lie.Weights.WeightLattice
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.CharP.Invertible
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Weyl dimension formula

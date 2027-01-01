@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.PointedIncidence
 public import TauCeti.Geometry.Manifold.Instances.Grassmannian
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
-public import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Evaluation
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Evaluation
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Transverse evaluation of the pointed line incidence manifold

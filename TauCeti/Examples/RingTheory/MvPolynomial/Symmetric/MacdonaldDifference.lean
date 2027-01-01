@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Triangular
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Triangular
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Monomial
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary.Monomial
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
+public import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Macdonald's difference operators in one and two variables

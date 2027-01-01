@@ -10,6 +10,8 @@ public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import Mathlib.Analysis.Normed.Lp.PiLp
 import Mathlib.Analysis.Calculus.Deriv.Comp
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Bounded parabolic Hölder maps of every order

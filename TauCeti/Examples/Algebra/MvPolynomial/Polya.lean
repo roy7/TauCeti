@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Algebra.MvPolynomial.Polya
+import TauCeti.Algebra.MvPolynomial.Polya
 import Mathlib.Data.Nat.Factorial.Cast
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.MvPolynomial.Coeff
+public import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Checks for Pólya's theorem with the Powers–Reznick bound

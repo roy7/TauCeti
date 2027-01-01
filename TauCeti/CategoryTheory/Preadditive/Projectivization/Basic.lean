@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.CategoryTheory.Functor.MapBijective
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.CategoryTheory.Functor.MapBijective
 public import TauCeti.CategoryTheory.ObjectProperty.Approximation
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
-public import TauCeti.CategoryTheory.Preadditive.Yoneda
+import TauCeti.CategoryTheory.Preadditive.Yoneda
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import Mathlib.CategoryTheory.Idempotents.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Projectivization

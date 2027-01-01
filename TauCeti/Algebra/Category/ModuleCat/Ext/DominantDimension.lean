@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.DominantDimension.Basic
 import TauCeti.Algebra.Category.ModuleCat.Colimits
 import TauCeti.Algebra.Category.ModuleCat.Ext.Basic
 import TauCeti.RingTheory.Artinian.Module
+import TauCeti.Algebra.Category.ModuleCat.DominantDimension
+import Mathlib.Algebra.Category.ModuleCat.Injective
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Ext criterion for dominant dimension

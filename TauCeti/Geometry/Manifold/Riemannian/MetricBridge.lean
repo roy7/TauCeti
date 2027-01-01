@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Topology.EMetricSpace.Lipschitz.Compact
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Coordinate displacement is bounded by Riemannian path length

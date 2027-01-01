@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Geometry.Lie.Exponential.Classification
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compatibility with the circle exponential

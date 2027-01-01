@@ -6,19 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
-public import TauCeti.Analysis.Complex.UnitDisc.Manifold
-public import TauCeti.Analysis.Complex.UnitDisc.Subdisc
+import TauCeti.Analysis.Complex.UnitDisc.Manifold
+import TauCeti.Analysis.Complex.UnitDisc.Subdisc
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Restriction
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
-public import TauCeti.Topology.Compactness.Compact
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Topology.Compactness.Compact
 import Mathlib.Topology.DerivedSet
 import Mathlib.Topology.DiscreteSubset
 import TauCeti.Analysis.Complex.UnitDisc.LocalIndex
 import TauCeti.Topology.Baire.Perfect
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Positive cohomology assignments

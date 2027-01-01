@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diffeomorph
 public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
 import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signs of orientation data pulled back along a diffeomorphism

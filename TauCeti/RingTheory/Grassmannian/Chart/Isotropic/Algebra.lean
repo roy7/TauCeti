@@ -12,6 +12,7 @@ import TauCeti.Algebra.Category.CommAlgCat.Quotient
 import TauCeti.CategoryTheory.Yoneda
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis.Swap
 import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coordinate algebras of isotropic charts

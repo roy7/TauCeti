@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.ScottHeight
-public import TauCeti.ModelTheory.RelationalConfiguration.Separation
+import TauCeti.ModelTheory.RelationalConfiguration.ScottHeight
+import TauCeti.ModelTheory.RelationalConfiguration.Separation
+public import TauCeti.ModelTheory.Scott.Height
+public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Borel isomorphism on classes of relational configurations

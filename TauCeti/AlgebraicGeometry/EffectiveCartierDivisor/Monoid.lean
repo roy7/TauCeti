@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Functor.Basic
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Sum
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Addition of relative effective Cartier divisors in families

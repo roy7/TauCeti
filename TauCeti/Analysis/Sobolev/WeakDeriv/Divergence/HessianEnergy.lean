@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.GradientEnergy
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.GradientEnergy
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.MeasureTheory.Function.LpSeminorm.HilbertSchmidt
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Comp
-import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `L²` norm of a weak Hessian is the `L²` norm of the Laplacian

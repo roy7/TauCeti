@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Unit
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Unit
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations lying over a constituent

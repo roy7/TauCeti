@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.WeberEquation
+import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.WeberEquation
 import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Analysis.ODE.Wronskian
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
+public import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Basic
 
 /-!
 # Wronskian, uniqueness and rotations for Weber's equation

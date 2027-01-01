@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Lipschitz
-public import TauCeti.Analysis.Convex.StdSimplex
+import TauCeti.Analysis.Convex.StdSimplex
 import Mathlib.Tactic.Linarith
+public import Mathlib.Analysis.Convex.Hull
 
 /-!
 # Lipschitz estimates across coordinate faces of the standard simplex

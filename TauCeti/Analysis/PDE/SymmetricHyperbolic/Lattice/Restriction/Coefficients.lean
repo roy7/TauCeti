@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Restriction.Difference
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Restriction.Difference
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Restriction.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Lattice bounds for restrictions of matrix coefficients

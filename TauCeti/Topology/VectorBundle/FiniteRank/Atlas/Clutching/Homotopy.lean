@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.ClosedExtension
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.ClosedExtension
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Existence
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Basic
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Clutching along homotopic isomorphisms

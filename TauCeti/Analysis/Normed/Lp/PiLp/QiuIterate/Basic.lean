@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
+import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Iterated binary mixed norms

@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Complex.HolomorphicFunctions.Cauchy
 public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic
 import TauCeti.Analysis.Contour.Cycle.Polygon
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.Normed.Algebra.Resolvent
+import TauCeti.Analysis.Contour.Cycle.Grid
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of the holomorphic functional calculus

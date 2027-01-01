@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Unit
 import TauCeti.CategoryTheory.Monoidal.Rigid.ProjectionFormula
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 
 /-!
 # The projection formula for finite locally free sheaves

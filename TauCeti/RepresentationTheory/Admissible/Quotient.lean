@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.GFinite
 public import Mathlib.RepresentationTheory.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation.Comap
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Quotients of representations with finite multiplicities

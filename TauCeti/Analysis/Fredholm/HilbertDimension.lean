@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Adjoint
-public import TauCeti.Analysis.Fredholm.Zero
+import TauCeti.Analysis.Fredholm.Adjoint
+import TauCeti.Analysis.Fredholm.Zero
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fredholm operators and Hilbert dimension

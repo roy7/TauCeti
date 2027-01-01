@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.EuclideanHalfSpace
+import TauCeti.Geometry.Manifold.Riemannian.EuclideanHalfSpace
 public import TauCeti.Geometry.Manifold.Riemannian.InwardUnitNormal
+import TauCeti.Geometry.Manifold.Riemannian.Induced
+import TauCeti.Geometry.Manifold.Boundary.Derivative
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: the inward unit normal for a constant non-orthogonal metric

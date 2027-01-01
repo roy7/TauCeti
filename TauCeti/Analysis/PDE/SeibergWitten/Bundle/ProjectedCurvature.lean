@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Twist
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Taubes's projected curvature equation on the fibres of a `Spinᶜ` structure

@@ -7,14 +7,20 @@ module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.NumberTheory.Bianchi.Basic
-public import TauCeti.NumberTheory.Bianchi.Component
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.NumberTheory.Bianchi.Basic
+import TauCeti.NumberTheory.Bianchi.Component
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+public import TauCeti.NumberTheory.Bianchi.GeneralLinear
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
+public import Mathlib.Topology.Algebra.Group.Matrix
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Topology.Algebra.Group.Subgroup
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Discreteness of Bianchi groups

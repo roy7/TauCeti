@@ -12,6 +12,8 @@ import TauCeti.RingTheory.Perfectoid.AMax.Reduction
 import TauCeti.RingTheory.Perfectoid.AMax.Theta
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Factorial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic period in `A_max`

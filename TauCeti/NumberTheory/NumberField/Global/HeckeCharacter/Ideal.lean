@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.UnitCompatibility
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.UnitCompatibility
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Away
 
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PrincipalFinite
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Algebraic
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The ideal character of a Hecke character

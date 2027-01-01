@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.Algebra.Category.FGModuleCat.Vertex
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.Algebra.Category.FGModuleCat.Vertex
+import TauCeti.CategoryTheory.Skeletal
 import TauCeti.Algebra.Category.FGModuleCat.DivisionRing
 import TauCeti.Algebra.Category.FGModuleCat.Zero
 import TauCeti.CategoryTheory.Preadditive.Indecomposable.Split
+public import TauCeti.Algebra.Category.FGModuleCat.Comma
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The dimension vectors of indecomposable representations

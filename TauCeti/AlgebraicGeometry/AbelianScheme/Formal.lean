@@ -13,6 +13,8 @@ public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.Basic
 import Mathlib.CategoryTheory.Functor.OfSequence
 import Mathlib.CategoryTheory.Core
 import Mathlib.CategoryTheory.CommSq
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Formal abelian schemes

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 
 /-!
 # Parity of the transitive groups of degree at most seven

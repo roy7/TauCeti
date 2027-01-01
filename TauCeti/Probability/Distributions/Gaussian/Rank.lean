@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Matrix.Basic
+import TauCeti.MeasureTheory.Measure.Matrix.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Probability.HasLaw
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.PiWithDensity
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Maximal rank of Gaussian matrices

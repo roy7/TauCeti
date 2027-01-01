@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Bounded
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
 
 import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
+import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
+public import Mathlib.AlgebraicGeometry.Noetherian
 
 /-!
 # Complexes with coherent cohomology

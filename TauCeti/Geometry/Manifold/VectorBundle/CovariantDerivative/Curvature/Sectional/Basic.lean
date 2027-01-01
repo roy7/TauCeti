@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Gram.Pair
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Sectional curvature

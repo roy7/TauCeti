@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Isoperimetric
-public import TauCeti.Geometry.Symplectic.Lagrangian.TubePrimitive
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Isoperimetric
+import TauCeti.Geometry.Symplectic.Lagrangian.TubePrimitive
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
@@ -16,6 +16,13 @@ import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Radial
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.Topology.MetricSpace.Annulus
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Integral.CircleIntegral
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Power decay of energy at a boundary puncture with curved boundary

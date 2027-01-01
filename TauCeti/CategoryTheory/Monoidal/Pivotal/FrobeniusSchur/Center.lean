@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Center.Encircle
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Basic
 import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Generalized Frobenius–Schur indicators

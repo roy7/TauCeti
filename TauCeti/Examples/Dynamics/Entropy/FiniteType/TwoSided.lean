@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Dynamics.Entropy.FiniteType
-public import TauCeti.Dynamics.Entropy.FiniteType.TwoSided
+import TauCeti.Examples.Dynamics.Entropy.FiniteType
+import TauCeti.Dynamics.Entropy.FiniteType.TwoSided
+public import TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.LinearAlgebra.Matrix.Notation
 
 /-!
 # Worked examples: two-sided subshifts of finite type

@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.GroupTheory.Nilpotent.Closure
 import Mathlib.GroupTheory.Commutator.Basic
 import Mathlib.Tactic.Linarith
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Small elements of discrete linear groups and Zassenhaus neighbourhoods

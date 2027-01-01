@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.HyperbolicMotionGroup.HyperbolaModel
-public import TauCeti.RepresentationTheory.Multiplier.Rep
+import TauCeti.RepresentationTheory.Multiplier.Rep
 import TauCeti.Analysis.SpecialFunctions.MacdonaldIntegral
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.Function.Lp.Operator.Multiplication
 import TauCeti.MeasureTheory.Function.Lp.Translation
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+public import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Realization of the hyperbola model of `ISO(1,1)` on `L²(ℝ)`

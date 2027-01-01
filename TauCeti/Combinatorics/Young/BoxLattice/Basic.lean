@@ -10,7 +10,7 @@ public import Mathlib.Order.Cover
 public import TauCeti.Order.Grade
 
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Order.SuccPred.Nat
 import TauCeti.Order.Monotone.Basic

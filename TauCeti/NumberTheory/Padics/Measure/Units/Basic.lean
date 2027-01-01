@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.UnitLocus
-public import TauCeti.NumberTheory.Padics.Measure.Clopen.Basic
+import TauCeti.NumberTheory.Padics.Measure.Clopen.Basic
 public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measures on the p-adic unit group

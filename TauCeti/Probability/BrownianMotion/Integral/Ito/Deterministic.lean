@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Deterministic
-public import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
+import TauCeti.Probability.BrownianMotion.Integral.Deterministic
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import TauCeti.Probability.BrownianMotion.Integral.ByParts
 import TauCeti.Probability.BrownianMotion.Integral.Ito.L2
 import TauCeti.Probability.BrownianMotion.Version
+public import TauCeti.Probability.BrownianMotion.Integral.Wiener
+public import TauCeti.Probability.BrownianMotion.Integral.Ito.Basic
 
 /-!
 # Deterministic integrands in the Itô integral

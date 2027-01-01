@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Grade
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Finset
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Finset
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.SignTwist
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.ZetaPolynomial
 import Mathlib.Algebra.Polynomial.Roots
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Inversion
+public import Mathlib.Data.Finset.Interval
 
 /-!
 # Eulerian posets and reciprocity of the zeta polynomial

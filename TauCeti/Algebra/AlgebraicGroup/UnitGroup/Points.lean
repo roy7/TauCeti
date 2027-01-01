@@ -8,6 +8,9 @@ module
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.RingTheory.Norm.Generic
 import TauCeti.RingTheory.Localization.AlgHom
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Units of a finite free algebra as a principal open

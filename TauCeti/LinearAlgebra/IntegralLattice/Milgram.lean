@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Operations
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.UnitNorm
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.GaussSum
-public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Discriminant
-public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Operations
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.UnitNorm
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.GaussSum
+import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Discriminant
+import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.GaussSum
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum
+public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
 
 /-!
 # Milgram's theorem

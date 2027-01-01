@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Topology.Homeomorph.Quotient
 public import TauCeti.Data.Setoid.Basic
+public import Mathlib.Topology.Homeomorph.Quotient
 
 /-!
 # Resolving the relation of a topological quotient

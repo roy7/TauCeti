@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
 public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
 public import TauCeti.Topology.Algebra.RestrictedProduct.Away.Split
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.PiSystem
 import Mathlib.Logic.Equiv.List
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 /-!
 # Borel structure on a restricted product

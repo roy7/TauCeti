@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 public import Mathlib.Order.Interval.Finset.Nat
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.EulerianPoset
-public import TauCeti.Order.Grade.FlagVector
+import TauCeti.Order.Grade.FlagVector
 import Mathlib.Data.Fintype.Shrink
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.MobiusChains

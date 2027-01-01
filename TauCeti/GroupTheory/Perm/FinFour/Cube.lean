@@ -16,6 +16,7 @@ import Mathlib.GroupTheory.Perm.Closure
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.InformationTheory.Coding.Equivalence
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The symmetric group on four letters as the rotation group of the cube

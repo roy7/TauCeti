@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.ProjectiveEmbedding.Automorphism
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.ProjectiveEmbedding.Automorphism
 public import TauCeti.FieldTheory.FunctionField.Differential.Pluricanonical
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.ProjectiveEmbedding.Basic
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.AlgHom
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group acts faithfully on a pluricanonical model

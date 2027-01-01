@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.Ideal.Operations
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import TauCeti.Algebra.GradedMonoid
 public import TauCeti.Algebra.Module.Filtration.Rees

@@ -8,9 +8,15 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.ClosedSubgroup
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.ClosedSubgroup
 import TauCeti.Algebra.Coalgebra.Comodule.Character
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Laurent
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Unipotence of the dynamic unipotent subgroup

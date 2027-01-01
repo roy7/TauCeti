@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.DedekindDomain.Basic
-public import TauCeti.RingTheory.AdjoinRoot.RootChart.Basic
+import TauCeti.RingTheory.AdjoinRoot.RootChart.Basic
 public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.Basic
 import TauCeti.FieldTheory.RatFunc.Polynomial.Separated
 import TauCeti.RingTheory.DedekindDomain.Basic

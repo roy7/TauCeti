@@ -7,8 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Generator.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Approximation
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Opposite
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Approximations in positive Ext orthogonals

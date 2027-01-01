@@ -9,8 +9,8 @@ public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 public import Mathlib.Combinatorics.SimpleGraph.Finite
 public import Mathlib.Algebra.Order.Ring.Abs
 public import Mathlib.Combinatorics.SimpleGraph.Metric
-public import TauCeti.Algebra.BigOperators.Pi
-public import TauCeti.Combinatorics.SimpleGraph.Walk.PathCount
+import TauCeti.Algebra.BigOperators.Pi
+import TauCeti.Combinatorics.SimpleGraph.Walk.PathCount
 import TauCeti.Combinatorics.SimpleGraph.Metric
 
 /-!

@@ -5,11 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.Complete
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.TotallyBounded
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.Complete
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.TotallyBounded
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 import Mathlib.MeasureTheory.Measure.Prokhorov
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.UnitIntervalEmbedding
+public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Basic
 
 /-!
 # Graphon space is compact

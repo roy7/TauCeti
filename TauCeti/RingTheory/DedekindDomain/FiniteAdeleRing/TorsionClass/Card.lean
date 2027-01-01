@@ -7,10 +7,11 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.Map
 import TauCeti.NumberTheory.NumberField.Ideal.Torsion
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 
 /-!
 # The number of `I`-torsion points of `(𝔸_f/Ô)ⁿ`

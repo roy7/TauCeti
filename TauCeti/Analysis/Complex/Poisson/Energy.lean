@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Complex.Poisson.Dilation
-public import TauCeti.MeasureTheory.Integral.Kernel.Energy
+import TauCeti.MeasureTheory.Integral.Kernel.Energy
 import TauCeti.Analysis.SpecialFunctions.Pow.StroockVaropoulos
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Analysis.Complex.Poisson.Integral
+import TauCeti.Analysis.Complex.Poisson.Basic
 
 /-!
 # Energy inequalities for Poisson dilation

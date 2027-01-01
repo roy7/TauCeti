@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.CalibratedFrame
 public import TauCeti.Topology.Grassmannian.Oriented.AlternatingMap
 import TauCeti.Geometry.Manifold.Instances.Stiefel.CalibratedFrame
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Equality planes of a form on the oriented Grassmannian

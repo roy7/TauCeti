@@ -7,6 +7,9 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Reidemeister.Two.Circles
 public import TauCeti.KnotTheory.PDCode.Oriented.DisjointUnion
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Oriented Reidemeister clasps between two crossing-free circles

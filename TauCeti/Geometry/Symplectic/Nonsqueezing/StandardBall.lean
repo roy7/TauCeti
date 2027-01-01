@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Manifold
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Manifold
 public import TauCeti.Geometry.Symplectic.Nonsqueezing.Embedding
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The standard ball of a symplectic embedding into the cylinder

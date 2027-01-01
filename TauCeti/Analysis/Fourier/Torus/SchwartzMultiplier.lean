@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convolution
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-public import TauCeti.Analysis.Calculus.BumpFunction.LatticePartition
+import TauCeti.Analysis.Calculus.BumpFunction.LatticePartition
 public import TauCeti.Analysis.Fourier.Torus.Multiplier
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.Fourier.Monomial
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Fourier.Torus.Convolution
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.Analysis.Fourier.Poisson.Lattice
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fourier multipliers on the torus with Schwartz symbols

@@ -13,6 +13,9 @@ import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Order
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Solvable
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Order
 import TauCeti.FieldTheory.Galois.PrimeDegree
+import TauCeti.FieldTheory.GaloisGroups.Degree
+import TauCeti.FieldTheory.GaloisGroups.Discriminant.Basic
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
 
 /-!
 # The Galois group of a quintic

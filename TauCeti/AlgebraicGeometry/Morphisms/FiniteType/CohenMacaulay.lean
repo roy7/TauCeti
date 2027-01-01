@@ -12,6 +12,9 @@ public import TauCeti.AlgebraicGeometry.Scheme.CohenMacaulay
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.RingTheory.CohenMacaulay.FiniteType
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cohen–Macaulay points of schemes locally of finite type over a field

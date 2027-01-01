@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Probability.MarkovChain.Recurrence
 public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Process.SuccessorArray
+public import TauCeti.Combinatorics.Enumerative.SuccessorArray
+import TauCeti.Probability.Kernel.Composition.Power
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Vanishing occupation of transient states

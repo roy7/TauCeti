@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 public import TauCeti.Topology.Algebra.Group.Height
 import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Analysis.Asymptotics.RapidDecay
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Schwartz functions on a Lie group relative to a height

@@ -5,13 +5,19 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticCone.UnitSlice.Distance
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Sphere.Basic
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticCone.UnitSlice.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Distance
 import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Intrinsic.Segment
 import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Euclidean
+public import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Basic
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Intrinsic.Basic
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
+public import TauCeti.Topology.MetricSpace.Intrinsic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Chordal roundness from a unit umbilic realization of the cone link

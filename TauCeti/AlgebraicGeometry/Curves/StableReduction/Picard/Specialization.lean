@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.NumericalType
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.DegreeZero
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Specialization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Specialization of line bundles to the Picard group of a numerical type

@@ -13,6 +13,9 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.Module.ZLattice.ChangeOfVariables
 import TauCeti.Analysis.Complex.Euclidean.Space
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Covolumes of lattices in `ℂ^g` from their period matrices

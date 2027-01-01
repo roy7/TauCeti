@@ -8,17 +8,18 @@ module
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.RingTheory.Finiteness.Prod
-public import TauCeti.LinearAlgebra.Dimension.BaseChange
+import TauCeti.LinearAlgebra.Dimension.BaseChange
 public import TauCeti.LinearAlgebra.Dual.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 public import TauCeti.LinearAlgebra.TensorProduct.Prod
 public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.TotallySplit
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Determinant
 import Mathlib.LinearAlgebra.Matrix.Dual
 import Mathlib.LinearAlgebra.TensorProduct.Matrix
 import TauCeti.Algebra.Module.Equiv.Basic
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Classes of comparison determinants modulo coefficient units

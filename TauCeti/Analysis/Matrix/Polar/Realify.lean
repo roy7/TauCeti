@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Polar.Deformation
-public import TauCeti.Analysis.Matrix.Realify
+import TauCeti.Analysis.Matrix.Realify
+import TauCeti.Analysis.Matrix.Polar
+public import TauCeti.LinearAlgebra.Matrix.Realify
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The polar decomposition of a realified matrix

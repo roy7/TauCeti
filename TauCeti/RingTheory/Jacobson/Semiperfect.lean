@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Idempotents
 public import Mathlib.RingTheory.Jacobson.Semiprimary
 public import TauCeti.RingTheory.Jacobson.Semilocal
 import TauCeti.Algebra.Group.Idempotent
+import TauCeti.RingTheory.Jacobson.MulOpposite
 
 /-!
 # Semiperfect rings

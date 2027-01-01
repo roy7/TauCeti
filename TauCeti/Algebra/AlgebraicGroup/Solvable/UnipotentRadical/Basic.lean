@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.PseudoReductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterKernel
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 public import Mathlib.FieldTheory.Perfect
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
-public import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.TensorProduct.Reduced
 import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Exactness
@@ -21,6 +21,13 @@ import TauCeti.Algebra.AlgebraicGroup.Solvable.FaithfullyFlat
 import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Character
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Semisimple
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
+public import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The unipotent radical of a connected solvable group

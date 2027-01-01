@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Pullback
 public import TauCeti.Geometry.Manifold.Lorentzian.TimeOrientation.Cover.Basic
 
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical time orientation of the time-orientation double cover

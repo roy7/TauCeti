@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
 import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+import TauCeti.GroupTheory.DoubleCoset.Identity
 
 /-!
 # Double cosets of standard parabolics

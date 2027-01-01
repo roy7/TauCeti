@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Arakelov.Comparison
+import TauCeti.NumberTheory.Height.Arakelov.Comparison
 import TauCeti.LinearAlgebra.LinearIndependent.Extraction.Estimates
+public import TauCeti.NumberTheory.Height.Arakelov.Basic
+public import TauCeti.NumberTheory.Height.ProjectiveTuple
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 
 /-!
 # Independent tuples of algebraic integers of small height

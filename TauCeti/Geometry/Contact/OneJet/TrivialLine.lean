@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.OneJet.Connection
-public import TauCeti.Geometry.Contact.Pullback
+import TauCeti.Geometry.Contact.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Cartan
-public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Splitting
+import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Splitting
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Connection
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cartan form of the first jets of the trivial line bundle

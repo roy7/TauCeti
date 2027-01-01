@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
 public import TauCeti.Order.Essential
 import Mathlib.LinearAlgebra.Dimension.Localization
 import TauCeti.Algebra.Lie.CategoryO.HighestWeight
@@ -13,6 +13,10 @@ import TauCeti.Algebra.Lie.HighestWeight.SimpleSubmodule
 import TauCeti.Algebra.Lie.Submodule.Essential
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Noetherian.Basic
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Uniqueness of homomorphisms between Verma modules

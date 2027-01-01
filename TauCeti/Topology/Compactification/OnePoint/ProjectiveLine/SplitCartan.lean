@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Compactification.OnePoint.Stabilizer
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.Topology.Compactification.OnePoint.Stabilizer
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine.Involution
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Normalizer
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 
 /-!
 # Split Cartans on the projective line

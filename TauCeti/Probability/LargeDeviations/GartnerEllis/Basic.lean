@@ -12,6 +12,8 @@ import TauCeti.Analysis.Convex.EpigraphOperations
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.LargestTerm
 import TauCeti.Probability.LargeDeviations.ExponentialChebyshev
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The Gärtner–Ellis upper bound

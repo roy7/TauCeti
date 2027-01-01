@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Interpolation
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Interpolation
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+public import TauCeti.FieldTheory.FunctionField.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Generation of divisor sheaves at closed points

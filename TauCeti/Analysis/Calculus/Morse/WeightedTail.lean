@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Linearization
-public import TauCeti.Analysis.Calculus.Morse.Lojasiewicz.UniformDecay
+import TauCeti.Analysis.Calculus.Morse.Lojasiewicz.UniformDecay
 public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The weighted-tail condition along a negative gradient trajectory

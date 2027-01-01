@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Hom.Instances
 public import Mathlib.CategoryTheory.Comma.Over.Basic
 public import Mathlib.CategoryTheory.Endomorphism
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pseudofunctor
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pseudofunctor
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cover.Action
 

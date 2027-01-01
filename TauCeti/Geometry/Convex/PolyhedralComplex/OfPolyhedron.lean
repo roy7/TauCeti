@@ -6,7 +6,9 @@ Authors: Claude Code
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Face
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Face
+import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.Exposed
 
 /-!
 # The complex of a polyhedron and its faces

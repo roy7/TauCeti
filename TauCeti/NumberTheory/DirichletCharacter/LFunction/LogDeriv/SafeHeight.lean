@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.Data.Real.Pigeonhole
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Hadamard
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Simultaneous separation from Dirichlet zero ordinates

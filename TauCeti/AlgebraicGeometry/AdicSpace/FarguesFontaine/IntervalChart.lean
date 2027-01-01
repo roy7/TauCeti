@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.PreAdicSpace
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
 public import TauCeti.RingTheory.WittVector.Window.Localization
 
 import TauCeti.RingTheory.WittVector.IntervalRing.StronglyNoetherian
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.OpenEmbedding
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Windows of `𝒴` are the affinoid spectra `Spa(B^I, B^{I,+})`

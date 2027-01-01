@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Spectral.FiniteDimensional
+import TauCeti.Analysis.Fredholm.Spectral.FiniteDimensional
 public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
-public import TauCeti.Analysis.ODE.TrajectoryOperator.Tanh
+import TauCeti.Analysis.ODE.TrajectoryOperator.Tanh
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Analysis.Fredholm.Spectral.Flow
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spectral flow of `A(s) = tanh s`

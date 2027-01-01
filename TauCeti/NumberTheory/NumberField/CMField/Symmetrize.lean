@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Extension
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.NumberTheory.NumberField.CMField.Extension
+import TauCeti.FieldTheory.KrullTopology
 import TauCeti.FieldTheory.Galois.OpenSubgroup
+public import Mathlib.NumberTheory.NumberField.CMField
+public import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # The symmetrisation of a Galois character of a CM field

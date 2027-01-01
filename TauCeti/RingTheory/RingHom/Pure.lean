@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
 public import TauCeti.RingTheory.Pure.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Pure ring homomorphisms

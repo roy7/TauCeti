@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.KSheaf.IntervalDiagram
-public import TauCeti.Topology.Sheaves.KSheaf.LocalHom
-public import TauCeti.Topology.Sheaves.KSheaf.QuasiIso
+import TauCeti.Topology.Sheaves.KSheaf.IntervalDiagram
+import TauCeti.Topology.Sheaves.KSheaf.LocalHom
+import TauCeti.Topology.Sheaves.KSheaf.QuasiIso
 import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram.Edge
 import TauCeti.Order.SupClosed
 import TauCeti.Topology.Sets.Compacts
+public import TauCeti.Topology.Sheaves.KSheaf.Pure.Basic
+import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram.ExactAt
+public import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.ExactAt
+import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-!
 # Pure gluing: the total glued along a family of subsets

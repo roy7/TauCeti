@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Semicircle.Basic
-public import TauCeti.Probability.Distributions.Uniform.Ball.Coordinate
+import TauCeti.Probability.Distributions.Uniform.Ball.Coordinate
+public import TauCeti.Probability.Distributions.Uniform.Ball.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The semicircle law from uniform disk coordinates

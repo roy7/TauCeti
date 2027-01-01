@@ -12,6 +12,7 @@ public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Cayley transform from Hermitian matrices to the unitary group

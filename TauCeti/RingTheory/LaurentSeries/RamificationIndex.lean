@@ -10,7 +10,7 @@ public import Mathlib.NumberTheory.Divisors
 public import Mathlib.Order.BoundedOrder.Basic
 public import Mathlib.Order.Directed
 public import Mathlib.Order.Interval.Finset.Defs
-public import TauCeti.Data.Nat.Factorial.Basic
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Ramification indices

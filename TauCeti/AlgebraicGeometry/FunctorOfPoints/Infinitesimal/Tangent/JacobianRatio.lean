@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Infinitesimal.Tangent.Polynomial
-public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
-public import TauCeti.LinearAlgebra.Determinant.JacobianRatio
+import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
+import TauCeti.LinearAlgebra.Determinant.JacobianRatio
 import Mathlib.Algebra.TrivSqZeroExt.Ideal
 import TauCeti.RingTheory.Ideal.Radical
 

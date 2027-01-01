@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Area
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Area
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
 import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Halves
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Clamp
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Area
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Two-forms over the truncations of a plumbed sphere

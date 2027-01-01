@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.EvenToOdd
 public import TauCeti.RepresentationTheory.Continuous.Eigenspace
 public import TauCeti.RepresentationTheory.Continuous.GraphSpace
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The even-to-odd part of an equivariant odd operator

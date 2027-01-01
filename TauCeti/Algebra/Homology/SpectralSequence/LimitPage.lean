@@ -8,10 +8,10 @@ module
 public import Mathlib.Basic.Countable.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import Mathlib.CategoryTheory.Limits.Shapes.Countable
-public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 public import TauCeti.Algebra.Homology.SpectralSequence.NextPage
 public import TauCeti.Algebra.Homology.SpectralSequence.Tower
-public import TauCeti.CategoryTheory.Subobject.Limits
+import TauCeti.CategoryTheory.Subobject.Limits
 import Mathlib.Order.Bounds.OrderIso
 import TauCeti.Order.Bounds.Basic
 

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Map
-public import TauCeti.GroupTheory.DoubleCoset.Normalizer
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
+import TauCeti.GroupTheory.DoubleCoset.Map
+import TauCeti.GroupTheory.DoubleCoset.Normalizer
+import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
 
 import Mathlib.Tactic.Group
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
 
 /-!
 # Affine Deligne–Lusztig point loci and elements normalizing the level

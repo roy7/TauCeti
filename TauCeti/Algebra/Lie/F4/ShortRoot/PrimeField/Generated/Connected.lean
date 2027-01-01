@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Generated.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
-public import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Generated.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 public import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Generated.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Geometric connectedness of the generated short-root type-F₄ carrier

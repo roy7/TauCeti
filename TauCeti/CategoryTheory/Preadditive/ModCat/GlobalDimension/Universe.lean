@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Cyclic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.ULift.ProjectiveDimension
+import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Cyclic
+import TauCeti.CategoryTheory.Preadditive.ModCat.ULift.ProjectiveDimension
 
 import TauCeti.Algebra.Homology.Ext.Equivalence
 import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
+public import TauCeti.CategoryTheory.Abelian.GlobalDimension
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 /-!
 # Universe independence of global dimension

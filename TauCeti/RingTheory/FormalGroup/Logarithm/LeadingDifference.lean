@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
+import TauCeti.RingTheory.MvPowerSeries.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Comparing formal group laws through their logarithms

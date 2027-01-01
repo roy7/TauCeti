@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Int
-public import TauCeti.LinearAlgebra.WeightedCycle.Family.Basic
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Module.Torsion.Int
+import TauCeti.LinearAlgebra.WeightedCycle.Family.Basic
+import TauCeti.LinearAlgebra.Pi
 import TauCeti.Algebra.BigOperators.Ring.Finset
+public import Mathlib.LinearAlgebra.FixedSubmodule
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Integral signs and fixed vectors of a basis-cycle family

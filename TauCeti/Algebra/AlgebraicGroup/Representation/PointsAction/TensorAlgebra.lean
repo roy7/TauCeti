@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.BaseChange
 import TauCeti.LinearAlgebra.TensorAlgebra.Functoriality
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.Basic
+public import TauCeti.LinearAlgebra.TensorAlgebra.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 
 /-!
 # Points fixing a tensor, after extension of the base ring

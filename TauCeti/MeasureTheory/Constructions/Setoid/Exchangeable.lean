@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.FiniteSupportPerm
+import TauCeti.Algebra.GroupAction.FiniteSupportPerm
 public import TauCeti.MeasureTheory.Constructions.Setoid.Extension
 public import TauCeti.Order.Setoid.Partition.Sizes
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import TauCeti.Data.Fin.ValComp
+import TauCeti.Data.Setoid.Finite
 
 /-!
 # Exchangeable measures on partitions

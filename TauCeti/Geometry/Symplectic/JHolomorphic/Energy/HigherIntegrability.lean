@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
+import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
 public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Analysis.Calculus.FDeriv.Puncture
 import TauCeti.MeasureTheory.Integral.NormRpow
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.PointwiseDecay
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Higher integrability across a finite-energy puncture

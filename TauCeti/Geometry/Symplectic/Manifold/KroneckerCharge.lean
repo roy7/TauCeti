@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
-public import TauCeti.Analysis.Complex.UnitDisc.Retraction
+import TauCeti.Analysis.Complex.UnitDisc.Retraction
 public import TauCeti.Geometry.Symplectic.Manifold.SectionZeroCharge
 import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Disjoint
 import TauCeti.Data.Set.Lattice
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Charges of discs from a relative cohomology class

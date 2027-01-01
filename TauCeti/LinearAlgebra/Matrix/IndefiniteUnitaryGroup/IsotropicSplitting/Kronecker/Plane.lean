@@ -8,6 +8,12 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Composition
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Kronecker.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Kronecker.Target
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Isotropic splittings of spaces of maps over a hyperbolic plane

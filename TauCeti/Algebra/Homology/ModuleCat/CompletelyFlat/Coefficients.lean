@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.CompletelyFlat.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Tensor.Coefficients
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Coefficients
 import TauCeti.Algebra.Category.ModuleCat.Quotient
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
 import TauCeti.Algebra.Homology.ModuleCat.KFlat.BaseChange
 import TauCeti.Algebra.Module.Torsion.Ideal.Power
+public import TauCeti.Algebra.Homology.Monoidal.Tensor.Coefficients
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Complete Tor-amplitude and cohomology with torsion coefficients

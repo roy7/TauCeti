@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Scheme.WittVector.Ideal.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.WittVector.Verschiebung
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.RingTheory.WittVector.Ideal.Verschiebung
+import TauCeti.Topology.Sheaves.Exact
 
 /-!
 # The Verschiebung sequences of Witt ideal sheaves

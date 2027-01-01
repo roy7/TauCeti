@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Structure constants of the class algebra

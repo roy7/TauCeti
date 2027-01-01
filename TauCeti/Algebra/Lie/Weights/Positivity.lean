@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Weights.InvariantForm
 public import TauCeti.Algebra.Lie.Weights.Integrality
 import TauCeti.Algebra.Lie.Weights.Killing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The invariant form is positive definite on the integral weights

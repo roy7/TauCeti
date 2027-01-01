@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.SubMulLog
 import TauCeti.LinearAlgebra.Matrix.Determinant.OrthogonalComplement
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The restricted likelihood of a Gaussian linear model

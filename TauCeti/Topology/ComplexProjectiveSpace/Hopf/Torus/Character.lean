@@ -9,6 +9,11 @@ public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Principal
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 import TauCeti.Analysis.Fourier.Pontryagin.Torus
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The lines of the characters of a torus on its finite models

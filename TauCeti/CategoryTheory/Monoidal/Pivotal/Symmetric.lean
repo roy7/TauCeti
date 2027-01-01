@@ -9,6 +9,11 @@ public import TauCeti.CategoryTheory.Monoidal.Braided.TensorPow
 public import TauCeti.CategoryTheory.Monoidal.Braided.Trace
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Drinfeld
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.PartialTrace
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
 
 /-!
 # The canonical pivotal structure on a symmetric rigid category

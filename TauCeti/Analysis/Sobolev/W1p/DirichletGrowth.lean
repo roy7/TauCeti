@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
-public import TauCeti.MeasureTheory.Function.Campanato
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
+import TauCeti.MeasureTheory.Function.Campanato
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Morrey's Dirichlet growth theorem

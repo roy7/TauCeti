@@ -8,6 +8,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.LapMatrix
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.ZMatrix
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Principal submatrices of the graph Laplacian

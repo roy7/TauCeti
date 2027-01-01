@@ -12,7 +12,7 @@ public import TauCeti.RingTheory.LocalRing.Hessian
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
 import TauCeti.RingTheory.Extension.Cotangent.Etale
-import TauCeti.RingTheory.Kaehler.FormallyEtale
+public import TauCeti.RingTheory.Kaehler.FormallyEtale
 import TauCeti.RingTheory.Kaehler.Hypersurface
 import TauCeti.RingTheory.Kaehler.UnramifiedBase
 import TauCeti.RingTheory.Spectrum.Prime.Point

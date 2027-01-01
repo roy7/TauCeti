@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Differential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Torsion
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Differential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Torsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential.Basic
 import TauCeti.LinearAlgebra.Matrix.QuadraticFormCongruence
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Determinant
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Add
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degrees of the Frobenius pencil

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Factors
+import TauCeti.RingTheory.Polynomial.Factors
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 import Mathlib.RingTheory.Polynomial.UniqueFactorization

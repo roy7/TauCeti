@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Center.Semisimple
+import TauCeti.CategoryTheory.Monoidal.Center.Semisimple
 public import TauCeti.CategoryTheory.Semisimple.FrobeniusPerron
+public import TauCeti.CategoryTheory.Monoidal.Center.Induction.Basic
+public import TauCeti.CategoryTheory.Monoidal.Center.Simple
+public import TauCeti.CategoryTheory.Monoidal.Center.Rigid
+public import TauCeti.CategoryTheory.Monoidal.Center.Abelian
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frobenius–Perron dimension of the Drinfeld centre

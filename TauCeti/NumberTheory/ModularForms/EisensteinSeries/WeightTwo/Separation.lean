@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Weigh
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Separation by Weierstrass division values

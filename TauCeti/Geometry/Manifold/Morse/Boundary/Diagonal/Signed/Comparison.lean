@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Refl
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Generic
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Generic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Transverse
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.ChainMap
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Cohomology
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.SignedEnds
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+public import TauCeti.Geometry.Manifold.Flow.Ordered
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Naturality of the integral Morse cup product under comparison maps

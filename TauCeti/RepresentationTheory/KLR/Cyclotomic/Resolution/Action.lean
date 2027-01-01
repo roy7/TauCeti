@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.Polynomial.Opposites
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Evaluation
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Polynomial
+import TauCeti.Algebra.Polynomial.Center
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Polynomial scalars for the composite of cyclotomic resolution maps

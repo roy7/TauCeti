@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Cohomology
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
 
 /-!
 # The cohomology of a CW `K(G, 1)` with trivial coefficients

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.CharacterModule.MatlisGenerator
 import Mathlib.LinearAlgebra.TensorProduct.Associator
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Comparing linear duals and additive characters by a trace

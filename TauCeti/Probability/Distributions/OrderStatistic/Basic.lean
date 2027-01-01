@@ -9,12 +9,14 @@ public import Mathlib.Probability.Distributions.Beta
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
 public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
-public import TauCeti.Probability.Distributions.OrderStatistic.Independent
+import TauCeti.Probability.Distributions.OrderStatistic.Independent
 public import TauCeti.Probability.Distributions.Uniform.Basic
 public import TauCeti.Probability.Quantile
 import Mathlib.Algebra.Order.Interval.Set.SuccPred
 import TauCeti.Probability.Distributions.Beta.Cdf
 import TauCeti.Probability.Distributions.Binomial.Tail
+public import TauCeti.Data.Fin.Tuple.OrderStatistic
+import TauCeti.Probability.Cdf
 
 /-!
 # Laws of order statistics

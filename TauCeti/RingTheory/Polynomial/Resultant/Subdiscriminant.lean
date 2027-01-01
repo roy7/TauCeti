@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import TauCeti.Data.Multiset.Fintype
 import TauCeti.Data.Multiset.Powerset
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Substitution
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Subdiscriminants of a multiset of roots

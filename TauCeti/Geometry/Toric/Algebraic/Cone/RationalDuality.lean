@@ -5,12 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.FiniteDuality
-public import TauCeti.Geometry.Convex.Cone.FiniteGeneration
+import TauCeti.Geometry.Convex.Cone.FiniteDuality
+import TauCeti.Geometry.Convex.Cone.FiniteGeneration
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
-public import TauCeti.Geometry.Toric.Algebraic.Cone.Inf
-public import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
+import TauCeti.Geometry.Toric.Algebraic.Cone.Inf
+import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
 public import TauCeti.Geometry.Toric.Algebraic.RationalFunctional
+public import Mathlib.Geometry.Convex.Cone.Dual
 
 /-!
 # Integral inequalities and lattice generators

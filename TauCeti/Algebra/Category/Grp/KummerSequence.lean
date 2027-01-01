@@ -11,7 +11,7 @@ public import Mathlib.Data.Rat.Defs
 public import Mathlib.GroupTheory.Divisible
 public import TauCeti.Algebra.Category.Grp.FunctorTensor
 public import TauCeti.Algebra.Category.Ring.Units
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 
 import Mathlib.Algebra.Category.Grp.Kernels
@@ -24,6 +24,8 @@ import TauCeti.Algebra.Homology.ShortComplex.Basic
 import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 import TauCeti.GroupTheory.Divisible.Rat
 import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.Units
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
+public import Mathlib.Algebra.Category.Grp.Abelian
 
 /-!
 # The Kummer sequence and Tate module of a functor to abelian groups

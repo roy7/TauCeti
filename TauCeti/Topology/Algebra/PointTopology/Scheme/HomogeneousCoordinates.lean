@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 
 /-!
 # Homogeneous coordinates along a continuous family of points

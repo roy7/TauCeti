@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
-public import TauCeti.Probability.Martingale.Difference.Bochner
+import TauCeti.Probability.Martingale.Difference.Bochner
 import TauCeti.MeasureTheory.Function.Lp.CountableFamily
 import TauCeti.MeasureTheory.Function.Lp.DisjointIndicator
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Randomized martingale bounds in Bochner spaces

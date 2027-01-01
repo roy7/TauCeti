@@ -5,18 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
-public import TauCeti.Analysis.Sobolev.Cylinder.Slice.TrajectoryOperator
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.SpectralFlow
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
+import TauCeti.Analysis.Sobolev.Cylinder.Slice.TrajectoryOperator
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.SpectralFlow
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Slice
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.Sobolev.Cylinder.Parametrix
 import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.ContinuousPath
-import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
 import TauCeti.LinearAlgebra.Eigenspace.Det
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.LpSeminorm.SMul
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Geometry.Symplectic.ConleyZehnder
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Analysis.Fredholm.Basic
 
 /-!
 # Fredholm property and index of cylinder operators through paths of loops

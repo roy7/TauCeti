@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Dual
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Dual
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Dual
+import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Dual
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Dual
 
 /-!
 # The degree of the dual of a hermitian vector bundle

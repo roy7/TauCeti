@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiplicity
+import TauCeti.NumberTheory.Multiplicity
 import Mathlib.RingTheory.Coprime.Lemmas
+public import Mathlib.Algebra.Ring.Int.Defs
+public import Mathlib.Algebra.Ring.Parity
 
 /-!
 # The Adams–Atiyah coefficient equation

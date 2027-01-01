@@ -13,6 +13,12 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight-`k` automorphy sheaf in a local linearizing coordinate

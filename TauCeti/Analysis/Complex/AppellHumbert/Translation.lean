@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Twisted translations of theta functions

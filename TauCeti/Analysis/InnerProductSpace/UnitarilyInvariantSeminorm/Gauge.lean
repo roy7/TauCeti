@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.DiagonalSum
-public import TauCeti.Analysis.InnerProductSpace.KyFan
+import TauCeti.Analysis.InnerProductSpace.DiagonalSum
+import TauCeti.Analysis.InnerProductSpace.KyFan
+public import TauCeti.Analysis.Convex.Majorization
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gauge representation of unitarily invariant seminorms

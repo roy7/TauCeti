@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.MeasureTheory.Measure.CharacteristicFunction.CramerWold
+import TauCeti.Probability.Distributions.Gaussian.Transforms
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Linear combinations of standard Gaussian coefficients

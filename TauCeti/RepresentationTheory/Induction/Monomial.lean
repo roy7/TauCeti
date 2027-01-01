@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.Character
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import Mathlib.GroupTheory.Nilpotent
 import TauCeti.Algebra.Group.Subgroup.Finite
@@ -13,6 +13,13 @@ import TauCeti.GroupTheory.Nilpotent
 import TauCeti.RepresentationTheory.CharacterTable.Determined
 import TauCeti.RepresentationTheory.Induction.Clifford.FullInertia
 import TauCeti.RepresentationTheory.Induction.Clifford.Surjectivity
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.GroupTheory.Commutator.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Irreducible representations of nilpotent groups are monomial

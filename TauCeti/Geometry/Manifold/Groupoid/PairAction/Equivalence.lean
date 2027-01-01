@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Groupoid.Action.Category
 public import TauCeti.Geometry.Manifold.Groupoid.PairAction
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth actions of the pair groupoid form the category of manifolds

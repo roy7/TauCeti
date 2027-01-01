@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
+import TauCeti.MeasureTheory.Function.Lp.Duality
 
 /-!
 # `Lᵖ` bounds for an operator on `L²` from bounds for its adjoint

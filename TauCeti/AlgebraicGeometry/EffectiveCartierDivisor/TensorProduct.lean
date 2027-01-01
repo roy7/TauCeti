@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.HasZeroIdeal.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
 import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 import TauCeti.Algebra.BigOperators.Group.Finset.Attach
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Ideal sheaves of sums of effective Cartier divisors

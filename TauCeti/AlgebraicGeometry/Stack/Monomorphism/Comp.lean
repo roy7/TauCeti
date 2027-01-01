@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.Monomorphism
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
+import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
 
 /-!
 # Composites of monomorphisms of stacks in groupoids

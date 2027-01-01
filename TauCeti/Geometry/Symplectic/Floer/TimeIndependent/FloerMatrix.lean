@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.ModuliSpace
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.ModuliSpace
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Differential
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.Calculus.Gradient
@@ -18,6 +18,11 @@ import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.MorseSmale
 import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallMultiple
 import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit
 import TauCeti.Geometry.Symplectic.Hamiltonian.SmallPeriodicOrbit
+public import TauCeti.Analysis.Calculus.Morse.Boundary.Basic
+import TauCeti.Analysis.Calculus.Morse.Stable
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Floer matrix of a small autonomous Morse Hamiltonian

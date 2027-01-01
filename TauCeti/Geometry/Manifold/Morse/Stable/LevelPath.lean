@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Compactification
+import TauCeti.Geometry.Manifold.Morse.Stable.Compactification
 public import TauCeti.Geometry.Manifold.Morse.Stable.Concatenation
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Trapping
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Trapping
 public import TauCeti.Topology.Closure
-public import TauCeti.Topology.PathSpace.Moore
+import TauCeti.Topology.PathSpace.Moore
 public import TauCeti.Topology.PathSpace.Moore.Level
 import TauCeti.Data.Fin.Basic
 import TauCeti.Dynamics.Flow.LevelCrossing
@@ -17,6 +17,10 @@ import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.Morse.Stable.Stratum
 import TauCeti.Order.Interval.Set.Basic
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Broken trajectories parametrized by the values of `f`

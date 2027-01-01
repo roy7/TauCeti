@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
-public import TauCeti.Geometry.Manifold.Diffeomorph.Family
+import TauCeti.Geometry.Manifold.Diffeomorph.Family
 import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!

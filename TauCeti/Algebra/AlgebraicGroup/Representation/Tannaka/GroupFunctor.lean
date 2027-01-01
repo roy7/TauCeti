@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
+import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Reconstruction
 
 /-!
 # The tensor-automorphism group functor and natural Tannakian reconstruction

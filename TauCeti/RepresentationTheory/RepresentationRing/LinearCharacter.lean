@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Module
-public import TauCeti.RepresentationTheory.LinearCharacter.Tensor
+import TauCeti.RepresentationTheory.LinearCharacter.Tensor
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous
 public import TauCeti.RepresentationTheory.RepresentationRing.External
 import Mathlib.GroupTheory.FiniteAbelian.Duality
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Group.Prod
 import TauCeti.Algebra.MonoidAlgebra.CharEval.Pairing
 import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 import TauCeti.RepresentationTheory.RepresentationRing.Injective
+import TauCeti.RepresentationTheory.Simple.Basic
 
 /-!
 # The representation ring of a finite abelian group is the group ring of its dual

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.BlackScholes.Greeks
-public import TauCeti.Probability.Finance.Comparison
+import TauCeti.Probability.Finance.Comparison
 public import Mathlib.Analysis.Convex.Function
 import Mathlib.Analysis.Convex.Deriv
 import TauCeti.Analysis.Calculus.ContDiff.Prod

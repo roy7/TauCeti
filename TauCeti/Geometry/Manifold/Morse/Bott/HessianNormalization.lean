@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.AdaptedMetric
-public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
-public import TauCeti.Geometry.Manifold.Morse.Bott.Tubular
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Geometry.Manifold.Morse.Bott.Tubular
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.NormalizingTransport
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.NegativeNormal
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The normal Hessian of a Morse–Bott submanifold in Sylvester form

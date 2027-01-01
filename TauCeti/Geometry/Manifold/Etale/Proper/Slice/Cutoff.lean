@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
-public import TauCeti.Geometry.Manifold.Groupoid.Cutoff
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+import TauCeti.Geometry.Manifold.Groupoid.Cutoff
+public import TauCeti.Topology.CategoryTheory.Cutoff
+public import TauCeti.Geometry.Manifold.InducedCategory
+public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cutoff functions of slice presentations

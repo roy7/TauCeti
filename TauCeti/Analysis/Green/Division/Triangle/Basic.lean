@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Division.Green
+import TauCeti.Analysis.Green.Division.Green
 public import TauCeti.Analysis.Green.Polygonal.Basic
 public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import TauCeti.Analysis.Green.Division.Basic
+public import TauCeti.Analysis.Green.BoundaryChain.Relations
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The standard triangular division

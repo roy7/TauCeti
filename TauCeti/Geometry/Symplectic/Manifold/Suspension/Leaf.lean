@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Orbit
-public import TauCeti.Geometry.Symplectic.Manifold.Harmonic
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Area
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.Cover
+import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Orbit
+import TauCeti.Geometry.Symplectic.Manifold.Harmonic
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Area
+import TauCeti.Geometry.Symplectic.Manifold.Torus.Cover
 
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.AddCircle
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Horizontal curves in a symplectic suspension lie in one leaf and fill it

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.FieldExtension
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.FieldExtension
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Unipotent
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Coordinate.HopfAlgebra
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unipotence by geometric points over an arbitrary field

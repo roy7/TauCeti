@@ -9,7 +9,7 @@ public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 public import TauCeti.Analysis.PDE.Ellipticity.Basic
 import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.SeparatedVariables
 import TauCeti.Analysis.Calculus.SecondDerivative
@@ -31,6 +31,10 @@ import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Basic
 import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.VanishingMeanOscillation
 import TauCeti.Analysis.Sobolev.W1p.HyperplaneReflection
 import TauCeti.Analysis.InnerProductSpace.Euclidean.HyperplaneReflection
+import TauCeti.MeasureTheory.Function.SeparatedVariables
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Agmon's extra variable for the zero-order shift

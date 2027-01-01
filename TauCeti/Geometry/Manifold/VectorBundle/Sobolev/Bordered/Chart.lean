@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Wkp
+import TauCeti.Analysis.Sobolev.Local.Wkp
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Deriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Sobolev regularity of bordered chart data

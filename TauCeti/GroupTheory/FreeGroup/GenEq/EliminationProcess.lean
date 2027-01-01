@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.GenEq.FreeItems
+import TauCeti.GroupTheory.FreeGroup.GenEq.FreeItems
 public import TauCeti.GroupTheory.FreeGroup.GenEq.Kernel
 import TauCeti.GroupTheory.FreeGroup.CSA
 import TauCeti.GroupTheory.GroupAlgGeom.SumVars
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Data.Fintype.Sort
 
 /-!
 # Elimination processes and the kernel of a generalised equation

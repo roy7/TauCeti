@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Positive
+import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Positive
 public import TauCeti.Geometry.Lie.RealReductive.SpecialLinear
+public import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Basic
 
 /-!
 # Iwasawa data of `SL(n, ℝ)`

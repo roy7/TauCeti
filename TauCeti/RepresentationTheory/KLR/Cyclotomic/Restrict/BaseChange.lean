@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.BaseChange.Basic
-public import TauCeti.RepresentationTheory.KLR.Restrict.BaseChange
+import TauCeti.RepresentationTheory.KLR.Restrict.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Colour restriction and change of coefficients for cyclotomic quiver Hecke algebras

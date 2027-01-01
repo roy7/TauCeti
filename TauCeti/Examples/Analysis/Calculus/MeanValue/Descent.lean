@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Normed.Operator.Mul
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Checks for the descent lemma

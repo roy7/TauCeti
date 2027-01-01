@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.RestrictScalars
 import TauCeti.Algebra.Homology.Linear
+public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cap products under a change of coefficient ring

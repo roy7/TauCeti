@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 public import TauCeti.Algebra.Module.Torsion.Map
 
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
-import TauCeti.Algebra.Module.LinearMap.Defs
+public import TauCeti.Algebra.Module.LinearMap.Defs
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Category.Grp.Preadditive
 
 /-!
 # The short complex of multiplication by `n` on a functor to abelian groups

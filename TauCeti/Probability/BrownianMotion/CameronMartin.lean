@@ -24,6 +24,7 @@ import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.BrownianMotion.Integral.Ito.Deterministic
 import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.Probability.RandomField.GaussianField.MeanShift
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # The Cameron–Martin theorem for Brownian motion

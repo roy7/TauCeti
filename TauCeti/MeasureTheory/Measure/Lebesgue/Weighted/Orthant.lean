@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Measure.Lebesgue.HalfSqRadius
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Gamma.PDF
 import TauCeti.Probability.Distributions.Sums
+import TauCeti.Probability.Distributions.Gamma.Pi
 
 /-!
 # Lebesgue measure on the positive orthant pushed forward by a positive linear form

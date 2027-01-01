@@ -11,6 +11,7 @@ import TauCeti.Analysis.InnerProductSpace.Parseval
 import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Integral.Dilation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orthonormal multiresolution analyses and the refinement mask

@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.PolygonalDomain
+import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.PolygonalDomain
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
 import TauCeti.Analysis.Complex.Conformal.LocalFrontier
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.Analysis.Complex.Conformal.Jordan.UpperHalfPlane
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schwarz--Christoffel theorem for polygonal Jordan domains

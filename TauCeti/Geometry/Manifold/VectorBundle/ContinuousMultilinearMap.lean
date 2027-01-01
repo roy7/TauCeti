@@ -8,8 +8,8 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
 public import TauCeti.Topology.VectorBundle.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.ContMDiff.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.MFDeriv.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.ContMDiff.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.MFDeriv.ContinuousMultilinearMap
 
 /-!
 # The smooth vector bundle of continuous multilinear maps

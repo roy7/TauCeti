@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
 -- Non-public: the singular vector `f^{n+1} · v_lam`, used only in the proofs.
 import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.DotOrbit
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Verma embeddings along the simple roots

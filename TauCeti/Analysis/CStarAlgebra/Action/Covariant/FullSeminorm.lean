@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Multiplier
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Regular
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Regular
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Star
 import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Subrepresentation
 import TauCeti.Analysis.CStarAlgebra.Seminorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The full C⋆-seminorm of a C⋆-dynamical system

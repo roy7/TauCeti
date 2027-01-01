@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Closed
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Closed
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Manifold.ContMDiff.AddSmul
@@ -16,6 +16,11 @@ import TauCeti.MeasureTheory.Integral.Bochner.Convergence
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Energy
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The energy identity of a level of a bubble tree

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.BiproductEnd
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Preadditive
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Preadditive
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Trivial
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Pullback of variable-rank bundle atlases

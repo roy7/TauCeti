@@ -7,12 +7,17 @@ module
 
 public import Mathlib.Analysis.RCLike.Basic
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Preadditive
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Basic
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Basic
 import TauCeti.CategoryTheory.Limits.Types.Pushouts
 import TauCeti.Logic.Function.Extend
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Extension
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.LocalFrames
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Patching
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
+import TauCeti.Topology.Category.TopCat.Pushout
+public import TauCeti.Topology.Category.TopCat.Fiber
+public import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Existence of clutched vector bundles

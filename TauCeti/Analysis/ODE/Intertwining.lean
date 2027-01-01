@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DysonSeries
-public import TauCeti.Analysis.Calculus.Deriv.Idempotent
+import TauCeti.Analysis.Calculus.Deriv.Idempotent
 import TauCeti.Topology.Algebra.Star.RealModule
 
 /-!

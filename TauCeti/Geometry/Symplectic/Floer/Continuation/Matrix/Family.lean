@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Rigid.Family
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.Matrix
+import TauCeti.Geometry.Symplectic.Floer.Continuation.Matrix
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Rigid.Index
+public import TauCeti.Geometry.Symplectic.Floer.OrbitDegree
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Connecting
 
 /-!
 # Mod-two counts of continuation cylinders in families of data

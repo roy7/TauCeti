@@ -9,6 +9,7 @@ public import TauCeti.Statistics.Spatial.Kriging.Simple
 import TauCeti.Analysis.Matrix.PosSemidef.EqualityConstrained
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.MeasureTheory.Function.AEEqOfLIntegral.Mul
+import TauCeti.MeasureTheory.Integral.Bochner.Finset
 
 /-!
 # Universal kriging: best linear unbiased prediction

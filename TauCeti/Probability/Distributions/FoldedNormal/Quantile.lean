@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.FoldedNormal.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
-public import TauCeti.Probability.Distributions.NoncentralChi.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.NoncentralChi.Quantile
 import TauCeti.Probability.Cdf.Density
 import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Cumulative distribution function and quantiles of folded normal laws

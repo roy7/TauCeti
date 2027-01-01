@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.StarImmersion
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Lipschitz.Basic
 import TauCeti.Topology.MetricSpace.Lipschitz.Perturbation
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
 
 /-!
 # Ambient straightening by secant approximation

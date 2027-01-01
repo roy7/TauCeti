@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.Different.Length
-public import TauCeti.RingTheory.Trace.Length
+import TauCeti.RingTheory.DedekindDomain.Different.Length
+import TauCeti.RingTheory.Trace.Length
+public import Mathlib.RingTheory.DedekindDomain.Different
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # The discriminant, the different exponent and the residue degree

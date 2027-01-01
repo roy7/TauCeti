@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.OfLT
+import TauCeti.Order.OfLT
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 

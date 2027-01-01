@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Coinvariants
+import TauCeti.AlgebraicTopology.Singular.Coinvariants
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # The singular homology of the base of a contractible free cover is group homology

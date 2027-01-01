@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Compactness
+import TauCeti.Analysis.Complex.Wirtinger.Compactness
 public import TauCeti.Analysis.Complex.Wirtinger.Weak
-public import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.Analysis.Polynomial.SymmetricPower
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import TauCeti.Analysis.Complex.Wirtinger.NewtonIdentities
 import TauCeti.Analysis.Complex.Wirtinger.Precompact
@@ -19,6 +19,11 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.UniformConvergence
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+public import TauCeti.Topology.Sym.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Compactness of coefficients solving the equation of elementary symmetric functions, and limits

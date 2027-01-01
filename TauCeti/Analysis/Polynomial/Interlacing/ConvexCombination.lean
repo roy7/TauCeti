@@ -13,6 +13,13 @@ import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Count
 import TauCeti.Data.Multiset.Count.LE
 import TauCeti.RingTheory.Polynomial.HasseWronskian
 import TauCeti.RingTheory.Polynomial.Wronskian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Analysis.Normed.Order.Lattice
 
 /-!
 # Real-rooted convex combinations are commonly interlaced

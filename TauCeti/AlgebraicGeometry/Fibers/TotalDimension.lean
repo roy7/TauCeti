@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Fibers.Dimension.Basic
+import TauCeti.AlgebraicGeometry.Fibers.Dimension.Basic
 import TauCeti.Data.ENat.Lattice
 import TauCeti.Topology.Sober
+public import Mathlib.AlgebraicGeometry.Fiber
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Total dimension from the fibers of a morphism

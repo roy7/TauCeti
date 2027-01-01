@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Pointwise Weitzenböck formulas for the gauge-fixed vortex operator

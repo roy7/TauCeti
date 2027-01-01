@@ -8,8 +8,14 @@ module
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Lazard
 public import TauCeti.RingTheory.FormalGroup.LazardRing.Localization
 public import TauCeti.RingTheory.FormalGroup.Typical
-public import TauCeti.RingTheory.GradedAlgebra.Localization
+import TauCeti.RingTheory.GradedAlgebra.Localization
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Quillen's `p`-typicalization idempotent on the localized Lazard ring

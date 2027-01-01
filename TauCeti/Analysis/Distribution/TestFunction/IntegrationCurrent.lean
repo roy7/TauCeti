@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.Distribution.Support
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Analysis.Distribution.TestFunction.Pullback
-public import TauCeti.MeasureTheory.Integral.Bochner.Alternating
+import TauCeti.MeasureTheory.Integral.Bochner.Alternating
 import TauCeti.Analysis.Calculus.DifferentialForm.Integral
 import TauCeti.Analysis.Distribution.Support
 import TauCeti.Analysis.Distribution.TestFunction.TopDegree
 import TauCeti.MeasureTheory.Function.Jacobian.Alternating
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.LinearAlgebra.Orientation.Basis
 
 /-!
 # The oriented integration current of a Euclidean open set

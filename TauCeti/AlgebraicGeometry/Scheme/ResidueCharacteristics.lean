@@ -12,12 +12,14 @@ public import Mathlib.RingTheory.Localization.AtPrime.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Characteristic
 public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
-public import TauCeti.AlgebraicGeometry.Scheme.ZeroLocusComponents
-public import TauCeti.Data.Nat.Prime.Basic
-public import TauCeti.Topology.Constructible.Basic
-public import TauCeti.Topology.Sober
+import TauCeti.AlgebraicGeometry.Scheme.ZeroLocusComponents
+import TauCeti.Data.Nat.Prime.Basic
+import TauCeti.Topology.Constructible.Basic
+import TauCeti.Topology.Sober
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.Localization.Away.Units
+public import Mathlib.AlgebraicGeometry.Noetherian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Residue characteristics of a scheme

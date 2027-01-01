@@ -5,9 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Projection
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Projection
 public import TauCeti.Probability.Distributions.NoncentralT.Basic
+import TauCeti.Probability.Distributions.Gaussian.Projection
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The studentized functional of a Gaussian linear model and the `t` law

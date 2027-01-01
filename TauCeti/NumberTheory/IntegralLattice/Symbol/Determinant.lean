@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.IntegralLattice.Symbol.Genus
 import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.UnitDet
 import TauCeti.NumberTheory.Padics.Squares
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
 
 /-!
 # The determinant and rank compatibilities of the genus symbol

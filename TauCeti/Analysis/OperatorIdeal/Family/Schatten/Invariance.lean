@@ -12,6 +12,10 @@ import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Power
+import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ideal property and invariances of the extended Schatten gauge

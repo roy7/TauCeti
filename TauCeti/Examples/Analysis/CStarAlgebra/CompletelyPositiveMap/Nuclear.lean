@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.Commutative
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Nuclear
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.Commutative
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Nuclear
 public import Mathlib.Topology.UnitInterval
 
 /-!

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.Matrix.Resolvent.Secular
+import TauCeti.Analysis.Matrix.Resolvent.Secular
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.Matrix.Eigenvalues.Order
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
 import TauCeti.Topology.Order.Lattice
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Limits of outliers of rank-one perturbations

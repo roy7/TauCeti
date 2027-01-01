@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair
+public import TauCeti.AlgebraicTopology.Singular.Relative
 
 /-!
 # Relative singular chains of a pair of `G`-spaces as a complex of representations

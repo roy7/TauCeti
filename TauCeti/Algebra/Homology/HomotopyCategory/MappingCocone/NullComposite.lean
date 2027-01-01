@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
 import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCocone
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # The mapping cone and the mapping cocone of a null-homotopic composite

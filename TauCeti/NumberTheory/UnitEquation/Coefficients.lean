@@ -9,6 +9,9 @@ public import Mathlib.RingTheory.DedekindDomain.SInteger
 public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
 
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Absorbing coefficients in S-unit equations

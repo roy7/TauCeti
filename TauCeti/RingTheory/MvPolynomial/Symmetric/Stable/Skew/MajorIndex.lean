@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Descent
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Skew
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Skew
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PrincipalSpecialization
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
@@ -16,6 +16,10 @@ import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.SkewSchur
 import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.PrincipalSpecialization
 import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.SkewSchur
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Descent
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The major index of standard skew tableaux and the principal specializations

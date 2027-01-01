@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Topology.Algebra.Module.Determinant
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Analysis.Calculus.SecondDerivative
 import Mathlib.LinearAlgebra.Transvection.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.PeriodicDeriv
@@ -17,6 +17,7 @@ import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Flattening a graph along a direction

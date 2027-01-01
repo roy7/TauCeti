@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.TwistedExcisiveFamily
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Excisive
+import TauCeti.AlgebraicTopology.Singular.Fibration.TwistedExcisiveFamily
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Excisive
 import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Excisive
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.CWComplex.Classical.RadialNeighborhood
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+public import TauCeti.Topology.CWComplex.Classical.Subcomplex
 
 /-!
 # Excisive couples of preimages under a Serre fibration

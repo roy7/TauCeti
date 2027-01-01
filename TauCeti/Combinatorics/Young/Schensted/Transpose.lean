@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Schensted.DualRowInsertion
-public import TauCeti.Data.List.Transpose
+import TauCeti.Data.List.Transpose
+import TauCeti.Data.List.GetD
+import Mathlib.Tactic.SetLike
 
 /-!
 # Transposing tableaux given by their rows

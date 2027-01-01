@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 
 import Mathlib.Algebra.Polynomial.SpecificDegree
@@ -13,6 +13,7 @@ import Mathlib.RingTheory.Polynomial.SmallDegreeVieta
 import Mathlib.Tactic
 import TauCeti.Algebra.Polynomial.Eval.Degree
 import TauCeti.Algebra.QuadraticDiscriminant
+public import Mathlib.Algebra.QuadraticDiscriminant
 
 /-! # Signs of quadratics over real closed fields
 

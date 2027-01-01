@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import TauCeti.AlgebraicGeometry.BaseChangeSection
 public import TauCeti.AlgebraicGeometry.Frobenius.GroupScheme
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!

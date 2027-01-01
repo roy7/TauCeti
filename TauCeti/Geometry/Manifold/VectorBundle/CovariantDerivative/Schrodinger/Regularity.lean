@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Calculus.CoordinateDeriv
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Schrodinger.Form
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.RiemannianBundle
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weak solutions of Schrödinger equations on a vector bundle are smooth

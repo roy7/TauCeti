@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.HilbertSchmidt
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.HilbertSchmidt
 
 import TauCeti.Analysis.OperatorIdeal.Family.Modulus
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 
 /-!
 # The Hilbert–Schmidt operator-ideal family

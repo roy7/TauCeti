@@ -8,13 +8,14 @@ module
 public import Mathlib.Algebra.Star.Free
 public import TauCeti.Algebra.FreeAlgebra.Rescale
 public import TauCeti.Algebra.OreExtension.Triangular
-public import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Algebra.BigOperators.Fin
 
 import TauCeti.Algebra.FreeAlgebra
 import TauCeti.Algebra.Star.Free
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Matrix.Mul
 import Mathlib.LinearAlgebra.Matrix.Notation
+import Mathlib.Data.ZMod.Defs
 
 /-!
 # Skew derivatives of the free algebra on the simple generators

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Extension
 import Mathlib.Topology.Compactness.Compact
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+import TauCeti.GroupTheory.Torsion.Basic
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Cohomological dimension of the profinite integers

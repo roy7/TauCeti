@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Trivialization
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicCohomology
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype.Segment
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Path independence of the transport between reduced spaces

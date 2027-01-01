@@ -5,9 +5,11 @@ Authors: Paul Lezeau, OpenAI Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.Algebra.Algebra.Hom
 public import TauCeti.RingTheory.Pullback
+public import Mathlib.AlgebraicGeometry.Scheme
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Affine contraction of a clutched branch

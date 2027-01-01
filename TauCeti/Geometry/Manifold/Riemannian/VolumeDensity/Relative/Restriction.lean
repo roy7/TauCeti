@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Volume
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
 public import TauCeti.Geometry.Manifold.ChartedSpace
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 
 /-!
 # Relative volume on open domains

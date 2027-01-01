@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Examples.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.BasicClass
+public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
+public import Mathlib.LinearAlgebra.TensorProduct.Defs
 
 /-!
 # Basic straight classes: tori, `GL₂` and quasi-split groups

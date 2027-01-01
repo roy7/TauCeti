@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Join
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Cone
-public import TauCeti.Topology.PL.Cone
-public import TauCeti.Topology.PL.Product
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Cone
+import TauCeti.Topology.PL.Cone
+import TauCeti.Topology.PL.Product
+public import TauCeti.Topology.PL.Map
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Piecewise-linear joins of vertex stars with a centre

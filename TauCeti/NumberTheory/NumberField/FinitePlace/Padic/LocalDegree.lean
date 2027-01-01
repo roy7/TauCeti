@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
+import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
 import TauCeti.NumberTheory.NumberField.Embeddings
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The local degree of a place counts the `p`-adic embeddings

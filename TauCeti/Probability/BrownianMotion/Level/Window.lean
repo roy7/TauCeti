@@ -11,6 +11,7 @@ import TauCeti.Probability.Distributions.Gaussian.Cauchy
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.SmallBall
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Brownian motion hitting a level in a time window

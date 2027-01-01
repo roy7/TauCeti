@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Rotation
-public import TauCeti.Analysis.Polynomial.Puiseux.Multiplicity
+import TauCeti.Analysis.Analytic.Rotation
+import TauCeti.Analysis.Polynomial.Puiseux.Multiplicity
 import TauCeti.Analysis.Complex.RootsOfUnity.Branches
 import TauCeti.Analysis.Normed.Module.Ball
 import Mathlib.RingTheory.RootsOfUnity.Complex
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Basic
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Capped contacts of Puiseux branches

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.Analysis.Complex.PolynomialHull.Basic
+import TauCeti.Analysis.Complex.PolynomialHull.Basic
 public import TauCeti.Analysis.Complex.Pseudoconvex
 import Mathlib.Analysis.Analytic.Polynomial
 import TauCeti.Analysis.Complex.NegLogOneSubNormSq
 import TauCeti.Analysis.Complex.PiBall
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The plurisubharmonic exhaustion of a polynomial polyhedron

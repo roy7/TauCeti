@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth sections are the Sobolev sections of every order

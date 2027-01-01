@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Weight
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Multiples
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 
 /-!
 # Pointed curves in Tate normal form

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.CountableType
+import TauCeti.Analysis.Normed.Module.Bases.CountableType
 public import TauCeti.Analysis.Normed.Module.Bases.PotentiallyONable
 public import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Topology.Algebra.Module.Span
+public import TauCeti.Analysis.Normed.Module.Bases.TOrthogonal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Model spaces from `t`-orthogonal bases

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Singular
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Reduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Singular
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
+import TauCeti.NumberTheory.LocalField.Unramified.Reduction
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+public import TauCeti.NumberTheory.LocalField.Unramified.Existence
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Torsion on a nodal cubic over finite extensions

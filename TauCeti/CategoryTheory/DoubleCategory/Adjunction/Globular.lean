@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Right.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Representation
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Globular.Functor
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
 
 /-!
 # Horizontal and vertical globular mates

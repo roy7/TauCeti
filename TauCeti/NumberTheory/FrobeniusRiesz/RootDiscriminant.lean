@@ -7,12 +7,15 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.CyclotomicLevel
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.CyclotomicLevel
 public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RootDiscr
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
 import TauCeti.NumberTheory.NumberField.Discriminant.Compositum
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Root discriminant bound inside a cyclotomic-times-auxiliary compositum

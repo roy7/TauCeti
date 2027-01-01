@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.NormalBasis
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.NumberTheory.LocalField.NormalBasis
+import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.NumberTheory.LocalField.GaloisAction
+import TauCeti.RingTheory.Valuation.ValuativeRel.Action
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 
 /-!
 # The unit filtration of a lattice

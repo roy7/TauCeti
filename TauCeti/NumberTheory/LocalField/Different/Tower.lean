@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Different.Basic
-public import TauCeti.RingTheory.DedekindDomain.Different.Tower
+import TauCeti.RingTheory.DedekindDomain.Different.Tower
 import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 
 /-!

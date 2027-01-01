@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.DividedPowerScheme.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Restriction
-import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+public import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!
 # Restricting divided power schemes along open immersions

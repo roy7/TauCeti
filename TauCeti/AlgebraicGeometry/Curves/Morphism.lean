@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 
 /-!
 # Dominant morphisms of proper integral curves

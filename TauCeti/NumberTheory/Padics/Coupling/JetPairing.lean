@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.MvPolynomial.JetPairing.LinearSubstitution
 import TauCeti.RingTheory.MvPolynomial.JetPairing.Rescale
 import TauCeti.RingTheory.MvPowerSeries.Rescale
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Jet bounds after an integral change of directions

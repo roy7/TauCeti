@@ -5,13 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.MeasureTheory.Function.TendstoInDistribution
+import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Transforms
 import TauCeti.Probability.Distributions.Gaussian.Limit
 import Mathlib.MeasureTheory.Measure.LevyConvergence
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Limits of scalar circular Gaussian series

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
-public import TauCeti.NumberTheory.BinaryQuadraticForm.United
+import TauCeti.NumberTheory.BinaryQuadraticForm.United
 import Mathlib.Tactic.LinearCombination
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Dirichlet composition and the principal form in the Picard group

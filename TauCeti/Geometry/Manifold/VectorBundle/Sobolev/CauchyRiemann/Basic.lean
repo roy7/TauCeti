@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.FirstOrder
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth real Cauchy–Riemann operators on Sobolev sections

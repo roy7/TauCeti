@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Orders.RayClass
 import TauCeti.NumberTheory.ComplexMultiplication.Ideal.IndexEquation
 import TauCeti.NumberTheory.NumberField.Global.Orders.AwayConductor.Index
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The modular equation for translation by an ideal of squarefree norm

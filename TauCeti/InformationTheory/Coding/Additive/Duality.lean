@@ -8,6 +8,10 @@ module
 public import TauCeti.InformationTheory.Coding.Additive.DirectSum
 public import TauCeti.InformationTheory.Coding.Puncture.Basic
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.CoordinatePower
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Complement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Puncturing, shortening, direct sums, and duality for additive codes

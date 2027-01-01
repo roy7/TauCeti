@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Frobenius.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.ToSpecZMod
+import TauCeti.AlgebraicGeometry.Frobenius.Basic
+import TauCeti.AlgebraicGeometry.Scheme.ToSpecZMod
 public import Mathlib.Algebra.CharP.Algebra
 public import Mathlib.AlgebraicGeometry.Limits
 

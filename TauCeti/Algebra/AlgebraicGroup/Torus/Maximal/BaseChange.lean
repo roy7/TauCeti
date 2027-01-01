@@ -12,6 +12,14 @@ import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.Torus.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Torus.Splitting
 import TauCeti.RingTheory.Noetherian.Hopfian
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Maximal tori and field extensions

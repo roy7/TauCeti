@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.PDF
-public import TauCeti.Probability.LocalLimit.Stable.Lattice
+import TauCeti.Probability.Distributions.Stable.PDF
+import TauCeti.Probability.LocalLimit.Stable.Lattice
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import Mathlib.Probability.CentralLimitTheorem
 import Mathlib.Probability.StrongLaw

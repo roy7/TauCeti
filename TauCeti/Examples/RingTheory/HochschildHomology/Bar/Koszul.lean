@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.HochschildHomology.Bar.Koszul
+import TauCeti.RingTheory.HochschildHomology.Bar.Koszul
+public import TauCeti.RingTheory.HochschildHomology.Bar.Construction
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Checks for the comparison of the Koszul and the bar resolution

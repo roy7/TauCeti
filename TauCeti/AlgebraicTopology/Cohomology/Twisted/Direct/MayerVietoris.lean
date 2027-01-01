@@ -7,11 +7,20 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-public import TauCeti.Algebra.Homology.DerivedCategory.KProjective
-public import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import TauCeti.Algebra.Homology.DerivedCategory.KProjective
+import TauCeti.Algebra.Homology.ModuleCat.Biprod
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.PathClass
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
+import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Logic.Function.Extend
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The Mayer–Vietoris sequence in cohomology with values in a local system

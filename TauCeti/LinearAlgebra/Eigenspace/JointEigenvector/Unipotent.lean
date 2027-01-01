@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
-public import TauCeti.LinearAlgebra.Eigenspace.Unipotent
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.LinearAlgebra.Eigenspace.Unipotent
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Common fixed vectors for commuting unipotent automorphisms

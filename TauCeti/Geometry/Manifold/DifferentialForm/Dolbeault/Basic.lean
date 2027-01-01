@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
-public import TauCeti.Geometry.Manifold.DifferentialForm.Nijenhuis
-public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
-public import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Nijenhuis
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
 import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
+public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The operators `∂` and `∂bar` on an almost complex manifold

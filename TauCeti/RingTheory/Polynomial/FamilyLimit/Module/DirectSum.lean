@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Module
+import TauCeti.Algebra.DirectSum.Module
 public import TauCeti.RingTheory.Polynomial.FamilyLimit.Module
 
 /-!

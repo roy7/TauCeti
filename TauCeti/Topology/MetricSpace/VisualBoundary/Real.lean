@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.VisualBoundary.GromovBoundary
+import TauCeti.Topology.MetricSpace.VisualBoundary.GromovBoundary
+public import TauCeti.Topology.MetricSpace.VisualBoundary.Basic
 
 /-!
 # The visual boundary of the real line

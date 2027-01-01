@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.GeneratingFunction
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.HittingTime.Basic
 import TauCeti.Analysis.Normed.Ring.WithTop
 import TauCeti.MeasureTheory.Integral.Bind
 import TauCeti.Probability.GeneratingFunction.WithTop
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # Generating functions of the hitting times of a Markov chain

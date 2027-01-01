@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.Padics.Measure.FiniteAlgebra
 public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 import Mathlib.Analysis.Normed.Group.Ultra
@@ -17,6 +17,9 @@ import Mathlib.Topology.UniformSpace.UniformApproximation
 import TauCeti.Analysis.Normed.Operator.Extend
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.ContinuousMap.LocallyConstant
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Measures on a compact group in its completed group algebra

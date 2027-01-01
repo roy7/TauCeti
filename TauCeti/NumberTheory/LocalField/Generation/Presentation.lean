@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Basic
 import TauCeti.NumberTheory.LocalField.Generation.AbsoluteGaloisGroup
 import TauCeti.Topology.Algebra.Group.Profinite.Gaschutz
+import Mathlib.NumberTheory.Padics.LocalField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 
 /-!
 # Free presentations lifting prescribed local Galois generators

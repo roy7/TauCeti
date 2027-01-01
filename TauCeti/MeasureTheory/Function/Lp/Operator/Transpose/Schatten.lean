@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Transpose.Basic
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Isometry
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schatten gauges of the transpose

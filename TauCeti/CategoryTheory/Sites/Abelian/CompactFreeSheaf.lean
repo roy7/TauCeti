@@ -19,6 +19,8 @@ import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Types
 import Mathlib.CategoryTheory.Limits.MonoCoprod
 import Mathlib.CategoryTheory.Preadditive.LiftToFinset
 import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The free abelian sheaf on a quasicompact sheaf is compact

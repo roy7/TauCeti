@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoundedVariation.Perimeter
-public import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
 import TauCeti.Analysis.BoundedVariation.EssentialBoundary
 import TauCeti.Analysis.BoundedVariation.Slicing.Criterion
 import TauCeti.Analysis.BoundedVariation.Truncation
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Coarea.Measurability
 import TauCeti.Topology.Compactness.SigmaCompact
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+import TauCeti.Analysis.BoundedVariation.Coarea
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Perimeter and surface measure of level sets

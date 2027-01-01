@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Index
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Coefficient
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 
 /-!
 # The linearized operator along the pre-glued pair of pants

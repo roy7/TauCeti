@@ -5,9 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Rescale
-public import TauCeti.Geometry.RicciFlow.HamiltonIvey
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Rescale
+import TauCeti.Geometry.RicciFlow.HamiltonIvey
 import Mathlib.Topology.Order.OrderClosed
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
 
 /-!
 # Nonnegative curvature operator in high-curvature limits

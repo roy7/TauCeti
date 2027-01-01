@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Basic
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Height
 import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Checks: torus tilings and height changes

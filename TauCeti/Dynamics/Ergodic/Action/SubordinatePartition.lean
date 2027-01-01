@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import Mathlib.MeasureTheory.Group.MeasurableEquiv
-public import TauCeti.Topology.Algebra.Group.Conjugacy
+import TauCeti.Topology.Algebra.Group.Conjugacy
 
 /-!
 # Partitions subordinate to a subgroup

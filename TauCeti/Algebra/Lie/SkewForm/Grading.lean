@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Finsupp.Span
 public import TauCeti.Algebra.Lie.Graded.Ray.Abelian
 public import TauCeti.Algebra.Lie.Graded.Subalgebra
-public import TauCeti.Algebra.Lie.Graded.Supported
+import TauCeti.Algebra.Lie.Graded.Supported
 public import TauCeti.Algebra.Lie.SkewForm.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positive gradings and abelian rays of skew Lie algebras

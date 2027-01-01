@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MarchenkoPastur.FreeMulConv
+import TauCeti.Probability.Distributions.MarchenkoPastur.FreeMulConv
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 import TauCeti.Analysis.Complex.OneAddOfRealMul.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
 import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.Probability.Distributions.MarchenkoPastur.Silverstein.Stability
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.Probability.Distributions.MarchenkoPastur.Silverstein.Basic
+public import TauCeti.Probability.FreeProbability.Law.MultiplicativeConvolution
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # The generalized Marchenko–Pastur law

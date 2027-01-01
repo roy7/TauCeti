@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.Descent
 public import Mathlib.NumberTheory.Height.NumberField
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.NaiveHeight
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WeakMordellWeil
-public import TauCeti.NumberTheory.NumberField.IntegralClosure
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.NaiveHeight
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WeakMordellWeil
+import TauCeti.NumberTheory.NumberField.IntegralClosure
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.BadPrimes
 
 /-!
 # Finite generation of the group of rational points

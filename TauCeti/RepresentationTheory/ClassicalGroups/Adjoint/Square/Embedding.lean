@@ -6,9 +6,9 @@ Authors: Jeromie Beasley
 module
 
 public import TauCeti.Data.Fintype.Fin
-public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.Products
-public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.Surjectivity
+import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.Surjectivity
 public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.TracePairing
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.RepresentationTheory.Intertwining

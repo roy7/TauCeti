@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
-public import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.NormalForm
+import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.NormalForm
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
 import TauCeti.LinearAlgebra.BilinearForm.LinearIndependent
 import TauCeti.LinearAlgebra.BilinearForm.QuarterTurn
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Existence of root-plane decompositions

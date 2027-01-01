@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm.FormalExponential
-public import TauCeti.RingTheory.PowerSeries.Subst.Subring
+import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm.FormalExponential
+import TauCeti.RingTheory.PowerSeries.Subst.Subring
+public import TauCeti.RingTheory.PowerSeries.Cubic.Parametrization
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Translation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm
 
 /-!
 # The parametrization of `y² + bxy = x³ + x` over a ring of coefficients

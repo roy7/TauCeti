@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.RingTheory.Iwasawa.PseudoNull.Basic
 import TauCeti.RingTheory.Iwasawa.PseudoNull.Depth
 import TauCeti.RingTheory.RegularLocalRing.AuslanderBuchsbaum.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Projective dimension and pseudo-null submodules

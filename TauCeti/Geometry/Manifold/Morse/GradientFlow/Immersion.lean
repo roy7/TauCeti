@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Geometry.Manifold.Immersion
 public import TauCeti.Dynamics.Flow.Stable
-public import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Manifold.Morse.Hessian
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.NegGradientFlow
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
 import TauCeti.Geometry.Manifold.Morse.GradientLike
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChartDerivative
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.ExponentialDichotomy
 import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero.Global
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global stable and unstable manifolds of a negative gradient flow

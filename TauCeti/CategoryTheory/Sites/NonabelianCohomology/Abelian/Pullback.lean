@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Pullback
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
+public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
 
 /-!
 # Abelian sheaves as sheaves of groups under pullback

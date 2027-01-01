@@ -5,9 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.MetricComparison
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.MetricComparison
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Manifold
-public import TauCeti.Geometry.Manifold.Riemannian.RicciFlow.MetricComparison
+import TauCeti.Geometry.Manifold.Riemannian.RicciFlow.MetricComparison
+public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parametric area comparison along Ricci flow

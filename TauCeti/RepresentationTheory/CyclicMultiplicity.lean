@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Cyclic
+import TauCeti.Algebra.Module.Torsion.Cyclic
 public import TauCeti.Algebra.Order.BigOperators.ProperFace
-public import TauCeti.LinearAlgebra.Dimension.LinearMap
-public import TauCeti.LinearAlgebra.Quotient.SpanSingleton
+import TauCeti.LinearAlgebra.Dimension.LinearMap
+import TauCeti.LinearAlgebra.Quotient.SpanSingleton
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.Order.BigOperators.ProductLoss
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Multiplicities of principal cyclic quotients

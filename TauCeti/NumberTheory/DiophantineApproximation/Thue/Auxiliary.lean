@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.OfFn
+import TauCeti.Algebra.Polynomial.OfFn
 public import TauCeti.Analysis.Polynomial.L1Norm
 public import TauCeti.NumberTheory.Height.House
-public import TauCeti.NumberTheory.NumberField.SiegelsLemma
-public import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.NumberTheory.NumberField.SiegelsLemma
+import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 
 /-!
 # Thue's auxiliary polynomials

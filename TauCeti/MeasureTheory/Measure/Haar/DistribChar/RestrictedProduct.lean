@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
-public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Matrix
+import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.Matrix
 public import TauCeti.Topology.Instances.Matrix
 import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Haar character of the general linear group over a restricted product

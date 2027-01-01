@@ -17,6 +17,7 @@ import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Topology.Algebra.Order.Floor
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import TauCeti.RingTheory.IntegralClosure.Rat
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Galochkin's condition

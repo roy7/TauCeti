@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.Dimension.Free
 import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
 import TauCeti.LinearAlgebra.QuadraticForm.MvPolynomial
 import TauCeti.RingTheory.MvPolynomial.CommonZero
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # `C_i` fields

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Homology.ShortComplex.Biproduct
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Kernels
-public import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
 
 /-!
 # Kernel–cokernel pairs

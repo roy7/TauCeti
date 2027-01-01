@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+public import TauCeti.RingTheory.DividedPowers.Associative
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Simple divided powers generate the positive integral G₂ algebra

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.Presentation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Type `A` minimal coset representatives

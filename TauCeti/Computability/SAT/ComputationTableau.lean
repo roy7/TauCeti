@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.BitString.ListEncoding
+import TauCeti.Computability.BitString.ListEncoding
 public import TauCeti.Computability.TuringMachine.BitPrinter.Counts
 public import TauCeti.Computability.TuringMachine.Window
 public import TauCeti.Logic.Propositional.Clause

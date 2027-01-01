@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FixedSubgroup.Lang
+import TauCeti.GroupTheory.FixedSubgroup.Lang
 public import TauCeti.GroupTheory.FixedSubgroup
+public import Mathlib.Order.CompletePartialOrder
+public import Mathlib.Basic.Finite.Defs
 
 /-!
 # Fixed points through a finite kernel

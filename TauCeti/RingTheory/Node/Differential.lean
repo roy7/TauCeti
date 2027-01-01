@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.Derivation
+import TauCeti.RingTheory.Node.Derivation
 public import TauCeti.RingTheory.FittingIdeal.Basic
+public import TauCeti.RingTheory.Node.Basic
 
 /-!
 # Kähler differentials of the nodal equation

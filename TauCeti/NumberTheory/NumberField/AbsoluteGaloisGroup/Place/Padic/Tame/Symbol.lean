@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 import TauCeti.FieldTheory.Kummer.Degree
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Tame.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The tame symbol at a place of an algebraic closure

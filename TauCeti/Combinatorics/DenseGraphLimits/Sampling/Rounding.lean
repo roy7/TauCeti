@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Bas
 import Mathlib.Probability.ProductMeasure
 import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Triangle
 import TauCeti.Probability.McDiarmid.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Bernoulli edge rounding of a sampled graph

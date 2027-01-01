@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Tensor
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Tensor
 
 /-!
 # Checks for the degree of a tensor product of hermitian lines

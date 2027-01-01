@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Functoriality
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.HopfAlgebra
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Surjective
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import Mathlib.AlgebraicGeometry.Group.Affine
+import TauCeti.Algebra.Category.SemimoduleCat.Iso
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
 
 /-!
 # Functoriality of the Hopf algebra of a rigid neutral Tannakian category

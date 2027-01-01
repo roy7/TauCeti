@@ -7,8 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.RingTheory.Congruence.Hom
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import Mathlib.Algebra.Lie.Abelian
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Enveloping algebras with a prescribed central value

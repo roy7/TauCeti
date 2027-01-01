@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.Group.Basic
 public import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.LocallyConstant.CompactSupport
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The seminorms of adelic Schwartz functions

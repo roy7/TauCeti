@@ -19,6 +19,7 @@ import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RepresentationTheory.Semisimple.Range
 import TauCeti.RingTheory.Semisimple.Trace.Form
 import TauCeti.RingTheory.SimpleModule.Subalgebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The trace pairing on the span of a semisimple representation

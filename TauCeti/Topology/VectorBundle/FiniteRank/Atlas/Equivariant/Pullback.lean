@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Equivariant.Monoidal
-public import TauCeti.Topology.VectorBundle.FiberCast
+import TauCeti.Topology.VectorBundle.FiberCast
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Pullback of equivariant variable-rank vector bundles

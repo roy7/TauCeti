@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
-public import TauCeti.Topology.VectorBundle.SphereBundle.Orientation
+import TauCeti.Topology.VectorBundle.SphereBundle.Orientation
 public import TauCeti.Topology.VectorBundle.SphereBundle.OddSections
 import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 import TauCeti.Analysis.Normed.Module.Orientation
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.LinearAlgebra.Orientation.Basis
+public import TauCeti.Topology.VectorBundle.Orientation.Basic
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Two-sided hypersurfaces and the unit normal double cover

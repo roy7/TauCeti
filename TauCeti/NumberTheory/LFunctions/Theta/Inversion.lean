@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Theta.Gaussian
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MulVolume
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MulVolume
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.TraceDual
 
 /-!

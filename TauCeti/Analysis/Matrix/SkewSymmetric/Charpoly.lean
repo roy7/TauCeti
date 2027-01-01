@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.SingularValues
 public import TauCeti.Analysis.Matrix.SkewSymmetric.NormalForm
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Bipartite
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Bipartite
 import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.RingTheory.Polynomial.Roots

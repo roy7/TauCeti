@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
+import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
 public import TauCeti.MeasureTheory.VectorMeasure.FiniteHorizon
-public import TauCeti.Probability.Process.StopIndicator
+import TauCeti.Probability.Process.StopIndicator
 public import TauCeti.Probability.Process.Variation
 public import Mathlib.MeasureTheory.VectorMeasure.Integral
 public import Mathlib.Probability.Process.Adapted
@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.VectorMeasure.Integral
 import TauCeti.MeasureTheory.VectorMeasure.Random
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.Order.Cadlag
+import TauCeti.MeasureTheory.VectorMeasure.Measurability
 
 /-!
 # Finite-horizon vector measures of adapted processes

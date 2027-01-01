@@ -9,9 +9,11 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Biregular
 public import TauCeti.Algebra.Coalgebra.Comodule.DirectSum.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.ExternalTensor
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.DirectSum
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.LeftRegular
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.LeftRegular
+import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
 
 /-!
 # Matrix coefficients under the two-sided regular coaction

@@ -8,7 +8,9 @@ module
 public import Mathlib.RingTheory.Extension.Presentation.Basic
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import TauCeti.LinearAlgebra.Span.Basic
-public import TauCeti.RingTheory.JetAlgebra.MvPolynomial
+import TauCeti.RingTheory.JetAlgebra.MvPolynomial
+public import TauCeti.RingTheory.JetAlgebra.PolyJet
+public import TauCeti.RingTheory.JetAlgebra.Basic
 
 /-!
 # Presentations of jet and arc algebras

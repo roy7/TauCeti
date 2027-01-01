@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.WeightOne.Lattice.Morphism
+import TauCeti.Geometry.Hodge.WeightOne.Lattice.Morphism
 public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.PrincipallyPolarized
 public import TauCeti.NumberTheory.NumberField.CMField.HermitianLine.TraceForm
-import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.LinearAlgebra.LinearEquiv.Basic
 
 /-!
 # Skew-hermitian lines and principally polarized lattices with complex multiplication

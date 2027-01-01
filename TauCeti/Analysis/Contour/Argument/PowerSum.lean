@@ -16,6 +16,9 @@ import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Contour.Residue.LogDeriv
 import TauCeti.Analysis.Contour.Residue.Theorem
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Argument.Principle
+import TauCeti.Analysis.Calculus.LogDeriv
 
 /-!
 # Power sums of the zeros inside a circle

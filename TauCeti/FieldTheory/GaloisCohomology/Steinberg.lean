@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
 import TauCeti.FieldTheory.Kummer.Norm
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
 
 /-!
 # The Steinberg relation for cup products of Kummer classes

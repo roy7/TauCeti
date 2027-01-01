@@ -8,7 +8,10 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Pullback
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
 public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
-public import TauCeti.Analysis.Hofer
+import TauCeti.Analysis.Hofer
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Analysis.Calculus.FDeriv.Comp
+import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # Rescaling Floer solutions at a bubbling point

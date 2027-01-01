@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.FieldTheory.Separable
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Trinomial
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Trinomial
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.RingTheory.Polynomial.Resultant.Trinomial
 import TauCeti.FieldTheory.GaloisGroups.Orbits
 import TauCeti.GroupTheory.Perm.Partition
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
+public import TauCeti.RingTheory.Polynomial.RootEnumeration
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # A collision in the quintic resolvent

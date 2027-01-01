@@ -8,12 +8,18 @@ module
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.GeometricDegree
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
-import TauCeti.LinearAlgebra.Finsupp.WeightedPullback
+public import TauCeti.LinearAlgebra.Finsupp.WeightedPullback
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The conorm of a divisor along an extension of function fields

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Homotopy
 public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Pair
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative cubical chains and fibre homotopy equivalences

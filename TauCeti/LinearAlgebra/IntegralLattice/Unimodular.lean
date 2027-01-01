@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
-public import TauCeti.LinearAlgebra.IntegralLattice.Dual.Finiteness
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
-public import TauCeti.Algebra.Module.Primitive.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import TauCeti.LinearAlgebra.IntegralLattice.Dual.Finiteness
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+import TauCeti.Algebra.Module.Primitive.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Examples
 public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
 public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 import TauCeti.LinearAlgebra.Dual.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Group
+import TauCeti.LinearAlgebra.Submodule.Primitive
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 
 /-!

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.Grading.BoxTypeDA
-public import TauCeti.LowDimTopology.Bordered.Grading.IntegerLift
-public import TauCeti.LowDimTopology.Bordered.Grading.TypeA.IntegerLift
+import TauCeti.LowDimTopology.Bordered.Grading.BoxTypeDA
+import TauCeti.LowDimTopology.Bordered.Grading.IntegerLift
+import TauCeti.LowDimTopology.Bordered.Grading.TypeA.IntegerLift
+public import TauCeti.LowDimTopology.Bordered.Grading.TypeA.Basic
+public import TauCeti.LowDimTopology.Bordered.Grading.TypeDA.Basic
+public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
+public import TauCeti.Algebra.Homology.AInfinity.Module.Right.OfUngraded
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer lifts of the gradings of type `DA` bimodules

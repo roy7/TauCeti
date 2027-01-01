@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscreteValuationRing
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.RingTheory.PowerSeries.Active
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Formal and normed Weierstrass preparation near the unit radius

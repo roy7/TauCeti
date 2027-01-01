@@ -9,10 +9,15 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Basic
 public import TauCeti.NumberTheory.HeckeRing.Product.Factor
 public import TauCeti.NumberTheory.HeckeRing.Product.Pi
 public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.Padics.UnitFiltration
+import TauCeti.NumberTheory.Padics.UnitFiltration
 
 import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Commutativity
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import TauCeti.NumberTheory.HeckeRing.NormalSubgroup
+public import TauCeti.NumberTheory.HeckeRing.Commensurated
+import TauCeti.NumberTheory.HeckeRing.Normalizer
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Spherical Hecke rings of unitary similitude groups at a completely split prime

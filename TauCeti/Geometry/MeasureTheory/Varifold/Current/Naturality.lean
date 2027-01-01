@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.Current.Basic
 import TauCeti.Analysis.Distribution.Mass.Restriction
+import TauCeti.MeasureTheory.Measure.Subtype
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Naturality of the varifold of a Euclidean current

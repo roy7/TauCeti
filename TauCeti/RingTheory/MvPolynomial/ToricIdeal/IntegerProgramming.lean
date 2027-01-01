@@ -9,6 +9,7 @@ public import TauCeti.Data.Finsupp.PosExponent
 public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
 public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.LinearCombination
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Standard monomials of toric ideals and integer programming

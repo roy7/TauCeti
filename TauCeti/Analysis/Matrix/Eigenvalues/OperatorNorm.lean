@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.PosDef
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 import Mathlib.Analysis.Matrix.Order
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Analysis.Normed.Group.Pi
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Euclidean operator norms and the largest Gram eigenvalue

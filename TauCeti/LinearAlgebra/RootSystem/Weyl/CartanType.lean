@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
 -- `TauCeti.LinearAlgebra.RootSystem.Weyl.Bases` supplies the simple transitivity of the Weyl group
 -- on the bases, `RootPairing.Base.existsUnique_map_eq`, behind the independence of the Cartan type
 -- from the base. It appears in no statement here.
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Bases
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 
 /-!
 # The Weyl group is an invariant of the Cartan type

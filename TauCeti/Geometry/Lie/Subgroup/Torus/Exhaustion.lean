@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
 import TauCeti.Geometry.Lie.Exponential.Surjectivity
+public import TauCeti.Geometry.Lie.Subgroup.Torus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exhaustion by maximal tori

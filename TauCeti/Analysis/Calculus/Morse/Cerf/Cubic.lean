@@ -26,6 +26,8 @@ import TauCeti.Analysis.Calculus.Morse.Cerf
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Fredholm.LevelSet.FiniteDimensional
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Generic one-parameter families have only cubic degenerate critical points

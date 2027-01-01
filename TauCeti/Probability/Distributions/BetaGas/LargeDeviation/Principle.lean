@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.Normalized
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.Normalized
 public import Mathlib.Probability.HasLaw
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Data.EReal.Operations
@@ -13,6 +13,12 @@ import TauCeti.MeasureTheory.Measure.Portmanteau
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Separable
 import TauCeti.Probability.LargeDeviations.RateFunction
 import TauCeti.Topology.Instances.EReal.Affine
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.LowerBound
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.UpperBound
+import TauCeti.Probability.Distributions.BetaGas.Semicircle
+public import TauCeti.Probability.Distributions.BetaGas.LogarithmicEnergy
+public import TauCeti.Probability.Distributions.BetaGas.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 
 /-!
 # The large deviation principle for beta-gas empirical measures

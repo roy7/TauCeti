@@ -7,14 +7,17 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.TotalQuotient
 public import TauCeti.RepresentationTheory.GrothendieckGroup.BaseChange
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Reduction
-public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
+import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.BaseChange.NoetherDeuring
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
 import TauCeti.RepresentationTheory.Induction.BaseChange
 import TauCeti.RepresentationTheory.FDRep.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of group-algebra Grothendieck rings

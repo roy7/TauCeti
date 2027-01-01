@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Entropy
-public import TauCeti.LinearAlgebra.Matrix.Trace.RankOne
+import TauCeti.LinearAlgebra.Matrix.Trace.RankOne
 import TauCeti.Analysis.Matrix.GramFactorization
 import TauCeti.Analysis.Matrix.GramFactorization.Uniqueness
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Purifications and the Araki–Lieb inequality

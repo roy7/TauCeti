@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 public import TauCeti.Analysis.Normed.Operator.DunfordPettis.Basic
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 import Mathlib.Analysis.Normed.Module.DoubleDual
 import TauCeti.Analysis.Normed.Lp.Schur
 import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Reflexive
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # The Dunford–Pettis property through the dual, and `c₀`

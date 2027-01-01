@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Nonmonic.Multiplicity
-public import TauCeti.Analysis.Polynomial.RealRoots.Descent
+import TauCeti.Analysis.Polynomial.Puiseux.Nonmonic.Multiplicity
+import TauCeti.Analysis.Polynomial.RealRoots.Descent
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Ordered real roots of finite nonmonic Laurent limits

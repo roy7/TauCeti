@@ -14,6 +14,7 @@ import TauCeti.Algebra.Module.Trace.Idempotent
 import TauCeti.RingTheory.Idempotents.Corner.Jacobson
 import TauCeti.RingTheory.Idempotents.Hom
 import TauCeti.RingTheory.TwoSidedIdeal.Idempotent
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Heredity ideals from primitive idempotents

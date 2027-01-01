@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Integration
-public import TauCeti.Analysis.Green.Comparison.ExteriorDerivative
+import TauCeti.Analysis.Green.Comparison.Integration
+import TauCeti.Analysis.Green.Comparison.ExteriorDerivative
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted exterior derivatives against the canonical planar orientation

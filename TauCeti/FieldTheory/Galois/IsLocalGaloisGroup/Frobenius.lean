@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Input
 import TauCeti.NumberTheory.Cyclotomic.ModularCharacter
 import TauCeti.NumberTheory.Cyclotomic.Place.Frobenius
 import TauCeti.RingTheory.Invariant.Profinite.Frobenius
+public import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius elements, inertia and unramified characters of henselian local field data

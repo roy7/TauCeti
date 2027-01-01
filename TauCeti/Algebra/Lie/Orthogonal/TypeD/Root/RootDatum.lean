@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Classification
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Classification
 import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.Bounds
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
 
 /-!
 # The roots of the split even orthogonal Lie algebra as a type-D root datum

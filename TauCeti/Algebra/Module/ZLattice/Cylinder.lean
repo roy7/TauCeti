@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.AddCircle.Real
-public import TauCeti.Algebra.Module.ZLattice.Rank
+import TauCeti.Algebra.Module.ZLattice.Rank
 import TauCeti.LinearAlgebra.Basis.SumExtend
 import TauCeti.Topology.Algebra.Module.CoordAddSubgroup
 import TauCeti.Topology.Circle.AddCircle
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+public import Mathlib.Basic.Finite.Sum
 
 /-!
 # Quotients by discrete subgroups are cylinders `Tʳ × ℝⁿ⁻ʳ`

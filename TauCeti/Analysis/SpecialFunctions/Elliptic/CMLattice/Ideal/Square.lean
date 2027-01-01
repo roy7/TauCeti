@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.SquareIdealRepresentative
-public import TauCeti.NumberTheory.QuadraticOrder.Field
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.SquareIdealRepresentative
+import TauCeti.NumberTheory.QuadraticOrder.Field
 import TauCeti.NumberTheory.ComplexMultiplication.LatticeClass.Maximal
 import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Algebra.Order.Ring.Square
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Normalized square ideals for CM lattices

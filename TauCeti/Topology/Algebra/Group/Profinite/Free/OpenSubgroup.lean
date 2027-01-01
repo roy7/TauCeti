@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Serre
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Free.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Serre
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Open subgroups of a free pro-`p` group: the Nielsen–Schreier theorem

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Gram deviation of a positive-signature principal submatrix

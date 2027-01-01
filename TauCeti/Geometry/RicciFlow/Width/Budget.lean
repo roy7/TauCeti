@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Width.Comparison
-public import TauCeti.Analysis.SpecificLimits.ErrorBudget
+import TauCeti.Geometry.RicciFlow.Width.Comparison
+import TauCeti.Analysis.SpecificLimits.ErrorBudget
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Accuracy schedules and the scalar extinction contradiction

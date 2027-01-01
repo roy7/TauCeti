@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.NumberTheory.Real.GoldenRatio
 
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Data.Rat.BoundedDen
+public import Mathlib.NumberTheory.Real.GoldenRatio
 
 /-!
 # Sharpness of Hurwitz's theorem at the golden ratio

@@ -6,12 +6,15 @@ Authors: Riccardo Brasca
 module
 
 public import Mathlib.Topology.Algebra.Module.Alternating.Basic
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Basic
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.NormDet
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.MeasureTheory.Function.SpecialFunctions.FrameSign
 import TauCeti.MeasureTheory.Function.SpecialFunctions.GramSchmidt.Basic
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Cone
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Signed pullbacks of orthonormal tangent frames

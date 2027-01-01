@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import TauCeti.Analysis.InnerProductSpace.Compression
-public import TauCeti.Analysis.Normed.Module.Bases.CoordinateLattice
+import TauCeti.Analysis.Normed.Module.Bases.CoordinateLattice
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+public import TauCeti.Analysis.Normed.Ring.CoordinateIntegral
 
 /-!
 # Determinants of lattice-preserving orthogonal compressions

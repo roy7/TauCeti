@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
 public import TauCeti.Topology.Homotopy.SerreFibration.Exact
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Hopf.Basic
 import TauCeti.AlgebraicTopology.NotSimplyConnected
 import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 
 /-!
 # The exact homotopy sequence of the quaternionic Hopf fibration `S³ → S⁴ⁿ⁺³ → HPⁿ`

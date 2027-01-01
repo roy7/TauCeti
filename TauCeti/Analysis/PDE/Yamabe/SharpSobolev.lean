@@ -20,6 +20,10 @@ import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.SchwarzRearrangement.PolyaSzego
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.PDE.Yamabe.Bubble.SobolevQuotient
+import TauCeti.MeasureTheory.Function.SchwarzRearrangement.Lipschitz
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # The sharp Euclidean Sobolev inequality

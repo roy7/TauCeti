@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Lazard delineations of families without nullification

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Lp.Weak.Basic
-public import TauCeti.Analysis.Normed.Module.GaussianSum.ComplexCovariance
+import TauCeti.Analysis.Normed.Module.GaussianSum.ComplexCovariance
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+public import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential square integrability of finite Gaussian sums

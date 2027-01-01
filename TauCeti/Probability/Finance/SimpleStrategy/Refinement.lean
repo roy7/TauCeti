@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.SimpleStrategy.Basic
-public import TauCeti.Data.Finset.Sort
+import TauCeti.Data.Finset.Sort
+import TauCeti.Order.Interval.Set.Subdivision
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Common trading grids

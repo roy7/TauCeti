@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Lefschetz
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Lefschetz
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Surface
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orbit zeta functions of perturbations within a homotopy class

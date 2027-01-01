@@ -13,6 +13,7 @@ import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.Inversion
 import TauCeti.Analysis.PositiveDefinite.Strict
 import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Strict positive definiteness of integrable functions

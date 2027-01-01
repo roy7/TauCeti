@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 public import TauCeti.Topology.Homotopy.HomotopyGroup.FundamentalGroupAction
-public import TauCeti.Topology.Homotopy.Quotient
+import TauCeti.Topology.Homotopy.Quotient
 public import TauCeti.Topology.MappingSpace.Sphere.PathComponent
+public import TauCeti.Topology.PathComponent
 
 /-!
 # Path components of unbased mapping spaces out of spheres

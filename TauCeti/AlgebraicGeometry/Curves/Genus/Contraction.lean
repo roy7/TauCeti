@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.Family
+import TauCeti.AlgebraicGeometry.Curves.Genus.Family
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Fiber
+public import TauCeti.AlgebraicGeometry.Curves.Family
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus.Family
 
 /-!
 # Contractions with vanishing first direct image preserve the genus of a family of curves

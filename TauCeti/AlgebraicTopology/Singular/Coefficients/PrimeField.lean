@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.Bockstein
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.ZModCoefficientSequence
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.AlgebraicTopology.Singular.Coefficients.Bockstein
+import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
+import TauCeti.AlgebraicTopology.Singular.Coefficients.ZModCoefficientSequence
 
 import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Module.Torsion.Int
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.Algebra.Category.ModuleCat.ZModCoefficientSequence
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Integral singular homology from homology with prime field coefficients

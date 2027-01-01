@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Wave.Energy
-public import TauCeti.Analysis.PDE.Wave.Strichartz
+import TauCeti.Analysis.PDE.Wave.Strichartz
 import TauCeti.Analysis.Fourier.LittlewoodPaley
 import TauCeti.Analysis.PDE.Strichartz.LittlewoodPaley
 import TauCeti.Analysis.PDE.Wave.MixedNorm
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
 
 /-!
 # Strichartz estimates for the wave equation with Besov data

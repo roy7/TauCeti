@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Basic
+import TauCeti.NumberTheory.LocalField.Different.Basic
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
-public import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
-public import TauCeti.NumberTheory.LocalField.Norm.Herbrand
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.NumberTheory.LocalField.Norm.Herbrand
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.FieldTheory.Kummer.Extension
+public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+public import Mathlib.NumberTheory.Padics.LocalField
+import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import TauCeti.RingTheory.Norm.Units
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 
 /-!
 # The tame quadratic extension `ℚ₃(√3)` and the Herbrand shift of the norm

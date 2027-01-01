@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
 import Mathlib.RingTheory.Nilpotent.Basic
+public import TauCeti.AlgebraicGeometry.Frobenius.Iterate
 
 /-!
 # The Frobenius of a reduced scheme is scheme-theoretically dominant

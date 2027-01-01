@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-public import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
-public import TauCeti.Topology.FiberBundle.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+import TauCeti.Topology.FiberBundle.Trivial
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # A real-smooth gauge that is not holomorphic

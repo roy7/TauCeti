@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Algebra.Lie.SkewAdjoint.BaseChange
+import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.SkewAdjoint.BaseChange
 public import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary
-public import TauCeti.Geometry.Lie.Subgroup.Symplectic
+import TauCeti.Geometry.Lie.Subgroup.Symplectic
 import TauCeti.LinearAlgebra.Complex.RealForm
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
+public import TauCeti.Algebra.Lie.Symplectic.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # The complexified Lie algebras of the classical matrix groups

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.ExteriorPower
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.ExteriorPower.TensorProduct
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Multiplication of exterior powers in the category of modules

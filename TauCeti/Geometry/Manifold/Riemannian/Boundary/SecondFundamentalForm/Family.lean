@@ -6,7 +6,7 @@ Authors: jcguu95
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Riemannian
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Family
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Family
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.Boundary.Charts
 import TauCeti.Geometry.Manifold.Boundary.Derivative
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary second fundamental form in a smooth metric family

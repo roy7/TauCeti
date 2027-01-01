@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal
-public import TauCeti.Geometry.Contact.Isotropic
+import TauCeti.Geometry.Contact.Isotropic
 public import TauCeti.Geometry.Contact.Standard
 public import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Geometry.Contact.Standard.Front
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Legendrian curves in the standard contact space `ℝ³`

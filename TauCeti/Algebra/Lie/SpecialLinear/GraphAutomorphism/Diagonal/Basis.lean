@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.Diagonal.Fixed
-public import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
+import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
 
 /-!
 # An orbit basis of the native fixed diagonal submodule

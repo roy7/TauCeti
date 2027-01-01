@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.DirectSum
-public import TauCeti.InformationTheory.Coding.Equivalence
+import TauCeti.InformationTheory.Coding.Equivalence
 public import TauCeti.InformationTheory.Coding.EuclideanDual
 public import TauCeti.InformationTheory.Coding.Puncture.Basic
 public import TauCeti.InformationTheory.Coding.Reindex
+public import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Euclidean duals of derived codes

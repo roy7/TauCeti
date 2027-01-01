@@ -7,10 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.LinearAlgebra.Graded.LinearMap
-public import TauCeti.LinearAlgebra.Submodule.Independent
+import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Submodule.Independent
 import TauCeti.LinearAlgebra.LinearMap.Ker
 
 /-!

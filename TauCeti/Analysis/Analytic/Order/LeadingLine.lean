@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # The leading line of a vector-valued analytic germ

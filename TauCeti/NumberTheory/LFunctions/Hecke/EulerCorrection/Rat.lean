@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.RayClass
-public import TauCeti.NumberTheory.LFunctions.Hecke.EulerCorrection.Basic
-public import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Rat
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Rat
+import TauCeti.NumberTheory.LFunctions.Hecke.EulerCorrection.Basic
+import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Rat
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Rat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Deleted Euler factors for rational ray class characters

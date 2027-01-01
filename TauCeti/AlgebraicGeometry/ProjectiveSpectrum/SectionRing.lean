@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.SectionRing.Twist
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Twists of section rings on projective spectra

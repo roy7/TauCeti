@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Range
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Range
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
 
 /-!
 # The span statement at the dyadic normal form of odd rank

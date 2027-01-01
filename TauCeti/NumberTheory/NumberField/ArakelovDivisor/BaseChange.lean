@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.RelNorm
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 import TauCeti.RingTheory.ClassGroup.Extension
 import TauCeti.RingTheory.Localization.FractionRing
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Base change of Arakelov divisors along an extension of number fields

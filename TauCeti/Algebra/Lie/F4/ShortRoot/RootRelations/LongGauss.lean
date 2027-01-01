@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
 import Mathlib.Tactic.FinCases
 import TauCeti.LinearAlgebra.Matrix.Step
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Opposite long-root Gauss relations in the short-root F₄ carrier

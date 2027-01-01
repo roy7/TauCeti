@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.CoisotropicModel.Equivariant
+import TauCeti.Geometry.Symplectic.Lagrangian.CoisotropicModel.Equivariant
 public import TauCeti.Geometry.Symplectic.LinearReduction
-public import TauCeti.Geometry.Symplectic.Prod.Basic
+import TauCeti.Geometry.Symplectic.Prod.Basic
 import TauCeti.RepresentationTheory.Semisimple
+public import TauCeti.Geometry.Symplectic.Lagrangian.CoisotropicModel
+import TauCeti.Geometry.Symplectic.Invariants
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # The equivariant presymplectic Witt extension

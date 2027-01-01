@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Filter
+import TauCeti.Data.Finsupp.Filter
 public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
+import TauCeti.Algebra.Group.Torsion
 
 /-!
 # Invariance of the weighted configuration count under local bifurcations

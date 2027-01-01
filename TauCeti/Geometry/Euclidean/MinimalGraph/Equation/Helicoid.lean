@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.MinimalGraph.Equation.Scaling
+import TauCeti.Geometry.Euclidean.MinimalGraph.Equation.Scaling
 public import TauCeti.Geometry.Euclidean.PolarGraph.AngleBranch
+public import TauCeti.Geometry.Euclidean.MinimalGraph.Equation.Operator
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The minimal graph equation for helicoid height branches

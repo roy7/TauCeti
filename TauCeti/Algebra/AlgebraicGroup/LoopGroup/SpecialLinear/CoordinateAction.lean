@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CoordinateAction.Loop
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # The action of formal coordinate changes on loops of `SLₙ`

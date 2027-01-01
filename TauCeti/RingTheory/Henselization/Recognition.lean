@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.IndEtale
-public import TauCeti.RingTheory.Henselization.IndEtale
+import TauCeti.RingTheory.Henselian.IndEtale
+import TauCeti.RingTheory.Henselization.IndEtale
 public import TauCeti.RingTheory.Henselization.Map
+import TauCeti.RingTheory.Henselization.Henselian
+public import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Jacobson
+import TauCeti.RingTheory.Henselization.Residue
+public import TauCeti.RingTheory.Etale.IndEtale
 
 /-!
 # Recognising the henselization of a pair

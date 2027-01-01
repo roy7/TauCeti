@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.TangentCone.Polar
+import TauCeti.Analysis.Calculus.TangentCone.Polar
 public import TauCeti.Analysis.Optimization.NonlinearProgramming.LinearizedCone
 import TauCeti.Geometry.Convex.Cone.FiniteDuality
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Karush–Kuhn–Tucker multipliers and the Gould–Tolle theorem

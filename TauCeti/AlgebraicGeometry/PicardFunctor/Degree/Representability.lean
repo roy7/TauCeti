@@ -16,6 +16,11 @@ import TauCeti.AlgebraicGeometry.PicardFunctor.FinitePresentation
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.FiniteFieldModel
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Geometry
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.BaseChange
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Picard components of a curve over an arbitrary field

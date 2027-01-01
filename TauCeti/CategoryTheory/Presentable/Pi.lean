@@ -7,11 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Filtered.Connected
 public import Mathlib.CategoryTheory.Presentable.Type
-public import TauCeti.CategoryTheory.Limits.Pi
+import TauCeti.CategoryTheory.Limits.Pi
 public import TauCeti.CategoryTheory.ObjectProperty.Pi
-public import TauCeti.CategoryTheory.Pi.Bool
-public import TauCeti.CategoryTheory.Presentable.PreservesCardinalPresentable
+import TauCeti.CategoryTheory.Pi.Bool
+import TauCeti.CategoryTheory.Presentable.PreservesCardinalPresentable
 import Mathlib.CategoryTheory.Presentable.Adjunction
+public import Mathlib.CategoryTheory.Presentable.PreservesCardinalPresentable
+import TauCeti.CategoryTheory.Products.Basic
+import TauCeti.CategoryTheory.Pi.Basic
 
 /-!
 # Accessible products of categories

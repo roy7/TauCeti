@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.LocalInverse
 public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
 
 import TauCeti.Geometry.Lie.Basic
 import TauCeti.Geometry.Lie.Interior
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Finite-dimensional real Lie groups have no small subgroups

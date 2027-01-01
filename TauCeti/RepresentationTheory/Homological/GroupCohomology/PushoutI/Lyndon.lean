@@ -7,12 +7,14 @@ module
 
 public import Mathlib.GroupTheory.PushoutI
 public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tree
 public import TauCeti.RepresentationTheory.Rep.Permutation.Amalgam
-import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.PushoutI.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Lyndon sequence of an amalgamated product

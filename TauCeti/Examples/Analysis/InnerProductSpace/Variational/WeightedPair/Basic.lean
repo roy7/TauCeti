@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Bas
 public import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
 import Mathlib.Analysis.PSeries
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # Examples: the weighted compact form pair

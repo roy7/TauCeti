@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Edge
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.StaircaseMinor
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.StaircaseMinor
 import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Definite
 import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Uniqueness
-public import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.DefiniteBlockRule
+import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.DefiniteBlockRule
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.Cyclic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.CoefficientPoly
+public import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Basic
 
 /-!
 # The joint harmonic of a definite pair as a Schur coefficient polynomial

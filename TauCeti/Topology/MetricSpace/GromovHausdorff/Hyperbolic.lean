@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Basic
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Correspondence
+public import Mathlib.Topology.MetricSpace.GromovHausdorff
 
 /-!
 # Hyperbolicity and the Gromov–Hausdorff distance

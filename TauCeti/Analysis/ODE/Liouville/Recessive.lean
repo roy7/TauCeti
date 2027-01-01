@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Liouville.Interval
+import TauCeti.Analysis.ODE.Liouville.Interval
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.Complex.Asymptotics
@@ -18,6 +18,9 @@ import TauCeti.Analysis.ODE.Wronskian
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Order.Filter.AtTopBot.Group
 import TauCeti.Order.Filter.Basic
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Recessive and dominant Liouville–Green solutions

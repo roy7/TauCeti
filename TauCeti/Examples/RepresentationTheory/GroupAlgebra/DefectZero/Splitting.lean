@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
-public import TauCeti.LinearAlgebra.Matrix.TensorProduct
+import TauCeti.LinearAlgebra.Matrix.TensorProduct
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Algebra
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The defect-zero criterion needs a splitting field

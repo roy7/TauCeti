@@ -8,6 +8,9 @@ module
 public import TauCeti.GroupTheory.GroupAlgGeom.Lift.Twist.Tower
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Map
 import Mathlib.Order.Filter.Finite
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Morphisms of stages of twist towers

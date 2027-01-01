@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Tame.Quotient
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Basic
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Basic
 
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.NumberTheory.NumberField.IntegralClosure
+public import TauCeti.RingTheory.Valuation.LocalizationAtCenter
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Existence of tame generators at the places of an algebraic closure

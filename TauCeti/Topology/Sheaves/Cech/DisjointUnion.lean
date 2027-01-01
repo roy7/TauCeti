@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sheaves.SheafCondition.Sites
-public import TauCeti.Topology.Sheaves.Cech.Pushforward
+import TauCeti.Topology.Sheaves.Cech.Pushforward
+public import TauCeti.Topology.Sheaves.Cech.Cocycle.Basic
+public import TauCeti.Topology.Sheaves.Cech.Colimit
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Degree one Čech cohomology of a disjoint union of open pieces

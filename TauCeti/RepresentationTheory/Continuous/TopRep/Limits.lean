@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.TopRep.Products
+import TauCeti.RepresentationTheory.Continuous.TopRep.Products
 public import TauCeti.Topology.Category.TopCat.MappingSpace
 public import Mathlib.Topology.Category.TopCat.ULift
+public import Mathlib.RepresentationTheory.Continuous.TopRep
 
 /-!
 # Limits of topological representations and of coinduced representations

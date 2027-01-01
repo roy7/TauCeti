@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Compact
 import TauCeti.Topology.VectorBundle.Riemannian.LinearFamily
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Charts along a map of the pair of pants into a closed manifold

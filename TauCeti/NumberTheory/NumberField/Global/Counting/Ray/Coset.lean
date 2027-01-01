@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Counting.CongruenceLattice
-public import TauCeti.RingTheory.Ideal.CoprimeCoset
+import TauCeti.RingTheory.Ideal.CoprimeCoset
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Elements of an ideal congruent to one, in the mixed space

@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Complexification.Conj
 public import TauCeti.Analysis.Sobolev.D1p0.Dilation
-public import TauCeti.Analysis.Sobolev.D1p0.Translation
+import TauCeti.Analysis.Sobolev.D1p0.Translation
 public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Dilation
-public import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.MeasureTheory.Function.Lp.Dilation
+import TauCeti.MeasureTheory.Function.Lp.Star
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The symmetries of `\dot H^1(E)`

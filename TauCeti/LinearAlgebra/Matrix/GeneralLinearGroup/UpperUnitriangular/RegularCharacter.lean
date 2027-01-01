@@ -8,7 +8,7 @@ module
 -- `AddChar.IsPrimitive.existsUnique_mulShift_eq` parametrizes the additive characters of
 -- `Fin n → R`, hence the characters of `Uₙ₊₁(R)`; `RCLike` occurs in the statements of the
 -- finite-ring section.
-public import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 -- `diagGLConj` occurs in the statements about conjugation by the diagonal torus, and with it
 -- `superdiagonalSubgroup` and `transvection`, which occur in the statements.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.DiagonalConjugation
@@ -19,6 +19,7 @@ import TauCeti.Algebra.Group.AddChar.Basic
 -- commutator subgroup) in the proofs of `existsUnique_eq_adjacentChar` and
 -- `exists_comp_diagGLConj_eq_of_isRegularChar`.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commutator
+public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 
 /-!
 # Regular characters of the upper-unitriangular group

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Transport
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Transport
 
 import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reduction in stages at a coadjoint-fixed value

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.AbsoluteValue.Completion
+import TauCeti.Analysis.AbsoluteValue.Completion
 public import TauCeti.FieldTheory.Place.Basic
 
 import TauCeti.Analysis.AbsoluteValue.Equivalence
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import Mathlib.Topology.UniformSpace.AbsoluteValue
+import TauCeti.Analysis.Normed.Field.WithAbs
 
 /-!
 # Completions and weak approximation at places of a field

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
-public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 
 import Mathlib.RingTheory.LocalRing.Basic
 import TauCeti.Algebra.Ring.TwoPowMulThreePow
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.GlobalMinimalModel
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 import TauCeti.NumberTheory.DedekindDomain.FiniteApproximation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+public import TauCeti.RingTheory.Localization.AtPrime.FractionRing
 
 /-!
 # Kraus's criterion: which pairs of invariants come from an integral equation

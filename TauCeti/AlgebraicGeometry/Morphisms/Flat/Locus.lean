@@ -5,9 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 public import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.RingTheory.Flat.Locus
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-!
 # The flat locus of a morphism to a locally Noetherian scheme

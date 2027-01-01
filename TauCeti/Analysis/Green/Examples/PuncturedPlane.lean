@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.FlatDifferentialForm
+import TauCeti.Analysis.Green.FlatDifferentialForm
 public import Mathlib.MeasureTheory.Integral.CircleIntegral
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import TauCeti.Analysis.Green.Basic
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Analysis.InnerProductSpace.Orientation
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # A family of one-forms on the punctured plane

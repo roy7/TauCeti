@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Coefficient
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Quotient
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Quotient
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.FieldTheory.IsSepClosed
@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.AbelianVariety.Torsion.Unramified
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.SeparablyClosedPoints
 import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import Mathlib.RingTheory.Flat.Equalizer
 
 /-!
 # Torsion detects divisibility of homomorphisms

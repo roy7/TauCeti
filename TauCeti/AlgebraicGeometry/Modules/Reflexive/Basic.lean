@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Dual
+import TauCeti.AlgebraicGeometry.Modules.Dual
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DoubleDual
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Reflexive sheaves of modules on a scheme

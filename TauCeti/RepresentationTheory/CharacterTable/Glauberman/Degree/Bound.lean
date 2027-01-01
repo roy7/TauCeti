@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CompositionSeries
 import TauCeti.GroupTheory.Solvable.Composition.Series
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Degree
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The degree bound for the Glauberman correspondence

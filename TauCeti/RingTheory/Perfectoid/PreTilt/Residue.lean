@@ -8,6 +8,11 @@ module
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import Mathlib.RingTheory.Perfectoid.Untilt
 public import TauCeti.RingTheory.WittVector.Cyclotomic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # The residue map of a tilt and the Witt residue specialization

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Classification
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ConjugacyClass
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.ConjugacyClass
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Equivalence
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FundamentalGroup
+public import TauCeti.Algebra.GroupAction.CosetRepresentation
 
 /-!
 # Marked permutation triples and finite-index subgroups

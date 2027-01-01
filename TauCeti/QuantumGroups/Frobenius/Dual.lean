@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Contraction.Dual
+import TauCeti.Algebra.Module.GradedModule.Contraction.Dual
 public import TauCeti.QuantumGroups.Frobenius.Contraction
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Dual
 import TauCeti.QuantumGroups.Frobenius.Antipode

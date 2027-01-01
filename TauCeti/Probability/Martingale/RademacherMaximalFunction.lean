@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Maximal
-public import TauCeti.Probability.Martingale.MaximalInequality.Lp
+import TauCeti.Probability.Martingale.MaximalInequality.Lp
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.PartialSups
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Pi
+public import Mathlib.Probability.Martingale.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Rademacher maximal function of a discrete path

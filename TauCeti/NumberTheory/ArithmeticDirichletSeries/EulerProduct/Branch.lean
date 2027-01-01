@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.BranchLogRoot
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+import TauCeti.Analysis.Complex.BranchLogRoot
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Deriv
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
+public import Mathlib.Analysis.Calculus.LogDeriv
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Holomorphic logarithms of ideal `L`-series

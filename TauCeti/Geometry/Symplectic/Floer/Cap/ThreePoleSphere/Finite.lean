@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped.CapClass
+import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped.CapClass
 import TauCeti.Geometry.Manifold.SmoothSingular.Sphere
 import TauCeti.Geometry.Manifold.SmoothSingular.Sphere.Finite
 import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere.HomotopyClass
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Maps of the three-pole sphere with bounded integrals of closed two-forms

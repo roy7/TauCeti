@@ -12,6 +12,7 @@ import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.LinearAlgebra.JordanChevalley.Commuting
 import TauCeti.LinearAlgebra.JordanChevalley.Functoriality
 import TauCeti.RepresentationTheory.WeilDeligne.FrobeniusSemisimplification.UnipotentFactor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Frobenius semisimplification of a Weil–Deligne parameter

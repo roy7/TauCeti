@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UnitInterval
-public import TauCeti.Analysis.InnerProductSpace.Indefinite
+import TauCeti.Analysis.InnerProductSpace.Indefinite
 public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
-public import TauCeti.Analysis.Normed.Module.NegativeSubspace
+import TauCeti.Analysis.Normed.Module.NegativeSubspace
 
 /-!
 # Polar factors of negative blocks along a composition

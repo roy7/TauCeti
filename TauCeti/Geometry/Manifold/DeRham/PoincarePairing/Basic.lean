@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Opens.Wedge
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ByParts
 import Mathlib.LinearAlgebra.Isomorphisms
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
+public import TauCeti.Topology.Sets.Opens
 
 /-!
 # Integration on compactly supported cohomology and the Poincaré pairing

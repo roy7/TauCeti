@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.ModTwo.Degree
-public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
-public import TauCeti.Geometry.Manifold.RegularValue.Covering
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.ModTwo.Degree
+import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
+import TauCeti.Geometry.Manifold.RegularValue.Covering
+import TauCeti.Geometry.Manifold.RegularValue.Fibre
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The mod 2 degree of a smooth map is the parity of the number of preimages

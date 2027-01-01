@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.Decomposition
 public import TauCeti.Algebra.Lie.MaximalCommuting
-public import TauCeti.Algebra.Lie.Weights.Eigenvector
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.Order.CompactlyGenerated.Basic
 public import Mathlib.RingTheory.Noetherian.Basic

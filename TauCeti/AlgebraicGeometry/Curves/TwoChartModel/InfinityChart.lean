@@ -11,6 +11,10 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 import TauCeti.RingTheory.Algebraic.Basic
 import Mathlib.FieldTheory.RatFunc.IntermediateField
+import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The chart at infinity of the rational function field

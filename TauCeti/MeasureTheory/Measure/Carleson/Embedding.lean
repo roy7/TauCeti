@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Carleson.Cone
-public import TauCeti.MeasureTheory.Measure.Carleson.Tent
+import TauCeti.MeasureTheory.Measure.Carleson.Tent
 import Mathlib.MeasureTheory.Integral.Layercake
 import TauCeti.Topology.Semicontinuity.Ball
+public import TauCeti.MeasureTheory.Measure.Carleson.Basic
+public import TauCeti.MeasureTheory.Measure.Doubling
 
 /-!
 # Carleson's embedding

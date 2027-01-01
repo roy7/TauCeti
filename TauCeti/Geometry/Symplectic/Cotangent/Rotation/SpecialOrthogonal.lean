@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.SpecialOrthogonal
+import TauCeti.Geometry.Lie.FundamentalVectorField.SpecialOrthogonal
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
 public import TauCeti.Geometry.Symplectic.Cotangent.Rotation
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LieAlgebraValued
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The moment map of the cotangent-lifted special orthogonal group

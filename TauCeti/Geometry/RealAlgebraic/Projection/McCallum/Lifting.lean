@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Polynomial
+import TauCeti.Analysis.Analytic.Submanifold.Polynomial
 public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Basic
-public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.FamilyOrder
-public import TauCeti.Geometry.RealAlgebraic.Stack.Chart
-public import TauCeti.Geometry.RealAlgebraic.Stack.Discriminant.Global
-public import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.FamilyOrder
+import TauCeti.Geometry.RealAlgebraic.Stack.Chart
+import TauCeti.Geometry.RealAlgebraic.Stack.Discriminant.Global
+import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # McCallum lifting over an order-invariant base

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 public import TauCeti.Topology.VectorBundle.RealForm
 import TauCeti.Geometry.Manifold.ContMDiff.LeftInverse
 import TauCeti.Topology.VectorBundle.RestrictScalars
-import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Smooth conjugation and projection determined by a maximal real form

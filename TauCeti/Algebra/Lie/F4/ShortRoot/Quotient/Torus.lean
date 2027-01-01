@@ -5,7 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Basis
+import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Basis
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.ShortRootWeight.Index
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.SpecialMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus pinning for the modular F4 quotient

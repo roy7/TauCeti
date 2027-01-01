@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.CAD.McCallum.Basic
-public import TauCeti.Geometry.RealAlgebraic.CAD.McCallum.SignInvariant
+import TauCeti.Geometry.RealAlgebraic.CAD.McCallum.SignInvariant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Recursive sign-invariant McCallum decompositions

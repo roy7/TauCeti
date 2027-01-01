@@ -6,10 +6,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
+import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
 public import Mathlib.AlgebraicGeometry.Sites.BigZariski
-public import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.BaseChangeSection
+public import Mathlib.CategoryTheory.Sites.Over
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Hilbert functor is a Zariski sheaf

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.ColengthDvd
-public import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.FittingIdeal.ColengthDvd
+import TauCeti.Topology.Algebra.Valued.NormedValued
+public import TauCeti.Algebra.Module.Submodule.ColengthDvd
+public import TauCeti.RingTheory.Valuation.Integers
+public import Mathlib.Topology.Algebra.Valued.NormedValued
+public import Mathlib.Topology.Algebra.Valued.ValuedField
 
 /-!
 # The supremum of product colength bounds over a densely normed ultrametric field

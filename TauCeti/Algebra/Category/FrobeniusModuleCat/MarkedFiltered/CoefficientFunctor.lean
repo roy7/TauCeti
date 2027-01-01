@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Coherence
+import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Coherence
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.MarkedFiltered.Basic
 public import TauCeti.Algebra.TensorProduct.BaseChange
 /-!

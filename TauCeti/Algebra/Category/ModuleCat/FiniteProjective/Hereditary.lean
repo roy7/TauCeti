@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Finitely generated projective modules over a hereditary Noetherian ring

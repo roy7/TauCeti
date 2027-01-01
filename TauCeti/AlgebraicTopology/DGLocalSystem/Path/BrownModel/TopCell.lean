@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TopIndex
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TopIndex
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 
 /-!
 # The component at the top cells of Brown's twisted complex

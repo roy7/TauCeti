@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Two
-public import TauCeti.Probability.RandomSums.MomentBound.Complex
+import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Two
+import TauCeti.Probability.RandomSums.MomentBound.Complex
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Changing moments of complex type and cotype constants

@@ -9,7 +9,9 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Continuous scalar extension for Clifford point groups

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Generator
+import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Generator
 public import TauCeti.Topology.ContinuousMap.Bounded.Smooth
-public import TauCeti.Analysis.Semigroups.Generator.Closed
+import TauCeti.Analysis.Semigroups.Generator.Closed
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Semigroup
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+import TauCeti.Analysis.Semigroups.Generator.Invariance
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A smooth core for the heat generator on bounded uniformly continuous functions

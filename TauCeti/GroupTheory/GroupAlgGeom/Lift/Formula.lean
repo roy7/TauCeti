@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.GroupAlgGeom.Lift.Basic
 public import TauCeti.ModelTheory.Algebra.Group.SystemFormula
 public import TauCeti.ModelTheory.Positive
 import TauCeti.GroupTheory.FreeGroup.Commuting
+import TauCeti.ModelTheory.LanguageMap
 
 /-!
 # Compatible formulas and lifts of formulas to the generic point

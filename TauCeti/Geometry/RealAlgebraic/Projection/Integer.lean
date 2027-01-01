@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
+import TauCeti.Geometry.RealAlgebraic.Projection.Delineability
+public import TauCeti.Geometry.RealAlgebraic.Projection.Collins
+public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Collins projection of integer families

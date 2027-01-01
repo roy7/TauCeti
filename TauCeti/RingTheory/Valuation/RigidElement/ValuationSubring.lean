@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Valuation.RigidElement.Basic
 import TauCeti.RingTheory.Valuation.UnitGroup
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Group.Submonoid.OfUnits
 
 /-!
 # The valuation subring of a rigid pair

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.DeltaRing.Basic
 import TauCeti.RingTheory.AdicCompletion.Multiplicity
 import TauCeti.RingTheory.Ideal.Maps
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The `δ`-structure on an adic completion

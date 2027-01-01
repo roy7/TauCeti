@@ -8,8 +8,11 @@ module
 public import TauCeti.RepresentationTheory.KLR.Content.Symmetries
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Restrict
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Grading
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Restrict
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Restrict
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Opposite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Horizontal reflection of fixed-content cyclotomic quotients

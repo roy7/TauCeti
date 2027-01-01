@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 public import TauCeti.CategoryTheory.GradedObject.FiniteSupport.Basic
-public import TauCeti.CategoryTheory.GradedObject.MonObj
+import TauCeti.CategoryTheory.GradedObject.MonObj
 public import TauCeti.CategoryTheory.GradedObject.Twisted.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Duals of cocycle-twisted graded objects

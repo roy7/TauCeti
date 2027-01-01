@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
-public import TauCeti.Probability.RandomSums.Norm.Index
+import TauCeti.Probability.RandomSums.Norm.Index
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Logic.Function.Extend
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Index invariance and length monotonicity of optimal type and cotype constants

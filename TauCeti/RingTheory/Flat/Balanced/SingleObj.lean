@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.Flat.Balanced.Basic
 
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Restriction
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Flat modules over a ring and over its one-object category

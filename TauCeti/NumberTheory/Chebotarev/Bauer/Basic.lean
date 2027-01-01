@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
-public import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
+import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
+import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
 import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.NormalClosure
 import TauCeti.RingTheory.Ideal.PrimesOver.Transport
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Bauer's splitting criteria for inclusion of number fields

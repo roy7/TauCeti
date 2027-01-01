@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Center.Relative.OfHom
+import TauCeti.CategoryTheory.Monoidal.Center.Relative.OfHom
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Preadditive
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
 public import TauCeti.CategoryTheory.Semisimple.DualBasis
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Coinduction into the centre of a tensor functor

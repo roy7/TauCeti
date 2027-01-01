@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.RootSystems
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.CyclicFactors
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The discriminant groups of the rootful rank-24 root systems

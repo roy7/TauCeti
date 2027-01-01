@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Density
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Density
 
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+public import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The weak exterior derivative and codifferential on `L²` forms

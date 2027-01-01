@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SubspaceCorrection.Symmetrized
-public import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
-public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+public import TauCeti.Analysis.InnerProductSpace.BasisSpan
 
 /-!
 # Optimal coarse spaces for two-level correction

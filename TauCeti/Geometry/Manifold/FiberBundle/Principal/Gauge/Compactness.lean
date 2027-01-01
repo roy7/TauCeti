@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Regularity
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Regularity
 import TauCeti.Geometry.Lie.Adjoint.Smooth
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Compactness
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
 
 /-!
 # Compactness of gauge transformations between convergent connections

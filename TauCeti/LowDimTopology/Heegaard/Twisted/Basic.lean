@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Basis.SMul
 public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Units
+import TauCeti.Algebra.MonoidAlgebra.Units
 public import TauCeti.LowDimTopology.Heegaard.HatDifferential
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The twisted hat differential of a Heegaard diagram

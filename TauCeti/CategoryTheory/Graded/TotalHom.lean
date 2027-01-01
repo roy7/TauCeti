@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Graded.Basic
-public import TauCeti.Algebra.Module.GradedModule.DirectSum
-public import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
+import TauCeti.Algebra.Module.GradedModule.DirectSum
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
 public import Mathlib.LinearAlgebra.Multilinear.DirectSum
 
 /-!

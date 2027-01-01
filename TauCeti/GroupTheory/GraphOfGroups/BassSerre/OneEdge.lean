@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GraphOfGroups.BassSerre.Elliptic
+import TauCeti.GroupTheory.GraphOfGroups.BassSerre.Elliptic
 public import TauCeti.GroupTheory.GraphOfGroups.OneEdge
+public import TauCeti.GroupTheory.GraphOfGroups.BassSerre.Tree
 
 /-!
 # Bass–Serre trees of one-edge splittings

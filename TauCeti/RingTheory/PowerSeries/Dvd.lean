@@ -20,7 +20,7 @@ import Mathlib.RingTheory.PowerSeries.Inverse
 -- Proof-only: the multivariate statement, specialised to one variable.
 import TauCeti.RingTheory.MvPowerSeries.Dvd
 -- Proof-only: the Frobenius congruence for the expansion of a power series.
-import Mathlib.RingTheory.PowerSeries.Expand
+public import Mathlib.RingTheory.PowerSeries.Expand
 import TauCeti.RingTheory.MvPowerSeries.Expand
 
 /-!

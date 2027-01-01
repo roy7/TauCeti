@@ -11,6 +11,19 @@ public import TauCeti.Analysis.CStarAlgebra.AF.ContinuousMap
 public import TauCeti.Analysis.CStarAlgebra.AF.InductiveLimit
 public import TauCeti.Analysis.CStarAlgebra.CARAlgebra
 public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import TauCeti.Topology.ContinuousMap.FiniteDimensional
+import TauCeti.Algebra.Star.NonUnitalSubalgebra.Finite
+import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.CStarAlgebra.Spectrum.Basic
+import TauCeti.Analysis.Normed.Algebra.Spectrum
+import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
+import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
+import TauCeti.LinearAlgebra.Matrix.TensorProduct
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.Data.Matrix.Composition
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Examples of AF algebras

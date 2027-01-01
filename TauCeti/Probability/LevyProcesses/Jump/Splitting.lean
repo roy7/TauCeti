@@ -20,6 +20,7 @@ import TauCeti.Probability.PointProcess.Poisson.Intensity
 import TauCeti.Probability.Process.SkorokhodSpace.Jump.Restrict
 import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import TauCeti.Topology.Order.Cadlag
+import TauCeti.Probability.LevyProcesses.Triplet
 
 /-!
 # The jumps of a Lévy process in a set away from `0` split off independently

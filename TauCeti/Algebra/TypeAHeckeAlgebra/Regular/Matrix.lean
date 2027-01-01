@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
 public import TauCeti.GroupTheory.Coxeter.Hecke.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Type-A regular Hecke matrices and PBW multiplication

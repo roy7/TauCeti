@@ -19,6 +19,8 @@ import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.LocallyConstant.CompactSupport.Dirac
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The open triality kernel

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Complexity
-public import TauCeti.ModelTheory.Equivalence
+import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Equivalence
+public import Mathlib.ModelTheory.Complexity
 
 /-!
 # Positive first-order formulas

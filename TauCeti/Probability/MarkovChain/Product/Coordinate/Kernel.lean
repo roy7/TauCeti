@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MarkovChain.DirichletForm
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.Probability.Kernel.Invariance
 
 /-!
 # The coordinate-update kernel on a finite product

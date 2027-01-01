@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.AtomMixture
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.AtomMixture
+import TauCeti.Probability.Quantile.Discrete
 import TauCeti.MeasureTheory.Measure.NatCast
+public import TauCeti.MeasureTheory.Measure.AtomMixture
+public import TauCeti.Probability.Quantile
 
 /-!
 # Zero inflation of laws on the natural numbers

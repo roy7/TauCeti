@@ -13,6 +13,9 @@ public import Mathlib.Data.Set.Finite.Basic
 public import TauCeti.LinearAlgebra.Matrix.Signature
 public import TauCeti.LowDimTopology.Plumbing.IntersectionForm
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Negative-definiteness of the plumbing intersection form

@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 
 /-!
 # The divergence in a chart

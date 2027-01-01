@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.SquaredDistance
 import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Topology.Order.Compact
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Busemann comparison under nonnegative Ricci curvature

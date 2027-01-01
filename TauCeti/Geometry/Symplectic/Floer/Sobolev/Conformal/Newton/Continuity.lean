@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Puncture
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Puncture
 import TauCeti.Analysis.Normed.Operator.Constraint
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # Solutions near a continuous family of maps, selected by a constraint, form a continuous family

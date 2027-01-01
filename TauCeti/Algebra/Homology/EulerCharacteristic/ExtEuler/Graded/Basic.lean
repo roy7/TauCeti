@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
 public import TauCeti.Algebra.Homology.EulerCharacteristic.GradedDimension
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The graded Ext-Euler characteristic

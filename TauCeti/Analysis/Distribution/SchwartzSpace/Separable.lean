@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.SchwartzSpace.CompactSupport
-public import TauCeti.Analysis.Distribution.TestFunction.Separable
+import TauCeti.Analysis.Distribution.TestFunction.Separable
 import TauCeti.Analysis.Distribution.SchwartzSpace.SupportedIn
 
 /-!

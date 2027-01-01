@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Geometrically.Integral
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.BaseChange
+import TauCeti.AlgebraicGeometry.Geometrically.Integral
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
-public import TauCeti.AlgebraicGeometry.LineBundle.FieldExtension
+import TauCeti.AlgebraicGeometry.LineBundle.FieldExtension
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-!
 # The Mumford correspondence under extension of the base field

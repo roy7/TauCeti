@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.NumberTheory.LFunctions.Theta.Decay
-public import TauCeti.NumberTheory.LFunctions.Theta.Inversion
-public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Invariance
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.NumberTheory.LFunctions.Theta.Decay
+import TauCeti.NumberTheory.LFunctions.Theta.Inversion
+import TauCeti.NumberTheory.LFunctions.Theta.Surface.Invariance
+public import TauCeti.NumberTheory.LFunctions.Theta.Gaussian
+public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Haar
+import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # The Mellin kernel of a lattice

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Monoidal
-public import TauCeti.LinearAlgebra.JordanChevalley.Functoriality
-public import TauCeti.LinearAlgebra.JordanChevalley.TensorProduct
+import TauCeti.LinearAlgebra.JordanChevalley.Functoriality
+import TauCeti.LinearAlgebra.JordanChevalley.TensorProduct
+public import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Jordan factors of point actions

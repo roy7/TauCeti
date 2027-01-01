@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LocalRing.RingHom.Basic
+import TauCeti.RingTheory.LocalRing.RingHom.Basic
 public import TauCeti.RingTheory.StableRange
 public import Mathlib.RingTheory.DedekindDomain.Basic
 
@@ -14,6 +14,7 @@ import TauCeti.RingTheory.Ideal.Quotient.DedekindDomain
 import TauCeti.RingTheory.KrullDimension.Zero
 import TauCeti.RingTheory.KrullDimension.Regular
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Bass stable range of commutative rings

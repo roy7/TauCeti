@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.StalkRan
 public import TauCeti.RingTheory.Norm.Projective
 public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Units
 import TauCeti.LinearAlgebra.Determinant.Projective.Semilinear
+import Mathlib.Algebra.Module.StablyFree.Basic
 
 /-!
 # Determinants of classes in `K₁` of a commutative ring

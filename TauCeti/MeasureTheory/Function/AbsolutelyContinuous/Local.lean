@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
 import TauCeti.MeasureTheory.Function.Gluing
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Topology.Order.Interval.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locally absolutely continuous functions of a real variable

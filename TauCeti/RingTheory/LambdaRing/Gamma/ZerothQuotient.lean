@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.LambdaRing.Adams
 public import TauCeti.RingTheory.LambdaRing.Gamma.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The zeroth γ-graded quotient of an augmentation

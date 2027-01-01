@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Lift
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Lift
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
 import TauCeti.AlgebraicGeometry.Morphisms.Separated.Glue
 import TauCeti.AlgebraicGeometry.Pullback.OpenImmersion
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Reduced
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Morphisms from product coordinates

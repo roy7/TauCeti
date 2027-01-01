@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.SumTmul
+import TauCeti.Algebra.MonoidAlgebra.SumTmul
 public import TauCeti.RingTheory.PolynomialLaw.Determinant.CharpolyRev
 public import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
 import TauCeti.RingTheory.TensorProduct.Maps

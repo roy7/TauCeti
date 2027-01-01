@@ -10,7 +10,12 @@ public import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 public import Mathlib.RingTheory.Flat.EquationalCriterion
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import Mathlib.RingTheory.Flat.Localization
-public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Rank
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.Rank
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.Local
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.BaseChange
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basis
+public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basic
+import TauCeti.RingTheory.TensorProduct.Free
 
 /-!
 # The quotient of an affine scheme by a finite locally free equivalence relation

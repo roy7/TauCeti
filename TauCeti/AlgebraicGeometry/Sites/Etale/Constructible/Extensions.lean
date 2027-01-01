@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Extensions
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Extensions
 
 /-!
 # Extensions of constructible étale sheaves

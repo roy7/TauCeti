@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.BraidRelation
-public import TauCeti.KnotTheory.BraidWord.Commute
+import TauCeti.KnotTheory.BraidWord.BraidRelation
+import TauCeti.KnotTheory.BraidWord.Commute
+public import TauCeti.KnotTheory.BraidWord.PDCode
+public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Artin relations in braid-word closures

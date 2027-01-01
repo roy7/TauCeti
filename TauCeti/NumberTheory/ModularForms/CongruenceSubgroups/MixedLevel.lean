@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.LevelSubgroup
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.LevelSubgroup
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import TauCeti.NumberTheory.ModularForms.ArithmeticSubgroups
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # The mixed levels `Γ₁(N) ∩ Γ₀(M)`

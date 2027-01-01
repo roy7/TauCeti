@@ -12,6 +12,7 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.ExtendedOpera
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature.Family
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Regularity
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Rigid.Family
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
 
 /-!
 # Mod-two counts of pairs of pants in families of data

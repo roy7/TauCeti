@@ -9,7 +9,11 @@ public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
 public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
-public import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import TauCeti.GroupTheory.CrossedCocycle.Continuous
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
+public import Mathlib.Topology.LocallyConstant.Basic
+public import Mathlib.Topology.Algebra.Monoid.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Adically continuous crossed cocycles with values in an affine group scheme

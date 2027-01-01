@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
 import TauCeti.Topology.Homotopy.GenLoop.Loop
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Signs of the cubical Hurewicz map

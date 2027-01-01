@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Continuity of isometric transport of orthogonal groups

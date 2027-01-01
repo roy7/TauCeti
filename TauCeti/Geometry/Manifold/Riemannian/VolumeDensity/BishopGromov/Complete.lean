@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Volume
 public import TauCeti.Geometry.Euclidean.Volume.UnitBall
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Asymptotic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.Data.ENNReal.Mul
@@ -20,6 +20,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricc
 import TauCeti.MeasureTheory.Integral.DistRpow
 import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
 import TauCeti.Topology.Order.Monotone.Convergence
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
 
 /-!
 # Bishop–Gromov comparison on complete manifolds

@@ -5,11 +5,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.CohomologyAndBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.CohomologyAndBaseChange
 import TauCeti.AlgebraicGeometry.Cohomology.Semicontinuity
 import TauCeti.AlgebraicGeometry.Fibers
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Flat.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Modules.Sections
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Local ranks of zeroth cohomology

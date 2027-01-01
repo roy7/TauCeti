@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.ContinuousMap
+import TauCeti.Analysis.Analytic.ContinuousMap
 import TauCeti.MeasureTheory.Integral.Torus.Basic
+import TauCeti.MeasureTheory.Integral.Torus.ContinuousMap
+public import Mathlib.MeasureTheory.Integral.TorusIntegral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integrating native power series against torus weights

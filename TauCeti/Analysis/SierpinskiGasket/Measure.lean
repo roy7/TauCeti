@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.Analysis.SierpinskiGasket.Neighbors
-public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.WordMass
+import TauCeti.Analysis.SierpinskiGasket.Neighbors
+import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.WordMass
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.SelfSimilarMeasure
+public import TauCeti.Analysis.SierpinskiGasket.LevelGraph
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
 
 /-!
 # The self-similar measure of the Sierpiński gasket

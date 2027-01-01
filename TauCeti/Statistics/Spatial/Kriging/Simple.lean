@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.L2Space.RealQuadratic
-public import TauCeti.MeasureTheory.Integral.Bochner.Finset
+import TauCeti.MeasureTheory.Function.L2Space.RealQuadratic
+import TauCeti.MeasureTheory.Integral.Bochner.Finset
 public import TauCeti.Probability.Moments.Covariance.Observations
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Simple kriging: best affine prediction from finitely many observations

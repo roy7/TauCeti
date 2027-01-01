@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
 import TauCeti.RingTheory.Perfectoid.PadicTest.Covering
 import TauCeti.RingTheory.Perfectoid.PreTilt.Lift
 import TauCeti.RingTheory.WittVector.MapEquiv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Covering points in the tilts of p-adic tests

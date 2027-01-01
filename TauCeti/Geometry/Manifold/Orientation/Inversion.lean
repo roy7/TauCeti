@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
-public import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.Geometry.Euclidean.Inversion
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Euclidean.Inversion.Basic
 
 /-!
 # Inversion in a sphere reverses orientation

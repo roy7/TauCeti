@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Sylvester.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Sylvester.Basic
 
 import TauCeti.Analysis.InnerProductSpace.FanDominance
 import TauCeti.Analysis.InnerProductSpace.PartialIsometry
 import TauCeti.Analysis.InnerProductSpace.Polar.Norm
 import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Perturbation of the polar factor between spaces of equal dimension

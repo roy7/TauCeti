@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Interior
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Interior
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Basic
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Contraction of differential forms along a map

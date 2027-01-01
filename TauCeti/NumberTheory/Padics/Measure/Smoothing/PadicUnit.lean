@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Bernoulli
-public import TauCeti.NumberTheory.Padics.Measure.Dilation
-public import TauCeti.NumberTheory.Padics.Measure.Moments
+import TauCeti.NumberTheory.Padics.Measure.Dilation
+import TauCeti.NumberTheory.Padics.Measure.Moments
 public import TauCeti.RingTheory.PowerSeries.CyclotomicSeries
 import TauCeti.RingTheory.PowerSeries.SmoothingSeries
+public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The smoothed Bernoulli measure of a `p`-adic unit

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.GroupTheory.GeneratingVector.Basic
 public import TauCeti.GroupTheory.GeneratingVector.PresentedGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Generating vectors are surface-kernel epimorphisms

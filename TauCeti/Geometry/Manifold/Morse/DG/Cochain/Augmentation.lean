@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne.Augmentation
 public import TauCeti.Geometry.Manifold.Morse.DG.Cochain
 import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The augmentation of the cochain continuation cocycle

@@ -7,10 +7,15 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 public import Mathlib.Topology.Semicontinuity.Defs
-public import TauCeti.MeasureTheory.Function.AreaFormula.KacCounting
+import TauCeti.MeasureTheory.Function.AreaFormula.KacCounting
 import Mathlib.MeasureTheory.Measure.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
+public import TauCeti.Analysis.Calculus.FDeriv.EuclideanMatrix
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Average
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # The Kac–Rice upper bound

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.IsoClass
 public import TauCeti.Combinatorics.RibbonGraph.Classification
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Connected ribbon graphs and connected permutation triples

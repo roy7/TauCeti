@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
 import TauCeti.AlgebraicTopology.DoldKan.ModuleCat
 import TauCeti.Data.Fin.SuccAbove
+public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 
 /-!
 # Bloch's cycle complex

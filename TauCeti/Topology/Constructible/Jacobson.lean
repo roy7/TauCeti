@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Topology.Constructible.Basic
+import TauCeti.Topology.Constructible.Basic
 public import Mathlib.Topology.JacobsonSpace
 public import Mathlib.Topology.NoetherianSpace
+public import Mathlib.Topology.Constructible
 
 /-!
 # Constructible sets detected at closed points of Jacobson spaces

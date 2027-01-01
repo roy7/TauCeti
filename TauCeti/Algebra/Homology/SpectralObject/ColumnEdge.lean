@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.SpectralObject.Edge
 public import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
+import TauCeti.Algebra.Homology.SpectralObject.Basic
 
 /-!
 # The edge map from the abutment to the first page

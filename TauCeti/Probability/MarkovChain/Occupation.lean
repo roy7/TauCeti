@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.EntranceLimits
-public import TauCeti.Probability.MarkovChain.ReturnGaps
-public import TauCeti.Probability.Process.Occupation
-public import TauCeti.Probability.Process.ReturnGapRenewal
-public import TauCeti.Probability.Renewal.StrongLaw
+import TauCeti.Probability.MarkovChain.EntranceLimits
+import TauCeti.Probability.MarkovChain.ReturnGaps
+import TauCeti.Probability.Process.Occupation
+import TauCeti.Probability.Process.ReturnGapRenewal
+import TauCeti.Probability.Renewal.StrongLaw
+public import TauCeti.Probability.MarkovChain.Recurrence
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Process.SuccessorArray
+public import TauCeti.Combinatorics.Enumerative.SuccessorArray
 
 /-!
 # Occupation frequency from the counted state

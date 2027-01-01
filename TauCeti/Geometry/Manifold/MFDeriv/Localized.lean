@@ -8,7 +8,8 @@ module
 public import Mathlib.Geometry.Manifold.BumpFunction
 public import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 public import Mathlib.Analysis.LocallyConvex.SeparatingDual
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Compactly supported functions with prescribed first derivative

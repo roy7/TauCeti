@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Morse.CriticalPairing
 public import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Turaev
 import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Classification
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The `Spinᶜ` structure `𝔰_z(x)` of a Heegaard generator

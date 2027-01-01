@@ -10,6 +10,8 @@ public import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD
 public import TauCeti.RingTheory.TensorProduct.Grading
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Algebra.GradedMonoid
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of box tensor products of type `A` modules with type `DD` structures

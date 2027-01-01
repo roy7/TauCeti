@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.Basic
 public import TauCeti.Analysis.CStarAlgebra.Homotopy.Basic
-import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Topology.Covering.FundamentalGroupCircle
 import Mathlib.Topology.Order.ProjIcc
 import TauCeti.Topology.Homotopy.AddCircle

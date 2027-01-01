@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Proj
 public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Manifold
-public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Manifold
+import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Manifold
+public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Comparison
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Projective space and the algebraic–analytic toric comparison

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Galois
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Radicals
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Galois
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Radicals
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.FieldTheory.IsAlgClosed.Units
+public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Equality of fractional evaluations at prime powers

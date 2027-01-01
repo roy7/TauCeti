@@ -16,6 +16,7 @@ import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Polynomial.Reverse.Truncation
 import TauCeti.Order.Grade.Height
+import TauCeti.Algebra.Polynomial.Reverse
 
 /-!
 # The toric h-polynomial of an Eulerian poset

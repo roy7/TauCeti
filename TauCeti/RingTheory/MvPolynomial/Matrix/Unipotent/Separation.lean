@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Matrix.Unipotent.Character
-public import TauCeti.RingTheory.MvPolynomial.Matrix.SeparatingDeterminant
-public import TauCeti.RingTheory.MvPolynomial.Noetherian
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.BoundedDegree
+import TauCeti.RingTheory.MvPolynomial.Matrix.Unipotent.Character
+import TauCeti.RingTheory.MvPolynomial.Matrix.SeparatingDeterminant
+import TauCeti.RingTheory.MvPolynomial.Noetherian
+import TauCeti.RingTheory.MvPolynomial.Evaluation.BoundedDegree
 import TauCeti.LinearAlgebra.Dual.Interpolation
 import TauCeti.RepresentationTheory.FunLeft
 import TauCeti.RepresentationTheory.Invariants
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
 
 /-!
 # Polynomial separation for an algebraic unipotent subgroup

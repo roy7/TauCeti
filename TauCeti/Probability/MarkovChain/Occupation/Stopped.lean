@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Invariant
+import TauCeti.Probability.MarkovChain.Invariant
+public import TauCeti.Probability.Process.Occupation.Measure
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.SuccessiveVisits
+public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.Probability.Kernel.Irreducible
+public import Mathlib.Probability.Kernel.Invariance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Occupation before a return to the starting state

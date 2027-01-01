@@ -10,6 +10,8 @@ import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
 import TauCeti.Algebra.HopfAlgebra.Adjoin
 import TauCeti.Algebra.Polynomial.Laurent.Adjoin
+import TauCeti.Algebra.HopfAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The block matrix of the equivariant similitude group scheme

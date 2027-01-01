@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Hom
-public import TauCeti.RingTheory.Idempotents.Corner.Jacobson
-public import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.RingTheory.Idempotents.Corner.Jacobson
+import TauCeti.RingTheory.Jacobson.Basic
 public import Mathlib.RingTheory.HopkinsLevitzki
 public import TauCeti.RingTheory.Jacobson.Semilocal
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Local corners

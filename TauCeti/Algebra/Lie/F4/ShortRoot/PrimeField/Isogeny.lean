@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Finite
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Dominant
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Finite
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Isogeny.Dominant
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import Mathlib.Algebra.CharP.Reduced
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.QuotientSpecialIsogeny
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 
 /-!
 # The exceptional F₄ endomorphism is an isogeny

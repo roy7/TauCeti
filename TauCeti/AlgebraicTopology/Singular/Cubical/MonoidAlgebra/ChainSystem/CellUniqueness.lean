@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Pair
+public import TauCeti.Topology.ContinuousMap.CodRestrict
 
 /-!
 # The classes of twisting chain systems with representing cells are determined up to units

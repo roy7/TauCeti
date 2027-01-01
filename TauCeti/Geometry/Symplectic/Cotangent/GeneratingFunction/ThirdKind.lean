@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Legendre
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generating functions of the third kind

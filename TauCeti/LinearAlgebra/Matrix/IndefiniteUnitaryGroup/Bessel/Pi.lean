@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FiniteB
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Pi
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.Data.Matrix.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bessel subgroups and finite Bessel functions over a product of rings

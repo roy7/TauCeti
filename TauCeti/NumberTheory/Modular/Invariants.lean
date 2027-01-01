@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
 public import TauCeti.NumberTheory.Modular.CosetTriple
 public import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Cusp widths, elliptic points and the genus of a subgroup of `PSL(2, ℤ)`

@@ -10,12 +10,13 @@ public import TauCeti.AlgebraicGeometry.BaseChangeSection
 public import Mathlib.Algebra.DualNumber
 public import TauCeti.Algebra.DualNumber.Graph
 public import TauCeti.Algebra.DualNumber.Map
-public import TauCeti.Algebra.DualNumber.TensorProduct
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.Algebra.DualNumber.TensorProduct
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver.Graph
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-!
 # The affine graph of a dual-number point

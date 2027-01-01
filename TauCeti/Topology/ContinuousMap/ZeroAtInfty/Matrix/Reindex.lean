@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Matrix.PEquiv
+import TauCeti.Data.Matrix.PEquiv
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Data.Matrix.PEquiv
 
 /-!
 # Matrices of reindexing operators

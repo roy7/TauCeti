@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.FinitePresentation
 public import TauCeti.Algebra.AlgebraicGroup.CrossedCocycle.Discretization
-public import TauCeti.RepresentationTheory.Langlands.LParameter.Inflation
+import TauCeti.RepresentationTheory.Langlands.LParameter.Inflation
 public import TauCeti.RepresentationTheory.Langlands.LParameter.Weil.Discretization
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CrossedCocycle
 import TauCeti.GroupTheory.CrossedCocycle.FinitePresentation

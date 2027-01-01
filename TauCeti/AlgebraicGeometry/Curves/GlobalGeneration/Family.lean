@@ -5,11 +5,22 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Family
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Twist
-public import TauCeti.AlgebraicGeometry.Curves.GlobalGeneration.Basic
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Family
+import TauCeti.AlgebraicGeometry.Curves.Degree.Twist
+import TauCeti.AlgebraicGeometry.Curves.GlobalGeneration.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.StructureSheaf
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.Cohomology
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Global generation in high degree in families of curves

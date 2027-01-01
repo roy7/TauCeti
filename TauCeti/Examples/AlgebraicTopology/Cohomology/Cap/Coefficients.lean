@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Unit
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Unit
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Relative
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Topology.Instances.Discrete
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Nonzero and degenerate clients of cap coefficient naturality

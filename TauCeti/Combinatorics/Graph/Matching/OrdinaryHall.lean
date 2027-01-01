@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Matching.Hall
+import TauCeti.Combinatorics.Graph.Matching.Hall
+public import TauCeti.Combinatorics.Graph.Bipartition
+public import TauCeti.Combinatorics.Graph.Matching.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Hall's theorem for finite bipartite multigraphs

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.Instances
-public import TauCeti.RingTheory.DedekindDomain.Different.Localization
+import TauCeti.RingTheory.DedekindDomain.Different.Localization
 public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
 
 /-!

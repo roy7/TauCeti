@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.LieRinehartAlgebra.Hom
+import TauCeti.Algebra.LieRinehartAlgebra.Hom
 public import TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Hom

@@ -11,7 +11,7 @@ public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.EpsteinZeta.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.LimitFormula
+import TauCeti.NumberTheory.ModularForms.DedekindEta.LimitFormula
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
 public import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import Mathlib.NumberTheory.NumberField.Discriminant.Defs
@@ -27,6 +27,10 @@ import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice.PeriodBasis
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 import TauCeti.RingTheory.FractionalIdeal.Norm
+public import TauCeti.NumberTheory.ModularForms.DedekindEta.LogPeriod.Basic
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Chowla–Selberg formula in class-mean form

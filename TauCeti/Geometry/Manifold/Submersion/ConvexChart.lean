@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.LocalToGlobal
-public import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.Submersion.Split
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Convexity charts at regular points

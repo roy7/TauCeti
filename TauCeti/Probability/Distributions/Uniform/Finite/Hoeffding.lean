@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Moments.SubGaussian.FiniteHoeffding
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.Algebra.GroupWithZero.Units.Fintype
+public import Mathlib.Data.Set.Card
 
 /-!
 # Hoeffding's inequality for counting in finite products

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
-public import TauCeti.Combinatorics.SimpleGraph.Copy
-public import TauCeti.LinearAlgebra.Matrix.Trace.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.OfArrows
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.GraphGrading
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.Combinatorics.SimpleGraph.Copy
+import TauCeti.LinearAlgebra.Matrix.Trace.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.OfArrows
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.GraphGrading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.PathAlgebra
+public import Mathlib.Combinatorics.SimpleGraph.Copy
 
 /-!
 # Matrix representations of signless preprojective algebras

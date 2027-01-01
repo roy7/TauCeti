@@ -13,6 +13,7 @@ public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 import Mathlib.Analysis.PSeries
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 import TauCeti.Probability.Distributions.Gaussian.MillsRatio
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A Gaussian series detecting copies of `c₀`

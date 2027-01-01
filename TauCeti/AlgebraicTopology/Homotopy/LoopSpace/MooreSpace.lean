@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.HomotopyGroup
+import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.HomotopyGroup
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.NonTorsionKernel
+public import TauCeti.Topology.CWComplex.Classical.Sphere.MappingCone
+public import TauCeti.AlgebraicTopology.Singular.Sphere
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The degrees detected by the homotopy groups of a Moore space

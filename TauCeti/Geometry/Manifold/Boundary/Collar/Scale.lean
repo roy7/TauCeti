@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
-import Mathlib.Geometry.Manifold.Algebra.Structures
+import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+public import TauCeti.Geometry.Manifold.Instances.HalfLine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Variable-depth scaling of the half-line

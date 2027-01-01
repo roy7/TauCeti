@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
 public import TauCeti.Algebra.Lie.Current.Enveloping
 public import TauCeti.Algebra.Lie.Current.Positive
-public import TauCeti.RingTheory.Ideal.RightMulStable
+import TauCeti.RingTheory.Ideal.RightMulStable
 import TauCeti.Algebra.Lie.Subalgebra.Character
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
 

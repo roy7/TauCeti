@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Grp.FunctorTensor
-public import TauCeti.CategoryTheory.Limits.Shapes.Coend.EssentiallySmall
+import TauCeti.CategoryTheory.Limits.Shapes.Coend.EssentiallySmall
+public import Mathlib.CategoryTheory.Limits.Shapes.End
+import Mathlib.Algebra.Category.Grp.Colimits
 
 /-!
 # Tensor diagrams of abelian-group-valued functors

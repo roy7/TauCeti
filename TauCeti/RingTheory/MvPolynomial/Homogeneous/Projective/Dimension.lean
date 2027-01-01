@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Growth
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Growth
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Projective.ZeroLocus
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Finiteness
+public import TauCeti.RingTheory.MvPolynomial.Homogeneous.HilbertFunction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
 
 /-!
 # Projective zero sets, Hilbert polynomials and dimension

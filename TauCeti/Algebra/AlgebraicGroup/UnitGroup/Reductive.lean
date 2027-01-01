@@ -10,6 +10,12 @@ public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
 import TauCeti.Algebra.AlgebraicGroup.Reductive.Faithful
 import TauCeti.Algebra.AlgebraicGroup.UnitGroup.StandardComodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The unit group of a semisimple algebra is reductive

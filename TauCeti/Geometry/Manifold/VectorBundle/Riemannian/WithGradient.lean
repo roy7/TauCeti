@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Riemannian.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.WithGradient
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.WithGradient
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartSectionTopology
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Prescribing the gradient of a covector field over an open set

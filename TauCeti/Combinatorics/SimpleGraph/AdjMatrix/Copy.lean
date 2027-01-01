@@ -5,10 +5,11 @@ Authors: Eduardo Nava-Hernández, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
-public import TauCeti.Combinatorics.SimpleGraph.Copy
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
+import TauCeti.Combinatorics.SimpleGraph.Copy
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 
 /-!
 # Monotonicity of the index under copies

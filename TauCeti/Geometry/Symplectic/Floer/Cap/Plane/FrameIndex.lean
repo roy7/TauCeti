@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Grading
+import TauCeti.Geometry.Symplectic.Floer.Cap.Grading
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
 import TauCeti.Geometry.Symplectic.Floer.Cap.FramedCap
 import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.FrameSpace
 import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index of the cap of a plane

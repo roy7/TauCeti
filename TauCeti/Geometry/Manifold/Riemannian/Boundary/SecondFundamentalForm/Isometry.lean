@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Naturality of the second fundamental form of the boundary

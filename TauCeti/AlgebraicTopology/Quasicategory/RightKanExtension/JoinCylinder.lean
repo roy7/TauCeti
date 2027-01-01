@@ -11,6 +11,7 @@ import TauCeti.AlgebraicTopology.Quasicategory.Limit.ConeExtension
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.DeformationRetract
 import TauCeti.AlgebraicTopology.SimplicialSet.Join.Cylinder.Cells
 import TauCeti.CategoryTheory.Subfunctor.Image
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
 
 /-!
 # Extending limit cones over the join cylinder

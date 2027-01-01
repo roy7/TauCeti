@@ -5,14 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.CommSq.Basic
-public import TauCeti.CategoryTheory.Exact.BaseChange
-public import TauCeti.CategoryTheory.Exact.Biproduct
-public import TauCeti.CategoryTheory.Exact.Opposite
-public import TauCeti.CategoryTheory.Exact.Split
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.CategoryTheory.Exact.BaseChange
+import TauCeti.CategoryTheory.Exact.Biproduct
+import TauCeti.CategoryTheory.Exact.Opposite
+import TauCeti.CategoryTheory.Exact.Split
 public import Mathlib.Algebra.Homology.CommSq
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.BicartesianSq
 public import Mathlib.Tactic.TFAE
+public import TauCeti.CategoryTheory.Exact.ExactStructure
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Bicartesian squares in exact categories

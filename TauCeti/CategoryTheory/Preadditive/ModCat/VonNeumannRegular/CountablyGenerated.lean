@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
-public import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
+import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
 
 import Mathlib.Basic.Countable.Small
 import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
@@ -14,6 +14,7 @@ import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.CategoryTheory.Preadditive.ModCat.Evaluation
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.CountablyPresented
 import TauCeti.CategoryTheory.Preadditive.ModCat.VonNeumannRegular
+public import TauCeti.CategoryTheory.VonNeumannRegular
 
 /-!
 # Countably generated submodules over a von Neumann regular category

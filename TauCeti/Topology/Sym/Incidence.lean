@@ -8,8 +8,9 @@ module
 public import Mathlib.Topology.Covering.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Topology.Constructions.Pi
-public import TauCeti.Topology.Sym.Disjoint
+import TauCeti.Topology.Sym.Disjoint
 import TauCeti.Topology.Covering.Graph
+public import TauCeti.Topology.Sym.Basic
 
 /-!
 # The incidence correspondence of a map into a symmetric power

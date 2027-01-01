@@ -9,6 +9,8 @@ public import TauCeti.LowDimTopology.Heegaard.Flavor.Signed.Grading
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Grading
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Signed.Basic
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Maslov grading of the signed full multi-pointed complex

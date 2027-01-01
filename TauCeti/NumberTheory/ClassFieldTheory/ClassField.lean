@@ -10,6 +10,7 @@ public import Mathlib.FieldTheory.Galois.Infinite
 public import Mathlib.NumberTheory.NumberField.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbelianLayer
+import TauCeti.FieldTheory.Galois.Quotient
 
 /-!
 # The field cut out by an open normal subgroup of the absolute Galois group

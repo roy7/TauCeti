@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Unit
+import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Unit
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Factors
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Unit
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Unit
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Adjacent
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Projective
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.OuterFactors
 
 /-!
 # The terms of a zigzag braid complex applied to a vertex projective

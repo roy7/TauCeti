@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.SquareFunction.Basic
-public import TauCeti.Probability.Martingale.TypeCotype.OnCover
+import TauCeti.Probability.Martingale.SquareFunction.Basic
+import TauCeti.Probability.Martingale.TypeCotype.OnCover
 import TauCeti.Probability.Martingale.Subordination.Simple
+public import TauCeti.Probability.Martingale.TypeCotype
+public import TauCeti.Probability.Martingale.OnCover
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hilbert-valued martingale square-function inequalities

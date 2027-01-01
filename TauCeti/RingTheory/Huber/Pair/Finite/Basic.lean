@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.ModuleTopology.Pair
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
 import TauCeti.RingTheory.Huber.ModuleTopology.NaturallyComplete
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
 
 /-!
 # Finite morphisms of Huber pairs

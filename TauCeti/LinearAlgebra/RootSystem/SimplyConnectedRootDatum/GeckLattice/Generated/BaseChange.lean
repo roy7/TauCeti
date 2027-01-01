@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Generated.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Arbitrary base change of the generated Geck subgroup

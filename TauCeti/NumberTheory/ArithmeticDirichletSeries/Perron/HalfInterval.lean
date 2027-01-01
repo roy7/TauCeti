@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.Dirichlet
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
 import Mathlib.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Endpoint
@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.Harmonic.Bounds
 import TauCeti.NumberTheory.LSeries.Continuity
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.VonMangoldt
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Basic
 
 /-!
 # Truncated Perron bounds on half intervals

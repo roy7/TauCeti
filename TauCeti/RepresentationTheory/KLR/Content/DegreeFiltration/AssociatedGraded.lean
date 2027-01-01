@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Content.DegreeFiltration.Basic
-public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Grading
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.PBW
+import TauCeti.RepresentationTheory.KLR.Content.Restrict.Grading
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.PBW
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Corner
 import TauCeti.Algebra.GradedFunLike
 import TauCeti.RepresentationTheory.KLR.Content.Basis
+public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.AssociatedGraded
+public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The degree associated graded of a fixed-content quiver Hecke algebra

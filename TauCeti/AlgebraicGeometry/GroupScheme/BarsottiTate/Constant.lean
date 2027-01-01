@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.BarsottiTate.Hom
-public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Exact
 public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Rank
 public import TauCeti.Data.ZMod.MulCastHom

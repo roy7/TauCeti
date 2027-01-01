@@ -10,6 +10,8 @@ public import TauCeti.Analysis.InnerProductSpace.Frame.Basic
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of inertia of a symmetric form and the spectrum of its Riesz operator

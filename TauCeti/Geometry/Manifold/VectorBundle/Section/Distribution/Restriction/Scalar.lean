@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.SubtypeVal
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import TauCeti.Geometry.Manifold.ContMDiffMap.SubtypeVal
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ChartFamily
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Restriction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Restriction
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
 
 /-!
 # Scalar tests and preferred charts of an open subset

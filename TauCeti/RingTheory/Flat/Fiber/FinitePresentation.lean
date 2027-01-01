@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.FinitePresentation
 public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
-public import TauCeti.RingTheory.Flat.QuotientRegular
+import TauCeti.RingTheory.Flat.QuotientRegular
 import TauCeti.RingTheory.Extension.Presentation.Models
 import TauCeti.Algebra.TensorProduct.Mul
 import TauCeti.LinearAlgebra.TensorProduct.Tower
@@ -18,6 +18,7 @@ import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.BaseChange
 import TauCeti.RingTheory.Flat.CoefficientDescent
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 import TauCeti.RingTheory.Localization.Ideal
+public import Mathlib.RingTheory.Flat.Basic
 /-!
 # Fibrewise regular equations in flat finitely presented algebras
 

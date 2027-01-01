@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Basic
 
 /-!
 # Hölder sections supported in one chart

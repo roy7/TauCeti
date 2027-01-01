@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.LocallyConstant.Lindelof
-public import TauCeti.Topology.Algebra.Group.Units
-public import TauCeti.Topology.Instances.Matrix
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
+import TauCeti.Topology.LocallyConstant.Lindelof
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
+import TauCeti.Topology.Algebra.Group.Connected
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The stable component group of a separable Banach algebra is countable

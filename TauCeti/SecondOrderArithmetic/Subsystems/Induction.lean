@@ -9,6 +9,7 @@ public import TauCeti.SecondOrderArithmetic.Coding.Pairing
 public import TauCeti.SecondOrderArithmetic.Syntax.Prenex
 import TauCeti.ModelTheory.Semantics
 import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # `Π⁰ₖ` induction, minimization, and `Σ⁰ₖ` bounding in models of `RCA₀`

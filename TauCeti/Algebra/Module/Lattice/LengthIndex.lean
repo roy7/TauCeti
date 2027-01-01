@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.Algebra.Module.Submodule.Commensurable
-public import TauCeti.RingTheory.Length.Determinant
+import TauCeti.RingTheory.Length.Determinant
 import TauCeti.RingTheory.Length.Free
 import TauCeti.RingTheory.Length.Finiteness
 import Mathlib.RingTheory.KrullDimension.PID
@@ -18,6 +18,11 @@ import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 import TauCeti.Order.Interval.Set.OrdConnected
 import TauCeti.RingTheory.LocalRing.CovBy
 import TauCeti.RingTheory.OrderOfVanishing.Basic
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # The length index of two lattices

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.FiniteConvolution
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
-public import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Convolution of irreducible characters

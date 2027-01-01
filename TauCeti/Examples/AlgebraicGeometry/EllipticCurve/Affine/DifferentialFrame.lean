@@ -7,6 +7,11 @@ module
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
 import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Doubling the frame of the invariant differential

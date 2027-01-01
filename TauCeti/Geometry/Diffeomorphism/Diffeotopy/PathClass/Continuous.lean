@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
 public import Mathlib.Topology.Homotopy.Path
 import TauCeti.Topology.Algebra.Group.LocalHom.Lift
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 
 /-!
 # Continuous homotopies between the paths of diffeotopies

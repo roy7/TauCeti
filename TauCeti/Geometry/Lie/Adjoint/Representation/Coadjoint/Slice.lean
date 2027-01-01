@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Subgroup.CartanChart
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.Geometry.Lie.Basic
+public import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Affine slices through a coadjoint orbit

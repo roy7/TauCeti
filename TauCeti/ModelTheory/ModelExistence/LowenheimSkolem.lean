@@ -8,7 +8,7 @@ module
 public import TauCeti.ModelTheory.ModelExistence.AElementary
 public import TauCeti.ModelTheory.Infinitary.FormationClosed
 public import Mathlib.ModelTheory.Substructures
-public import TauCeti.ModelTheory.Substructures.Cardinality
+import TauCeti.ModelTheory.Substructures.Cardinality
 public import Mathlib.SetTheory.Cardinal.Arithmetic
 import Mathlib.Data.Fintype.Order
 

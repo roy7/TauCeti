@@ -9,8 +9,13 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 import TauCeti.Data.Nat.Carry
 import TauCeti.GroupTheory.QuotientGroup.Basic
-import TauCeti.GroupTheory.SpecificGroups.Cyclic.Log
+public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Log
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+public import TauCeti.GroupTheory.GroupAction.Norm
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cohomology of finite cyclic groups with topological coefficients

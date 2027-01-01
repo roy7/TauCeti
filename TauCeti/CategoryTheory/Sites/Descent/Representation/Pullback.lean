@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.AutomorphismGroup.Functoriality
 public import TauCeti.CategoryTheory.Sites.Descent.Representation.Basic
+import TauCeti.CategoryTheory.Sites.Descent.PresheafHomMap
+public import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Pullback of representations along a morphism of the base

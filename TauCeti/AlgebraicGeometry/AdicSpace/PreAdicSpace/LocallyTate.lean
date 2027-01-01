@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Analytic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Open Tate affinoid subspaces and analytic adic spaces

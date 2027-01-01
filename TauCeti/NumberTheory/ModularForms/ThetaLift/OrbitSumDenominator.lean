@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.ThetaLift.ProjectionDenominator
 import TauCeti.Analysis.InnerProductSpace.Projection.FixedSubspace
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Denominators of projections to a line through orbit sums

@@ -6,13 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Velocity
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Regularity
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Topology.Homotopy.AddCircle
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Plane.End.HeightChart.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer planes in a closed manifold

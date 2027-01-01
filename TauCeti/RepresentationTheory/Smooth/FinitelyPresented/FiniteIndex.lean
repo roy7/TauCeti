@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.FinitelyPresented.Exact
+import TauCeti.RepresentationTheory.Smooth.FinitelyPresented.Exact
 import TauCeti.GroupTheory.DoubleCoset.Finite
 import TauCeti.RepresentationTheory.Smooth.CompactInduction.Mackey
 import TauCeti.RingTheory.Artinian.FiniteLength
+public import TauCeti.RepresentationTheory.Smooth.FinitelyPresented
+import TauCeti.RepresentationTheory.Induction.Mackey.Topology
+import TauCeti.RepresentationTheory.FinitelyGenerated
 
 /-!
 # Finite presentation and restriction to an open subgroup of finite index

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TensorProduct.Submodule
+import TauCeti.Algebra.TensorProduct.Submodule
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.RelationBlocks
 public import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import Mathlib.Algebra.Module.Bimodule
 
 /-!
 # Coefficients of the pure relation blocks

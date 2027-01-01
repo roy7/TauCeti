@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.Taylor.Deformation
-public import TauCeti.RingTheory.LambdaRing.Arithmetic.MvPolynomial
-public import TauCeti.RingTheory.LambdaRing.Arithmetic.PerfectlyCovered
+import TauCeti.RingTheory.LambdaRing.Arithmetic.MvPolynomial
+import TauCeti.RingTheory.LambdaRing.Arithmetic.PerfectlyCovered
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Laurent
 public import TauCeti.RingTheory.QCalculus.Framing.Modified.Koszul
 
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Habiro ring of an étale framing and its Koszul complex

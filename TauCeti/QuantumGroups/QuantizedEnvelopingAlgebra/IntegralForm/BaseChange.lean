@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TensorProduct.Subalgebra
+import TauCeti.Algebra.TensorProduct.Subalgebra
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 

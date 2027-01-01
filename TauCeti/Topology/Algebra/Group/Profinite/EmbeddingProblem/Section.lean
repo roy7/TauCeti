@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Sections through pro-`p` kernels

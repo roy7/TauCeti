@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.EndLift
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Restriction
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
 import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The coefficient field of the linearized operator along the pre-glued PSS plane

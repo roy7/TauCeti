@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.ApproximationDomain
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SuccessiveMinima
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Basic properties of successive minima of an approximation domain

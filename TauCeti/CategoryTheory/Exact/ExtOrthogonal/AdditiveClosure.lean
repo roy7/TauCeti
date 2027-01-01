@@ -12,6 +12,7 @@ public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
 import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Duality
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 
 /-!
 # Ext and the additive closure of an object

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
 import TauCeti.CategoryTheory.Localization.Bousfield
 import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+public import Mathlib.CategoryTheory.ObjectProperty.Shift
+public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
 
 /-!
 # Cones of morphisms inverted by a right adjoint

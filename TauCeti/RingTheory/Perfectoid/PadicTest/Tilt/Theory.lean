@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.PadicTest.AlmostDescent.Acyclic
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.ZariskiDescent
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Support
+import TauCeti.RingTheory.Perfectoid.PadicTest.AlmostDescent.Acyclic
+import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.ZariskiDescent
+import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Support
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Coefficients
+public import TauCeti.RingTheory.Perfectoid.PadicTest.AlmostDescent.Cover
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Quotient
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.IdealFamily.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tilted coefficient theory

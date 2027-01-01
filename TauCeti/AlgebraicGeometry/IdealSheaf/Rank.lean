@@ -7,11 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
-public import TauCeti.Algebra.BigOperators.Finprod
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Rank
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.ResidueDegree
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-!
 # Ranks of finite flat closed subschemes

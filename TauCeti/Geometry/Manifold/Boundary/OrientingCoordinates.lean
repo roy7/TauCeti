@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.LocalModels
+import TauCeti.Geometry.Manifold.Boundary.LocalModels
 import all TauCeti.Geometry.Manifold.Boundary.OneDimensional
+public import Mathlib.Geometry.Manifold.Instances.Real
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Compact one-manifolds oriented by local coordinates

@@ -7,7 +7,14 @@ module
 
 import TauCeti.Algebra.DualNumber.Basic
 public import TauCeti.Algebra.DualNumber.Grading
-public import TauCeti.RingTheory.GradedAlgebra.Koszul.Generators
+import TauCeti.RingTheory.GradedAlgebra.Koszul.Generators
+public import TauCeti.RingTheory.GradedAlgebra.Koszul.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A non-Koszul grading on the dual numbers

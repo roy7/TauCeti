@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
-public import TauCeti.Topology.MappingSpace.Sphere.ThreeSphere
-public import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
+import TauCeti.Topology.MappingSpace.Sphere.ThreeSphere
+import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
+public import TauCeti.Topology.PathSpace.Moore.FreeLoop
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The homology of the free loop space of the three-sphere

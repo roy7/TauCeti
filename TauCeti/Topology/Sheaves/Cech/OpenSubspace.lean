@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Category.TopCat.Opens
-public import TauCeti.Topology.Sheaves.Cech.Excision
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.Sheaves.Cech.Excision
+import TauCeti.Topology.Sets.Compacts
+public import TauCeti.Topology.Sheaves.Cech.Supports
+public import TauCeti.Topology.Sheaves.Cech.Functoriality
 
 /-!
 # Čech cohomology with supports on an open subspace

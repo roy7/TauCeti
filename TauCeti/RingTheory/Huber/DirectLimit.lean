@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.Algebra.Colimit.CommonStage
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
 public import TauCeti.RingTheory.Huber.Pair
-public import TauCeti.RingTheory.Huber.Uniform
-public import TauCeti.RingTheory.IntegralClosure.DirectLimit
+import TauCeti.RingTheory.Huber.Uniform
+import TauCeti.RingTheory.IntegralClosure.DirectLimit
 
 import TauCeti.Algebra.Colimit.Ring.Basic
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.RingTheory.Huber.Pair.Uniform
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Directed colimits of Tate pairs

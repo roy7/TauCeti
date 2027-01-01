@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Polynomial.Norm
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Charpoly
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Charpoly
 import TauCeti.Analysis.Polynomial.SupNorm.Basic
 import TauCeti.LinearAlgebra.Charpoly.Trace
 import TauCeti.RepresentationTheory.Continuous.BrauerNesbitt
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Basic
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import Mathlib.RepresentationTheory.Semisimple
 
 /-!
 # Representations attached to a system of polynomials along most Frobenii

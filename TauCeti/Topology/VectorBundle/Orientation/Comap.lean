@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Analysis.Normed.Module.Orientation
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Transporting orientations along fibrewise isomorphisms

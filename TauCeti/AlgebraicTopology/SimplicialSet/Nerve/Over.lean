@@ -7,8 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Comma.Over.Basic
 public import TauCeti.AlgebraicTopology.SimplexCategory.RestrictFront
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 public import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.Pullbacks
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 
 /-!
 # The nerve of an over category

@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.AffineSpace.RelativeNormalCrossings
 import Mathlib.Data.Fintype.CardEmbedding
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Ordered branch tuples of the two coordinate axes

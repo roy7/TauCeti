@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SecondInequality
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The cohomology of the idele classes on subgroups of a Galois group

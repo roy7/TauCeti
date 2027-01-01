@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Jet
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Coordinates
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Coordinates
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
 
 /-!
 # Curvature jets of smooth metric families

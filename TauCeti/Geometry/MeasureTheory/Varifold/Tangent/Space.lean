@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
-public import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Plane
+import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
+import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Plane
 public import TauCeti.Geometry.MeasureTheory.Varifold.Tangent.Basic
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
+public import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Varifold
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Tangent spaces with multiplicity of Euclidean varifolds

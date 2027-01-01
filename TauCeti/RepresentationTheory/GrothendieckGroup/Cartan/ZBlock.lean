@@ -7,12 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import TauCeti.Algebra.Ring.Center
-public import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.LinearAlgebra.End.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
-public import TauCeti.RingTheory.Artinian.FiniteLength
-public import TauCeti.RingTheory.CompositionSeries.Multiplicity
-public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
-public import TauCeti.RingTheory.SimpleModule.CentralAction
+import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.RingTheory.SimpleModule.CentralAction
 
 /-!
 # The central-element block of the Cartan matrix

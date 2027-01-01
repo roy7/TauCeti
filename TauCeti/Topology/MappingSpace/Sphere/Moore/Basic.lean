@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MappingSpace.Sphere.Circle
-public import TauCeti.Topology.MappingSpace.Sphere.FreeLoop
+import TauCeti.Topology.MappingSpace.Sphere.FreeLoop
 public import TauCeti.Topology.MappingSpace.Sphere.Group
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
 public import TauCeti.Topology.PathSpace.Moore.From
 public import TauCeti.Topology.Sphere.Suspension
+public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+public import TauCeti.Topology.MappingSpace.Evaluation
 
 /-!
 # Sphere mapping spaces and Moore path and loop spaces

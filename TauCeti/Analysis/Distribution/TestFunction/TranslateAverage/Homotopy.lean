@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.TranslateAverage.Basic
+import TauCeti.Analysis.Distribution.TestFunction.TranslateAverage.Basic
 public import TauCeti.Analysis.Distribution.Mass.Basic
 public import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
@@ -13,6 +13,7 @@ public import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
+public import TauCeti.Analysis.Calculus.ParametricIntegral.TranslationAverage
 
 /-!
 # Means of translates of test forms and their homotopy operator

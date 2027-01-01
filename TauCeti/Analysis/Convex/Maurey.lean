@@ -5,7 +5,7 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Combination
+import TauCeti.Analysis.Convex.Combination
 public import Mathlib.Analysis.InnerProductSpace.Basic
 import Mathlib.Analysis.Real.Sqrt
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare

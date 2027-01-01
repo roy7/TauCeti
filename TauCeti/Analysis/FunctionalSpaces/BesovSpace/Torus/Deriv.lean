@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus
 import TauCeti.Analysis.Fourier.Torus.Bernstein
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Partial derivatives on periodic Besov spaces

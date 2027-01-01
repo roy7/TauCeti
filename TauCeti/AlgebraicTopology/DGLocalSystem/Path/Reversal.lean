@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.DG.Bimodule.Reversal
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra.Reversal
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The reversal of the chains of Moore paths

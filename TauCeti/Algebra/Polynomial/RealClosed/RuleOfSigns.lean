@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Coeff.SignVariations
-public import TauCeti.Algebra.Polynomial.RuleOfSigns.Parity
-public import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import TauCeti.Algebra.Polynomial.Coeff.SignVariations
+import TauCeti.Algebra.Polynomial.RuleOfSigns.Parity
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+public import Mathlib.Algebra.Polynomial.RuleOfSigns
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Descartes' rule of signs over a real closed field
 

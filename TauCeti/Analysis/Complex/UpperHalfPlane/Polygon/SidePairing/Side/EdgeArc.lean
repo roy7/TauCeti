@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Elliptic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 
 /-!
 # Open-interval parametrization of polygon edges and half-edges

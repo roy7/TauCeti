@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # The two by two transportation problem

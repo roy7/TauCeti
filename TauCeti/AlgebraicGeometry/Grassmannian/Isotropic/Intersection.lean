@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Intersection
-public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
+import TauCeti.AlgebraicGeometry.Grassmannian.Intersection
+import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+public import TauCeti.AlgebraicGeometry.Grassmannian.Points
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Isotropic witnesses to simultaneous intersection bounds

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Bilinear
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 public import Mathlib.RingTheory.Adjoin.Basic
-public import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
+import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 import TauCeti.Algebra.Group.Semiconj
 
 /-!

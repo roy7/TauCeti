@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ProjModel
 
 /-!
 # The `j`-invariant is an invariant of pointed projective Weierstrass models

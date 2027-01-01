@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Tail
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Multiplicative total-degree tensor filtration tails

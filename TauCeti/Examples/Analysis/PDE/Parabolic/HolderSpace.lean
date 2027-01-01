@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.PlaneWave
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeReversal
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.PlaneWave
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeReversal
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
-public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
+import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
 import TauCeti.Analysis.Holder.Algebra
 import TauCeti.Analysis.Holder.Trigonometric
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.PDE.Parabolic.Holder.Examples
 import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The parabolic distance, Hölder seminorms and traces on explicit functions

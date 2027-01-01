@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Drawdown
+import TauCeti.Probability.Process.SkorokhodSpace.Drawdown
 import TauCeti.Examples.Probability.Process.SkorokhodSpace.FirstPassage
 import TauCeti.Examples.Probability.Process.SkorokhodSpace.Reflected
 import Mathlib.NumberTheory.Real.Irrational
+import TauCeti.Probability.Process.SkorokhodSpace.Continuous
+public import TauCeti.Probability.Process.SkorokhodSpace.RunningSup
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Checks: zeros of the drawdown of explicit paths

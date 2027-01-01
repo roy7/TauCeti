@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
 public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Congruence
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.WeightedDiagram
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.WeightedDiagram
 public import TauCeti.RingTheory.PowerSeries.Basic
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.Basic
@@ -19,6 +19,23 @@ import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.Derivation.Ideal
+import TauCeti.Algebra.Lie.Sl2.Principal
+public import TauCeti.Algebra.Lie.AdjointAction.Regular
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.Algebra.Lie.Weights.Borel
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+public import Mathlib.RingTheory.Smooth.Flat
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.Lie.RestrictScalars
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Gauging a connection to its leading coefficient

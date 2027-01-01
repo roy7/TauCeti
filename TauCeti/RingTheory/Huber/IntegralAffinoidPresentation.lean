@@ -7,9 +7,13 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.RingTheory.Huber.Restricted.Adic
+import TauCeti.RingTheory.Huber.Restricted.Adic
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.WeightedEval.Completion
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+public import TauCeti.RingTheory.Huber.Bounded
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Integral presentations of affinoid algebras

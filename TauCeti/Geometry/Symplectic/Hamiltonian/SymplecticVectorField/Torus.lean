@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Torus
 public import TauCeti.Geometry.Manifold.VectorField.Torus
-public import TauCeti.Geometry.Symplectic.Flux.Torus
+import TauCeti.Geometry.Symplectic.Flux.Torus
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SymplecticVectorField
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Torus
+public import TauCeti.Geometry.Symplectic.Flux
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Constant vector fields on a torus are symplectic but not Hamiltonian

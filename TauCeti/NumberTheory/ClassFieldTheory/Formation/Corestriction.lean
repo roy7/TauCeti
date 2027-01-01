@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction between finite normal layers

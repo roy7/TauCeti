@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Presentation.Braided
-public import TauCeti.CategoryTheory.Quotient.Braided.Functor
+import TauCeti.CategoryTheory.Quotient.Braided.Functor
 public import TauCeti.CategoryTheory.Monoidal.Free.TensorSignature.Braided.Interpretation
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 import TauCeti.CategoryTheory.Functor.Basic
+import TauCeti.CategoryTheory.Core
 
 /-!
 # Interpretations of braided presentations

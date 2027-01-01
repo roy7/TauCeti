@@ -5,11 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Tight.Dual
-public import TauCeti.MeasureTheory.Measure.Tight.Reflection
-public import TauCeti.Probability.IndependentSeries.Reflection
+import TauCeti.MeasureTheory.Measure.Tight.Dual
+import TauCeti.MeasureTheory.Measure.Tight.Reflection
+import TauCeti.Probability.IndependentSeries.Reflection
 import Mathlib.Analysis.Normed.Module.Completion
 import TauCeti.MeasureTheory.Measure.Tight.Law
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import Mathlib.Probability.IdentDistrib
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Scalar convergence of symmetric series

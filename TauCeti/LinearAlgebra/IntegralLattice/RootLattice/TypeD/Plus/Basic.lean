@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Index
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.CosetMinimum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Spinor glue lattices `Dₙ⁺`

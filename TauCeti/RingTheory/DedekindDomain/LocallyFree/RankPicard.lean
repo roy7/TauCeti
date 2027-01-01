@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Determinant
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
 public import TauCeti.RingTheory.DedekindDomain.LocallyFree.K0
-public import TauCeti.RingTheory.PicardGroup.ClassGroup
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
+import TauCeti.RingTheory.PicardGroup.ClassGroup
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Invertible
 import TauCeti.RingTheory.DedekindDomain.Steinitz.Determinant
 import TauCeti.RingTheory.FractionalIdeal.Operations
+import TauCeti.RingTheory.DedekindDomain.ModuleDecomposition
+import TauCeti.RingTheory.PicardGroup.RankOne
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The ring structure of projective `K₀` of a Dedekind domain

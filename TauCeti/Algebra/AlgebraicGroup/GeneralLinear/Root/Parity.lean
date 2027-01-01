@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Staircase
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Staircase
 public import TauCeti.Algebra.Order.BigOperators.Dominance
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parity
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
 
 /-!
 # The pairing of the coweights of the general linear group with `2ρ` and their parity

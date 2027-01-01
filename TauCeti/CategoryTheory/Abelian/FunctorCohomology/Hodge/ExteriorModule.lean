@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.CategoryTheory.Elements
 import Mathlib.RingTheory.Localization.Away.Basic
-import TauCeti.CategoryTheory.Elements
+public import TauCeti.CategoryTheory.Elements
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!

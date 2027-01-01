@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SimplyLaced
 public import TauCeti.LinearAlgebra.RootSystem.Symmetrizer
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Symmetrizers of the rational root systems of Dynkin type

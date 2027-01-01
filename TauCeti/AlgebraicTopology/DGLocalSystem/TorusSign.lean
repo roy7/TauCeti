@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.TorusClass
-public import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.Data.ZMod.IntUnitsPower
 
 /-!
 # The torus sign local system on the free loop space

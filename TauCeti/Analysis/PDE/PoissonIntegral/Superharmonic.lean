@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Superharmonic
-public import TauCeti.Analysis.PDE.PoissonIntegral.Ball
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Superharmonic
+import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 public import TauCeti.Analysis.PDE.PoissonIntegral.Rescaled
 import TauCeti.Analysis.InnerProductSpace.Harmonic.MinimumPrinciple
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Data.EReal.Operations
 import TauCeti.MeasureTheory.Integral.Lebesgue.CompactlySupported
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Poisson inequality and the Poisson remainder for superharmonic functions on balls

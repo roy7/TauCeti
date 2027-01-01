@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameMass
-public import TauCeti.NumberTheory.NumberField.Discriminant.Archimedean
+import TauCeti.NumberTheory.NumberField.Discriminant.Archimedean
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # The frame-mass bound at the one-sided prime-sum scales

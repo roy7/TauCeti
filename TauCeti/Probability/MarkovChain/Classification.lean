@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.ClosedClass.Invariance
-public import TauCeti.Probability.MarkovChain.ClosedClass
+import TauCeti.Probability.Kernel.ClosedClass.Invariance
+import TauCeti.Probability.MarkovChain.ClosedClass
 public import TauCeti.Probability.MarkovChain.Invariant
 import TauCeti.MeasureTheory.Integral.Lebesgue.Dirac
 import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.Probability.Kernel.Composition.Power
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Null recurrence, recurrence trichotomy, and finite closed communicating classes

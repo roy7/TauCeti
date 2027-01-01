@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.Lie.SemiDirect.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.CentralQuotient
 public import TauCeti.Algebra.OreExtension.Derivation
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Enveloping algebras of Lie algebras with an adjoined derivation

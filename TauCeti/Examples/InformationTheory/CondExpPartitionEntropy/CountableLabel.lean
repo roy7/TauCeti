@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.CondExpPartitionEntropy.CountableLabel
-public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Basic
+import TauCeti.InformationTheory.CondExpPartitionEntropy.CountableLabel
+import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked examples: conditional entropy given the σ-algebra of a label

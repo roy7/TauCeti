@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Pairing
-public import TauCeti.AlgebraicGeometry.Grassmannian.Smooth
-public import TauCeti.RingTheory.Grassmannian.Dual
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Pairing
+import TauCeti.AlgebraicGeometry.Grassmannian.Smooth
+import TauCeti.RingTheory.Grassmannian.Dual
 
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 import TauCeti.CategoryTheory.Limits.MorphismProperty
+public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Families of quotients paired by an involution

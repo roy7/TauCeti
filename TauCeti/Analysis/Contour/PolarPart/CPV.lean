@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Contour.PolarPart.Decomposition
 public import TauCeti.Analysis.Contour.PwC1ImmersionOn
 public import TauCeti.Analysis.Contour.RegularityConditions
-public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import TauCeti.Analysis.Contour.Winding.Number.Basic
 import TauCeti.Analysis.Contour.HigherOrder.CPV
 import TauCeti.Analysis.Contour.InvSubCPVExistence
 

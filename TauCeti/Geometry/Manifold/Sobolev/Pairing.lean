@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.L2
-public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
-public import TauCeti.Geometry.Manifold.Sobolev.Completion
+import TauCeti.Geometry.Manifold.ContMDiffMap.L2
+import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import TauCeti.Geometry.Manifold.Sobolev.Completion
 public import TauCeti.Geometry.Manifold.Sobolev.L2
 import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
 import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable.Complex

@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Semisimple
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Steinberg.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Steinberg.Basic
 
 import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Semisimple
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Steinberg class function of `GL_{n+1}(k)` and its values

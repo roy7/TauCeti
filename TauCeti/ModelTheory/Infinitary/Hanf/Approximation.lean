@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.EM.Template
-public import TauCeti.SetTheory.Cardinal.Partition.ErdosRado
+import TauCeti.SetTheory.Cardinal.Partition.ErdosRado
 
 import Mathlib.Data.Set.Finite.Lattice
+import TauCeti.SetTheory.Cardinal.Partition.Pigeonhole
+public import Mathlib.SetTheory.Cardinal.Aleph
 
 /-!
 # Approximation of truth assignments by homogeneous sets

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Exact.Bicartesian
 import TauCeti.CategoryTheory.Preadditive.IsIso
+import TauCeti.CategoryTheory.Exact.Biproduct
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Gluing a pullback of a deflation with a pushout of an inflation

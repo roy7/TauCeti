@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Cocharacter
-public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Basic
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Finite
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 
 /-!
 # Cocharacter lattices of tori

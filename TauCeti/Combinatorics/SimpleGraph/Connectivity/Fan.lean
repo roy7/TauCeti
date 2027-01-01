@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
 import TauCeti.Combinatorics.SimpleGraph.Paths
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The fan lemma

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.LazardInvariant
-public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Analytic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Semialgebraic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Map
+import TauCeti.Geometry.RealAlgebraic.LazardInvariant
+import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Analytic
+import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Semialgebraic
+import TauCeti.Geometry.RealAlgebraic.Stack.Map
 public import TauCeti.RingTheory.MvPolynomial.Lazard.Reindex
+public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
+import TauCeti.Analysis.Analytic.Submanifold.Transport
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Lifting cylindrical decompositions by Lazard delineations

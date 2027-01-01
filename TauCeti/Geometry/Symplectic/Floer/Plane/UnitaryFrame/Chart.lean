@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.CylindricalEnds
-public import TauCeti.Geometry.Symplectic.Floer.Plane.End.HeightChart
-public import TauCeti.Geometry.Symplectic.Floer.Plane.UnitaryFrame
+import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.CylindricalEnds
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.HeightChart
+import TauCeti.Geometry.Symplectic.Floer.Plane.UnitaryFrame
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.LinearFamily
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Plane.End.HeightChart.Basic
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Frame.Chart
+public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary exponential charts along a PSS plane with bounded coefficients

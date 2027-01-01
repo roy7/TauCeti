@@ -9,6 +9,58 @@ public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Coinvariants
 public import TauCeti.LinearAlgebra.RootSystem.DualAction
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Levi.Basic
 public import TauCeti.RepresentationTheory.Smooth.Averaging
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Conjugation
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Levi.Basic
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Combinatorics
+import TauCeti.RepresentationTheory.Coset
+import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Length
+import TauCeti.Algebra.Module.Submodule.GroupAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Data.Setoid.Basic
+import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Dimension.RankNullity
+import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
 
 /-!
 # The Kottwitz homomorphism of a standard Levi subgroup

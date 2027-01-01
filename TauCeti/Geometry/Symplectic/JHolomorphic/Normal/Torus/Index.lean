@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicOneForm.B
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Density
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.LinearAlgebra.Complex.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Regularity
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The index of the normal operator of a torus

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Algebra.Ring.Periodic
-public import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
+import TauCeti.Algebra.Ring.Periodic
+import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
+public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
 
 /-!
 # Fourier identities for subgroups and character annihilators

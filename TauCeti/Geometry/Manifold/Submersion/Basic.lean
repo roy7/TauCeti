@@ -18,6 +18,8 @@ import TauCeti.Topology.Maps.LocalSections
 -- Access the body of `Manifold.IsSubmersionOfComplement`, which Mathlib does not expose, to supply
 -- its missing pointwise characterization.
 import all Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Submersions: pointwise characterization, derivative and local sections

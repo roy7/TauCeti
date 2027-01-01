@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Subtraction
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Flat
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Subtraction
+import TauCeti.AlgebraicGeometry.IdealSheaf.Flat
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Monoid
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Colon
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Residual relative effective Cartier divisors

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.NumberTheory.Padics.Factorial
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.NumberTheory.Padics.Factorial
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Factorial bounds without a normalization of the prime norm

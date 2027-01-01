@@ -5,11 +5,12 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Data.Matrix.OccCount
+import TauCeti.Data.Matrix.OccCount
 public import TauCeti.Data.SignType.Lagrange
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.LinearAlgebra.Matrix.SemiringInverse
 import Mathlib.Algebra.BigOperators.Ring.Finset
+public import TauCeti.Data.Fintype.Fiber.Basic
 
 /-! # Finite sign determination
 

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.ChaosMoments
-public import TauCeti.Probability.IndependentSeries.UnitExpSquare
+import TauCeti.Probability.IndependentSeries.ChaosMoments
+import TauCeti.Probability.IndependentSeries.UnitExpSquare
 import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential square integrability of Rademacher series

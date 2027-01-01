@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Homotopy
-public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Adjoin
+import TauCeti.Algebra.Homology.DG.Algebra.Hom.Adjoin
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
-public import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.TensorProduct
+import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.TensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy from a free algebra on closed generators

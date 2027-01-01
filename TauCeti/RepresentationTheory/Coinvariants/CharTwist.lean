@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # The coinvariant kernel of a character twist

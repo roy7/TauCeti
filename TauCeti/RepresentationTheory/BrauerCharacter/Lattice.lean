@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.RepresentationTheory.AsModule.Projective
 import TauCeti.RepresentationTheory.AsModule.Projective.Character
 import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.LinearAlgebra.Eigenspace.Split
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Brauer characters of reductions of lattices

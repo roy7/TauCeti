@@ -9,6 +9,8 @@ public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Basic
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Matrix
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Unitization
 import TauCeti.Analysis.Normed.Algebra.Unitization.Continuity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Amenable traces and unitization

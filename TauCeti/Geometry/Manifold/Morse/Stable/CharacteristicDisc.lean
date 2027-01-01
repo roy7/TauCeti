@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Cell.Map
 public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
-public import TauCeti.Geometry.Manifold.Morse.Stable.Frame
+import TauCeti.Geometry.Manifold.Morse.Stable.Frame
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The unstable manifold just below its critical point is the cell of a Morse chart

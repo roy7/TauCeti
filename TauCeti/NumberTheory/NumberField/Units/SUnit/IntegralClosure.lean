@@ -16,6 +16,8 @@ import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.DedekindDomain.SInteger.Localization
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 import TauCeti.RingTheory.Localization.FiniteDimensional
+import TauCeti.GroupTheory.Finiteness
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Units of the integral closure of `R[1/s]`

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Eulerian.LastExit
-public import TauCeti.Combinatorics.Network.Eulerian.Criterion
+import TauCeti.Combinatorics.Network.Eulerian.LastExit
+import TauCeti.Combinatorics.Network.Eulerian.Criterion
 import Mathlib.Data.Nat.Find
+public import TauCeti.Combinatorics.Network.OutgoingArrows
+public import TauCeti.Combinatorics.Network.Eulerian.Basic
+public import TauCeti.Combinatorics.Digraph.Arborescence
 
 /-!
 # Reconstruction from ordered outgoing arrows

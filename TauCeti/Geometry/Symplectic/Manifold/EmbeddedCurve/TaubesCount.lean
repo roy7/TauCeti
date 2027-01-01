@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.IncidenceSign
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Weight
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Index
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Taubes's weighted count of embedded curves through points

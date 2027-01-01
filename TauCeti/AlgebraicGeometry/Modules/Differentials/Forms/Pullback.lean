@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
 public import Mathlib.RepresentationTheory.Basic

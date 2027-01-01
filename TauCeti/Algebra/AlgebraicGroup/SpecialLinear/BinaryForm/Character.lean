@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Coroot
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.StandardComodule
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Character
-public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Weight
+import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Weight
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Exact
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.MvPolynomial
 
 /-!
 # Torus weights and formal characters of binary forms

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.Ideal.Quotient.LocalHom
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Jacobson.Polynomial
 import TauCeti.RingTheory.RootsOfUnity.PPower
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Adic closeness of roots of unity

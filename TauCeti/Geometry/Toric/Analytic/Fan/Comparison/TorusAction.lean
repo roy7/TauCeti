@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.TorusAction.Basic
-public import TauCeti.Geometry.Toric.Analytic.Cone.TorusAction.Coaction
+import TauCeti.Geometry.Toric.Analytic.Cone.TorusAction.Coaction
 public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
 public import TauCeti.Geometry.Toric.Analytic.Fan.Character
-public import TauCeti.Geometry.Toric.Analytic.Fan.Compact
+import TauCeti.Geometry.Toric.Analytic.Fan.Compact
 public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Manifold
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Torus
-public import TauCeti.Geometry.Toric.Analytic.Fan.TorusAction.Holomorphic
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Torus
+import TauCeti.Geometry.Toric.Analytic.Fan.TorusAction.Holomorphic
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Naturality
+public import TauCeti.Geometry.Toric.Analytic.Torus.Manifold
+import TauCeti.Geometry.Toric.Analytic.Cone.Orbit.Face
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Torus action and character naturality of the algebraic–analytic toric comparison

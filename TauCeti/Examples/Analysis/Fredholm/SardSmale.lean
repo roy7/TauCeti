@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.SardSmale
-public import TauCeti.Examples.Analysis.Calculus.Sard
+import TauCeti.Analysis.Fredholm.SardSmale
+import TauCeti.Examples.Analysis.Calculus.Sard
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Checks of the Sard–Smale theorem

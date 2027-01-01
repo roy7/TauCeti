@@ -9,8 +9,17 @@ public import Mathlib.CategoryTheory.Limits.FintypeCat
 public import Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts
 public import Mathlib.CategoryTheory.Limits.Types.Coproducts
 public import Mathlib.SetTheory.Cardinal.NatCard
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Core
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Core
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for the path components of the classifying space of a core

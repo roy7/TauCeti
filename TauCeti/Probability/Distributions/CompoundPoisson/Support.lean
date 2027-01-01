@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
-public import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
+import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
 public import Mathlib.Topology.Algebra.Monoid
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Support of compound Poisson laws

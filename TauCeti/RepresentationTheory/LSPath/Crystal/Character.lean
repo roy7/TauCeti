@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Crystal.WeylDenominator
+import TauCeti.RepresentationTheory.Crystal.WeylDenominator
 public import TauCeti.RepresentationTheory.LSPath.Crystal.Normal
-public import TauCeti.RepresentationTheory.LSPath.WallHit
+import TauCeti.RepresentationTheory.LSPath.WallHit
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.RepresentationTheory.LSPath.SimpleRootString
+public import TauCeti.RepresentationTheory.Crystal.Character
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Integral
 
 /-!
 # Littelmann's character formula for path crystals

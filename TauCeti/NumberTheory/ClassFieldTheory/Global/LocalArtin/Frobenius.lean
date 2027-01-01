@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
 import TauCeti.GroupTheory.Abelianization.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.Frobenius
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The global Artin symbol of a prime idele is arithmetic Frobenius

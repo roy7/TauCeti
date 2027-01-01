@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
 public import TauCeti.CategoryTheory.Monoidal.SumOfUnits
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
 
 /-!
 # Finite comodules with trivial coaction and sums of units

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
-public import TauCeti.Topology.LocallyConstant.CompactSupport.MapCoeff
+import TauCeti.Topology.LocallyConstant.CompactSupport.MapCoeff
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Change of coefficients for Hecke algebras

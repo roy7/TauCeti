@@ -7,6 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.ProdStdSimplex
 public import TauCeti.AlgebraicTopology.SimplexCategory.JoinVertex
+import TauCeti.AlgebraicTopology.SimplexCategory.Basic
 
 /-!
 # The collapses `Δ[1] ⊗ Δ[n] ⟶ Δ[n + 1]`

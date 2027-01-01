@@ -12,6 +12,8 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Data.SignType.Parity
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RankOne
 import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.OfReal
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The parity of the Conley–Zehnder index

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Transport
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Transport
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reduction of the Cauchy–Riemann index to line bundles

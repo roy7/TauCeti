@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.LineGraph.Bipartite
-public import TauCeti.Combinatorics.SimpleGraph.LineGraph.Clique
+import TauCeti.Combinatorics.SimpleGraph.LineGraph.Clique
 public import TauCeti.Combinatorics.SimpleGraph.Perfect.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Coloring.Edge.Basic
 import TauCeti.Combinatorics.Graph.Matching.EdgeColoring
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Line graphs of bipartite graphs are perfect

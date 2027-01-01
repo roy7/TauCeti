@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.CompoundPoisson.Support
-public import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Distributions.CompoundPoisson.Support
+import TauCeti.Probability.Quantile.Map
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
+import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
 
 /-!
 # Endpoints of compound Poisson quantiles

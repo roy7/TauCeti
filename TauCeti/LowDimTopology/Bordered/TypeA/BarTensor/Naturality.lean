@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.BarResolution.Functoriality
 public import TauCeti.LowDimTopology.Bordered.TypeA.BarTensor
 public import TauCeti.LowDimTopology.Bordered.TypeA.Interchange
+import TauCeti.LowDimTopology.Bordered.TypeA.Composition
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Naturality of the comparison of the box and bar tensor products

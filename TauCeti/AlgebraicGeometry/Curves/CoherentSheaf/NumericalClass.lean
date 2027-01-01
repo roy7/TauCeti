@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.Degree
-public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.GenericRank
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.GenericRank
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The numerical class on the category of coherent sheaves on a curve

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Hodge.SelfDuality
 public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
+import TauCeti.Geometry.Hodge.Tate.Twist
+import TauCeti.Geometry.Hodge.HodgeForm
 
 /-!
 # The scaled dual form polarizes the dual Hodge structure

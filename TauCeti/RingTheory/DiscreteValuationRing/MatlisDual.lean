@@ -9,8 +9,11 @@ public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 public import TauCeti.LinearAlgebra.Matrix.RowLattice
-public import TauCeti.RingTheory.DiscreteValuationRing.Length
-public import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+import TauCeti.RingTheory.DiscreteValuationRing.Length
+import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+import TauCeti.LinearAlgebra.Pi.Orthogonal
+import TauCeti.RingTheory.Length
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
 
 /-!
 # Matlis duality over a discrete valuation ring and lengths of orthogonals in `(K/O)ⁿ`

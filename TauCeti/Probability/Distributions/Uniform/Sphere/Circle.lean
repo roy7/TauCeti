@@ -11,6 +11,9 @@ public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
 
 import Mathlib.Analysis.Complex.Isometry
 public import Mathlib.MeasureTheory.Group.Circle
+import TauCeti.Geometry.Sphere.Circle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Uniform angles and uniform planar directions

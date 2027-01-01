@@ -7,8 +7,11 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Irreducible representations and commutative subgroups of finite index

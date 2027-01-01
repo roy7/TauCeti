@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.LevelSet.FDeriv
 import TauCeti.Analysis.Sobolev.WeakDeriv.Truncation
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The positive part of the identity of the line

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Euclidean.Incenter.Basic
-public import TauCeti.Geometry.Euclidean.Altitude
+import TauCeti.Geometry.Euclidean.Altitude
 import Mathlib.Analysis.Convex.Topology
 
 /-!

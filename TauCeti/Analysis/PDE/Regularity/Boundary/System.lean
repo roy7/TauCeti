@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.System
-public import TauCeti.Analysis.PDE.Regularity.CurvedBoundary
+import TauCeti.Analysis.PDE.EnergyForm.System
+import TauCeti.Analysis.PDE.Regularity.CurvedBoundary
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.PDE.Regularity.FlatBoundary
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `H²` regularity up to the boundary for weakly coupled elliptic systems

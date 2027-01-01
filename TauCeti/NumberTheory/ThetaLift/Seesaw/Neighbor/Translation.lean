@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Residue.OverN
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Residue.OverN
 public import TauCeti.NumberTheory.ThetaLift.Seesaw.Neighbor.Lattice
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.ResidueOverN
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # The residue translation of a pair of edges

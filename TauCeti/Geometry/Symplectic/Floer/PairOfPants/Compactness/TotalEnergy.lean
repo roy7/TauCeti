@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Chart
-public import TauCeti.Geometry.Symplectic.Floer.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Offset
+import TauCeti.Geometry.Symplectic.Floer.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Offset
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Geometry.Symplectic.Floer.Compactness.LowerSemicontinuity
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.MovingEnds.Tota
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
 import TauCeti.Geometry.Symplectic.Floer.Rotation
 import TauCeti.Order.Filter.AtTopBot.Cluster
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import TauCeti.Analysis.Complex.ThricePuncturedSphere.Exchange
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The total energy of a broken Floer pair of pants

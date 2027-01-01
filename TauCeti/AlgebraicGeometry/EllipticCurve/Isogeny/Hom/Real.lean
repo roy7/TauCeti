@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RealPeriod
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Complex
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
 
 /-!
 # Cokernels of isogenies on real points

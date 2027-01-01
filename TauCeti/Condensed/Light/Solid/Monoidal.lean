@@ -12,7 +12,8 @@ public import TauCeti.Condensed.Light.Solid.Reflection
 
 import TauCeti.CategoryTheory.Localization.Monoidal.Closed
 import TauCeti.CategoryTheory.Localization.Monoidal.Unique
-import TauCeti.Condensed.Light.Solid.Discrete
+public import TauCeti.Condensed.Light.Solid.Discrete
+public import TauCeti.CategoryTheory.Localization.Bousfield
 
 /-!
 # Closed symmetric monoidal reflection of light solid modules

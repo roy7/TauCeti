@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
 public import TauCeti.CategoryTheory.GrothendieckGroup.QuasiIso.Basic
 import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
 import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+public import TauCeti.Algebra.Homology.Bifunctor.Basic
 
 /-!
 # Tensor products and `K₀` of complexes modulo quasi-isomorphisms

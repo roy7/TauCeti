@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.JointEigenvalueSearch.Refinement
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Eigenrow
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Searching for modular central-character rows

@@ -7,8 +7,10 @@ module
 
 
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
-public import TauCeti.RepresentationTheory.Continuous.OneParameter.Smooth
+import TauCeti.RepresentationTheory.Continuous.OneParameter.Smooth
 import Mathlib.Analysis.Calculus.Deriv.Shift
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector
+public import TauCeti.Geometry.Manifold.Algebra.TypeTags
 
 /-!
 # Smooth orbit derivatives along one-parameter subgroups

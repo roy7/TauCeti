@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.Deriv.PositivePart
 import TauCeti.Analysis.Calculus.IteratedDeriv.Within
 import TauCeti.Analysis.Spline.Cubic.Holladay
 import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.Order.Fin.Basic
 
 /-!
 # Existence and uniqueness of interpolating cubic splines

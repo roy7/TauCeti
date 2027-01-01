@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Divisor.Automorphism
-public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 public import TauCeti.FieldTheory.FunctionField.Idele.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
+public import TauCeti.Topology.Algebra.RestrictedProduct.Diagonal
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Exponents
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Smith support and determinant divisors in local frames

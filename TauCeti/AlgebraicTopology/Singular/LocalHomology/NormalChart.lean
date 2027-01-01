@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
-public import TauCeti.AlgebraicTopology.Singular.Excision
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 public import TauCeti.Topology.OpenPartialHomeomorph.Ball
 
 /-!

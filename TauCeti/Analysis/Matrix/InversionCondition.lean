@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.CStarAlgebra.InversionCondition
+import TauCeti.Analysis.CStarAlgebra.InversionCondition
+public import TauCeti.Analysis.Calculus.FDeriv.RelativeCondition
+public import TauCeti.Analysis.Normed.Ring.StableSequence
 
 /-!
 # The condition number of matrix inversion

@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 public import Mathlib.GroupTheory.GroupExtension.Basic
 import Mathlib.Tactic.Group
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The dynamic Levi decomposition as a semidirect product

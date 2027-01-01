@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.LineParahoric.Basic
-public import TauCeti.RepresentationTheory.HeckeOperator.Adjoint
+import TauCeti.RepresentationTheory.HeckeOperator.Adjoint
 public import TauCeti.RepresentationTheory.RelativeNorm
 import TauCeti.RepresentationTheory.HeckeOperator.Retraction
+public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+import TauCeti.GroupTheory.Coset.Card
 
 /-!
 # The Hecke relation for the stabiliser of a line

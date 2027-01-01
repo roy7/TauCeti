@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Analysis.Complex.RiemannSurface.Cohomology.Bergman.Cochains
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.Bergman.Lifting
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.Bergman.Lifting
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 
 /-!

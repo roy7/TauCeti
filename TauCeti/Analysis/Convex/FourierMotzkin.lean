@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.Order.Field.Pi
 public import Mathlib.Basic.Finite.Sum
 public import Mathlib.Data.Finset.Max
-public import TauCeti.Algebra.Order.Field.Basic
+import TauCeti.Algebra.Order.Field.Basic
 import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.Order.Ring.Defs
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # Elimination of one ordered-field variable

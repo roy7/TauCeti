@@ -6,9 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.Algebra.Category.Ring.Colimits
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Descent
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finitely presented sheaves over filtered colimits of rings

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Basic
 public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Clifford group's action on the commutant

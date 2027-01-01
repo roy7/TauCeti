@@ -14,6 +14,8 @@ import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.Topology.VectorBundle.GrassmannBundle.LinearEquiv
 import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Push-forward of varifolds on Grassmann bundles

@@ -5,7 +5,8 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Analysis.Contour.NullHomologous
+import TauCeti.Analysis.Contour.NullHomologous
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # Scaling invariance for contour winding numbers

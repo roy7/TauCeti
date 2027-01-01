@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Pseudomeasure
 public import TauCeti.NumberTheory.Padics.Measure.Smoothing.Numerator
-public import TauCeti.NumberTheory.Padics.Measure.Units.Pseudomeasure
+import TauCeti.NumberTheory.Padics.Measure.Units.Pseudomeasure
 public import Mathlib.NumberTheory.LSeries.HurwitzZetaValues
+public import TauCeti.NumberTheory.Padics.Measure.Units.Moments
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Kubota–Leopoldt zeta pseudo-measure

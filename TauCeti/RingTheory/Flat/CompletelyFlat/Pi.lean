@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Flat.CompletelyFlat
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Pi
 import TauCeti.RingTheory.Flat.Pi
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Complete flatness of a finite product of modules

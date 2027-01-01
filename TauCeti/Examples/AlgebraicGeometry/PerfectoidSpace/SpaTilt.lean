@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PerfectoidSpace.SpaTilt
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
+import TauCeti.AlgebraicGeometry.PerfectoidSpace.SpaTilt
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
+import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
 public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.RingTheory.Valuation.Continuous.Valued
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Valuation.Continuous.Valued
+import TauCeti.NumberTheory.Padics.Complex.Basic
+public import TauCeti.RingTheory.Huber.Completion.Basic
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Field.Instances
+public import TauCeti.Topology.Algebra.UniformRing
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the tilting map on adic spectra

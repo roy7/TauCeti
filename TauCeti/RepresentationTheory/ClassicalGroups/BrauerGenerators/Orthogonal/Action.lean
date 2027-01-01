@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BrauerAlgebra.Generation
+import TauCeti.Algebra.BrauerAlgebra.Generation
 public import TauCeti.Combinatorics.Brauer.Labelling
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.TensorPower
+public import TauCeti.Algebra.BrauerAlgebra.Basic
 
 /-!
 # The Brauer algebra acting on a tensor power of `Rⁿ`

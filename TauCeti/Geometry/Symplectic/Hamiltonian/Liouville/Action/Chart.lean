@@ -8,6 +8,14 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Angle
 import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.IsotropicSection
 import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Neighborhood
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local action-angle coordinates near a regular Liouville torus

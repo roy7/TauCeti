@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Affine
+import TauCeti.NumberTheory.ModularForms.QExpansion.Affine
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Laurent expansions of level raises

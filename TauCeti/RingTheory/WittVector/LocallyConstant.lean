@@ -8,12 +8,13 @@ module
 public import Mathlib.RingTheory.WittVector.Complete
 public import TauCeti.Algebra.Regular.SMul
 public import TauCeti.RingTheory.WittVector.PadicInt
-public import TauCeti.Topology.LocallyConstant.CharP
+import TauCeti.Topology.LocallyConstant.CharP
 
 import TauCeti.RingTheory.WittVector.Defs
-import TauCeti.RingTheory.WittVector.MapEquiv
+public import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Units
 import TauCeti.Topology.LocallyConstant.Basic
+public import Mathlib.Topology.LocallyConstant.Algebra
 
 /-!
 # Witt vectors of locally constant functions to a perfect ring

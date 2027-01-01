@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
 -- Expose that `UpperHalfSpace E` is the open subset `upperHalfSpaceOpens E` and that its metric
 -- is the restricted Euclidean metric `euclideanMetric` rescaled by `t⁻²`.
 import all TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Laplacian of the height in the upper half-space

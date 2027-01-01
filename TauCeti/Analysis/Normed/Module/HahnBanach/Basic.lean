@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.HahnBanach
 public import TauCeti.Analysis.Normed.Lp.Basic
-public import TauCeti.Analysis.Normed.Module.Seminorm.Basic
+import TauCeti.Analysis.Normed.Module.Seminorm.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Interpolation
 
 /-!

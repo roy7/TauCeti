@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
-public import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
 
 import TauCeti.Algebra.Homology.Additive
 

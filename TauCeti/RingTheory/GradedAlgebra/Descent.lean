@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 public import TauCeti.RingTheory.Flat.EffectiveDescent
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
 public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
+import TauCeti.Algebra.GradedFunLike
 
 /-!
 # Effective descent for graded algebras

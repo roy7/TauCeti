@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Hecke operators on coinduced representations

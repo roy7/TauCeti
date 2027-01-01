@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Fiber
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Fiber
 public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.MultiplicativeType
 public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Hom
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.Sites.Hypercover.Zero.IsMonHom
+public import TauCeti.AlgebraicGeometry.Fibers.Equality
 
 /-!
 # Rigidity of homomorphisms between groups of multiplicative type

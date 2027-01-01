@@ -9,9 +9,10 @@ public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import Mathlib.Probability.BorelCantelli
 public import Mathlib.Probability.IdentDistrib
 public import Mathlib.Probability.Independence.InfinitePi
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Independence.ConvolutionPower
 import TauCeti.Probability.Independence.Basic
 import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # Arrival times and counts of an ordinary renewal process

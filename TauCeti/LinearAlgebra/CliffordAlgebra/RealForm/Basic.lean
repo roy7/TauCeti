@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Equivs
 public import TauCeti.Data.Fin.Sum
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 public import TauCeti.LinearAlgebra.QuadraticForm.Prod
 public import TauCeti.LinearAlgebra.QuadraticForm.Real
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Quaternion.Split
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # The real Clifford algebras `Cliff(p, q)` and the base entries of the Bott table

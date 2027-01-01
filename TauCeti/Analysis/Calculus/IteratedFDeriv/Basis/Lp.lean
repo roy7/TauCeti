@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Basis.Basic
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basis.Basic
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Topology.Instances.RealVectorSpace
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Postcomposition
 import TauCeti.Analysis.Normed.Module.FiniteDimension.Coord
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # `Lᵖ` norms of the iterated derivatives of a map and of its coordinates in a basis

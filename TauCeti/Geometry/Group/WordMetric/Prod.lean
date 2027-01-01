@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Group.WordMetric.Space
 public import TauCeti.Topology.MetricSpace.Coarse.Embedding
 import TauCeti.Algebra.Group.Subgroup.Closure
+import TauCeti.Geometry.Group.WordMetric.Basic
 
 /-!
 # Word metrics on products of groups

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Convergence
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Convergence
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Exponential convergence of the ends of a Floer pair of pants

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 public import Mathlib.Algebra.Module.Projective
 -- Private: `QuadraticMap.exists_isometry_comp_eq_id_of_projective` proves
 -- `CliffordAlgebra.instProjective`.
@@ -28,6 +28,8 @@ import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 -- Private: `LinearMap.BilinMap.toQuadraticMap_surjective` writes `-Q` as the quadratic form of a
 -- bilinear form.
 import Mathlib.LinearAlgebra.QuadraticForm.Basis
+import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 
 /-!
 # Freeness and dimension of a Clifford algebra

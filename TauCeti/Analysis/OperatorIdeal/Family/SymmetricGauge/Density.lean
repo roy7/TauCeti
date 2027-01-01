@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Carrier
+import TauCeti.Analysis.OperatorIdeal.Family.Carrier
 public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge
 import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Density of finite-rank operators in symmetrically normed ideals

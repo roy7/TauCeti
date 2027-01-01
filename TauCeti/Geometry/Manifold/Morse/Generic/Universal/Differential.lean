@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.SmoothEvaluation
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
-public import TauCeti.Geometry.Manifold.Morse.Generic.Universal.Linearization
-public import TauCeti.Geometry.Manifold.Morse.Linearization
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.SmoothEvaluation
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.Morse.Generic.Universal.Linearization
+import TauCeti.Geometry.Manifold.Morse.Linearization
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Parametric
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Banach
+import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Covector
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The universal differential

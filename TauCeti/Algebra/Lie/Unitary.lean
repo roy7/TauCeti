@@ -16,7 +16,7 @@ public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Algebra.Lie.Coadjoint
 public import TauCeti.Algebra.Lie.SkewAdjoint.Star
 public import TauCeti.Algebra.Star.SelfAdjoint
-public import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.LinearAlgebra.Complex.Module
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import TauCeti.Algebra.Star.SelfAdjoint.BaseChange

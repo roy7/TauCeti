@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Symmetric.Standard
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import Mathlib.Algebra.Field.ZMod
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # The two-dimensional simple representation of A₃ over 𝔽₂

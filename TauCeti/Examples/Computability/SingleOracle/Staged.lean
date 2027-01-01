@@ -8,6 +8,11 @@ module
 import TauCeti.Computability.SingleOracle.Staged.Basic
 import TauCeti.Computability.SingleOracle.Staged.Search
 import TauCeti.Computability.Staged.Partial.Race
+import TauCeti.Computability.SingleOracle.Stage.Relative
+import TauCeti.Computability.Staged.Race.Relative
+import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # Examples of staged oracle computations

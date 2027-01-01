@@ -13,6 +13,8 @@ import TauCeti.Combinatorics.NonintersectingPaths.Binomial.Hankel
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 
 /-!
 # Hodge–Riemann relations for a truncated polynomial algebra in two variables

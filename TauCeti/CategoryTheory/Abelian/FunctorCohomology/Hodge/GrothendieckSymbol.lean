@@ -8,13 +8,14 @@ module
 public import TauCeti.Algebra.Category.CommAlgCat.AffineSpace
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Basic
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
-public import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.CategoryTheory.Subfunctor.Basic
 import TauCeti.Algebra.Category.Grp.Adjunctions
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.UniversalPoints
 import TauCeti.LinearAlgebra.Alternating.IdealCongruence
 import TauCeti.LinearAlgebra.Matrix.Determinant.DotProductMinor
 import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 
 /-!
 # Grothendieck's symbol `[dT/T]` in Hodge cohomology

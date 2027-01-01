@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.KTheory.Basic
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
 public import Mathlib.Topology.Homotopy.Contractible
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
+public import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Pullback on topological `K⁰` and homotopy invariance

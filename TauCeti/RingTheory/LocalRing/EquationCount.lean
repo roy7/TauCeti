@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.TensorProduct.Lift
 import Mathlib.RingTheory.Derivation.ToSquareZero
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The number of equations from tangent and obstruction spaces

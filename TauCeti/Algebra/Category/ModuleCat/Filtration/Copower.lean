@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Category.ModuleCat.Length
+import TauCeti.Algebra.Category.ModuleCat.Length
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Copower
 import TauCeti.Algebra.Category.ModuleCat.Copower
 import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
 import TauCeti.CategoryTheory.Abelian.Fitting
 import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Semiperfect
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.FiniteLength
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Copower flags on finite-length modules

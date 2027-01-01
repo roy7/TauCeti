@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.LineBundle.Theta.Isomorphism
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.DensePoints
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.WeilPairing
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.Valuation.Integral
 
 /-!
 # Objects of a theta family modelled on theta tori

@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cofinal
 public import TauCeti.Topology.Sheaves.Cech.Colimit
 import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Topology.Sheaves.Cech.Basic
 
 /-!
 # Čech cohomology from arbitrary small covers, and finite covers of compact spaces

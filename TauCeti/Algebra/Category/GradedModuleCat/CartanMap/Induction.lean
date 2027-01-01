@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.LinearMap.Range
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
+import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Induction
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.HomCoordinate
 import TauCeti.CategoryTheory.Adjunction.Linear

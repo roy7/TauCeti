@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.SplitWeyl
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Unipotent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugation of the Bessel unipotent group by a diagonal isometry

@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.PotentialGoodReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.SplitMultiplicative
 import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Quadratic
+import TauCeti.FieldTheory.Galois.SquareRoot.Character
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The reduction of a quadratic twist of a split multiplicative curve

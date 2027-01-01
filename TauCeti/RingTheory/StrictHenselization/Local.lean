@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.StrictHenselization.Algebra
 public import Mathlib.RingTheory.LocalRing.RingHom.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Units and local-ring structure of the strict-henselization colimit

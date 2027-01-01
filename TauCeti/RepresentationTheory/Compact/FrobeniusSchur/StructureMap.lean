@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.InvariantForm
-public import TauCeti.RepresentationTheory.InvariantForm.StructureMap
+import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.InvariantForm
+import TauCeti.RepresentationTheory.InvariantForm.StructureMap
 import TauCeti.RepresentationTheory.Continuous.Unitary.InvariantForm
+public import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.Basic
+public import TauCeti.RepresentationTheory.QuaternionicStructure
+public import TauCeti.RepresentationTheory.RealForm
 
 /-!
 # The Frobenius-Schur indicator as a structure map, for a compact group

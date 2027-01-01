@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple
+import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple
 public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Restrict
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.LocallyConvex.Transpose

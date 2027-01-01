@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.Orthogonal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hodge projectors defined over `ℚ`

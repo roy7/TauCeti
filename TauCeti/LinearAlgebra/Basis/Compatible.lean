@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.LinearAlgebra.StdBasis
+public import Mathlib.LinearAlgebra.StdBasis
 public import TauCeti.Order.ModularLattice.Compatible
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.Basic
-import Mathlib.Algebra.DirectSum.Module
+public import Mathlib.Algebra.DirectSum.Module
 
 /-!
 # Compatible families of subspaces and adapted bases

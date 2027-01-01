@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A11D7E6
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A1TwentyFour
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A2Twelfth
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.D4Six.Glue
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Isotropic
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A11D7E6
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A1TwentyFour
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A2Twelfth
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.D4Six.Glue
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Isotropic
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Table
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Orders, Lagrangian property and glue minima of the rootful rank-24 glue subgroups

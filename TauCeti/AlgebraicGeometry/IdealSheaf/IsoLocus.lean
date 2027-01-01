@@ -12,7 +12,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.IsoLocus
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 
 /-!
 # Closed subschemes over the iso locus of a morphism

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
-public import TauCeti.Analysis.Sobolev.Cylinder.Morrey
+import TauCeti.Analysis.Sobolev.Cylinder.Morrey
 public import TauCeti.Analysis.Sobolev.Strip.W1p
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Topology.ContinuousMap.Bounded.Normed
+public import TauCeti.Analysis.Sobolev.Cylinder
 
 /-!
 # The Sobolev spaces `W^{1,p}` of the cylinder and their Sobolev embedding for `p > 2`

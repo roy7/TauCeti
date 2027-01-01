@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Derivation.BaseChange
 public import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Basic
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Derivations of the rational divided power pre-envelope

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.Basic
-public import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.Charpoly
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunctions.ClassFunction
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Characteristic polynomials of representations with rational matrix coefficients

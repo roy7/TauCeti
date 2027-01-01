@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Algebra.Rat
 public import Mathlib.Data.Matrix.Basis
-public import TauCeti.RingTheory.Isocrystal.Monodromy.Transport
+import TauCeti.RingTheory.Isocrystal.Monodromy.Transport
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.ZMod.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for monodromy transport

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Fiber
-public import TauCeti.AlgebraicGeometry.Morphisms.Integral.ClosedPoints
+import TauCeti.AlgebraicGeometry.Morphisms.Integral.ClosedPoints
+public import Mathlib.AlgebraicGeometry.Morphisms.Integral
 
 /-!
 # Closed points of fibres integral over the residue field

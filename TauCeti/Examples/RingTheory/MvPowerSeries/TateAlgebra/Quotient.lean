@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
-public import TauCeti.RingTheory.Huber.Restricted.BoundedLift
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+import TauCeti.RingTheory.Huber.Restricted.BoundedLift
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
 public import TauCeti.Topology.MetricSpace.Ultra.Prod
 
 import Mathlib.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Quotient
+public import TauCeti.Analysis.Normed.Ring.Quotient.Basic
+public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+public import TauCeti.Analysis.Normed.Group.Quotient
+public import Mathlib.Analysis.Normed.Ring.WithAbs
+public import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sharpness and instantiations of restricted-series quotient and lifting theorems

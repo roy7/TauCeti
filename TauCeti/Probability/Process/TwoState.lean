@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Restart.Exponential
+import TauCeti.Probability.Renewal.Restart.Exponential
 public import TauCeti.LinearAlgebra.Matrix.TwoStateGenerator
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Analysis.Matrix.Exponential.StochasticSemigroup
@@ -14,6 +14,11 @@ import Mathlib.Analysis.Calculus.TangentCone.Real
 import TauCeti.Analysis.Calculus.Deriv.Slope
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Probability.Renewal.Exponential.Basic
+public import TauCeti.Probability.Renewal.Restart.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.Probability.Distributions.Exponential
+import TauCeti.Probability.HasLaw
 
 /-!
 # The two-state Markov chain built from exponential holding times

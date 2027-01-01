@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.MapCoeff
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.MapCoeff
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.AlmostComplexType
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.AlmostComplexType
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The `(p,q)` type of wedge products of smooth forms on an almost complex manifold

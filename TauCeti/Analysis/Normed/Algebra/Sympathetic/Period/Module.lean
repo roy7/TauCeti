@@ -21,6 +21,11 @@ import TauCeti.Analysis.Normed.Algebra.Sympathetic.Perfectoid.Base
 import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.Ideal.Extended
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The period Vector Space of a module over `B_dR⁺(C)`

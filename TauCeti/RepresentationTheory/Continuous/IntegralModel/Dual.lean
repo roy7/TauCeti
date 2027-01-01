@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Dual.Lattice
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Dual integral models

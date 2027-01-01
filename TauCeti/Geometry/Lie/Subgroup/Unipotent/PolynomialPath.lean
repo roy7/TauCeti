@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Matrix.Flow
+import TauCeti.Analysis.Polynomial.Matrix.Flow
 import TauCeti.Geometry.Lie.Subgroup.Units
 import Mathlib.Analysis.Matrix.Normed
 import TauCeti.Topology.Algebra.Group.Connected
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+import TauCeti.Analysis.Polynomial.Matrix.Basic
+public import TauCeti.Analysis.Polynomial.Path
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Polynomial paths in a connected unipotent subgroup

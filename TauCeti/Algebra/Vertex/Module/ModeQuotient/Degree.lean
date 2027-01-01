@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Vertex.FieldDegree
 public import TauCeti.Algebra.DirectSum.Component
 
 import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Degrees on the mode quotient

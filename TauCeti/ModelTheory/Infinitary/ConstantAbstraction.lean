@@ -7,10 +7,10 @@ module
 
 public import TauCeti.ModelTheory.Infinitary.ConstantSupport
 public import TauCeti.ModelTheory.Infinitary.FreeVarSupport
-public import TauCeti.ModelTheory.Infinitary.Semantics
-public import TauCeti.ModelTheory.Infinitary.Symbols
-public import TauCeti.ModelTheory.LanguageMap
-public import TauCeti.ModelTheory.Syntax
+import TauCeti.ModelTheory.Infinitary.Semantics
+import TauCeti.ModelTheory.Infinitary.Symbols
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Abstracting constants in infinitary formulas

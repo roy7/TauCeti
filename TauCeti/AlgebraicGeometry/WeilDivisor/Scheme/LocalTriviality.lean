@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalTriviality
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Invertible
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalTriviality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Invertible
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LocallyPrincipal
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Line bundles from locally principal Weil divisors

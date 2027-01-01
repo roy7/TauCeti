@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ParabolicAction
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.DyadicDiagonal
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ParabolicAction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.DyadicDiagonal
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.AdelicVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Levi and radical elements of a complete splitting

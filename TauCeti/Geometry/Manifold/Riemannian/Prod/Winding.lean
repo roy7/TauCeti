@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Circle.Length
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Length
+import TauCeti.Geometry.Manifold.Riemannian.Circle.Length
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Length
+public import TauCeti.Geometry.Manifold.Riemannian.Circle.Basic
+public import TauCeti.Topology.Circle.FreeLoop
 
 /-!
 # Winding bounds for product loops

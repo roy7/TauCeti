@@ -14,6 +14,12 @@ import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
 import TauCeti.RepresentationTheory.Spin.Irreducible
 import TauCeti.RepresentationTheory.Spin.Polarization.Exists
 import TauCeti.RingTheory.Semisimple.SimpleArtinian
+import TauCeti.RepresentationTheory.Spin.OddStructure
+import TauCeti.RepresentationTheory.Spin.Structure
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The spinor representations of the group of signed monomials

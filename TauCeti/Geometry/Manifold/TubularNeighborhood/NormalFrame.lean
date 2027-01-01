@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Local frames of the Euclidean normal bundle

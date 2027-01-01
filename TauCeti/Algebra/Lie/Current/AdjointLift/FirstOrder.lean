@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.FirstOrderPoint
-public import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
+import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
 public import TauCeti.Algebra.Lie.Current.OrderQuotient.Adjoint
-public import TauCeti.Algebra.Lie.Derivation.FirstOrder
+import TauCeti.Algebra.Lie.Derivation.FirstOrder
+public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The derivative of the action of the loop group

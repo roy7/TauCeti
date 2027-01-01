@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Right
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment maps for the converted right action

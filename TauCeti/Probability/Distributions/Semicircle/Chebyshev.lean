@@ -13,6 +13,7 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Series.Dilated
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Orthogonality
 import TauCeti.Probability.Distributions.Semicircle.PDF
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Chebyshev polynomials are orthonormal for the semicircle law

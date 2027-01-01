@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
-public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.Decent
+import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
+import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.Decent
 public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.Representable
 public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.PointCentralizer
 import TauCeti.Algebra.AlgebraicGroup.Smooth.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.DecentPoint.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The algebraic `σ`-centralizer of a point over `Breve E`

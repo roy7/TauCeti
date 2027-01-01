@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.IntersectionForm
-public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import TauCeti.Geometry.Manifold.Orientation.AddCircle
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Cohomology
 import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
 import TauCeti.Geometry.Sphere.Circle
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The de Rham intersection form of `(ℝ / pℤ) × Y`

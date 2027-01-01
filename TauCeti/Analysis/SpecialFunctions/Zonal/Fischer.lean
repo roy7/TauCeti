@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Fischer
+import TauCeti.Analysis.MvPolynomial.Fischer
 public import TauCeti.Analysis.SpecialFunctions.Zonal.Harmonic
+public import TauCeti.RingTheory.MvPolynomial.JetPairing.Fischer.Basic
 
 /-!
 # Zonal harmonics and the Fischer pairing

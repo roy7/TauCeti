@@ -7,8 +7,10 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 public import TauCeti.Data.Matrix.Scaling.Basic
-public import TauCeti.InformationTheory.KullbackLeibler.Basic
-public import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
+import TauCeti.InformationTheory.KullbackLeibler.Basic
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # Relative entropy on a finite measurable space

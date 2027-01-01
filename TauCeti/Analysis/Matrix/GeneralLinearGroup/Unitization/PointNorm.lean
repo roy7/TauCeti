@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.Countable
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.Countable
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
 import TauCeti.Topology.Algebra.PointwiseTopology.StarAlgHom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Point-norm limits of star homomorphisms on `K₁`

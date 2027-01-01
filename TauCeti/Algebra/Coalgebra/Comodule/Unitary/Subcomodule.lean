@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Adjoint
+import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Adjoint
 public import TauCeti.Algebra.Coalgebra.Subcomodule.InnerProduct
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
+import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.Matrix
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry.Matrix
+public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
 
 /-!
 # Subcomodules of finite unitary comodules

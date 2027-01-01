@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Topology.Order.Compact
-public import TauCeti.Algebra.Order.AsymptoticSpectrum.Duality
+import TauCeti.Algebra.Order.AsymptoticSpectrum.Duality
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.SpecificLimits.NatPowLe
 import TauCeti.Analysis.Subadditive
+public import TauCeti.Algebra.Order.AsymptoticSpectrum.Spectrum
+public import TauCeti.Algebra.Order.AsymptoticSpectrum.AsymptoticPreorder
 
 /-!
 # Rank, subrank and their asymptotic versions

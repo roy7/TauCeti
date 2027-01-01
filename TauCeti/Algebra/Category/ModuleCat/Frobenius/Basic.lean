@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Module.Injective.Frobenius
-public import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.Algebra.Module.Injective.Frobenius
+import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Exact.Frobenius
+public import TauCeti.Algebra.Algebra.Frobenius.Basic
 
 /-!
 # All modules over a Frobenius algebra form a Frobenius category

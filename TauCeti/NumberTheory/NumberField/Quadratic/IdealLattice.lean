@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.Algebra.Module.ZLattice.Complex
+import TauCeti.Algebra.Module.ZLattice.Complex
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.RingTheory.ClassGroup.Basic
+public import Mathlib.RingTheory.ClassGroup.Basic
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
+import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Area of imaginary quadratic ideal lattices

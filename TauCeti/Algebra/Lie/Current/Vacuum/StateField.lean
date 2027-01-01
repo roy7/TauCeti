@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Vacuum.Mode.Lift
+import TauCeti.Algebra.Lie.Current.Vacuum.Mode.Lift
 public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
 import TauCeti.Algebra.Lie.Current.ResidueProduct
 import TauCeti.Algebra.Vertex.Dong

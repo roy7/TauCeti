@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Spectrum.Interval.SineBasis
+import TauCeti.Analysis.PDE.Spectrum.Interval.SineBasis
 public import TauCeti.Analysis.PDE.Spectrum.Mixed.MinMax
 import TauCeti.Analysis.PDE.Spectrum.CompleteFamily
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+public import TauCeti.Analysis.PDE.IntervalDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Neumann and mixed eigenvalues of `-Δ` on an interval, listed by min–max

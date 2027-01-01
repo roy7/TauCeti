@@ -7,11 +7,14 @@ module
 
 public import TauCeti.FieldTheory.Galois.Abelian.PrimarySubfield
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
+import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
 import TauCeti.Algebra.Group.PowMonoidHom
 import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.Embeddings
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Primary layers of ray class fields

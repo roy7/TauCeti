@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Topology
+import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Topology
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import TauCeti.Geometry.Diffeomorphism.Topology
+public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Diffeomorphisms of the disc fixing its boundary, and Watanabe's theorem

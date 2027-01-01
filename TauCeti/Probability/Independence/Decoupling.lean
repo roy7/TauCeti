@@ -17,6 +17,7 @@ import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Logic.Equiv.BitFlip
 import TauCeti.MeasureTheory.Constructions.Pi.SwapCoords
 import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # Convex decoupling of off-diagonal order-two chaos

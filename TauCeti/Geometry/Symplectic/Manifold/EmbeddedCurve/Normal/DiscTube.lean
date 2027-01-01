@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
 import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Normal.Embedding
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic normal discs around an embedded pseudoholomorphic curve

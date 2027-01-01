@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Classification
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Basic
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Basic
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Basic
 
 /-!
 # Classification of topological branched covers by permutation triples

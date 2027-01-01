@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Action
+import TauCeti.Probability.Distributions.Uniform.Action
 public import Mathlib.Data.Set.PowersetCard
 import Mathlib.GroupTheory.GroupAction.SubMulAction.Combination
 import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Uniform subsets and injective tuples from random permutations

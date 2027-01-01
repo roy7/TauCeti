@@ -11,11 +11,16 @@ public import Mathlib.CategoryTheory.Category.Cat
 public import Mathlib.CategoryTheory.InducedCategory
 public import Mathlib.CategoryTheory.IsoCat
 public import Mathlib.CategoryTheory.Profunctor.Bicategory
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Iso
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Iso
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.TightBicat
-public import TauCeti.CategoryTheory.Profunctor.Center
+import TauCeti.CategoryTheory.Profunctor.Center
 public import TauCeti.CategoryTheory.Profunctor.Framed
+import TauCeti.CategoryTheory.Profunctor.Comp
+import TauCeti.CategoryTheory.Center.Basic
+public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+public import Mathlib.CategoryTheory.SingleObj
+public import Mathlib.GroupTheory.Submonoid.Center
 
 /-!
 # The pseudo double category of profunctors

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral exponentials on product lattices

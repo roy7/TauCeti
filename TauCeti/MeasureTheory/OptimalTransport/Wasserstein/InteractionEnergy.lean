@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PotentialEnergy
-public import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Moments.Variance
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Convex.Strong
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interaction energy and its displacement convexity

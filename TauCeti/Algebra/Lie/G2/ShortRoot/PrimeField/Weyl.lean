@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Weyl
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # Simple Weyl representatives in the characteristic-three G₂ carrier

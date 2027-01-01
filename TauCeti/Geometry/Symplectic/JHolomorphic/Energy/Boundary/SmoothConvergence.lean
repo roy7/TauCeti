@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Convergence
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Convergence
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.Calculus.TangentCone.Basic
@@ -14,6 +14,12 @@ import TauCeti.Analysis.Complex.CauchyRiemann.Weak.HalfPlane
 import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Analysis.Sobolev.Local.HalfPlane
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Smooth convergence up to the boundary away from bubbling points

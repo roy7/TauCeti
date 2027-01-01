@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
-public import TauCeti.Topology.VectorBundle.Thom.Attachment.Single
+import TauCeti.Topology.VectorBundle.Thom.Attachment.Single
 import Mathlib.Logic.Equiv.Fin.Basic
 import TauCeti.AlgebraicTopology.Cohomology.Triple
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.Topology.VectorBundle.Attachment
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Attaching finite families of disc bundles and Thom-pair decompositions

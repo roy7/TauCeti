@@ -9,6 +9,7 @@ public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Separating closed subgroups by finite characters

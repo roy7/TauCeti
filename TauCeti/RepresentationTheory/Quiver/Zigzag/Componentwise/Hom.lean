@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Trace
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Trace
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Projective
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Trace
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
 
 /-!
 # Shifted projective homomorphisms and the componentwise trace

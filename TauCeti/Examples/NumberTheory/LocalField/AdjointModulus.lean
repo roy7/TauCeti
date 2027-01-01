@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
-public import TauCeti.NumberTheory.LocalField.AdjointModulus.ModularCharacter
-public import TauCeti.NumberTheory.LocalField.AdjointModulus.UpperTriangular
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.NumberTheory.LocalField.AdjointModulus.ModularCharacter
+import TauCeti.NumberTheory.LocalField.AdjointModulus.UpperTriangular
 public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.LocalField.Uniformizer
+import TauCeti.NumberTheory.LocalField.Uniformizer
 public import TauCeti.RingTheory.LaurentSeries.LocalField
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Derived
+public import TauCeti.NumberTheory.LocalField.AdjointModulus.Basic
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+public import TauCeti.NumberTheory.LocalField.Topology
+public import TauCeti.RingTheory.Huber.LaurentSeries
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+public import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Examples of the adjoint modulus over a local field

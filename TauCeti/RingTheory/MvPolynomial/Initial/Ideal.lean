@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Initial.Weight
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Weight-initial ideals

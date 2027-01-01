@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.DiskSphere
-public import TauCeti.AlgebraicTopology.Singular.RelativeHomeomorphism
-public import TauCeti.Topology.Homotopy.Attach
-public import TauCeti.Topology.Maps.IsClosedEmbedding
+import TauCeti.AlgebraicTopology.Singular.DiskSphere
+import TauCeti.AlgebraicTopology.Singular.RelativeHomeomorphism
+import TauCeti.Topology.Homotopy.Attach
+import TauCeti.Topology.Maps.IsClosedEmbedding
 import TauCeti.AlgebraicTopology.Disk.RadialPush
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import TauCeti.AlgebraicTopology.Disk
 
 /-!
 # Relative homology of an attachment

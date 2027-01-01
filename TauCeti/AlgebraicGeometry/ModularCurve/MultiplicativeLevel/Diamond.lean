@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Pointed.Units
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Weierstrass.Level
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Diamonds on weak arithmetic modular forms

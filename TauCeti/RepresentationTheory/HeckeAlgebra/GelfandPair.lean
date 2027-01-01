@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Subgroup.BiInvariant
-public import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
+import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
+public import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
+public import TauCeti.Algebra.MonoidAlgebra.FiniteConvolution
 
 /-!
 # Finite Gelfand pairs

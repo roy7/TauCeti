@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.WeilDeligne.Rescale
+import TauCeti.RepresentationTheory.WeilDeligne.Rescale
 
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RepresentationTheory.WeilDeligne.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Checks for rescaling the monodromy

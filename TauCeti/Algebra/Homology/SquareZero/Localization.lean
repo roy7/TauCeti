@@ -7,6 +7,10 @@ module
 
 public import Mathlib.Algebra.Module.LocalizedModule.Basic
 public import TauCeti.Algebra.Homology.SquareZero
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homology commutes with localization

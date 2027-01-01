@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.Topology.TowerCoordinates
+import TauCeti.NumberTheory.Padics.Measure.Topology.TowerCoordinates
 public import TauCeti.NumberTheory.Padics.Measure.UnitCoordinates
+import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.Basic
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weak topology in finite unit coordinates

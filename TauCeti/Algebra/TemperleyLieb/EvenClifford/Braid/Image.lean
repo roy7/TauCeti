@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.MonomialGroup.Even
 -- for a basis monomial crossing a generator, are used only inside proofs.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The order of the braid image in the even Clifford model at `δ = √2`

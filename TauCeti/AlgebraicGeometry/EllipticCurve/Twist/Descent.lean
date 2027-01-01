@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Twist.Cocycle
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Galois
 import TauCeti.FieldTheory.GaloisCohomology.AdditiveHilbert90
 import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Effective descent for Weierstrass equations

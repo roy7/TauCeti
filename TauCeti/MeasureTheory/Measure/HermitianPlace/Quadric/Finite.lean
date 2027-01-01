@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
 import TauCeti.Data.Matrix.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The chart of a quadric at a finite place

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
 
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.DoubleCoset.Normalizer
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Conjugating a double-coset slash sum

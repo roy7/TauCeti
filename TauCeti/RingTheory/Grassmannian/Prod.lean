@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Prod
-public import TauCeti.LinearAlgebra.TensorProduct.Prod
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.RingTheory.Grassmannian.Basic
+public import Mathlib.RingTheory.Grassmannian
+public import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # Direct sums of points of Grassmannians

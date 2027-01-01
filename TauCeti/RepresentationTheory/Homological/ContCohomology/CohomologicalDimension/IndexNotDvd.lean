@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Annihilation
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ClosedSubgroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Restriction
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Annihilation
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Restriction
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cohomological dimension and subgroups of index prime to `p`

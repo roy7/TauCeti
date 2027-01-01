@@ -11,9 +11,10 @@ public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.Kernels
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 import Mathlib.CategoryTheory.Abelian.Refinements
 import TauCeti.CategoryTheory.Exact.KernelCokernelPair
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Weak Serre subcategories, five-term exact sequences and closed classes

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bochner.Basic
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bochner.Basic
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 public import TauCeti.Data.ENNReal.InterpolatedExponent
 public import TauCeti.Probability.RandomSums.Duality
 public import TauCeti.Probability.RandomSums.FirstChaos.Truncation
 import TauCeti.Probability.RandomSums.FirstChaos.Product.Truncation
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Range
 import TauCeti.Topology.Algebra.Module.Equiv.Submodule
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Complex interpolation of closed spans of coefficient sums

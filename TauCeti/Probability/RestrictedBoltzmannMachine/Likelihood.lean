@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.RestrictedBoltzmannMachine.Laws
-public import TauCeti.Statistics.ExponentialFamily.LogPartition
+import TauCeti.Statistics.ExponentialFamily.LogPartition
 
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+public import TauCeti.Statistics.ExponentialFamily.Basic
 
 /-!
 # The visible log-likelihood of a restricted Boltzmann machine

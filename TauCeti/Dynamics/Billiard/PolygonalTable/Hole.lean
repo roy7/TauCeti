@@ -9,6 +9,8 @@ public import TauCeti.Dynamics.Billiard.PolygonalTable.InteriorAngle
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Topology.Frontier
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The outer boundary, the holes and the angle sum of a polygonal billiard table

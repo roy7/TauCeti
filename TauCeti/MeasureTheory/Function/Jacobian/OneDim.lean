@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.JacobianOneDim
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
@@ -20,6 +20,7 @@ import TauCeti.Analysis.Calculus.Deriv.InjOn
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.MeasureTheory.Function.LusinN.Basic
 
 /-!
 # Change of variables on an interval with a nonvanishing derivative

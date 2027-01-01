@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Principa
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.LocallyFiniteSum
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocallyFiniteSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The properly supported part of a pseudodifferential operator between bundles

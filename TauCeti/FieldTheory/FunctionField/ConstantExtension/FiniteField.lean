@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Data.Nat.GCD
 import TauCeti.FieldTheory.Finite.Minpoly.BaseChange
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.ResidueField
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Places in a constant field extension over a finite field

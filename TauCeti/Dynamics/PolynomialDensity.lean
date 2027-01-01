@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Matrix.Basic
-public import TauCeti.Dynamics.ClosedOrbitReturns
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Analysis.Polynomial.Matrix.Basic
+import TauCeti.Dynamics.ClosedOrbitReturns
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
 import Mathlib.Topology.Algebra.MvPolynomial
 import TauCeti.Analysis.Polynomial.Recurrence
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import TauCeti.Analysis.Polynomial.Path
+public import Mathlib.Dynamics.OmegaLimit
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Polynomial identities on stabilizers

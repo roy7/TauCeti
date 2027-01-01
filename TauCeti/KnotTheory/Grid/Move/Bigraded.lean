@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Invariance
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.Invariance
 public import TauCeti.KnotTheory.Grid.Move.Unknot
-public import TauCeti.KnotTheory.Grid.SmallGrid.Unblocked
+import TauCeti.KnotTheory.Grid.SmallGrid.Unblocked
 import TauCeti.KnotTheory.Grid.Unknot.Rectangle
+public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Knot
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.NonTorsion
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The bigraded `GH⁻` piece-`finrank` invariant of grid knots

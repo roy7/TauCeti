@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Coalgebra.CoassocSimps
-public import TauCeti.Algebra.Coalgebra.Convolution
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 import TauCeti.Algebra.Coalgebra.Contraction
 

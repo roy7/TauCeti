@@ -15,6 +15,7 @@ import TauCeti.RepresentationTheory.Irreducible.SemisimpleRestriction
 import TauCeti.RepresentationTheory.Smooth.CompactInduction.Mackey
 import TauCeti.RepresentationTheory.Smooth.Schur
 import TauCeti.RepresentationTheory.Smooth.Semisimple
+import TauCeti.RepresentationTheory.Induction.Mackey.Topology
 
 /-!
 # Irreducibility of compactly induced representations

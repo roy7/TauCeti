@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Value
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.ReducedSigma
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.ReducedSigma
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Addition
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Klein forms of complex lattices

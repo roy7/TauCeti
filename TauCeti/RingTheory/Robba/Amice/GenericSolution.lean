@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Derivation.GenericSolution.Bounded
 public import TauCeti.RingTheory.Robba.Amice.Derivative
 import Mathlib.Data.Nat.Factorial.BigOperators
+public import TauCeti.Analysis.Normed.Ring.WithAbs
 
 /-!
 # Generic solutions over the Amice field

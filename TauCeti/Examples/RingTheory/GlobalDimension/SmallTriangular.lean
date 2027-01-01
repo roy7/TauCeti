@@ -14,6 +14,8 @@ import TauCeti.RingTheory.DedekindDomain.Basic
 import TauCeti.RingTheory.GlobalDimension.Noetherian
 import TauCeti.RingTheory.Idempotents.Projective
 import TauCeti.RingTheory.Ideal.Span.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Tests: Small's triangular ring

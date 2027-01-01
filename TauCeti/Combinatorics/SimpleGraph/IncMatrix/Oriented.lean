@@ -8,12 +8,13 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Basic
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.Basis
+import TauCeti.Combinatorics.Graph.Serre.Cycle.Basis
 public import TauCeti.Combinatorics.SimpleGraph.Dart.Matrix
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
 import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.LinearAlgebra.Matrix.Rank
+public import TauCeti.Combinatorics.Graph.Serre.Cycle.Basic
 
 /-!
 # The oriented incidence matrix of a simple graph

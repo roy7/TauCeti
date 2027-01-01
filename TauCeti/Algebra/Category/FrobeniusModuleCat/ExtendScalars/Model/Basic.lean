@@ -8,7 +8,9 @@ module
 public import Mathlib.CategoryTheory.Core
 public import Mathlib.CategoryTheory.PUnit
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Subcategory
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
+import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Coherence
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
 
 /-!
 # Models of linearized Frobenius modules along scalar extension

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Permutation.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Permutation.Basic
 import TauCeti.RepresentationTheory.Induction.Permutation
-public import TauCeti.RepresentationTheory.Rep.Kernel
+import TauCeti.RepresentationTheory.Rep.Kernel
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
+import TauCeti.RepresentationTheory.OfMulAction
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Permutation resolutions that are surjective on invariants

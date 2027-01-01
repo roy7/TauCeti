@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Basic
-public import TauCeti.RingTheory.TwoSidedIdeal.BaseChange
+import TauCeti.RingTheory.TwoSidedIdeal.BaseChange
 
 /-!
 # Changing the commutative ground ring of a relative quadratic presentation

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Basic
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Hexagon
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Hexagon
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Kronecker.BlockDiagonal
 

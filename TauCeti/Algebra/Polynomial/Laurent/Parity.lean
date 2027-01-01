@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.MonoidAlgebra.Grading
 public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Algebra.MonoidAlgebra.Grading
+public import Mathlib.Algebra.Polynomial.Laurent
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The parity grading of Laurent polynomials

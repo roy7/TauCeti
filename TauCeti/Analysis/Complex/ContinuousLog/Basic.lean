@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Analysis.SpecialFunctions.Complex.Log
 public import Mathlib.Topology.Connected.LocallyPathConnected
-public import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Analysis.Normed.Module.FilledHull
 import Mathlib.Analysis.Complex.BranchLogRoot
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Convex.PathConnected
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Convex.SimplyConnected
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Topology.Connected.TotallyDisconnected
 import Mathlib.Topology.DiscreteSubset
+public import TauCeti.Topology.FilledHull
 
 /-!
 # Continuous logarithms on a set, and the Borsuk map of two points

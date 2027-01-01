@@ -8,11 +8,13 @@ module
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Analysis.Convex.Contractible
 public import TauCeti.Analysis.Matrix.Cayley
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Basic
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Basic
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
-public import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
+import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.LinearAlgebra.TotallyReal.Lagrangian
+import Mathlib.Analysis.SpecialFunctions.Complex.Arctan
+public import TauCeti.LinearAlgebra.Matrix.Signature
 
 /-!
 # The localization axiom for the Maslov index of paths

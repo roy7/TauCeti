@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.Content.Grading
-public import TauCeti.RepresentationTheory.KLR.Restrict.Grading
+import TauCeti.RepresentationTheory.KLR.Restrict.Grading
 import Mathlib.Algebra.Module.Submodule.Equiv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees under restriction of fixed-content KLR algebras

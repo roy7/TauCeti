@@ -12,7 +12,7 @@ public import Mathlib.Topology.Connected.LocallyPathConnected
 public import Mathlib.Topology.IsLocalHomeomorph
 public import Mathlib.Topology.LocalAtTarget
 public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
-public import TauCeti.Topology.SeparatedMap
+import TauCeti.Topology.SeparatedMap
 
 import Mathlib.Data.Set.Card.Arithmetic
 

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Local frames of a tensor product trivialization

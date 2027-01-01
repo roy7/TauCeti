@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
-public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Interpolation
+import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Interpolation
+import TauCeti.Analysis.Holder.Interpolation
 
 /-!
 # Interpolation and absorption in order-two parabolic Hölder spaces

@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Subdisc
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.RingTheory.Valuation.LtAddSubgroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Points of the closed unit disc attached to decreasing sequences of discs

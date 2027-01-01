@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
+import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
 public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
-public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
+import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
 import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Functor
 import TauCeti.Algebra.Homology.DerivedCategory.Separating
 import TauCeti.CategoryTheory.Triangulated.Compact.Localization
+public import Mathlib.CategoryTheory.Triangulated.Generators
+public import Mathlib.Algebra.Homology.DerivedCategory.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # Compact projective objects in the derived category

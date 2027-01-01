@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Isometry
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Isometry
 public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage
 public import TauCeti.NumberTheory.Padics.MahlerBasis.Pi
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Basis
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Triangular
+import TauCeti.Topology.Algebra.InfiniteSum.Nonarchimedean
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bilinear
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Amice's theorem in several variables

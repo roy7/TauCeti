@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.CompositionSeries.Basic
 public import TauCeti.GroupTheory.GroupAction.FixedPoints
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Correspondence
 import TauCeti.GroupTheory.Solvable.Composition.Series
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Glauberman's correspondence along a composition series

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
 public import TauCeti.Geometry.Symplectic.Floer.Plane.End.Loops
+public import TauCeti.Topology.Homotopy.OfPath
+import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cap classes of planes and cylinders with convergent ends

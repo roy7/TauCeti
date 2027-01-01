@@ -10,7 +10,7 @@ public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Finite
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
 public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
-import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.LinearAlgebra.TensorProduct.Basis
 
 /-!
 # Comodules over a finite coalgebra as modules over its convolution dual

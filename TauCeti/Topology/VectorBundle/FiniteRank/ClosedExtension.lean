@@ -10,6 +10,7 @@ public import Mathlib.Topology.Compactness.Paracompact
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
 
 import TauCeti.Topology.VectorBundle.Extension
+import TauCeti.Topology.VectorBundle.Hom
 
 /-!
 # Extending morphisms of constant-rank bundles from a closed subspace

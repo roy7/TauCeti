@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Action.TwoSided.Coherence
 import all TauCeti.CategoryTheory.Monoidal.Action.TwoSided.Basic
 public import Mathlib.CategoryTheory.Monoidal.Action.Basic
-public import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.CategoryTheory.Linear.FunctorCategory
 import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
 
 /-!

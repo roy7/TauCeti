@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
-public import TauCeti.CategoryTheory.Aut.Conjugation
-public import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.CategoryTheory.Endomorphism
+public import Mathlib.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # Transport of automorphisms along local isomorphisms

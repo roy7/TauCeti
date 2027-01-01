@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
-public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Group
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Group
 public import TauCeti.NumberTheory.Modular.Generators
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Triangle.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Triangle.Group
+import TauCeti.NumberTheory.Modular.Relations
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
 
 /-!
 # The level-one modular group as the triangle group `Δ(3, 2, ∞)`

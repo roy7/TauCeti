@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.GraphAutomorphism
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Killing
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Killing
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.Presentation
 public import TauCeti.Algebra.Lie.Presentation.Serre.Automorphism
-public import TauCeti.Algebra.Lie.Presentation.Serre.Injective
-public import TauCeti.Algebra.Lie.Subalgebra.LieSpan
-public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.SimplyLaced
+import TauCeti.Algebra.Lie.Presentation.Serre.Injective
+import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.SimplyLaced
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generation
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.CartanBasis
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The type-D Serre presentation of the split orthogonal Lie algebra

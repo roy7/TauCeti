@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Derivation
-public import TauCeti.Algebra.Lie.UniversalEnveloping.SemiDirect
+import TauCeti.Algebra.Lie.UniversalEnveloping.SemiDirect
+public import TauCeti.Algebra.OreExtension.Derivation
+public import TauCeti.Algebra.Lie.SemiDirect.Basic
 
 /-!
 # The extended affine algebra and its level enveloping algebras

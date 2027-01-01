@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Vortex.EquationMap
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.FieldTopology
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Topology
 import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The continuous gauge action on the framed vortex fields and its Hausdorff quotient

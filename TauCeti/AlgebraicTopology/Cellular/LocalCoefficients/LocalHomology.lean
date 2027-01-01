@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
 public import TauCeti.AlgebraicTopology.Cellular.LocalDegree
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
-public import TauCeti.AlgebraicTopology.Singular.Twisted.DiskSphere
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
+import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
+import TauCeti.AlgebraicTopology.Singular.Twisted.DiskSphere
+public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
 
 /-!
 # Cellular chains with local coefficients in local homology at the centres of the cells

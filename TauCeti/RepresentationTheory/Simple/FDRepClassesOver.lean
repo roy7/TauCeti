@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.LiesOver
 public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The isomorphism classes of the simple representations lying over a constituent

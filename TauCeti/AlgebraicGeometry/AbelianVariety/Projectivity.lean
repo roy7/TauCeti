@@ -6,8 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Basic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.AffineCoverProjectivity
-public import TauCeti.AlgebraicGeometry.LineBundle.Cube.Translation
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.AffineCoverProjectivity
+import TauCeti.AlgebraicGeometry.LineBundle.Cube.Translation
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
 import TauCeti.AlgebraicGeometry.Descent.Ample
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.AffineComplement
@@ -20,6 +20,11 @@ import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.Topology.JacobsonSpace
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Projectivity of abelian varieties

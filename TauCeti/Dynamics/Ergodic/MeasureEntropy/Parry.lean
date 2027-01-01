@@ -7,13 +7,18 @@ module
 
 public import Mathlib.Analysis.Normed.Algebra.Spectrum
 public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Markov
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Markov
 public import TauCeti.Dynamics.SymbolicDynamics.FiniteType
-public import TauCeti.Probability.Kernel.PMF
+import TauCeti.Probability.Kernel.PMF
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import TauCeti.Probability.Kernel.Invariance
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.Probability.Kernel.Invariance
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+public import Mathlib.Probability.ProbabilityMassFunction.Basic
 
 /-!
 # Parry transition probabilities for finite-type shifts

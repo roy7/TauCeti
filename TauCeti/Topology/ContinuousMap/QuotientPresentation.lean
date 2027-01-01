@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.Basic
-public import TauCeti.Logic.Function.Fiber
+import TauCeti.Logic.Function.Fiber
 
 /-!
 # Descent of continuous equivariant maps along a quotient presentation

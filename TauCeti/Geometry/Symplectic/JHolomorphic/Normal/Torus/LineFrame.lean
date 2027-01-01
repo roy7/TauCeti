@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineFrame
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Coefficient
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LineTrivialization
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Normal operators of tori in a frame of the normal line

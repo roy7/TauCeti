@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Frobenius.RootClosure
+import TauCeti.RingTheory.Frobenius.RootClosure
 public import TauCeti.RingTheory.Perfectoid.Integral.Basic
 public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
 import TauCeti.RingTheory.WittVector.Primitive.Torsion
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
+public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # An integral perfectoid ring and its tilt modulo divisors of `p`

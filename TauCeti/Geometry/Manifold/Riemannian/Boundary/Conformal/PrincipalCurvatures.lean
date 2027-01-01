@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Weingarten
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Weingarten
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal curvatures of the boundary under a conformal change

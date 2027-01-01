@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
 public import TauCeti.Topology.Category.TopCat.Pullback
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 public import TauCeti.Topology.Homotopy.SerreFibration.Basic
-public import TauCeti.Topology.Homotopy.HomotopyPullback.Cartesian
+import TauCeti.Topology.Homotopy.HomotopyPullback.Cartesian
 import TauCeti.AlgebraicTopology.Singular.FilteredSpace.ShiftedFactorization
 import TauCeti.AlgebraicTopology.Singular.FilteredSpace.WeakHomotopyEquivalence
 import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence.Prod

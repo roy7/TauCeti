@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
-public import TauCeti.LinearAlgebra.TensorAlgebra.ToTensorPower
+import TauCeti.LinearAlgebra.TensorAlgebra.ToTensorPower
 public import TauCeti.RingTheory.MilnorK.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Data.List.OfFn
+public import Mathlib.LinearAlgebra.TensorAlgebra.ToTensorPower
 
 /-!
 # Homogeneity of the Steinberg ideal

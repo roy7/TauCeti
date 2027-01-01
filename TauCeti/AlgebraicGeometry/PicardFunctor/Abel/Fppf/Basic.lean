@@ -7,6 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
 import TauCeti.CategoryTheory.Sites.EpiMono
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.PicZero
+import TauCeti.AlgebraicGeometry.PicardFunctor.MultiplicativeAbel
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Abel–Jacobi maps into the degree-zero Picard fppf sheaf

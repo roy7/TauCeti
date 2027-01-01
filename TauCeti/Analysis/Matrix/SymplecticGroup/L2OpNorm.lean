@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.SymplecticGroup
 
 /-!
 # The `ℓ²` operator norm and the canonical skew-symmetric matrix

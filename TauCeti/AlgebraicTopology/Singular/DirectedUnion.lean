@@ -5,20 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 public import Mathlib.AlgebraicTopology.SingularHomology.Basic
 public import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 public import Mathlib.CategoryTheory.Limits.ConcreteCategory.WithAlgebraicStructures
-public import TauCeti.Topology.Category.TopCat.Subspace
-public import TauCeti.Topology.Category.TopPair
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Sets.Compacts
 public import Mathlib.Topology.Category.TopCat.Opens
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Singular homology of a directed union

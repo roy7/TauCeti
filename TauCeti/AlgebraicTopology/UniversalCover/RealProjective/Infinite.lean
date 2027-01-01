@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Ball.IntUnitsAction
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.ModTwoAcyclic
-public import TauCeti.Topology.Homotopy.Contractible.Sphere
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
+import TauCeti.AlgebraicTopology.EilenbergMacLane.ModTwoAcyclic
+import TauCeti.Topology.Homotopy.Contractible.Sphere
 
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.AlgebraicTopology.Singular.Acyclic.Space
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Algebra.Field.ZMod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Infinite real projective space

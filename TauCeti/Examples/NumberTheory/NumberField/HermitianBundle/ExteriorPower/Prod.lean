@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Prod
+import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Prod
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Prod
 
 /-!
 # The determinant of an orthogonal sum: checks

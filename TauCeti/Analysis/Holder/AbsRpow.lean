@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.CompLinear
+import TauCeti.Analysis.Holder.CompLinear
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import Mathlib.Analysis.Calculus.BumpFunction.Basic
 import TauCeti.Analysis.Holder.Localization
 import TauCeti.Analysis.SpecialFunctions.Pow.Regularity
+public import TauCeti.Analysis.Holder.Iterated
+import TauCeti.Analysis.Holder.Jet.Bounds
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # The power `|x|^(k + β)` in the bounded Hölder spaces

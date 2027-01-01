@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.DedekindDomain.Ideal.Squarefree
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Divisibility
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FiniteIndexIdeal
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Squarefree congruences on integral finite adeles

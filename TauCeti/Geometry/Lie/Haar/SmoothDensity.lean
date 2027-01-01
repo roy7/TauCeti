@@ -12,6 +12,8 @@ import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Geometry.Manifold.Riemannian.LieGroup.Haar
 import TauCeti.Geometry.Manifold.Riemannian.LieGroup.LeftInvariant
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Haar measure on a Lie group has a smooth positive density

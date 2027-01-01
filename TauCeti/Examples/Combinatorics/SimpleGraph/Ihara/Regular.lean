@@ -11,6 +11,7 @@ import TauCeti.Combinatorics.SimpleGraph.Ihara.Regular
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Complement
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.CompleteMultipartite
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Petersen
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hashimoto matrix of concrete regular graphs

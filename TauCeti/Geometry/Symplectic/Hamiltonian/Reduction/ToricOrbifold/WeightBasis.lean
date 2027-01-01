@@ -15,6 +15,14 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
 import TauCeti.LinearAlgebra.Dual.SeparatingBasis
 import TauCeti.LinearAlgebra.Projection.Bijective
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Convexity
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Exponential coordinates on the isotropy groups of a toric orbifold

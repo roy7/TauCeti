@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Generation.Quotient
-public import TauCeti.NumberTheory.LocalField.ClassModule.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Lifting
+import TauCeti.NumberTheory.LocalField.Generation.Quotient
+import TauCeti.NumberTheory.LocalField.ClassModule.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Lifting
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.ClassIdentification
+public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Extension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Generating finite local Galois quotients from relation-group maps

@@ -11,6 +11,10 @@ public import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Coordinates
 import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Basis
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Witten operators on forms, read in the coordinates of an orthonormal frame

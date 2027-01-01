@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Anharmonic
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PeripheralLoops
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Path
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 import TauCeti.Algebra.Order.Ring.Basic

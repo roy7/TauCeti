@@ -5,9 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Family
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Parabolic
-public import TauCeti.Topology.Connected.Positivity
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Family
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Parabolic
+import TauCeti.Topology.Connected.Positivity
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Family
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Metric
 import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.ExponentialBarrier
@@ -18,6 +18,9 @@ import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Tactic
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian.ChainRule
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 
 /-!
 # Strong positivity for heat supersolutions with evolving metrics

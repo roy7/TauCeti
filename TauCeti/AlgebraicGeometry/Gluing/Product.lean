@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Gluing.Pushout
+import TauCeti.AlgebraicGeometry.Gluing.Pushout
 import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-!
 # Products with glued schemes

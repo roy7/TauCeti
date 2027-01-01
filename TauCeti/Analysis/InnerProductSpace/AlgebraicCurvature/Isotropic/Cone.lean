@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.QuarterPinching
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Compact
 import TauCeti.Analysis.InnerProductSpace.Trace.Basic
 import TauCeti.Analysis.Normed.Module.HalfSpace
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The cones of nonnegative isotropic curvature

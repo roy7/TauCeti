@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Realization
-public import TauCeti.Analysis.PDE.Vortex.Sobolev.Vacuum
+import TauCeti.Analysis.PDE.Vortex.Sobolev.Vacuum
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Normed.Operator.Banach

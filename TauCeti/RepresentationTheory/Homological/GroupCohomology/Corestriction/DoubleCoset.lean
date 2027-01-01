@@ -7,10 +7,15 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Conjugation
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
-public import TauCeti.RepresentationTheory.Induction.Mackey.Basic
+import TauCeti.RepresentationTheory.Induction.Mackey.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction.Conjugation
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Conjugation
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The double coset formula in group cohomology

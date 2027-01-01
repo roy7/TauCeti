@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.AlgCat.SiftedColimits
+import TauCeti.Algebra.Category.AlgCat.SiftedColimits
 public import TauCeti.Algebra.Category.CommAlgCat.Colimits
 public import TauCeti.CategoryTheory.Limits.Sifted
 

@@ -7,8 +7,15 @@ module
 
 public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion
 public import TauCeti.Algebra.Group.Subgroup.Ker
-public import TauCeti.Topology.Algebra.Group.Profinite.FiniteQuotients
+import TauCeti.Topology.Algebra.Group.Profinite.FiniteQuotients
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
+public import TauCeti.Topology.Algebra.Group.FiniteQuotients
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The universal property of profinite completion

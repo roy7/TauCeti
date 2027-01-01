@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded
 public import TauCeti.Data.Nat.SeqBlock
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The terms of ungraded `A∞` relations on blocks of a sequence

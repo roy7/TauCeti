@@ -15,7 +15,7 @@ public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.Topology.Instances.AddCircle.Defs
 public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 public import Mathlib.Topology.Separation.Basic
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 public import TauCeti.Dynamics.Flow.Basic
 public import TauCeti.Topology.Instances.AddCircle.Cover
 import Mathlib.Algebra.Group.Subgroup.Order
@@ -23,6 +23,7 @@ import Mathlib.GroupTheory.Archimedean
 import Mathlib.GroupTheory.ArchimedeanDensely
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import Mathlib.Topology.Algebra.Order.Archimedean
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Closed orbits of a real flow, their minimal periods, iterates and multiplicities

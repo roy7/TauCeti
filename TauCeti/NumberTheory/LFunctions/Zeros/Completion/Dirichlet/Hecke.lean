@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.RayClass
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zero counts of primitive Dirichlet entire completions and rational Hecke L-functions

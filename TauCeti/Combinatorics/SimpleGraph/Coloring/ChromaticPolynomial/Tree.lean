@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Pendant
+import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Pendant
 import TauCeti.Combinatorics.SimpleGraph.Acyclic
+public import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Basic
 
 /-!
 # The chromatic polynomial of trees

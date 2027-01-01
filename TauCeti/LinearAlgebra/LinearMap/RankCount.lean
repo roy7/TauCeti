@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.LinearMap.SurjectionCount
+import TauCeti.LinearAlgebra.LinearMap.SurjectionCount
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import Mathlib.Data.FunLike.Fintype
 import Mathlib.Data.SetLike.Fintype
@@ -13,6 +13,7 @@ import Mathlib.RingTheory.Finiteness.Cardinality
 import TauCeti.Data.Nat.Cast.Basic
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.LinearAlgebra.Submodule.CardFinrank
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Counting linear maps of fixed rank over finite fields

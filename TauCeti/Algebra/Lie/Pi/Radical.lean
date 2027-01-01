@@ -8,6 +8,11 @@ module
 public import Mathlib.Algebra.Lie.Semisimple.Basic
 public import TauCeti.Algebra.Lie.Pi.Basic
 import TauCeti.Algebra.Lie.Solvable.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Products of Lie algebras with trivial radical

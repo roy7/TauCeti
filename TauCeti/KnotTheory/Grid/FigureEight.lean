@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.EulerCharacteristic
-public import TauCeti.KnotTheory.Grid.Homology.Series.EulerCharacteristic
+import TauCeti.KnotTheory.Grid.Homology.Series.EulerCharacteristic
 
 import Mathlib.GroupTheory.Perm.Cycle.Concrete
 
@@ -14,6 +14,11 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+public import Mathlib.Algebra.Field.ZMod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A figure-eight grid and its Euler characteristic

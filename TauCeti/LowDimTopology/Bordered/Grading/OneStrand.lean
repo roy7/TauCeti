@@ -9,6 +9,7 @@ public import TauCeti.LowDimTopology.Bordered.Grading.TypeA.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Summand
 public import TauCeti.LowDimTopology.Bordered.TypeA.OneStrand
 import TauCeti.Algebra.BigOperators.Group.List
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The grading of the type `A` module of three points

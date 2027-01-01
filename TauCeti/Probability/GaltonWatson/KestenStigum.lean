@@ -12,6 +12,7 @@ import TauCeti.Probability.GaltonWatson.Seneta
 import TauCeti.Probability.GaltonWatson.SizeBias
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Martingale.DensityProcess
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # The Kesten–Stigum theorem

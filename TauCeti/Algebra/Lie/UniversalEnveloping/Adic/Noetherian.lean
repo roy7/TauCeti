@@ -11,6 +11,9 @@ public import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Noetherian.Opposite
 import TauCeti.RingTheory.AdicCompletion.Filtered
 import TauCeti.RingTheory.Noetherian.Localization
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Noetherian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Localization.Defs
 
 /-!
 # Completed enveloping algebras are Noetherian

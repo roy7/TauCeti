@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.SphereCircle.Trajectory.Basic
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Riemannian
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
-public import TauCeti.Dynamics.Flow.LevelCrossing
-public import TauCeti.Dynamics.Flow.Stable
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Riemannian
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Dynamics.Flow.Stable
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.Morse.Sphere.Meridian
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+public import TauCeti.Dynamics.Flow.ConnectingOrbit
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Group
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The space of trajectories from `(N, π)` to `(S, π)` is a Klein bottle

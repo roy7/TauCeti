@@ -7,12 +7,13 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.FormOfType
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Transport
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Transport
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 import TauCeti.Algebra.Group.Units.Countable
 import TauCeti.Data.Matrix.Countable
 import TauCeti.MeasureTheory.Measure.Count.Basic
 import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # Automorphic forms on the negative of a hermitian space

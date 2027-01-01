@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
+import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 public import TauCeti.QuantumGroups.QuantumInteger.LucasSequence
 public import TauCeti.QuantumGroups.QuantumInteger.QuantumOrder
-public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.CrossRatio
+import TauCeti.RingTheory.BlochGroup.ModifiedBloch.CrossRatio
 public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.Exterior
 import TauCeti.Algebra.BigOperators.Finset.Periodic
 import TauCeti.Algebra.BigOperators.ModEq
@@ -19,6 +19,10 @@ import TauCeti.QuantumGroups.QuantumInteger.ClebschGordan
 import TauCeti.QuantumGroups.QuantumInteger.Exchange
 import TauCeti.QuantumGroups.QuantumInteger.MatrixPower
 import Mathlib.RingTheory.Polynomial.Dickson
+public import TauCeti.Topology.Compactification.OnePoint.CrossRatio.Projective
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic eta element

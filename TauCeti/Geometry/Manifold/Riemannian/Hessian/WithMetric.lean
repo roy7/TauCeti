@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Conformal
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Hessians on metric-indexed manifolds

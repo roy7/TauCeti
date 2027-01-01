@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.ZariskiClosure
-public import TauCeti.RepresentationTheory.BrauerNesbitt
+import TauCeti.RepresentationTheory.BrauerNesbitt
 public import TauCeti.RepresentationTheory.Matrix.ConjugationOrbit
-public import TauCeti.RingTheory.Semisimple.Criteria
+import TauCeti.RingTheory.Semisimple.Criteria
 import TauCeti.Algebra.MonoidAlgebra.BlockDiagonal
 import TauCeti.Algebra.Ring.Idempotent.Basic
 import TauCeti.RepresentationTheory.AsAlgebraHom
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Closed conjugation orbits of matrix representations

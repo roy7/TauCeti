@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Presentation.Serre.DoubleBond
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
+import TauCeti.Algebra.Lie.Presentation.Serre.DoubleBond
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Double-bond Weyl normalization in the Geck representation

@@ -5,10 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Surjectivity of affine group morphisms

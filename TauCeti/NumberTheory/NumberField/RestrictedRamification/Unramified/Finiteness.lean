@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cohomology
-public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
+import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Unramified.Inflation
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Cohomology
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Inertia
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
@@ -17,6 +17,8 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Quotien
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
+import TauCeti.GroupTheory.GroupAction.Effective
 
 /-!
 # Finiteness of the classes unramified outside a finite set

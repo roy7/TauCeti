@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The cotangent map of an immersion is surjective

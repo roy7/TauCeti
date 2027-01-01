@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisted coefficients along a transport of domains

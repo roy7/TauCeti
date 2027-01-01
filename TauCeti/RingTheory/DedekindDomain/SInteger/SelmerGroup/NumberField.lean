@@ -7,7 +7,11 @@ module
 
 import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The Selmer group of a number field is finite

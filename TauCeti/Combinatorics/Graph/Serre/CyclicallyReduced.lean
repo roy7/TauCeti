@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.Graph.Serre.Core
 public import TauCeti.Combinatorics.Graph.Serre.Dist
 
 import TauCeti.Data.List.Chain
+import TauCeti.Combinatorics.Graph.Serre.Reduction
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Cyclically reduced closed paths in a Serre graph

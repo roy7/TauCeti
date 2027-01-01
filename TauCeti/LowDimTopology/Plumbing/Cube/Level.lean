@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Option
-public import TauCeti.Algebra.BigOperators.Intervals.ZModTwo
+import TauCeti.Algebra.BigOperators.Intervals.ZModTwo
 public import TauCeti.LowDimTopology.Plumbing.Cube.Boundary
 public import TauCeti.LowDimTopology.Plumbing.Cube.Option
 import Mathlib.Order.SuccPred.Int
@@ -14,6 +14,7 @@ import Mathlib.Tactic.Abel
 import TauCeti.Algebra.Module.ZMod.Sign
 import TauCeti.Data.Finset.Option
 import TauCeti.LinearAlgebra.Finsupp.Supported
+public import Mathlib.Data.Int.Interval
 
 /-!
 # Forgetting an extra coordinate: cubical sections through prescribed levels

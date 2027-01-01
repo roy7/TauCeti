@@ -10,6 +10,11 @@ public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.GradedFinite
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Grassmannian.Grading
 import TauCeti.RepresentationTheory.KLR.SingleColour.Grading
 import TauCeti.Algebra.Module.GradedModule.Basis
+public import TauCeti.Combinatorics.Young.Rect.Partitions
+import TauCeti.Algebra.NilHecke.Vanishing
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded ranks of single-colour cyclotomic quiver Hecke algebras

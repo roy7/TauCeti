@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
 public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.Deformation
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.PresentedGroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 
 /-!
 # The deformation complex of the `SU(r)` relation is surface group cohomology

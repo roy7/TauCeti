@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Tychonoff
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Tychonoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The heat equation with Gaussian initial values

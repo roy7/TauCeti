@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Chains
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Ext
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Chains
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Ext
 import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Hom
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Orthogonality of standards and proper costandards

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Grading.Universal
-public import TauCeti.CategoryTheory.Semisimple.Monoidal.Basic
-public import TauCeti.CategoryTheory.Semisimple.Rigid
+import TauCeti.CategoryTheory.Semisimple.Monoidal.Basic
+import TauCeti.CategoryTheory.Semisimple.Rigid
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The adjoint subcategory is the neutral component of the universal grading

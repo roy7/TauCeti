@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Free.TensorSignature.Basic
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 import Mathlib.CategoryTheory.CommSq
+import TauCeti.CategoryTheory.Monoidal.Free.Basic
 
 /-!
 # The free braided monoidal category on a tensor signature

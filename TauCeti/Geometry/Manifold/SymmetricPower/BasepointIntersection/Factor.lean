@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The factor of a point in the local equation of the basepoint divisor

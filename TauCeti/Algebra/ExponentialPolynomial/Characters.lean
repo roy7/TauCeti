@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.ExponentialPolynomial.Regular
-public import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
+import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
 public import Mathlib.Topology.Algebra.Polynomial
 public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Character factors for real Jordan decomposition

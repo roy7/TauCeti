@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.MaximallyDominating
+import TauCeti.AlgebraicGeometry.Morphisms.MaximallyDominating
 public import TauCeti.AlgebraicGeometry.Normalization.GenericPoints
 import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Normalization.Basic
 
 /-!
 # The universal property of normalization in the generic residue fields

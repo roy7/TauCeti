@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Kummer.Cohomology
+import TauCeti.AlgebraicGeometry.Sites.Etale.Kummer.Cohomology
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Kummer
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Kummer.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Etale.Cohomology
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 
 /-!
 # The second Kummer sequence and the étale first Chern class

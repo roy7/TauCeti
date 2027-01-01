@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialize
 
 import TauCeti.RepresentationTheory.NormSplit.Higman
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Trivialised cocycles whose cocycle vanishes on a subgroup of finite index

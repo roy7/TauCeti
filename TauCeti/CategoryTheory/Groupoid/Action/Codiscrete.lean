@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Codiscrete
+import TauCeti.CategoryTheory.Codiscrete
 public import TauCeti.CategoryTheory.Groupoid.Action
+public import Mathlib.CategoryTheory.CodiscreteCategory
 
 /-!
 # Actions of the pair groupoid are trivialisations

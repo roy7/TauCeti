@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Commutative
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Commutative
 import Mathlib.Analysis.Convex.PartitionOfUnity
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Analysis.RCLike.ContinuousMap

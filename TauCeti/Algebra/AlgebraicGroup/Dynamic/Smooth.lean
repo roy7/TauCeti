@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.FinitePresentation
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Smoothness of dynamic parabolic subgroups

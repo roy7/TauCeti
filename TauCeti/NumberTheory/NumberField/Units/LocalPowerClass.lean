@@ -5,12 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Frobenius.Kummer.LocalUnit
+import TauCeti.NumberTheory.NumberField.Frobenius.Kummer.LocalUnit
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 public import Mathlib.RingTheory.DedekindDomain.SInteger
 import TauCeti.NumberTheory.NumberField.Global.Places.UnitPowerClasses
 import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
 import TauCeti.RingTheory.Valuation.UnitGroup
+public import TauCeti.FieldTheory.Kummer.Degree
+public import Mathlib.RingTheory.Frobenius
 
 /-!
 # Local power classes of S-units

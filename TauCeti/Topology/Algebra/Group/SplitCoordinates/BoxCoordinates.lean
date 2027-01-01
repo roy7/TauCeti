@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Norm
-public import TauCeti.Topology.Algebra.GroupAction.LocalBox.Measurable
+import TauCeti.Topology.Algebra.Group.SplitCoordinates.Norm
+import TauCeti.Topology.Algebra.GroupAction.LocalBox.Measurable
+public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Basic
+public import TauCeti.Topology.Algebra.GroupAction.LocalBox.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 /-!
 # Coordinates on a compact local box

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.Deformation.CompleteLocalAlg
 public import TauCeti.RingTheory.Deformation.Restriction
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.LocallyConstant
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.LocallyConstant
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Continuous lifts of a residual representation to complete coefficient rings

@@ -14,6 +14,7 @@ public import Mathlib.Probability.ProductMeasure
 import TauCeti.Analysis.SpecificLimits.NatCastDivSub
 import TauCeti.Combinatorics.Tree.Plane.SimplyGenerated.Cylinder
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Probability.GaltonWatson.VertexCount
 
 /-!
 # Truncations of size-conditioned Bienaymé–Galton–Watson trees

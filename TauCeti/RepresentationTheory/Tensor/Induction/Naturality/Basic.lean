@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.WreathProduct.Naturality
+import TauCeti.GroupTheory.Perm.WreathProduct.Naturality
 public import TauCeti.RepresentationTheory.Tensor.Induction.Basic
+public import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Naturality of tensor induction in the group

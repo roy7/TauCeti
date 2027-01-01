@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.RelHomotopyGroup
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Homotopy.RelHomotopyGroup
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 public import TauCeti.Topology.Homotopy.MappingCylinder
 import TauCeti.AlgebraicTopology.Homotopy.Whitehead
 import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Compression
 import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # `n`-connected maps and singular homology

@@ -10,6 +10,12 @@ public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.Product
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.Reductive
+import TauCeti.Algebra.AlgebraicGroup.Smooth.Fiberwise
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple affine group schemes over a ring

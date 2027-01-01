@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Mixture.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Mixture.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Borel
 

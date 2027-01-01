@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Diagonal
+import Mathlib.Tactic.SetLike
 
 /-!
 # The relative diagonal of a strong transformation

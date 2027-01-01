@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.ConullFlow.Basic
-public import TauCeti.MeasureTheory.Measure.Sigma
+import TauCeti.MeasureTheory.Measure.Sigma
+import TauCeti.MeasureTheory.MeasurableSpace.Sigma
 
 /-!
 # Disjoint unions of flows defined almost everywhere

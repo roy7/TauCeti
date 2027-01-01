@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Module
-public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.Group
+import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.Group
+public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace
 
 /-!
 # Scalar multiplication on vector-bundle total spaces

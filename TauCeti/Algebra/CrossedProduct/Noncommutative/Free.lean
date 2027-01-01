@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CrossedProduct.Noncommutative.Restriction
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Coset.Basic
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.Data.Finsupp.ToDFinsupp
 import Mathlib.Algebra.Module.Opposite
 import Mathlib.Algebra.Ring.AddAut
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Crossed products as right modules over subgroup crossed products

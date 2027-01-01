@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SMul
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
-public import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
 public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.RowFinite
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse direct map is the map of total spaces

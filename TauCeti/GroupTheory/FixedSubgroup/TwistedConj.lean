@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Defs
-public import TauCeti.Algebra.Group.Action.TwistedConj
+import TauCeti.Algebra.Group.Action.TwistedConj
 public import TauCeti.GroupTheory.FixedSubgroup
 public import TauCeti.GroupTheory.TwistedConjClasses
 

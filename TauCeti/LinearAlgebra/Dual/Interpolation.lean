@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.EvaluationBasis
+import TauCeti.LinearAlgebra.Dual.EvaluationBasis
 import TauCeti.LinearAlgebra.Dual.Basis
+public import Mathlib.LinearAlgebra.Dual.Basis
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Interpolation in a finite-dimensional space of functions

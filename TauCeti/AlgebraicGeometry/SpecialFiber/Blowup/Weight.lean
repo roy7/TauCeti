@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.Blowup.Point.CodimensionOne
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Weight
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Cohomology
 import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight of the exceptional curve of a point blowup

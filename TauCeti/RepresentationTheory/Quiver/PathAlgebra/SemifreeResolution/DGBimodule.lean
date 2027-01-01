@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Homology.DG.Bimodule.Cone
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Unit
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.SemifreeResolution.Actions
-import TauCeti.RepresentationTheory.Quiver.PathAlgebra.SemifreeResolution.Grading
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.SemifreeResolution.Grading
 import TauCeti.RingTheory.GradedAlgebra.TensorProduct
 
 /-!

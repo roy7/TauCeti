@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologicalComplexLimits
-public import TauCeti.Algebra.Category.ModuleCat.DirectedUnion
+import TauCeti.Algebra.Category.ModuleCat.DirectedUnion
 public import TauCeti.LowDimTopology.Plumbing.Filtration.Basic
+public import TauCeti.LowDimTopology.Plumbing.ChainComplex
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The lattice chain complex as a filtered colimit

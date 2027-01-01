@@ -11,6 +11,9 @@ public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Coh
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Completion
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Unramified.Finiteness
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The dual Selmer group with unipotent-inertia conditions

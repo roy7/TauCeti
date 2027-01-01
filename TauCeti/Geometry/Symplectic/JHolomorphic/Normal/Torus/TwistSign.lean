@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.DeterminantSign
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.FrameChange
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.FrameChange
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
 public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Basic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
 import TauCeti.Geometry.Manifold.ContMDiff.LineMap
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The twisted determinant signs of the normal operator of a torus

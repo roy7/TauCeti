@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.DivisorPullback
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Fiber
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Unramified
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Place
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The pullback of a point divisor along a separable isogeny

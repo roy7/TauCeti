@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Dual
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Dual
 public import TauCeti.Algebra.Coalgebra.Comodule.ContravariantDual
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Simple
+import TauCeti.Algebra.Coalgebra.Comodule.Schur
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
+import TauCeti.Algebra.HopfAlgebra.Basic
+public import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # Weight spaces of contravariant duals

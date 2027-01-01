@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Prod
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-public import TauCeti.Analysis.Calculus.TangentCone.Basic
+import TauCeti.Analysis.Calculus.TangentCone.Basic
 
 /-!
 # Tangent cones of sets lying above a graph

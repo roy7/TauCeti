@@ -6,10 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Length
 public import TauCeti.Geometry.RicciFlow.Width.Filling.Basic
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Reparametrization
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.RiemannianExpCone
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Filling width bounds for short loop families

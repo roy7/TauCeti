@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import Mathlib.MeasureTheory.Integral.Pi
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Wilks' lambda law

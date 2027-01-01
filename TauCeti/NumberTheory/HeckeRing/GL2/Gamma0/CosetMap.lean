@@ -5,8 +5,10 @@ Authors: Chris Birkbeck, Claude
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.Basic
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
+import TauCeti.NumberTheory.HeckeRing.Basic
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # Comparing the `Γ₀(N)` and level-one double cosets

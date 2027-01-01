@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Triple.Free
+import TauCeti.AlgebraicTopology.Singular.Triple.Free
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.LinearAlgebra.FreeModule.Basic
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Freeness of relative homology along a filtration of a space

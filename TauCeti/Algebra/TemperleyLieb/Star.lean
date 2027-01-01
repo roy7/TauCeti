@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Star.SelfAdjoint
 public import TauCeti.Algebra.TemperleyLieb.Basic
-public import TauCeti.Basic.Complex.Basic
+import TauCeti.Basic.Complex.Basic
 
 /-!
 # The adjoint on the Temperley–Lieb algebra

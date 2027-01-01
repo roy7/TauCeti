@@ -11,6 +11,7 @@ public import TauCeti.Probability.Process.SkorokhodSpace.FirstPassage
 
 import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Probability.LevyProcesses.CharFun
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Lévy processes with Cauchy marginals

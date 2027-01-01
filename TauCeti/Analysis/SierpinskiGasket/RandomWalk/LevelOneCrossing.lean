@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.Probability.UniformOn
-public import TauCeti.Analysis.SierpinskiGasket.Neighbors
+import TauCeti.Analysis.SierpinskiGasket.Neighbors
 public import TauCeti.Analysis.SierpinskiGasket.RandomWalk.Crossing.Law
 public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
 import TauCeti.Analysis.SierpinskiGasket.RandomWalk.Crossing.Time
@@ -17,6 +17,9 @@ import TauCeti.MeasureTheory.Measure.Domination
 import TauCeti.MeasureTheory.Measure.NatCast
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.MarkovChain.HitBefore
+public import TauCeti.Analysis.SierpinskiGasket.Network
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.HittingTime.Basic
 
 /-!
 # The first crossing of the level-one graph of the Sierpiński gasket

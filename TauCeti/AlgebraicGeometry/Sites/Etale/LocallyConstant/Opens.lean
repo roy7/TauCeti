@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
-public import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Sheaves
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Sheaves
 import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Thickening
+public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 
 /-!
 # Opens on which an étale sheaf is locally constant

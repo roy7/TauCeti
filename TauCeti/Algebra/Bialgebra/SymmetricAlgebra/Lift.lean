@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Bialgebra.Hom
-public import TauCeti.Algebra.Bialgebra.ReducedComul
-public import TauCeti.Algebra.WordFiltration.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Primitive
+import TauCeti.Algebra.Bialgebra.ReducedComul
+import TauCeti.Algebra.WordFiltration.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Primitive
 import Mathlib.Algebra.Algebra.Rat
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Flat.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import Mathlib.RingTheory.Bialgebra.Primitive
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Bialgebra maps out of a symmetric algebra

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 public import TauCeti.Analysis.Sobolev.Circle.Laplacian
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
 
 /-!
 # Spectral powers of `1 - ∂²` on the circle

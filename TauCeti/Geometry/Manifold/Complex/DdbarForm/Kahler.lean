@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.DdbarForm.Smooth
 public import TauCeti.Geometry.Manifold.Complex.KahlerMetric.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Kähler potentials

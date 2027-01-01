@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Localization
+import TauCeti.Analysis.Holder.Localization
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
+public import TauCeti.Analysis.Holder.Iterated
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Convergence in the supported Hölder norm after a fixed cutoff

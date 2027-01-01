@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Additive.FreeIntegers
 public import TauCeti.Combinatorics.Young.BetaNumbers
 public import TauCeti.Combinatorics.Young.OfRowLens
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Free Young diagrams

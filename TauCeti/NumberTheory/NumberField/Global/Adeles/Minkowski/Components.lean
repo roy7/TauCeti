@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.DyadicDiagonal
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.ProfileBases
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Reduction
 
 /-!
 # Bases of a given profile by archimedean and finite components

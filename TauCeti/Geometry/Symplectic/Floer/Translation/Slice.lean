@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Translation.Basic
+import TauCeti.Geometry.Symplectic.Floer.Translation.Basic
 public import TauCeti.MeasureTheory.Measure.Strip
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # A slice for the translation action on Floer cylinders

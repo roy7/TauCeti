@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Almost.BasicSetup
-public import TauCeti.RingTheory.Valuation.IdempotentMaximalIdeal
+import TauCeti.RingTheory.Valuation.IdempotentMaximalIdeal
 
 import TauCeti.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The basic setup of a valuation ring

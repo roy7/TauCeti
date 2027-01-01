@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 import Mathlib.CategoryTheory.Preadditive.Biproducts
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Free
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Biproducts
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
 
 /-!
 # Tensor products with finite free sheaves of modules

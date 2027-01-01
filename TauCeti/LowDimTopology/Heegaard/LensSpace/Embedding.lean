@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.AddChar.Basic
-public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.Analysis.Complex.RootsOfUnity.Circle
-public import TauCeti.Analysis.Normed.Lp.ProdLp.Sphere
-public import TauCeti.Geometry.Manifold.Instances.LensSpace
-public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Basic
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Algebra.Group.AddChar.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Analysis.Complex.RootsOfUnity.Circle
+import TauCeti.Analysis.Normed.Lp.ProdLp.Sphere
+import TauCeti.Geometry.Manifold.Instances.LensSpace
+import TauCeti.LowDimTopology.SolidTorusNeighborhood.Basic
+import TauCeti.Analysis.InnerProductSpace.PiL2
+public import TauCeti.LowDimTopology.SeifertFibration
+public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Solid-torus parametrizations of lens-space handlebodies

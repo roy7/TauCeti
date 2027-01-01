@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Hom
-public import TauCeti.Order.Atoms
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.Order.Atoms
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Conjugate idempotents

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Integrated
+import TauCeti.Analysis.HeisenbergModel.Integrated
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Analysis.HeisenbergModel.Unitary
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
+public import TauCeti.Analysis.HeisenbergModel.Model
 
 /-!
 # Vacuum vectors of a representation of a Heisenberg datum

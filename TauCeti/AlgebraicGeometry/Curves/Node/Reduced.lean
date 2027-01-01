@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.LocalNormalForm
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.Curves.Node.LocalNormalForm
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Reduced
 import TauCeti.RingTheory.Node.Reduced
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Nodal curves have geometrically reduced fibres

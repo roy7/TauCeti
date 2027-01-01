@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Adjunction.Whiskering
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 public import Mathlib.CategoryTheory.Subfunctor.Image
 public import TauCeti.Algebra.Category.Grp.Adjunctions
-public import TauCeti.Algebra.Homology.Ext.Coproduct
+import TauCeti.Algebra.Homology.Ext.Coproduct
 public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
 public import TauCeti.CategoryTheory.Subfunctor.Annihilator
 public import TauCeti.CategoryTheory.Subfunctor.RelativeFree
@@ -21,6 +21,8 @@ import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-!
 # Cohomology of functors as Ext groups

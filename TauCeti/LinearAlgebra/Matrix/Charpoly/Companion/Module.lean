@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.LinearAlgebra.Matrix.AEval.Basic
+import TauCeti.LinearAlgebra.Matrix.AEval.Basic
 public import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion
+import TauCeti.Algebra.Polynomial.Module.AEval
+public import Mathlib.Algebra.Polynomial.Module.AEval
 
 /-!
 # The polynomial module of a block diagonal matrix of companion matrices

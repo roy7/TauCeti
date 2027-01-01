@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.NonproperSupport.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.TestLinearMap
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition of pseudodifferential operators with one properly supported factor

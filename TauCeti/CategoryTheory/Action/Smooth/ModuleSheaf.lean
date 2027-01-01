@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Action.ModuleSheaf
-public import TauCeti.CategoryTheory.Action.Smooth.Sheaf
+import TauCeti.CategoryTheory.Action.Smooth.Sheaf
 public import TauCeti.RepresentationTheory.Smooth.Category
+public import TauCeti.CategoryTheory.Action.Smooth.Site
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Sheaves of modules on smooth sets

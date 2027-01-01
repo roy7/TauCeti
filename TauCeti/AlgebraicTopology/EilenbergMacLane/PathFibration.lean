@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
 import TauCeti.AlgebraicTopology.EilenbergMacLane.LoopSpace
 import TauCeti.AlgebraicTopology.Singular.Contractible
 import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Acyclic Eilenberg--Mac Lane spaces through the path fibration

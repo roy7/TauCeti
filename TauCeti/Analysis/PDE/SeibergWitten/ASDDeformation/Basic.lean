@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.AbelianDeformation
 public import TauCeti.Analysis.PDE.SeibergWitten.DeformationSymbol
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
 public import TauCeti.LinearAlgebra.Determinant.Line
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Symbol
 import TauCeti.Geometry.Manifold.Riemannian.DegreeOne
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Atiyah–Hitchin–Singer deformation operator and symbol commutator

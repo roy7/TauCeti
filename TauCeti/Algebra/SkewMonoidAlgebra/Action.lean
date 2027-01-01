@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Module.End
 public import Mathlib.Algebra.Ring.Subring.Defs
 public import TauCeti.Algebra.Group.Action.MulDistribMulAction
-public import TauCeti.Algebra.SkewMonoidAlgebra.Basic
+import TauCeti.Algebra.SkewMonoidAlgebra.Basic
+public import Mathlib.Algebra.SkewMonoidAlgebra.Basic
 
 /-!
 # The action of a skew monoid algebra on equivariant modules

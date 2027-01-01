@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.Point
+import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.Point
 public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Cover
+import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.Basic
+public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
 
 /-!
 # Bifurcations of tori in terms of their twisted determinant signs

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.PDE.DirichletProblem
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.MeasureTheory.Function.Lp.Duality
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Regularity of the Dirichlet problem by duality

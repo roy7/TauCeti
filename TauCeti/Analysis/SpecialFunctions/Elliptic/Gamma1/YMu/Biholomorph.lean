@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YMu.Basic
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YOne.Biholomorph
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YOne.Biholomorph
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.SmoothCurve
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YOne.Holomorphic
+public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Chart
+import TauCeti.Topology.Algebra.PointTopology.Scheme.BaseChange
+public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
+public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Geometry.Manifold.Complex.Analytic
+import Mathlib.RingTheory.PicardGroup
+public import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # The uniformisation of `Y_μ(N)` is a biholomorphism

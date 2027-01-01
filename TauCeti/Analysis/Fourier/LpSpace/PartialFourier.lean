@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.Analysis.Fourier.LpSpace
 public import TauCeti.MeasureTheory.Function.Lp.Curry
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+public import Mathlib.Analysis.Fourier.LpSpace
 
 /-!
 # Partial inverse Fourier transform on product L²

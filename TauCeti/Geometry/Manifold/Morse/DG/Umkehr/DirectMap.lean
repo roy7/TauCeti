@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
 import TauCeti.Geometry.Manifold.Morse.DG.Cochain.Augmentation
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+public import TauCeti.Algebra.Homology.DG.Twisted.SMul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Homology.Linear
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct map after the Umkehr map in equal dimensions

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.AffineBase
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.AffineBase
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Finite nonsmooth loci on generically smooth curves

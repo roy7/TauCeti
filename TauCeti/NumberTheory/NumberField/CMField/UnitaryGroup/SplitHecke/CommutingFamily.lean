@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.HeckeOperator.Retraction
 import TauCeti.Algebra.Group.Subgroup.Indicator
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Commute
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Realization
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.DisjointPlaces
 
 /-!
 # Commuting families of local and spherical Hecke operators

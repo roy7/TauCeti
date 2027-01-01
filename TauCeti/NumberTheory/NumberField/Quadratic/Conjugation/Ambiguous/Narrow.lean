@@ -7,10 +7,13 @@ module
 
 public import TauCeti.NumberTheory.ClassGroup.Ambiguous
 public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Basic
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Structure
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Hilbert90
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
+public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
 
 /-!
 # Ambiguous ideals and the narrow class group of a quadratic field

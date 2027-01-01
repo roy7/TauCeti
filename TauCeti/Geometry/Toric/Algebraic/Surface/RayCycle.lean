@@ -8,13 +8,16 @@ module
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
 public import TauCeti.Geometry.Toric.Algebraic.Divisor.ClassGroup
 public import TauCeti.LinearAlgebra.Alternating.CyclicSum
-public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
 
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Data.ZMod.Torsor
 import TauCeti.LinearAlgebra.Alternating.Basic
 import TauCeti.LinearAlgebra.Alternating.TopDegree
 public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+public import TauCeti.LinearAlgebra.IntegralLattice.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ray cycles and divisor intersection theory on smooth complete toric surfaces

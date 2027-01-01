@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine
-public import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.Analysis.Polynomial.SymmetricPower
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 import TauCeti.Geometry.Manifold.Quotient.Descent
 import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+public import TauCeti.RingTheory.Polynomial.SymmetricPower
+public import TauCeti.Topology.Sym.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The divisor bundle of a flat line over a complex torus

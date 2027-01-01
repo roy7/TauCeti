@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sweep
 public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The sweep of the evaluated trajectories

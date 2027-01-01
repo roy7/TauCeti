@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Int.Parity
-public import TauCeti.RingTheory.AdicCompletion.Basic
-public import TauCeti.RingTheory.AdicCompletion.Localization.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IdealCompletion
-public import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.AdicCompletion.Localization.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.IdealCompletion
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.GroupTheory.MonoidLocalization.Away
+public import Mathlib.RingTheory.OreLocalization.Ring
 
 /-!
 # Checks for dyadic completions and localization

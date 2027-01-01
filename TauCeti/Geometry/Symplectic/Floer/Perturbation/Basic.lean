@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.AlongMap
+import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.AlongMap
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Localized coefficient directions for the Floer operator

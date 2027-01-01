@@ -5,17 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.InvariantDual
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.NormalGeneration
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Transgression
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.InvariantDual
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.NormalGeneration
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Transgression
 import TauCeti.Data.Set.Finite
 import TauCeti.Data.ZMod.TrivialAction
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.FixedPoints
+public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ConjInvariants
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
+public import TauCeti.Topology.Algebra.ContinuousZModDual
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression
+public import TauCeti.Topology.Algebra.Group.Profinite.Basic
 
 /-!
 # `H²(G, 𝔽_p)` counts the relations of a pro-`p` group

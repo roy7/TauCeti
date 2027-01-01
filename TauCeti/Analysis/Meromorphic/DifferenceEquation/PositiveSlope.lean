@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.Matrix.MaxAbsRowSum
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Positive integral slopes for analytic difference equations

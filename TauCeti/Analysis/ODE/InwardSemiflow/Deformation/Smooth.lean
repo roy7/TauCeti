@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.InwardSemiflow.Smooth
+import TauCeti.Analysis.ODE.InwardSemiflow.Smooth
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import TauCeti.Analysis.ODE.ForwardSemiflow.Basic
+public import TauCeti.Analysis.Convex.Cone.StrictInward
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smoothness of quadratic inward semiflow deformations

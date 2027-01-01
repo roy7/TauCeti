@@ -8,13 +8,14 @@ module
 public import Mathlib.Algebra.Homology.HomologySequence
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.ZeroAction
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Cohomology
 public import TauCeti.Algebra.Homology.DG.Algebra.Augmentation.TrivialAction
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The Wang sequence of a cell attached along a cycle of the loops

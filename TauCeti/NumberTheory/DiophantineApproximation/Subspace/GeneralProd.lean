@@ -13,6 +13,7 @@ import TauCeti.Analysis.AbsoluteValue.LinearForms
 import TauCeti.Data.Finset.Max
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.NumberTheory.Height.Affine
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 
 /-!
 # The approximation product of forms in general position

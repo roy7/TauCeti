@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
-public import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell
+import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
 
 /-!
 # Classes living over the fundamental class and the top column of the Serre spectral sequence

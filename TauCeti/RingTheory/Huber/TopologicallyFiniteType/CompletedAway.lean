@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicRing.CompletedAway
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Flat
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Flat
 
 import TauCeti.RingTheory.AdicCompletion.AlgHom
 import TauCeti.RingTheory.Flat.LocalCriterion
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Saturated
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.FinitePresentation
+public import TauCeti.RingTheory.Huber.CompleteRankOneBase.Basic
+public import TauCeti.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Completed localisations of algebras topologically of finite presentation

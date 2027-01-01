@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Integrable
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.TurningPoint
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Geometry.Manifold.RegularValue.Factorization
 import TauCeti.Topology.Connected.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Critical
+public import TauCeti.Geometry.Symplectic.Lagrangian.Fibration
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The regular part of the spherical pendulum is a Lagrangian torus fibration

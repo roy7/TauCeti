@@ -10,6 +10,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.PolynomialCurve
 public import TauCeti.RingTheory.Derivation.Flow
 import TauCeti.Algebra.Polynomial.Bivariate.Basic
 import TauCeti.Data.Nat.Choose.Cast
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # One-parameter subgroups from locally nilpotent invariant vector fields

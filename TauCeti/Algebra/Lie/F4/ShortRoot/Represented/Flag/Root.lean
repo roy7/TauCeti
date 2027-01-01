@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Torus
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Torus
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Exponential
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Span
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 
 /-!
 # Root-subgroup stability of the represented modular F4 flag

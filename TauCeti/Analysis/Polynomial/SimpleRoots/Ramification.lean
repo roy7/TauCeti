@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Ramification.Polynomial
-public import TauCeti.Analysis.Meromorphic.Ramification.Primitive
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Parametrization
+import TauCeti.Analysis.Meromorphic.Ramification.Polynomial
+import TauCeti.Analysis.Meromorphic.Ramification.Primitive
+import TauCeti.Analysis.Polynomial.SimpleRoots.Parametrization
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+public import TauCeti.Topology.Covering.Punctured.Disc
+public import TauCeti.Analysis.Meromorphic.Ramification
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 
 /-!
 # Formal factors from the components of a root covering

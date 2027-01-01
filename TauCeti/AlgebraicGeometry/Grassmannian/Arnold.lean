@@ -10,6 +10,7 @@ import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Arnold
 import TauCeti.RingTheory.Grassmannian.Chart.Arnold
 import TauCeti.RingTheory.Grassmannian.Chart.Isotropic.Basic
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 
 /-!
 # Arnold charts on the isotropic Grassmannian

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Cochains
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cells
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cohomological Serre spectral sequence from the cohomology of the skeletal pairs

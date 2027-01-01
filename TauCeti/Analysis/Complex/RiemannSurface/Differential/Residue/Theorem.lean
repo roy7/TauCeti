@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
 import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
 import TauCeti.Topology.OpenPartialHomeomorph.Support
+import TauCeti.Analysis.Contour.Residue.Cutoff
+import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
+public import Mathlib.Geometry.Manifold.BumpFunction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The residue theorem on a compact Riemann surface

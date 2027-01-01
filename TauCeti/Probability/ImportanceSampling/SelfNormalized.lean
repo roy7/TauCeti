@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Combination
-public import TauCeti.Probability.CentralLimitTheorem.Ratio
+import TauCeti.Probability.CentralLimitTheorem.Ratio
 public import TauCeti.Probability.ImportanceSampling.AsymptoticVariance
-public import TauCeti.Probability.ImportanceSampling.Basic
+import TauCeti.Probability.ImportanceSampling.Basic
 public import Mathlib.Probability.ProductMeasure
 import Mathlib.Probability.Independence.InfinitePi
 import TauCeti.Probability.HasLaw
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Self-normalized importance sampling: consistency and the central limit theorem

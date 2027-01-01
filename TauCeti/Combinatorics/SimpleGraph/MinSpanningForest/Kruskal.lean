@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Optimality
-public import TauCeti.Order.WellFounded.Basic
+import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Optimality
+import TauCeti.Order.WellFounded.Basic
+public import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeSide
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Kruskal's forest

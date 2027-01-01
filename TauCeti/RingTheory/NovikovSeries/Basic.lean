@@ -17,9 +17,10 @@ public import Mathlib.Data.Finsupp.SMulWithZero
 public import Mathlib.Data.Int.Interval
 public import Mathlib.Data.Set.Finite.Lattice
 public import Mathlib.Data.Set.Finite.Lemmas
-public import TauCeti.Algebra.Group.Torsion
-public import TauCeti.Algebra.Order.Hom.Basic
-public import TauCeti.Data.Set.Finite
+import TauCeti.Algebra.Group.Torsion
+import TauCeti.Algebra.Order.Hom.Basic
+import TauCeti.Data.Set.Finite
+public import Mathlib.Algebra.GroupWithZero.Action.Hom
 
 /-!
 # Novikov series

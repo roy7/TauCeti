@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
 public import TauCeti.Geometry.Toric.Analytic.Fan.GlueData
-public import TauCeti.Topology.Category.TopCat.GlueData
+import TauCeti.Topology.Category.TopCat.GlueData
 
 /-!
 # Topology of the analytic realization of a regular fan

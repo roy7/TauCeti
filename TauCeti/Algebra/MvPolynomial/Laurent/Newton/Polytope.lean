@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
-public import TauCeti.Analysis.Convex.Gauge.Hull
+import TauCeti.Analysis.Convex.Gauge.Hull
 public import TauCeti.Analysis.Convex.L1Ball
-public import TauCeti.Geometry.Convex.Cone.LatticePoints
+import TauCeti.Geometry.Convex.Cone.LatticePoints
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.RingTheory.FilteredAlgebra.Basic
 import Mathlib.Algebra.MonoidAlgebra.Support

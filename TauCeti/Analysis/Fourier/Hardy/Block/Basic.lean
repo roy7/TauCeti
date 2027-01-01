@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Basic
-public import TauCeti.Analysis.InnerProductSpace.Amplification
+import TauCeti.Analysis.InnerProductSpace.Amplification
 public import TauCeti.Analysis.Normed.Lp.Interchange
 public import TauCeti.MeasureTheory.Function.Lp.PiLp
 public import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
 import TauCeti.Topology.Algebra.Module.Span
+import TauCeti.Analysis.Fourier.AddCircle
+public import TauCeti.MeasureTheory.Function.Lp.Linfty.Algebra
+public import TauCeti.Analysis.Normed.Lp.PiLp.Topology
 
 /-!
 # Block boundary Hardy space and matrix symbols

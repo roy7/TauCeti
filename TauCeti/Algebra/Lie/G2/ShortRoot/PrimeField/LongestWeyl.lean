@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.LongestWeyl
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Braid
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Braid
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.SpecialIsogeny
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # The longest Weyl representative in the characteristic-three G₂ carrier

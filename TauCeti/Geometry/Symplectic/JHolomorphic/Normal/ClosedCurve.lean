@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Model
-public import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
+import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
 import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.Complex.Family.Block
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Basic
 
 /-!
 # Closed curves in the normal model are constant

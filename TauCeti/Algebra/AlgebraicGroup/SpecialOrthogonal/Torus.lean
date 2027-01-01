@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
-public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo
+public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The special orthogonal group `SO₂` as a torus

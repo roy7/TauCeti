@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ChainComplex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
-public import TauCeti.Algebra.Homology.Semisimple
-public import TauCeti.Algebra.Module.ZMod.Sign
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
+import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Module.ZMod.Sign
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 
 /-!
 # The Künneth theorem for mod-two Morse homology

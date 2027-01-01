@@ -9,6 +9,9 @@ public import TauCeti.LowDimTopology.Bordered.Grading.TypeA.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeAA.BoxTypeD
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.Data.List.ProdOfFn
+import TauCeti.Algebra.BigOperators.Group.List
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of type `AA` bimodules and of their box tensor products with type `D` structures

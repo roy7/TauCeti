@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Lipschitz.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Lipschitz.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Square-integrable gradients of compactly supported Lipschitz functions

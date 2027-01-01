@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Hodge.WeightOne.Homological
 public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The polarization of the homological Hodge structure by a Riemann form

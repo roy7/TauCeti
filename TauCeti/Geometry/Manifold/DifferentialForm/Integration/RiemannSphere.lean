@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.Measure
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integrals over the Riemann sphere, and the total integral of the Fubini–Study form

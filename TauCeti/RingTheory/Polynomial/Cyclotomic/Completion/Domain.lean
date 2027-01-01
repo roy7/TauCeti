@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
 
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
-import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 
 /-!
 # Cyclotomic completions that are domains have connected sets of orders

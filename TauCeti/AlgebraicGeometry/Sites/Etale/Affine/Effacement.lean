@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.DisjointCover
+import TauCeti.AlgebraicGeometry.Sites.Etale.DisjointCover
 public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.DisjointSections
+import TauCeti.CategoryTheory.Sites.SheafCohomology.DisjointSections
 import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LocalVanishing
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 
 /-!
 # Local effacement on the small étale site

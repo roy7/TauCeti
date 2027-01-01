@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.ConeHom
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Restrict
-public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Cone
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.ConeHom
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Restrict
+import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Cone
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Tensor.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Equivalence
 import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Level
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `M ⊠ P` on homomorphisms of the type `DA` bimodule

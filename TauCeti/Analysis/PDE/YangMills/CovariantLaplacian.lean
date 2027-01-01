@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.VectorD1p.CovariantLaplacian
 public import TauCeti.Data.ENNReal.Holder
 public import TauCeti.Data.ENNReal.Inv
 public import TauCeti.Topology.Algebra.Lie.Bracket
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The covariant Laplacian of a connection on a four-dimensional Euclidean space

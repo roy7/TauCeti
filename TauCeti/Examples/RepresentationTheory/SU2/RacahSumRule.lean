@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SumRule
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SumRule
 import Mathlib.Tactic.NormNum.RealSqrt
 
 /-!

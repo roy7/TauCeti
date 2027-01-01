@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Fraisse.Representative
-public import TauCeti.ModelTheory.Scott.RandomGraph
+import TauCeti.ModelTheory.Scott.RandomGraph
+public import TauCeti.Combinatorics.SimpleGraph.ExtensionProperty
+public import Mathlib.ModelTheory.Graph
 
 /-!
 # The class of finite graphs

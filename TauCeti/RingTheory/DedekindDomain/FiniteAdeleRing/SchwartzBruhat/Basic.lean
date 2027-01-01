@@ -8,13 +8,14 @@ module
 public import Mathlib.Topology.Instances.Complex
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegralAdeles
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.CosetDecomposition
-public import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.CosetDecomposition
+import TauCeti.Topology.LocallyConstant.CompactSupport
 import Mathlib.Data.Set.Pointwise.Support
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
 import TauCeti.Topology.Algebra.Group.Neighborhood
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Schwartz–Bruhat functions above a set of finite places

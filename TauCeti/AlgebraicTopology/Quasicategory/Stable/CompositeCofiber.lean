@@ -5,7 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Stable.Pasting
+import TauCeti.AlgebraicTopology.Quasicategory.Stable.Pasting
+public import TauCeti.AlgebraicTopology.Quasicategory.Stable.Fiber
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Pasting
+public import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Rectangle
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cofibre of a composite edge

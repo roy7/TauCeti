@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Class
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.FlatBaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic

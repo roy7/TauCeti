@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Reduction of `1`-cocycles modulo a scalar

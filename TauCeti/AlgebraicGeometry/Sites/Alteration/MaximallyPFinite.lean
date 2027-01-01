@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.MaximallyPFinite
 public import TauCeti.AlgebraicGeometry.Sites.Alteration.BaseChange
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Maximally `P`-finite morphisms of alterations

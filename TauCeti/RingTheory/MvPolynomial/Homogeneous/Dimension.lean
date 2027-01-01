@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.HilbertFunction
-public import TauCeti.RingTheory.KrullDimension.IndependentVariables
+import TauCeti.RingTheory.KrullDimension.IndependentVariables
 import TauCeti.Analysis.Polynomial.Basic
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.Polynomial.HilbertPoly
+import TauCeti.RingTheory.MvPolynomial.Quotient.Variables
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
+import Mathlib.RingTheory.FinitePresentation
 
 /-!
 # Independent variables and growth of the Hilbert function

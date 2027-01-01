@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.OfNormable
+import TauCeti.Analysis.Normed.Algebra.OfNormable
 public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.EndOperation
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
+public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.HomExtension
+public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Banach algebra of Sobolev endomorphism fields

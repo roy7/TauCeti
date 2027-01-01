@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
-public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeC.Basic
 public import TauCeti.LinearAlgebra.RootSystem.RootLength
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Index
 
 /-!
 # The type-`C` carrier in the pinned symplectic model

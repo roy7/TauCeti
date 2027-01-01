@@ -16,6 +16,9 @@ import TauCeti.Analysis.SpecialFunctions.Zonal.Uniqueness
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.RepresentationTheory.InvariantForm
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The addition theorem for the zonal polynomials

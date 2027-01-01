@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.OneDimensional
+import TauCeti.Geometry.Manifold.Boundary.OneDimensional
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Compactification
 import TauCeti.Geometry.Manifold.Boundary.LocalModels
 import TauCeti.Geometry.Symplectic.Floer.Gluing.End
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Chart
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The compactified one-dimensional moduli space

@@ -8,9 +8,11 @@ module
 public import Mathlib.RingTheory.Perfectoid.FontaineTheta
 public import Mathlib.RingTheory.PowerSeries.Expand
 public import TauCeti.RingTheory.PowerSeries.Evaluation
-public import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.MapEquiv
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Kisin map `W(k)⟦u⟧ → W(R)`, `u ↦ [ϖ]`

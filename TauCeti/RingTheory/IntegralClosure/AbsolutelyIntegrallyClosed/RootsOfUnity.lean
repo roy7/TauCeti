@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.Units
+import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.Units
 
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.RootsOfUnity.Rat
+import TauCeti.GroupTheory.Divisible.Rat
+public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 
 /-!
 # Compatible systems of roots of unity in absolutely integrally closed rings

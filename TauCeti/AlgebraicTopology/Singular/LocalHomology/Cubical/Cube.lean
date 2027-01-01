@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The identity cube is a fundamental chain of the cube

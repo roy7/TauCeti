@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.LocalEquation
 import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
 import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 
 /-!
 # Cartier divisors as fibres of projective maps

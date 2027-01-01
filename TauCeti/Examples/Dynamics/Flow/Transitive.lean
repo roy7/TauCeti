@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.Transitive
-public import TauCeti.Dynamics.TopologicalMixing
+import TauCeti.Dynamics.TopologicalMixing
 public import TauCeti.Topology.Instances.AddCircle.Flow
 public import TauCeti.Topology.Instances.EReal.Flow
 import Mathlib.Topology.Metrizable.Urysohn

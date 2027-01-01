@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.Structures
 public import TauCeti.Analysis.Sobolev.Wkp.SmoothMultiplication
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multiplication by a smooth function on Sobolev sections

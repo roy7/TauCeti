@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.TurningPoint
-public import TauCeti.Analysis.SpecialFunctions.Integrals.ArctanSqrt
+import TauCeti.Analysis.SpecialFunctions.Integrals.ArctanSqrt
 import TauCeti.Topology.Circle.Degree
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Analysis.Calculus.Deriv.MeanValue

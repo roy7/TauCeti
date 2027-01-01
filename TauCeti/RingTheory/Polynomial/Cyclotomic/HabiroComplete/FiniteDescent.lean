@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete
+import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
 import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Fracture
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Invertible
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Localization.Denominators
+public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
 
 /-!
 # Finite cyclotomic descent for derived completions

@@ -10,6 +10,8 @@ public import Mathlib.CategoryTheory.Triangulated.Functor
 public import Mathlib.CategoryTheory.Triangulated.Generators
 public import TauCeti.CategoryTheory.Functor.MapBijective
 import TauCeti.CategoryTheory.Triangulated.HomExact
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Triangulated functors which are fully faithful on generators

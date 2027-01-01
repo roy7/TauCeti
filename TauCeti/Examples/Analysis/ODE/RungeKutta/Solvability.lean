@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.RungeKutta.Solvability
-public import TauCeti.Examples.Analysis.ODE.RungeKutta.Basic
+import TauCeti.Analysis.ODE.RungeKutta.Solvability
+import TauCeti.Examples.Analysis.ODE.RungeKutta.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import TauCeti.Analysis.ODE.RungeKutta.Implicit.Euler
 
 /-!
 # Checks for the solvability of the stage equations

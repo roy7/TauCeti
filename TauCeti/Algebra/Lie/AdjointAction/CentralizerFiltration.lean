@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Trace.Nilpotent
+import TauCeti.LinearAlgebra.Trace.Nilpotent
 import Mathlib.Algebra.Lie.AdjointAction.Derivation
 import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.OfAssociative
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The filtration of a centralizer by powers of `ad e`

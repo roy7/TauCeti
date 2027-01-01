@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 public import Mathlib.Analysis.Analytic.Basic
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
@@ -20,6 +20,9 @@ import TauCeti.LinearAlgebra.LinearIndependent.Prod
 import TauCeti.LinearAlgebra.LinearMap.Coprod
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod.Bijective
 import TauCeti.Topology.MetricSpace.ProperSpace
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Derivative
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Holomorphic local indices and normal local homology

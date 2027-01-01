@@ -5,11 +5,16 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Data.ZMod.Two
 import TauCeti.Data.ZMod.BinaryQuadraticForm
 import Mathlib.Algebra.Ring.Int.Parity
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.ZMod.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Unit squares modulo powers of two

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.Vortex.Gauge.ComplexStructure
 public import TauCeti.Analysis.PDE.Vortex.Index
-public import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
+import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
 public import TauCeti.Geometry.Symplectic.Complex.Module.DetLine
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex orientation of the deformation determinant of a plane vortex

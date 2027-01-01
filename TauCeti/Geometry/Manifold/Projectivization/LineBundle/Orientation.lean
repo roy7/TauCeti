@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle
-public import TauCeti.Topology.VectorBundle.Orientation.Atlas
+import TauCeti.Topology.VectorBundle.Orientation.Atlas
+public import TauCeti.Topology.VectorBundle.Orientation.Basic
+import TauCeti.Topology.VectorBundle.Coordinates
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Orientability of the line bundles `𝒪(k)` on real projective space

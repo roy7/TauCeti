@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.TensorProduct.Basic
 public import TauCeti.Algebra.Vertex.Hom
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Factor morphisms of ordinary tensor-product vertex algebras

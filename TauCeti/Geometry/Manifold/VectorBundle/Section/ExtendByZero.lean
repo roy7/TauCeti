@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Opens
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # Extension by zero of compactly supported bundle sections

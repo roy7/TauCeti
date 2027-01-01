@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Action.Sheaf
+import TauCeti.CategoryTheory.Action.Sheaf
 public import TauCeti.RepresentationTheory.FunLeft
 public import TauCeti.RepresentationTheory.ToAction
+public import TauCeti.CategoryTheory.Action.Basic
+public import Mathlib.CategoryTheory.Sites.Sheaf
+public import Mathlib.CategoryTheory.RestrictedYoneda
 
 /-!
 # Sheaves of equivariant functions into a representation

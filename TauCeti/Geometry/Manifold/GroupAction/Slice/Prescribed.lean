@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Tube
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Tube
 import TauCeti.Geometry.Manifold.GroupAction.EquivariantSlice
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Theorem
+public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
+public import TauCeti.Topology.Algebra.ProperAction.Orbit
 
 /-!
 # Tubes around orbits with a prescribed linear slice

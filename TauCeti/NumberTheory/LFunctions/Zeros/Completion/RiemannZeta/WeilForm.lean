@@ -11,6 +11,10 @@ public import TauCeti.Analysis.MellinTransform.SmoothCutoff
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.MellinTransform.Convolution
 import TauCeti.Analysis.MellinTransform.Decay
+import TauCeti.Analysis.MellinTransform.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weil's quadratic form on the zeros of the Riemann zeta function

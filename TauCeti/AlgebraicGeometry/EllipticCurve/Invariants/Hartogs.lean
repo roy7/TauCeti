@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Invariants.CuspidalLocus
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
+import TauCeti.AlgebraicGeometry.EllipticCurve.Invariants.CuspidalLocus
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
 import TauCeti.RingTheory.Regular.PrimePair
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+public import Mathlib.AlgebraicGeometry.Restrict
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # Sections on the smooth-or-nodal Weierstrass atlas

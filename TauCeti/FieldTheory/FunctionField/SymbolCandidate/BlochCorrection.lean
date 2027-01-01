@@ -8,6 +8,9 @@ module
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.SymbolCandidate.Basic
 import TauCeti.FieldTheory.FunctionField.SymbolCandidate.Reciprocity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bloch's correction of a symbol

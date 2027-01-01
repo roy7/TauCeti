@@ -8,8 +8,8 @@ module
 import TauCeti.Data.ZMod.Divisibility
 public import Mathlib.NumberTheory.ModularForms.QExpansion
 public import Mathlib.RingTheory.Radical.NatInt
-public import TauCeti.Algebra.GroupWithZero.Divisibility
-public import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.Algebra.GroupWithZero.Divisibility
+import TauCeti.NumberTheory.ModularForms.Basic
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.Gamma0
 public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
@@ -21,6 +21,10 @@ import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Order
 import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.RingTheory.StableRange.Commutative
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+public import Mathlib.NumberTheory.ModularForms.NormTrace
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The level-raising degeneracy maps `V_d`

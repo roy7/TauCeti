@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.AbelianImages
-public import TauCeti.Geometry.Hodge.Semisimple
+import TauCeti.Geometry.Hodge.Semisimple
+import TauCeti.Geometry.Hodge.EpiMono
+public import TauCeti.Geometry.Hodge.Retract
+public import TauCeti.Geometry.Hodge.Prod
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The abelian category of polarizable rational Hodge structures

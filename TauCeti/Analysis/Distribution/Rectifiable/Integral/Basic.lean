@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Rectifiable.Extension
+import TauCeti.Analysis.Distribution.Rectifiable.Extension
 public import TauCeti.Analysis.Distribution.Mass.Normal
 import TauCeti.Analysis.Distribution.CutoffPushforward
+public import TauCeti.Analysis.Distribution.Rectifiable.Integer.Basic
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Locally integral and integral currents

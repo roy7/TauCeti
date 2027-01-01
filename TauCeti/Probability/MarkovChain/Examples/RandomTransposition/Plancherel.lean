@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FiniteGroup.ConjInvariant
+import TauCeti.Probability.FiniteGroup.ConjInvariant
 public import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.Basic
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
 import TauCeti.RepresentationTheory.Symmetric.Specht.Extremes
 import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
 import TauCeti.RepresentationTheory.Symmetric.Specht.Transposition
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+public import Mathlib.Probability.Distributions.Uniform
 
 /-!
 # Plancherel's identity for random transpositions

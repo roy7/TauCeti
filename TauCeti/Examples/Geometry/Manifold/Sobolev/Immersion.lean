@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Symplectic.Lagrangian.FigureEight
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Sobolev.Map.Euclidean
 import TauCeti.Geometry.Manifold.Sobolev.Map.Prod
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: the hypotheses of the extrinsic characterization of Sobolev maps

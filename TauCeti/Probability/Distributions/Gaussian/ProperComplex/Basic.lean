@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Euclidean.Space
-public import TauCeti.Analysis.Matrix.Realify
+import TauCeti.Analysis.Matrix.Realify
 import TauCeti.LinearAlgebra.Matrix.PosDef.Smul
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import TauCeti.LinearAlgebra.Matrix.Realify
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Proper complex Gaussian laws

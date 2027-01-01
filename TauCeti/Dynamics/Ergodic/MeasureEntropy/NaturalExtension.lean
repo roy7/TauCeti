@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Factor
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Factor
 public import TauCeti.Dynamics.Ergodic.NaturalExtension.HistoryLaw
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.IncreasingSigmaAlgebras
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # Measure entropy of the natural extension

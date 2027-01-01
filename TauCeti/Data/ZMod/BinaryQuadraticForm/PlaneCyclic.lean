@@ -5,11 +5,18 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Data.ZMod.BinaryQuadraticForm
-public import TauCeti.Data.ZMod.UnitSquare
+import TauCeti.Data.ZMod.BinaryQuadraticForm
+import TauCeti.Data.ZMod.UnitSquare
 
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import TauCeti.Data.ZMod.Two
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.ZMod.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Algebra.Ring.Parity
 
 /-!
 # Cyclic vectors and hyperbolic plane complements over dyadic residues

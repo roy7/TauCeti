@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Spectrum
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
 
 /-!
 # Spectral projectors of Hermitian matrices as sums of rank-one projections

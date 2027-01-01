@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.LocalIsometry
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nondegenerate metrics on open submanifolds

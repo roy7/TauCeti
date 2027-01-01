@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Triangle.Group
 public import TauCeti.Combinatorics.PermutationTriple.Examples
-public import TauCeti.GroupTheory.QuotientGroup.MulAut
+import TauCeti.GroupTheory.QuotientGroup.MulAut
 public import TauCeti.GroupTheory.TriangleGroup.CosetTriple
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.GroupTheory.TriangleGroup.Regular
+public import TauCeti.NumberTheory.Modular.Relations
+import TauCeti.Algebra.Group.Subgroup.Conjugates
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # The modular coset triple, Millington's theorem, and subgroup counts

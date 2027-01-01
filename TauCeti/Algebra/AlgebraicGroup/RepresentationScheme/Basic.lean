@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Tuple
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.WordEvaluation
 public import TauCeti.Algebra.AlgebraicGroup.IdentityLocus
 import TauCeti.GroupTheory.FreeGroup.Basic

@@ -14,6 +14,9 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
 import TauCeti.NumberTheory.NumberField.Global.Adeles.DyadicCount
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.DyadicDiagonal
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ParabolicAction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Siegel sets for a complete isotropic splitting

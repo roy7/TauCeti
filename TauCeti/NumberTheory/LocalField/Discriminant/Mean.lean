@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Discriminant.Height
-public import TauCeti.NumberTheory.LocalField.Discriminant.Integral
+import TauCeti.NumberTheory.LocalField.Discriminant.Integral
 public import TauCeti.NumberTheory.LocalField.Herbrand.Means
-public import TauCeti.NumberTheory.LocalField.Herbrand.VertexField
+import TauCeti.NumberTheory.LocalField.Herbrand.VertexField
+public import TauCeti.NumberTheory.LocalField.Herbrand.SwanSlope
 
 /-!
 # The means of the Swan slopes are the means of the vertex fields

@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 import Mathlib.Analysis.Calculus.Deriv.Star
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.Morse.Linearization
 import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
-import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Vorticity and the classical vorticity equation

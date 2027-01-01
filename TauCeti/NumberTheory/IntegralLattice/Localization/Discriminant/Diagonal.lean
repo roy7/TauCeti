@@ -13,6 +13,10 @@ import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
 import TauCeti.NumberTheory.IntegralLattice.Localization.Discriminant.Form
 import TauCeti.NumberTheory.Padics.RatCast
+public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-primary discriminant form from a diagonal Jordan form

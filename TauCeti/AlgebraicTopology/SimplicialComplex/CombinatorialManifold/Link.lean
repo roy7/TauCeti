@@ -5,11 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Relabel
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Combinatorial
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Facet
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Relabel
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Combinatorial
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Facet
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Pure
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Manifold
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Map
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Links of faces in combinatorial manifolds

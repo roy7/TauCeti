@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Projective
 import TauCeti.Geometry.Manifold.VectorField.DualFrame
 import TauCeti.RingTheory.Derivation.DifferentialOperator.FiniteExpansion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential operators on a compact manifold are determined by finitely many values

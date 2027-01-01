@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import Mathlib.Algebra.Homology.HomotopyCategory.SingleFunctors
 public import Mathlib.CategoryTheory.Abelian.Injective.Extend
 public import Mathlib.CategoryTheory.Abelian.RightDerived
-public import TauCeti.Algebra.Homology.Functor.Extend
+import TauCeti.Algebra.Homology.Functor.Extend
+public import TauCeti.Algebra.Homology.Embedding.MapExtend
 
 /-!
 # The canonical map to `R⁰F` through injective resolutions indexed by `ℤ`

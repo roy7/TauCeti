@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
-public import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.RatFunc.Transcendental
+public import TauCeti.FieldTheory.FunctionField.Place.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Over a finite constant field there are finitely many places of bounded degree

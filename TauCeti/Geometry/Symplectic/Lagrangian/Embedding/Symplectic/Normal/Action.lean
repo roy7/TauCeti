@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Subbundle
 public import TauCeti.Topology.VectorBundle.LinearAction
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.HaarAverage
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.HaarAverage
 import TauCeti.Geometry.Manifold.Diffeomorph.Tangent
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.SubmoduleNorm
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The action of a symmetry group on the symplectic normal bundle

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Spherical.Orthogonality
-public import TauCeti.RepresentationTheory.HeckeAlgebra.FixedDimension
+import TauCeti.RepresentationTheory.Character.Spherical.Orthogonality
+import TauCeti.RepresentationTheory.HeckeAlgebra.FixedDimension
+import TauCeti.RepresentationTheory.CharacterTable.Convolution
+public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandPair
+import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
+public import TauCeti.RepresentationTheory.Character.Spherical
+import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Analysis.Complex.Norm
 
 /-!
 # Fourier inversion and Plancherel for spherical functions

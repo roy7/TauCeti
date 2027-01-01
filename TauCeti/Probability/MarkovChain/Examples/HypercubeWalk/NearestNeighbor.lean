@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
-public import TauCeti.Probability.MarkovChain.Examples.HypercubeWalk.Cutoff
+import TauCeti.Probability.MarkovChain.Examples.HypercubeWalk.Cutoff
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.Analysis.Asymptotics.NatCeil
 import TauCeti.Analysis.SpecialFunctions.Exp.BinomialApproximation
@@ -14,6 +14,10 @@ import TauCeti.Analysis.SpecialFunctions.Exp.OneAddExpNegPow
 import TauCeti.Data.Nat.Choose.Sum
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.FiniteGroup.BooleanCube
+public import TauCeti.Probability.MarkovChain.Examples.HypercubeWalk
+public import TauCeti.Probability.MarkovChain.RandomWalk
+public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Cutoff for the nearest-neighbour walk on the hypercube

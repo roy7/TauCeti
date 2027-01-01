@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.FiniteSIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Global.FiniteSIdeles
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.InfiniteIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Global.InfiniteIdeles
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteSIdeles
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.InfiniteIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Archimedean
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Group.Action.Sum
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Herbrand quotient of the `S`-ideles

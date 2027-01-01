@@ -13,6 +13,17 @@ import Mathlib.Probability.Independence.ZeroOne
 import TauCeti.Probability.Martingale.Convergence
 import TauCeti.Data.Finset.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.Sup
+public import TauCeti.Probability.Process.Tail.Basic
+public import TauCeti.Probability.Process.Array.Tail.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
+import TauCeti.Probability.Process.PathLaw.Array
+import TauCeti.Probability.Exchangeability.Congr
+import TauCeti.Probability.Exchangeability.FullyExchangeable
+import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Exchangeability.MixedIID.Implications
+import TauCeti.Probability.Independence.Map
+import TauCeti.MeasureTheory.Measure.ProductKernel
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 
 /-!
 # Joint dissociation and the corner tail of an array

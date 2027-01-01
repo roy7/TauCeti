@@ -17,6 +17,12 @@ import TauCeti.Analysis.ODE.CenterEquation.SemiFredholm
 import TauCeti.Analysis.ODE.CenterEquation.TailEstimateDirection
 import TauCeti.Analysis.ODE.CenterEquation.Truncation
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator at a degenerate end at `-∞`

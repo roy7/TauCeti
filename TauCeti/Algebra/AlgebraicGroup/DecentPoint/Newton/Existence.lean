@@ -15,6 +15,11 @@ import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Newton.Criterion
 import TauCeti.RingTheory.IsTensorProduct.Pushout
 import TauCeti.RingTheory.Isocrystal.SlopeSpace.Descent
 import TauCeti.Topology.Algebra.PointTopology.Smooth.SeparablePoint
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Existence of decent representatives

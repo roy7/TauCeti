@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.QuotientRange
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Fixed complements to nearby operator ranges

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DedekindDomain.Kummer.SelmerGroup
-public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.NumberField
+import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.NumberField
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!

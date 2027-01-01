@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FriedbergJacquet.Charpoly
-public import TauCeti.RepresentationTheory.FriedbergJacquet.ContractionTorsor
+import TauCeti.RepresentationTheory.FriedbergJacquet.Charpoly
+import TauCeti.RepresentationTheory.FriedbergJacquet.ContractionTorsor
 
 import TauCeti.LinearAlgebra.End.Regular
+public import TauCeti.RepresentationTheory.FriedbergJacquet.SymmetricRepresentation
+import TauCeti.FieldTheory.Separable.Expand
+public import Mathlib.RepresentationTheory.Stabilizer
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Stabilizers of regular semisimple Hom maps

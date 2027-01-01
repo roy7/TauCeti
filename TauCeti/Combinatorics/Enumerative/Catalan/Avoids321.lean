@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.DyckWord
-public import TauCeti.Combinatorics.Enumerative.DyckWord.OrderHom
+import TauCeti.Combinatorics.Enumerative.DyckWord
+import TauCeti.Combinatorics.Enumerative.DyckWord.OrderHom
 public import TauCeti.Combinatorics.Enumerative.PermutationPattern
-public import TauCeti.Combinatorics.Enumerative.Records
+import TauCeti.Combinatorics.Enumerative.Records
 import TauCeti.Algebra.BigOperators.Finset.Swap
 import TauCeti.Order.PartialSups
+public import Mathlib.Combinatorics.Enumerative.DyckWord
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.Order.PartialSups
+public import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.Data.Fintype.Perm
+public import Mathlib.Order.Interval.Finset.Fin
+import Mathlib.Order.Lattice.Nat
 
 /-!
 # `321`-avoiding permutations and Dyck paths

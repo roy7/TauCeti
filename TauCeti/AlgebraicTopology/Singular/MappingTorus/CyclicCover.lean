@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Coinvariants
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.AlgebraicTopology.Singular.Coinvariants
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 public import TauCeti.Topology.MappingTorus.Covering
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
 
 /-!
 # The singular chains of the infinite cyclic cover of a mapping torus

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Ring.Parity
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
-public import TauCeti.LinearAlgebra.Complex.Finrank
-public import TauCeti.LinearAlgebra.Eigenspace.Anticommute
-public import TauCeti.LinearAlgebra.TotallyReal.Finrank
+import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.LinearAlgebra.TotallyReal.Finrank
 import TauCeti.Algebra.Order.Ring.Square
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # An almost complex structure forces even real dimension

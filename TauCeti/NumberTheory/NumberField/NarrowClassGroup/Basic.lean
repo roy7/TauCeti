@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
-public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.ClassGroup.Basic
 import TauCeti.RingTheory.FractionalIdeal.Operations
+public import Mathlib.RingTheory.ClassGroup.Basic
 
 /-!
 # The narrow class group of a number field

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.SemiFredholm
-public import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.SemiFredholm
+import TauCeti.Analysis.Fredholm.ClosedRange
 import TauCeti.Analysis.InnerProductSpace.Lions
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cokernel of the trajectory operator over a compactly embedded domain

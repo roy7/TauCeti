@@ -16,6 +16,9 @@ import Mathlib.Topology.Instances.ZMultiples
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.AlgebraicTopology.Homotopy.Whitehead
 import TauCeti.Topology.UnitInterval.PathConnected
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Homotopy groups and non-contractibility of the Warsaw circle

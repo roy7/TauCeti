@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.GaltonWatson.TiltedLaw.Basic
 import TauCeti.Analysis.Analytic.ENNRealSeries
 import TauCeti.Analysis.Complex.PowerSeries.Moments
+import TauCeti.Analysis.Analytic.OfScalars
 
 /-!
 # The mean of the tilted laws of a weight sequence

@@ -10,6 +10,7 @@ public import Mathlib.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.GFinite
 import TauCeti.RepresentationTheory.Continuous.GFinite.Model
 import TauCeti.RepresentationTheory.FDRep.Continuous
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Continuous locally finite representations

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Commensurable
+import TauCeti.GroupTheory.Commensurable
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ProjGenLinGroup
-public import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+public import Mathlib.GroupTheory.Commensurable
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Discreteness of the commensurator, from `PSL(n, ℝ)` to `PGL(n, ℝ)`

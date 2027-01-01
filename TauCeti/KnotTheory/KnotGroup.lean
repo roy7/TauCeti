@@ -7,13 +7,18 @@ module
 
 public import Mathlib.GroupTheory.IsPerfect
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
-public import TauCeti.AlgebraicTopology.Sphere.Equator
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-public import TauCeti.Geometry.Sphere.Circle
+import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
+import TauCeti.AlgebraicTopology.Sphere.Equator
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.Geometry.Sphere.Circle
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
 public import TauCeti.KnotTheory.SmoothCircle
+import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Analysis.Normed.Operator.LinearIsometry
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.Topology.Homotopy.Equiv
 
 /-!
 # The knot group

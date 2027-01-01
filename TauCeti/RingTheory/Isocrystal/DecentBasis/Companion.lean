@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Companion.Basic
+import TauCeti.LinearAlgebra.Matrix.Companion.Basic
 public import TauCeti.RingTheory.Isocrystal.DecentBasis
 import Mathlib.FieldTheory.KummerPolynomial
 import TauCeti.Algebra.BigOperators.ZPow

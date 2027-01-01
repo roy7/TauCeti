@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Polynomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Content compression of cyclotomic resolution coefficients

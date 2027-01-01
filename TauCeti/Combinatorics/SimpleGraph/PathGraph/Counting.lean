@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.AdjMatrix
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
-public import TauCeti.Combinatorics.PlanarMatching.Counting
+import TauCeti.Combinatorics.PlanarMatching.Counting
 public import TauCeti.Combinatorics.SimpleGraph.EndpointWalk
-public import TauCeti.Combinatorics.SimpleGraph.WalkFrom
+import TauCeti.Combinatorics.SimpleGraph.WalkFrom
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+public import TauCeti.Combinatorics.PlanarMatching.HalfDiagram
 
 /-!
 # Walk counts on a path graph

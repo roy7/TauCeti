@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.CategoryTheory.Grothendieck.Basic
+import TauCeti.CategoryTheory.Grothendieck.Basic
 public import Mathlib.CategoryTheory.Limits.Final
 
 /-!

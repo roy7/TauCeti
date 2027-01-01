@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-public import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
-import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
+public import TauCeti.Topology.Algebra.Module.Trace
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The convective form does not vanish on a diagonal without `div u = 0`

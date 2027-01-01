@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 public import TauCeti.Analysis.Normed.Lp.PiLp.Topology
-public import TauCeti.Analysis.Normed.Operator.Compact.Composite
-public import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
-public import TauCeti.Analysis.Normed.Operator.Compact.Pi
+import TauCeti.Analysis.Normed.Operator.Compact.Composite
+import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
+import TauCeti.Analysis.Normed.Operator.Compact.Pi
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
-import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Shear
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Shear
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Rectangular parametrices modulo compact operators

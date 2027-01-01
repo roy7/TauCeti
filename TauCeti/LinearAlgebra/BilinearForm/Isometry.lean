@@ -10,8 +10,8 @@ public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.LinearAlgebra.SymplecticGroup
-public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.Algebra.Module.Equiv.AutCongr
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Module.Equiv.AutCongr
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup

@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.Algebra.Group.Action.TransportSquare
 public import TauCeti.GroupTheory.FreeGroup.Abelianization.Finsupp
-public import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.FreeGroup.Basic
 import TauCeti.Algebra.Group.Action.End
 
 /-!

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 -- Non-public: Poincaré recurrence for a conservative map is used only inside proofs.
 import Mathlib.Dynamics.Ergodic.Conservative
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # Recurrent processes

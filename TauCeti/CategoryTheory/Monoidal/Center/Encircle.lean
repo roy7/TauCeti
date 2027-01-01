@@ -8,8 +8,10 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import TauCeti.CategoryTheory.Monoidal.Center.Pivotal
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.ExactPairing
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
 import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
+import TauCeti.CategoryTheory.Monoidal.Center.Basic
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Encircling an object of the Drinfeld centre by a strand

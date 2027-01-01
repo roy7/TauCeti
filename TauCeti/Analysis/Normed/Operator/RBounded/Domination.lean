@@ -11,6 +11,7 @@ public import TauCeti.Probability.RandomSums.MomentBound.Basic
 import TauCeti.Probability.RandomSums.Bochner
 import TauCeti.Probability.RandomSums.Norm.PositiveOperator
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds of operators dominated by a positive operator

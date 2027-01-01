@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment maps of symmetries descend to reduced spaces

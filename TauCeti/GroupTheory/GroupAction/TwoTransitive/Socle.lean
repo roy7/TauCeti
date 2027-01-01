@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Solvable
 public import TauCeti.GroupTheory.AlmostSimple
-public import TauCeti.GroupTheory.GroupAction.Regular.Affine
+import TauCeti.GroupTheory.GroupAction.Regular.Affine
 import TauCeti.Algebra.Group.Action.Faithful
 import TauCeti.GroupTheory.GroupAction.AlmostSimple
 import TauCeti.GroupTheory.GroupAction.Free
@@ -15,6 +15,11 @@ import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.GroupAction.Primitive.MultipleTransitivity
 import TauCeti.GroupTheory.GroupAction.Regular.MultipleTransitivity
 import TauCeti.GroupTheory.Perm.PermCongr
+public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
+import Mathlib.GroupTheory.Nilpotent
+public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # The two cases of Burnside's theorem on doubly transitive groups

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Restrict
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Restrict
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
 public import TauCeti.FieldTheory.FunctionField.Different.Basic
 import TauCeti.FieldTheory.FunctionField.Different.Kaehler
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.AlgHom
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ramification ideal sheaf of a map of two-chart models is the different

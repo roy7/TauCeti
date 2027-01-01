@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.Adjoint
+import TauCeti.Algebra.TemperleyLieb.Category.Adjoint
+public import TauCeti.Algebra.TemperleyLieb.Category.Dagger
+import TauCeti.Algebra.TemperleyLieb.Category.MarkovTrace
+public import TauCeti.Algebra.TemperleyLieb.Category.Trace
+public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 
 /-!
 # The trace pairing of the Temperley–Lieb diagram algebras

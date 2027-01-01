@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Tactic.Group
-public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
-public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.Algebra.Group.NormalizerQuotient.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import Mathlib.Topology.Covering.Deck
+public import Mathlib.Topology.Covering.Quotient
+public import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-!
 # The deck group of an intermediate quotient is a normalizer quotient

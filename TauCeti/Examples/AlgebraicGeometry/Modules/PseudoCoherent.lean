@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Affine
-public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Complex
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Affine
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Complex
 
-import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
 import Mathlib.Data.ZMod.Basic
 import Mathlib.RingTheory.MvPolynomial.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
@@ -17,6 +17,9 @@ import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Cohomology
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Comparison
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.DCoh
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Pullback
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Basic
+import TauCeti.AlgebraicGeometry.Modules.Localization
 
 /-!
 # Tests for pseudo-coherent modules on schemes

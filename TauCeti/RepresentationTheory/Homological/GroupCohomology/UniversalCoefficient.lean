@@ -10,6 +10,48 @@ public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Kronecker
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.InhomogeneousChains
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+import TauCeti.RepresentationTheory.Homological.ChangeOfGroups
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
+import TauCeti.Algebra.Homology.Split
+import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.Algebra.Homology.HomologicalComplex.Augmented
+import TauCeti.Algebra.Homology.Single.Cokernel
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Ring.Units
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The universal coefficient sequence for group cohomology

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
-public import TauCeti.MeasureTheory.Group.FundamentalDomain.Compact
+import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
+import TauCeti.MeasureTheory.Group.FundamentalDomain.Compact
 import TauCeti.MeasureTheory.Group.FundamentalDomain.StandardBorel
 import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Fundamental domains for discrete subgroups

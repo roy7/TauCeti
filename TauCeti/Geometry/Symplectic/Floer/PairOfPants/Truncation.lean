@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CoreChart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CoreChart
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import Mathlib.MeasureTheory.Integral.CircleAverage
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
@@ -20,6 +20,10 @@ import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The truncated pair of pants through charts ending at its end loops

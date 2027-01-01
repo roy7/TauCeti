@@ -8,10 +8,13 @@ module
 public import TauCeti.Algebra.NilHecke.Basic
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 public import Mathlib.Algebra.Algebra.Tower
-public import TauCeti.Algebra.MvPolynomial.AevalOfCommute
+import TauCeti.Algebra.MvPolynomial.AevalOfCommute
 public import TauCeti.RingTheory.MvPolynomial.OrderedEval
 
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The polynomial representation of the nilHecke algebra

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
+import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
 public import TauCeti.Analysis.Sobolev.GagliardoNirenberg.Planar
 import TauCeti.Data.ENNReal.Holder
 

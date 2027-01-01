@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.HomotopyCofiber.HomologySequence
 import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
+public import Mathlib.Algebra.Category.Grp.Abelian
 
 /-!
 # Mapping cones of complexes of abelian groups

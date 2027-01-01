@@ -7,7 +7,11 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 public import TauCeti.GroupTheory.GroupExtension.Quotient.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DiscreteTransgression
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ConjInvariants
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The transgression of a character is minus the pushforward of the extension class

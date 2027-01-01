@@ -10,6 +10,8 @@ public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Rank.Parity
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.ElementaryAbelian
 public import TauCeti.Topology.Algebra.GroupExtension.ZModFour
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
 
 /-!
 # The cyclic group of order two is a Demushkin group

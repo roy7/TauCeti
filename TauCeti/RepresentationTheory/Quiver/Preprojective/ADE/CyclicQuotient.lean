@@ -6,19 +6,30 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.BadPrime
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.BadCharacteristic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.BadCharacteristic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.CharacteristicFive
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.CharacteristicThree
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Affine
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.BadCharacteristic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.BadCharacteristic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.CharacteristicFive
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.CharacteristicThree
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Affine
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.GraphGrading
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 import Mathlib.RingTheory.Ideal.Span
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Cycle
 import TauCeti.RingTheory.Ideal.Quotient.Defs
+import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.Tree
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Positive-degree cyclic quotients of preprojective algebras

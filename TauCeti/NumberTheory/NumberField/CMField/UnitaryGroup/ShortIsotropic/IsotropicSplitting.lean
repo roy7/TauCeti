@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortIsotropic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortIsotropic
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.WittOrbit
 import TauCeti.LinearAlgebra.Matrix.RowCol
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
 
 /-!
 # Short isotropic frame vectors at rational translates

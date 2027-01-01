@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.Algebra.Module.GradedModule.Homology
 public import TauCeti.Algebra.Module.GradedModule.Monomial.PowerSeries
+public import TauCeti.Algebra.Homology.SquareZero
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homology of completed monomially graded complexes

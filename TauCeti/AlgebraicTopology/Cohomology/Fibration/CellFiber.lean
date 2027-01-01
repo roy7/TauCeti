@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Additivity.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Additivity.Relative
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.Disk
-public import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
 public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.SkeletonPair
 import TauCeti.Topology.CWComplex.Classical.Zero

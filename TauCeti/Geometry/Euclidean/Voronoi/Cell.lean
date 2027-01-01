@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Euclidean.Voronoi.Strict
 
 import Mathlib.Analysis.Normed.Operator.BanachSteinhaus
 import Mathlib.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Analysis.InnerProductSpace.HalfSpace
 
 /-!
 # Voronoi cells

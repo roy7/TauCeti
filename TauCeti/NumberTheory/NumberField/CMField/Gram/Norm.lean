@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 import Mathlib.LinearAlgebra.Matrix.Unique
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # The squared norm of a one-column matrix over a CM field

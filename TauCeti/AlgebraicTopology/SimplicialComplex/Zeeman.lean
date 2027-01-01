@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Convex.Contractible
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Triangulation
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cylinder.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cylinder.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Dimension
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Product
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 import TauCeti.Topology.UnitInterval.Contractible
 
 /-!

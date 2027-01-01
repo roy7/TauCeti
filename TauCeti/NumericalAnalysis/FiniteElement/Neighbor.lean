@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Euclidean.Altitude
 public import TauCeti.NumericalAnalysis.FiniteElement.BoundaryFacet
 import Mathlib.Geometry.Euclidean.Volume.MeasureSimplex
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Neighbours across the facets of a simplicial mesh

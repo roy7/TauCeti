@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.DividedPowers.DPMorphism
 public import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal
 import TauCeti.RingTheory.DividedPowers.DPMorphism
 import TauCeti.RingTheory.DividedPowers.RegularFactorial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The largest divided power structure on rings with regular factorials

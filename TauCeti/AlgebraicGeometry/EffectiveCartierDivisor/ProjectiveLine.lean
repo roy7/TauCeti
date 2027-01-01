@@ -6,8 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.AffineLine
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.OpenChart
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.OpenChart
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
+import TauCeti.AlgebraicGeometry.IdealSheaf.Extension
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Coefficient charts for divisors on the projective line

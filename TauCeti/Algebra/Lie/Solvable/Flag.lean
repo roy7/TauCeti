@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Derivation.Solvable
-public import TauCeti.Algebra.Lie.Subalgebra.Flag
+import TauCeti.Algebra.Lie.Derivation.Solvable
+import TauCeti.Algebra.Lie.Subalgebra.Flag
+import TauCeti.Algebra.Lie.NilpotentExtension
+public import TauCeti.Algebra.Lie.Nilradical
 
 /-!
 # The flag of the radical through the nilradical

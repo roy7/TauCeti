@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Relative
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Kronecker map of singular cohomology with local coefficients

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
 public import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Algebra.StoneWeierstrass
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.KernelComp
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
 
 /-!
 # Inverses of elliptic operators on a compact manifold

@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Cartier's theorem for affine group schemes

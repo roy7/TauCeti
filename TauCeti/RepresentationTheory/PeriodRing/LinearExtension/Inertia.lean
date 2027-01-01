@@ -10,6 +10,7 @@ public import Mathlib.GroupTheory.Index
 public import TauCeti.RepresentationTheory.PeriodRing.Filter.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Eventual
 import TauCeti.RepresentationTheory.PeriodRing.Descent
+import TauCeti.LinearAlgebra.Span.Eventual
 
 /-!
 # Inertia criteria and descent for linear extensions on filter-based period invariants

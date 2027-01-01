@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Square.Backtracking
+import TauCeti.KnotTheory.Grid.Differential.Square.Backtracking
+public import TauCeti.KnotTheory.Grid.Differential.Square.Support
 
 /-!
 # Intermediate states in two column swaps

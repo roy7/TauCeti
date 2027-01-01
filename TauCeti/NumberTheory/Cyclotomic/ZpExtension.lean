@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.Cyclotomic.Tower
 public import TauCeti.FieldTheory.Galois.ZpExtension
-public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Quotient
+import TauCeti.NumberTheory.Padics.UnitsDecomposition.Quotient
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
 import TauCeti.FieldTheory.Galois.Quotient
 import TauCeti.RingTheory.RootsOfUnity.AlgebraicallyClosed
@@ -15,6 +15,11 @@ import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.Hopfian
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.IntermediateField.Lift
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # The cyclotomic ℤₚ-extension

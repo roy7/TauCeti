@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Module.PID
 public import Mathlib.RingTheory.Finiteness.Cofinite
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 public import TauCeti.LinearAlgebra.TensorProduct.Equivariant
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.SaturatedReduction
-public import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.Quotient
+import Mathlib.Data.EReal.Inv
+import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Saturated modules of classes with torsion coefficients, cut out by relations

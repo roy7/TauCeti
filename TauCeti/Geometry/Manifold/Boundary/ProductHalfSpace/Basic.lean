@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.OfHomeomorph
+import TauCeti.Geometry.Manifold.Boundary.OfHomeomorph
 public import TauCeti.Geometry.Manifold.Instances.HalfSpace
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The boundary of a manifold modelled on the half-space in `E × ℝ`

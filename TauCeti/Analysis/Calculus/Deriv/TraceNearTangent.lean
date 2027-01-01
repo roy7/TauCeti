@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.Convex.Segment
-public import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.Complex.Basic
 import Mathlib.Analysis.Normed.Module.Convex
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Tangent-cone estimates and transverse segments avoiding a trace

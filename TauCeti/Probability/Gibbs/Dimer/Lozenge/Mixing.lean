@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Mixing.Subgroup
+import TauCeti.Dynamics.Ergodic.Action.Mixing.Subgroup
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Determinantal
 import TauCeti.Combinatorics.Tiling.Lozenge.Decay
 import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
 import TauCeti.Topology.Instances.Matrix.Determinant
+public import TauCeti.Dynamics.Ergodic.Action.Mixing
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Mixing of the determinantal lozenge measures

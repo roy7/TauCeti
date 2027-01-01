@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.SingleColour.Basic
-public import TauCeti.Algebra.NilHecke.DividedPower.Basic
-public import TauCeti.RingTheory.Idempotents.DirectPower
-public import TauCeti.RingTheory.MvPolynomial.OrderedEval
-public import TauCeti.GroupTheory.Perm.LongestElement
+import TauCeti.Algebra.NilHecke.DividedPower.Basic
+import TauCeti.RingTheory.Idempotents.DirectPower
+import TauCeti.RingTheory.MvPolynomial.OrderedEval
+import TauCeti.GroupTheory.Perm.LongestElement
+public import TauCeti.Algebra.NilHecke.Idempotent
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Divided-power idempotents of quiver Hecke algebras

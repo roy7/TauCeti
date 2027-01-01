@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Descent
-public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 import TauCeti.GroupTheory.GroupExtension.KernelMap.Range
+public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
+public import TauCeti.GroupTheory.GroupExtension.Pullback
 
 /-!
 # Change of field for a gerb with diagonalizable band

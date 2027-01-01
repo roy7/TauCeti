@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Martingale
-public import TauCeti.Probability.Martingale.Transform.Maximal.Extrapolation
+import TauCeti.Analysis.Normed.Module.UMD.Martingale
+import TauCeti.Probability.Martingale.Transform.Maximal.Extrapolation
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Probability.Martingale.PaleyWalsh.Transform
 import TauCeti.Probability.Independence.FairBits
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Probability.Martingale.Transform.Basic
+public import TauCeti.Probability.Martingale.OnCover
+import TauCeti.Probability.Martingale.Basic
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Independence of the exponent in the UMD property

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Polygon.DeltaMove
-public import TauCeti.Geometry.Polygon.Subdivision
+import TauCeti.Geometry.Polygon.Subdivision
 public import TauCeti.Topology.Homotopy.Isotopy.Basic
 
 /-!

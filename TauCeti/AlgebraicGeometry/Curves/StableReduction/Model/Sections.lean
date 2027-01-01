@@ -12,6 +12,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import TauCeti.AlgebraicGeometry.IdealSheaf.Section
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Section
 import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Extending markings to proper models

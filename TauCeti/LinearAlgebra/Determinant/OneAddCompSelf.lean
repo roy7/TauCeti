@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.OfReal
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # The determinant of `1 + f²` over the reals is nonnegative

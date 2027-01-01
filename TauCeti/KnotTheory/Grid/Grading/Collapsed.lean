@@ -7,8 +7,9 @@ module
 
 import Mathlib.Tactic.Linarith
 public import TauCeti.KnotTheory.Grid.Grading.Component
-public import TauCeti.KnotTheory.Grid.Grading.HalfTurn
+import TauCeti.KnotTheory.Grid.Grading.HalfTurn
 public import TauCeti.KnotTheory.Grid.Grading.Parity
+import TauCeti.KnotTheory.Grid.Grading.MarkingCount
 
 /-!
 # The collapsed Alexander grading of a grid diagram of a link

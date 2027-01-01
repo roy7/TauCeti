@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.ModelGeometry.Basic
 public import TauCeti.Geometry.Manifold.SMulGroupoid.Basic
 import TauCeti.GroupTheory.GroupAction.Free
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 
 /-!
 # Geometric structures modelled on Thurston's eight geometries

@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
+import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
 import TauCeti.Probability.Independence.InfinitePi
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Conditional independence of disjoint parts of an i.i.d. family

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.Graph.Inverse
+import TauCeti.AlgebraicGeometry.Birational.Graph.Inverse
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Mixed
 import TauCeti.AlgebraicGeometry.Birational.Graph.Degree
 import TauCeti.AlgebraicGeometry.Birational.Graph.Map
 import TauCeti.AlgebraicGeometry.Birational.Graph.Morphism
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Lift
 import TauCeti.CategoryTheory.Comma.Over.OverClass
+public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Mixed degrees of rational maps

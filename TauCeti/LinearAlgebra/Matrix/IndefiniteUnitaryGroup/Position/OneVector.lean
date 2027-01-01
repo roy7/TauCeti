@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.LinearAlgebra.Matrix.InvariantBasisNumber
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.RingTheory.FiniteType
 
 /-!
 # One-vector unitary positions

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Hom
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Left bounded type `DA` bimodules

@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Group.Action
 public import Mathlib.MeasureTheory.Group.Pointwise
 public import TauCeti.MeasureTheory.Measure.AddContent.Basic
-public import TauCeti.MeasureTheory.SetAlgebra
+import TauCeti.MeasureTheory.SetAlgebra
 
 /-!
 # Contents on the null-measurable sets of a measure

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.LeftDerived
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
-public import TauCeti.Algebra.Homology.HomotopyCategory.Linear
+import TauCeti.Algebra.Homology.HomotopyCategory.Linear
 
 import TauCeti.CategoryTheory.Abelian.LeftDerived
+import TauCeti.Algebra.Homology.Linear
 
 /-!
 # Additivity and linearity of left derived functors

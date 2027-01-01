@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Periodic.Interval
+import TauCeti.Data.Nat.Periodic.Interval
+public import Mathlib.Tactic.ToAdditive
+public import Mathlib.Tactic.ToDual
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # From periodic radix windows to a periodic tail

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.CartanInvolution.AdjointGroup
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RootPairing
 import TauCeti.Algebra.Lie.InvariantForm.Exponential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The restricted Weyl group inside `K_θ`

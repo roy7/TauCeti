@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.FiniteAbelian.Basic
 public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
 public import TauCeti.RingTheory.QuotSMulTop
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.ZMod.QuotientRing

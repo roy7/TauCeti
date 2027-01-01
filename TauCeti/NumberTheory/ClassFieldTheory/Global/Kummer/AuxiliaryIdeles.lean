@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.ExponentNorms
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ExponentNorms
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Ideles
-public import TauCeti.NumberTheory.NumberField.Global.Places.PowerClasses
+import TauCeti.NumberTheory.NumberField.Global.Places.PowerClasses
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # The auxiliary Kummer idele subgroup

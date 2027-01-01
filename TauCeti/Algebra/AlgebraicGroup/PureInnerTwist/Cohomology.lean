@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Basic
 public import TauCeti.Algebra.AlgebraicGroup.RigidInnerTwist.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cohomology class of a pure inner twist

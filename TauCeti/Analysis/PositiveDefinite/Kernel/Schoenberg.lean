@@ -11,6 +11,8 @@ import TauCeti.Analysis.Matrix.PosSemidef.Exponential
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Bochner.Gaussian.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Schoenberg's theorem

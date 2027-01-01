@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Topology.VectorBundle.Associated.Metric
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Isometry
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Principal
 import TauCeti.Topology.VectorBundle.Hom
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Associated-bundle reconstruction and fibrewise naturality of orthonormal frames

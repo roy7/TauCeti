@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.EdgeProb
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.OneAddPow
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ReachableCount
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Supercritical
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
 
 /-!
 # A supercritical random graph has at most one large component

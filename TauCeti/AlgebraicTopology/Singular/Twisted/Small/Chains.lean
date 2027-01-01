@@ -9,6 +9,12 @@ public import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Subdivision.Basic
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Chains
 import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Small singular chains with local coefficients

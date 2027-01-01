@@ -16,6 +16,7 @@ import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 import Mathlib.Logic.Equiv.List
 import TauCeti.CategoryTheory.Filtered.Countable
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Exact sequential colimits

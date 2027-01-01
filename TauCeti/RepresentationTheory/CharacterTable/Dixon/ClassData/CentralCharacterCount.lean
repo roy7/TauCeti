@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.EigenvectorSearch
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Structure
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Structure
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Counting the modular central-character search

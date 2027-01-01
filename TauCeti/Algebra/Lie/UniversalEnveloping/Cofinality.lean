@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.DegreeFiltration
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic
-public import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic
+import TauCeti.RingTheory.GradedAlgebra.Generators
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
 
 /-!
 # Cofinality of the degree and augmentation filtrations

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Hermitian.Gram
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Heisenberg
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Heisenberg
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.GroupMeasure.Basic
 public import TauCeti.MeasureTheory.Measure.FiberMeasure
 public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Lebesgue
@@ -19,6 +19,10 @@ import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The inverted group measure and the Gram fiber at `ℂ`

@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Polynomial.Div
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.Algebra.Polynomial.Module.Basic
+import TauCeti.Algebra.Polynomial.Module.Basic
 import TauCeti.LinearAlgebra.Finsupp.CoordinateInclusion
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Polynomial.DegreeLT
+public import Mathlib.Algebra.Polynomial.Module.Basic
 
 /-!
 # Division by a monic polynomial in a polynomial module

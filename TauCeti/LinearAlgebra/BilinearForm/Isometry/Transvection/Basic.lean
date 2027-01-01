@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.InvariantForm
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.InvariantForm
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
-public import TauCeti.LinearAlgebra.Transvection
+import TauCeti.LinearAlgebra.Transvection
+public import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Symplectic transvections of an alternating form

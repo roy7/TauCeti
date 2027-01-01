@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.Derivation.Order.Bound
+import TauCeti.RingTheory.Derivation.Order.Bound
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.Derivation.LocalLift
 import TauCeti.RingTheory.MvPolynomial.Evaluation.Derivation
 import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
 import TauCeti.RingTheory.Smooth.Field
+public import TauCeti.RingTheory.Derivation.Localization
+public import TauCeti.RingTheory.Ideal.Order.Basic
 
 /-!
 # Order of derivative ideals in characteristic zero

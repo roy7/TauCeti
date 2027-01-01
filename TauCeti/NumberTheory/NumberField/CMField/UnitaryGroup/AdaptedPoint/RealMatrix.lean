@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The signs in the frames of an adapted point

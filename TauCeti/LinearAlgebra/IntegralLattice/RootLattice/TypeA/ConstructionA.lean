@@ -7,6 +7,12 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.CoordinateDiscriminant
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.OrthogonalSum
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.BigOperators.Field
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Binary Construction A in simple-root coordinates

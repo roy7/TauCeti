@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Induction
 public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
 import TauCeti.LinearAlgebra.TensorProduct.Directed
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 
 /-!
 # Coconnected bialgebras

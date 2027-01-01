@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Kernel.Approximation
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Kernel.Approximation
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.CharacterImage
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.CharacterImage
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Labute.RelatorCharacter
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.IsDemushkin
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Empty
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+import TauCeti.NumberTheory.Padics.TwistedUnits
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Labute's normal form for the dyadic Demushkin groups of even rank with twisted image

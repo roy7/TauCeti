@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Covering
-public import TauCeti.Analysis.Complex.RiemannSurface.Branch.FiberCount
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Covering
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.FiberCount
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 import TauCeti.Data.Set.Restrict
+public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Euler characteristics of branched covers

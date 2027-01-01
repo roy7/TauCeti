@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
-public import TauCeti.Topology.PathSpace.CollaredTrans
+import TauCeti.Topology.PathSpace.CollaredTrans
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+public import TauCeti.Topology.UnitInterval.SmoothTransition
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frames along the collared concatenation of two paths

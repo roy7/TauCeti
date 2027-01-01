@@ -9,13 +9,15 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.GroupTheory.Coxeter.Bipartite
 public import TauCeti.LinearAlgebra.RootSystem.Chamber
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 import Mathlib.Algebra.QuadraticDiscriminant
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Perron
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # A regular eigenvector of the bipartite Coxeter element

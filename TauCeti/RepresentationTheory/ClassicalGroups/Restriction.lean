@@ -13,6 +13,7 @@ public import Mathlib.LinearAlgebra.Matrix.Dual
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import Mathlib.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # The standard representation restricted to the special linear group

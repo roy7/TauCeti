@@ -5,10 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Ext.Finite
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.FiniteLength
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.Euler
+import TauCeti.Algebra.Category.GradedModuleCat.Ext.Finite
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.FiniteLength
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.Euler
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Converse
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.PowerSeries
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.MinimalResolution
+import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
+public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+public import TauCeti.Algebra.Bigraded.PowerSeries
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Slicewise Euler-admissibility of finite graded modules without finite global dimension

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Pi
-public import TauCeti.RingTheory.LocalRing.Pullback
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.LocalRing.Pullback
+public import Mathlib.RingTheory.LocalRing.Pullback
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Adic completeness of pullbacks of rings

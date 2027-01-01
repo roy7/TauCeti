@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Frame
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Sextet
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Frame
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Sextet
 public import Mathlib.RepresentationTheory.Irreducible
 import TauCeti.Algebra.Module.ZMod.Exponent
 import TauCeti.Data.ZMod.Two
 import TauCeti.RepresentationTheory.PGroupInvariants
 import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Frame
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # The Leech lattice modulo two is an irreducible module for the first Conway group

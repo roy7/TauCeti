@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
+import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Geometry.Manifold.SmoothApprox.Basic
-public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.Topology.Homotopy.Homotopic.With
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Smooth noncontractible free loops

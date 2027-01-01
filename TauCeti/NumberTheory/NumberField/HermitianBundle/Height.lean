@@ -7,9 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.OpNorm
 public import TauCeti.RingTheory.FractionalIdeal.LinearMap
-public import TauCeti.RingTheory.FractionalIdeal.Norm
+import TauCeti.RingTheory.FractionalIdeal.Norm
 
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
+public import Mathlib.RingTheory.FractionalIdeal.Norm
 
 /-!
 # The height of a linear map between hermitian vector bundles

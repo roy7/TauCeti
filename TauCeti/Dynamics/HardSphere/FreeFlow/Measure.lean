@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.FreeFlow.Basic
-public import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
 import Mathlib.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Constructions.Pi
 

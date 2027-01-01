@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Complex.LatticeFactor.AlternatingForm
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Algebra.GroupAction.TypeTags
+public import Mathlib.Analysis.Calculus.FDeriv.Basic
 
 /-!
 # The alternating form of an Appell–Humbert factor

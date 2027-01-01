@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Functor
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Idempotent
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Coinvariants
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Exactness of the component-group sequence

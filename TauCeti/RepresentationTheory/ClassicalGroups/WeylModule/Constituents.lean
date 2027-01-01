@@ -5,13 +5,33 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Classification
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Laurent
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Classification
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Laurent
 import TauCeti.RepresentationTheory.ClassicalGroups.Rational.Multiplicity
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
 import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
 import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
 import TauCeti.RepresentationTheory.Rep.DirectSum.Decomposition
+import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Irreducible
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.AsModule
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Multiplicities in a rational representation, read off the torus character

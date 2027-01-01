@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.Spectrum
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Charpoly
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Copy
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 
 /-!
 # Characteristic polynomials of a graph and a spanning subgraph beyond the index

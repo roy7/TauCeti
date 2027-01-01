@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.NatAntidiagonal
-public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Mass
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Mass
 public import TauCeti.CategoryTheory.Groupoid.Mass.Pi
 public import TauCeti.FieldTheory.FunctionField.Zeta.Basic
 import TauCeti.Data.Finsupp.Weight
@@ -18,6 +18,12 @@ import TauCeti.RingTheory.PowerSeries.PiTopology
 import TauCeti.RingTheory.PowerSeries.PiTopology.Rescale
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.QCalculus.EulerProduct
+public import TauCeti.RingTheory.QCalculus.Series
+public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Normed.Field.Lemmas
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The mass of torsion sheaves on a curve over a finite field

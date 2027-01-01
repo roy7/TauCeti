@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Process.Stopping
+import TauCeti.Probability.Independence.Process.Stopping
 public import Mathlib.Probability.Distributions.Poisson.Basic
 import TauCeti.Probability.Process.Poisson.Characterization
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Poisson increments after a stopping time

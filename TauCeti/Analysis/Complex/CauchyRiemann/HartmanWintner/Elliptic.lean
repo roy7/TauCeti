@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Complex.CauchyRiemann.HartmanWintner.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.HartmanWintner.Basic
 import Mathlib.LinearAlgebra.Complex.Module
 import Mathlib.LinearAlgebra.Determinant
 import TauCeti.Analysis.Asymptotics.PowSubPow
@@ -17,6 +17,10 @@ import TauCeti.Analysis.Holder.FaaDiBruno
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import TauCeti.LinearAlgebra.Complex.Complexification
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Hartman–Wintner expansion for a variable elliptic principal part

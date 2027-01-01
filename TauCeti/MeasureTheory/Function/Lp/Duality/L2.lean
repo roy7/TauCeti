@@ -10,6 +10,7 @@ import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Topology.Order.CountableSup
+import TauCeti.MeasureTheory.Function.Lp.Duality
 
 /-!
 # Norming `L^q` norms by square-integrable functions

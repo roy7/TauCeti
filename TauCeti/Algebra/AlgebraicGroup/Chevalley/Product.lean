@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.RootGroups
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.Product
-public import TauCeti.LinearAlgebra.RootSystem.EquivComp
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.Product
+import TauCeti.LinearAlgebra.RootSystem.EquivComp
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal.Product
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Products of Chevalley group schemes over `ℤ`

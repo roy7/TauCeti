@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
 public import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Compact Sobolev embeddings of `H^s(ℝⁿ)` into `C^k` with a fixed compact support

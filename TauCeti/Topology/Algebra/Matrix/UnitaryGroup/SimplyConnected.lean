@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Grassmannian.SphereBundle.SpecialUnitary
-public import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Grassmannian.SphereBundle.SpecialUnitary
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The complex special unitary groups are simply connected

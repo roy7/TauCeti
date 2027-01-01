@@ -10,6 +10,26 @@ import Mathlib.Data.ZMod.Defs
 import TauCeti.Algebra.Module.PseudoCoherent.FiniteProjectiveDimension
 import TauCeti.Algebra.Module.PseudoCoherent.RegularSequence
 import TauCeti.Algebra.Module.PseudoCoherent.RestrictScalars
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Tests for pseudocoherent modules

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Irreducible
-public import TauCeti.Algebra.Lie.BaseChange.Module
-public import TauCeti.Algebra.Lie.BaseChange.Range
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Density
-public import TauCeti.Algebra.Lie.Weights.Central
+import TauCeti.Algebra.Lie.BaseChange.Irreducible
+import TauCeti.Algebra.Lie.BaseChange.Module
+import TauCeti.Algebra.Lie.BaseChange.Range
+import TauCeti.Algebra.Lie.UniversalEnveloping.Density
+import TauCeti.Algebra.Lie.Weights.Central
 import Mathlib.RingTheory.TensorProduct.Free
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # Absolute irreducibility and scalar commutants of Lie modules

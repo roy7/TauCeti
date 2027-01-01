@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
-public import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Lazard
+import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Lazard
+public import TauCeti.RingTheory.Polynomial.SquarefreeBasis
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Lazard delineations of a family from a squarefree basis

@@ -7,14 +7,16 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Basic
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Ext
-public import TauCeti.Algebra.Homology.Ext.SquareZeroLift
+import TauCeti.Algebra.Homology.Ext.SquareZeroLift
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
-public import TauCeti.Algebra.Category.ModuleCat.Smooth.Linear
+import TauCeti.Algebra.Category.ModuleCat.Smooth.Linear
 public import TauCeti.Algebra.Lie.Derivation.Center
 import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
 import TauCeti.Algebra.Homology.Ext.Map.Surjective
 import TauCeti.Algebra.Homology.Ext.Realization
 import Mathlib.CategoryTheory.Linear.FunctorCategory
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Extensions of modules with a central character

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Matrix.BaseChange
+import TauCeti.Algebra.Lie.Matrix.BaseChange
 public import TauCeti.LinearAlgebra.RootSystem.Indivisible
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
 public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.CartanType
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
 
 /-!
 # Base change of the pinned Dynkin-type Lie algebra

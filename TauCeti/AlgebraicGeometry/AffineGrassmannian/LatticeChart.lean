@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.WindowTransition
-public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Projective
+import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Projective
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Bounded.TensorWindow
+public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.VaryingRank
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The finite lattice charts of the loop Grassmannian of `GL_n`

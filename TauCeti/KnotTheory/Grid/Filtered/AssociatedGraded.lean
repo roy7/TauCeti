@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Module.Filtration.Splitting
 public import TauCeti.KnotTheory.Grid.Filtered.Alexander
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The associated graded of the Alexander filtration

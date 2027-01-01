@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Jon Crall, GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.LinearAlgebra.Projection
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Orthogonal projections and linear maps

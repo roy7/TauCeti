@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Clamp
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A pair of pants capped by a positive plane at its output

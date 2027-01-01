@@ -14,6 +14,11 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RepresentationTheory.BrauerCharacter.LinearIndependent
 import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses.Irreducible
 import TauCeti.RepresentationTheory.GroupAlgebra.Split.EnoughRootsOfUnity
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The irreducible Brauer characters form a basis

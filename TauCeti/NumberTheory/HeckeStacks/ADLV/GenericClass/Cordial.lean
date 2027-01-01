@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.VirtualDimension
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.GenericClass.DominantTranslation
+import TauCeti.NumberTheory.HeckeStacks.ADLV.GenericClass.DominantTranslation
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.RingTheory.Isocrystal.TwistedConjClasses.Newton.IwahoriWeyl
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.GenericClass.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Straight.Basic
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
 
 /-!
 # Cordial elements for `GL_n`

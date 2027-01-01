@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar.Torsion
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Denominator
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Extension
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar.Torsion
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Denominator
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Extension
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ring maps to `ℂ` act on the values of `ψ_f` through a unit of `Ô_ℚ`

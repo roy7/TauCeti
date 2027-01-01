@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Binomial
-public import TauCeti.Probability.GaltonWatson.Extinction
+import TauCeti.Probability.GaltonWatson.Extinction
 public import TauCeti.Probability.GaltonWatson.TotalProgeny
 import Mathlib.Data.Nat.Choose.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.BinomialApproximation

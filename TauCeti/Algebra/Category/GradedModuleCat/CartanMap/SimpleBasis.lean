@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Coordinate
 public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.BaseFinite
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Simple classes in the graded Grothendieck group of finite graded modules

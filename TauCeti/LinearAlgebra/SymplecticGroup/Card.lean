@@ -15,6 +15,7 @@ import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Symplectic.Generation
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis.Card
 import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The order of the finite symplectic group

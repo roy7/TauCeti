@@ -11,6 +11,7 @@ public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.CategoryTheory.Preadditive.ModCat.Baer.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Baer's criterion in terms of `Ext`

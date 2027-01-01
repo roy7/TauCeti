@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.SolvableOvergroup
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.SolvableOvergroup
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.StandardComodule
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Solvable overgroups in the short-root G₂ carrier

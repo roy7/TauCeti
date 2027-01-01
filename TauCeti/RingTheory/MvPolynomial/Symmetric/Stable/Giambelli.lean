@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Hook
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Hook
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
+public import TauCeti.Combinatorics.Young.Frobenius.Coordinates
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Algebra
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Giambelli's formula

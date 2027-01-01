@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.FreeGroup.Reduce
 public import Mathlib.GroupTheory.Index
 import Mathlib.SetTheory.Cardinal.Free
 import TauCeti.GroupTheory.FreeGroup.Conjugacy.Basic
 import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # Reduced words in normal subgroups and subgroups of finite index

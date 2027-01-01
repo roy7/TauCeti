@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Euclidean
 public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth identification of intrinsic and orthogonal normal bundles

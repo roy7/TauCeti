@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.MixedComplex.SBI
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.MixedComplex.SBI
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+public import TauCeti.Algebra.Homology.MixedComplex.Cyclic.Basic
+public import Mathlib.Algebra.Homology.Embedding.Restriction
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Quasi-isomorphism invariance of cyclic homology

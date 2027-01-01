@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Laplacian of `log (1 + ‖f‖²)` for a holomorphic function

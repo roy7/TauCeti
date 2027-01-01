@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Category.ModuleCat.Products
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.Products
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.AlgebraicTopology.Singular.Circle
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Sphere
 public import TauCeti.Topology.Circle.FreeLoop
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # The singular homology of the free loop space of the circle

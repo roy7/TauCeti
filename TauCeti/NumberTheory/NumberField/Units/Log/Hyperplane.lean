@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
 public import TauCeti.InformationTheory.Coding.Elementary.Basic
-public import TauCeti.RepresentationTheory.RestrictScalars
+import TauCeti.RepresentationTheory.RestrictScalars
 
 /-!
 # The unit logarithmic lattice in the sum-zero hyperplane

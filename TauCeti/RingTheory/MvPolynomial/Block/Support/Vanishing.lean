@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Block.Support.Count
+import TauCeti.RingTheory.MvPolynomial.Block.Support.Count
 public import TauCeti.RingTheory.MvPolynomial.Block.Subst
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Multihomogeneous polynomials with simultaneous weight constraints

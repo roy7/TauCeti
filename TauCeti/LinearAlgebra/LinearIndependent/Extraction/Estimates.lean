@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.LinearIndependent.Extraction.Basic
+import TauCeti.LinearAlgebra.LinearIndependent.Extraction.Basic
 public import Mathlib.Algebra.Order.GroupWithZero.Defs
 public import Mathlib.Algebra.Order.ZeroLEOne
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import TauCeti.Algebra.Order.BigOperators.Fin
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Product estimates for independent vectors extracted through field towers

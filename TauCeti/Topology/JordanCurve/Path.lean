@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Subpath
-public import TauCeti.Topology.JordanCurve.Interval
+import TauCeti.Topology.JordanCurve.Interval
 import TauCeti.Topology.Path.Basic
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Jordan curves traced by paths

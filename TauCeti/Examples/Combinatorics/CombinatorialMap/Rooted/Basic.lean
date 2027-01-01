@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Rooted.Basic
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
 import TauCeti.Combinatorics.CombinatorialMap.Enumeration
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of rooted classes of combinatorial maps

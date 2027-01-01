@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.SU2.SO3
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
 import TauCeti.Algebra.Ring.Parity
+public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # Spherical harmonics as matrix elements of `SU(2)`

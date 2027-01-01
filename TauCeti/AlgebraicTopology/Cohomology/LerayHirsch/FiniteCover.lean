@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.FiberwiseBasis
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.MayerVietoris
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.FiberwiseBasis
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.MayerVietoris
 public import TauCeti.Topology.Category.TopCat.Trivialization
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Restriction
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Leray–Hirsch theorem over a base with a finite trivializing cover

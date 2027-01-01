@@ -7,8 +7,15 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
 public import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Yoneda
+import TauCeti.AlgebraicGeometry.Descent.Representable
+import TauCeti.CategoryTheory.Limits.Types.Sections
+import TauCeti.CategoryTheory.Adjunction.Representable
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+public import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Contracted products of torsors under a group scheme

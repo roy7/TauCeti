@@ -7,7 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.Complex.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Prod
-public import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The canonical orientation of a complex vector bundle

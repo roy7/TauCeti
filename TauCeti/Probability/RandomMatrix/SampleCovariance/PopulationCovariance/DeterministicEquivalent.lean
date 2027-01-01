@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Resolvent.PopulationCovariance
-public import TauCeti.Probability.Distributions.MarchenkoPastur.Silverstein.Stability
-public import TauCeti.Probability.Moments.HansonWright
+import TauCeti.Probability.Distributions.MarchenkoPastur.Silverstein.Stability
+import TauCeti.Probability.Moments.HansonWright
 import TauCeti.Analysis.Matrix.SpectralMeasure.TraceMoments
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Probability.Moments.BoundedApproximation
 import TauCeti.Probability.RandomMatrix.Frobenius
 import TauCeti.Probability.RandomMatrix.SampleCovariance.PopulationCovariance.Concentration
+public import TauCeti.Probability.Distributions.MarchenkoPastur.Silverstein.Basic
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Analysis.Matrix.Resolvent.SampleCovariance
+public import Mathlib.Probability.Moments.SubGaussian
+import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Deterministic equivalents of sample covariance resolvents

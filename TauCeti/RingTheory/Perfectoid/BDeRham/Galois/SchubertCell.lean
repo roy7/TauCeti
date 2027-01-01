@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Unramified
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Group.ZariskiDense
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Galois-fixed points of Schubert cells of the `B_dR⁺`-Grassmannian

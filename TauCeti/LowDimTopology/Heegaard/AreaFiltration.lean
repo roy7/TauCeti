@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Admissibility
-public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
+import TauCeti.LowDimTopology.Heegaard.Admissibility
+import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
+public import TauCeti.LowDimTopology.Heegaard.Domain
+public import Mathlib.Basic.Real.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The area filtration of a weakly admissible Heegaard diagram

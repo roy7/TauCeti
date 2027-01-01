@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Basic
 public import TauCeti.Algebra.Module.FunctionModule
-public import TauCeti.RingTheory.FittingIdeal.Length
+import TauCeti.RingTheory.FittingIdeal.Length
 import Mathlib.Algebra.MvPolynomial.Eval
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.RingTheory.FittingIdeal.Span
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Fitting ideals of modules with a triangle cost

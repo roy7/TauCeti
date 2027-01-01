@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Restriction and affine reparametrization of geodesics

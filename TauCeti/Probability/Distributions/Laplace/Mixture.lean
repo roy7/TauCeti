@@ -11,6 +11,7 @@ public import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
 import TauCeti.Probability.Distributions.AsymmetricLaplace.Basic
 import TauCeti.Probability.Moments.Mixture
+import TauCeti.MeasureTheory.Integral.Bind
 
 /-!
 # Moments of Laplace mixtures

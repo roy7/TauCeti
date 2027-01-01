@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Olivine.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Microbial
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Microbial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The fibres of the olivine projection

@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Lie.Weights.RootSystem
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.Killing.JordanDecomposition.Representation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Toral subalgebras of a reductive Lie algebra

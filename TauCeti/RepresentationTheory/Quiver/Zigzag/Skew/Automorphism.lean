@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.SemisimpleQuotient
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Cohomology
+import TauCeti.RepresentationTheory.Quiver.SemisimpleQuotient
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Cohomology
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Grading
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.VertexFixing
+public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Relabel
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Isomorphisms of skew-zigzag algebras up to graph automorphisms

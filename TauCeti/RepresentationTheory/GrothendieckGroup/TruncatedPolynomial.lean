@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Connected
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Connected
 public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Betti
 public import TauCeti.Algebra.Homology.Ext.TruncatedPolynomial
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.HomCoordinate
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Betti Poincaré series of `k[x]/(x^m)`

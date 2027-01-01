@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Units.Hom
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
+import TauCeti.Algebra.Group.Units.Hom
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
 public import TauCeti.Analysis.Normed.Ring.WeightedLaurent
 
 import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
+public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
+public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.ResidueField
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Berkovich spectrum of `A((T))_r`

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.Relabel
+import TauCeti.KnotTheory.BraidWord.Relabel
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+public import TauCeti.KnotTheory.BraidWord.PDCode
+public import TauCeti.Data.List.Rotate
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cyclic rotation of braid-word closures

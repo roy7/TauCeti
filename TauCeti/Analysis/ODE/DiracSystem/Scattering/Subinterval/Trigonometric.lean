@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
+import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
 public import TauCeti.Analysis.ODE.DiracSystem.Resonance.Factor
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Boundary
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Boundary
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.CosSinCombination
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.SymmetricSineProd
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Trigonometric evaluation of the scattering data of a subinterval

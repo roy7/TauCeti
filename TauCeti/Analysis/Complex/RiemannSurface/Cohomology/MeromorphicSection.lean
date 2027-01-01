@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
 public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Meromorphic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
 
 /-!
 # Nonzero meromorphic sections of holomorphic vector bundles

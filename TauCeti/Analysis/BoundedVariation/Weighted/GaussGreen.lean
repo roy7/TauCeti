@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.DeGiorgi
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
 public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Distribution.TestFunction.Divergence
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # The weighted Gauss–Green formula

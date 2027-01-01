@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.IdempotentCut
-public import TauCeti.LinearAlgebra.Matrix.UnitaryTransvection
+import TauCeti.LinearAlgebra.Matrix.UnitaryTransvection
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-!
 # The neighbour matrix of a pair of edges

@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.RingTheory.GradedAlgebra.FiniteType
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
 
 /-!
 # The blowup of an affine scheme away from its center

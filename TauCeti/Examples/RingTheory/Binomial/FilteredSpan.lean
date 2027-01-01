@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RingTheory.Binomial.FilteredSpan
+import Mathlib.Data.Fin.VecNotation
+import TauCeti.RingTheory.Binomial
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Algebra.Ring.Subgroup
 
 /-!
 # Checks of bounded integral binomial expansions

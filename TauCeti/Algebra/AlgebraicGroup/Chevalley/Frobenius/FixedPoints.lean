@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Frobenius
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Frobenius
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Frobenius-fixed points of a Chevalley datum

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Coercivity
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger
+import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Coercivity
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The smooth inverse of a Schrödinger operator with a nonnegative potential

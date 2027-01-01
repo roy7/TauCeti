@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.Closure
+import TauCeti.Analysis.Holder.OpenSet.Closure
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Holder.OpenSet.Basic
 
 /-!
 # Restriction of a differentiable coefficient to a bounded Hölder field

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.Calculus
+import TauCeti.Analysis.BoxIntegral.Oriented.Calculus
 public import TauCeti.Analysis.Green.Cell
-public import TauCeti.Analysis.Calculus.Deriv.Projection
+import TauCeti.Analysis.Calculus.Deriv.Projection
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.Analysis.Calculus.Deriv.CountableLevels
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gauge integrals along graph arcs

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Ext.SquareZeroLift
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Vanishing
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Vanishing
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Product
 
 /-!
 # Multiplication by a square-zero ideal sheaf

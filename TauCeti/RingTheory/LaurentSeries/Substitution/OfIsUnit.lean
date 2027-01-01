@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Substitution
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # Substituting a unit of `R⸨X⸩` into Laurent series

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.FiniteHolomorphicMap
 public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
 public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Fiber
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The degree of the map from a modular curve to the level-one curve

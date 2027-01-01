@@ -11,6 +11,7 @@ import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # A section read in base charts and bundle trivializations

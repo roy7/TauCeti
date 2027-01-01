@@ -5,11 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.CohomFp
-public import TauCeti.NumberTheory.LocalField.ProP.Inflation
-public import TauCeti.NumberTheory.LocalField.ProP.Rank
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Serre
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.CohomFp
+import TauCeti.NumberTheory.LocalField.ProP.Inflation
+import TauCeti.NumberTheory.LocalField.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Serre
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Inflation
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ProP
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Local maximal pro-`p` Galois groups without `μ_p` are free

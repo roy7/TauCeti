@@ -5,11 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Cocycle.LocalDescent
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Cocycle.LocalDescent
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Relative
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Comma.Over
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-!
 # Fpqc local equality of Picard classes

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Injective
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.LinearAlgebra.Dual.RightAction
+import TauCeti.LinearAlgebra.Dual.RightAction
 
 /-!
 # The dual regular module is injective

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
+import TauCeti.Analysis.VonNeumannAlgebra.Lattice
 public import TauCeti.Analysis.VonNeumannAlgebra.Projection.Basic
 import Mathlib.Algebra.Order.Star.Projection
 import TauCeti.Analysis.VonNeumannAlgebra.Density

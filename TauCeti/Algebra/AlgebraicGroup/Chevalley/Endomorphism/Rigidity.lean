@@ -12,6 +12,10 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Normalizer
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Root
 import TauCeti.LinearAlgebra.LinearIndependent.Smul
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Rigidity of standard endomorphisms up to the torus

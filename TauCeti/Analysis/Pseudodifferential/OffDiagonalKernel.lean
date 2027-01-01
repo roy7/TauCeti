@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Kernel
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Dyadic
 import TauCeti.Analysis.Distribution.TemperateGrowth
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # The kernel of a pseudodifferential operator off the diagonal

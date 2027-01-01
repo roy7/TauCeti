@@ -7,6 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Measure.MeasureSpaceDef
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.StableVectors
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The depth of a frame vector

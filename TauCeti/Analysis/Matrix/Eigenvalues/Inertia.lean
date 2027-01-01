@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Matrix.Spectrum
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Indices of inertia of a Hermitian matrix and the sign of its determinant

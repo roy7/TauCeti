@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
 public import Mathlib.RingTheory.Bialgebra.Primitive
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
 
 import Mathlib.Algebra.GroupWithZero.Action.Units
+import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # Primitive elements of a symmetric algebra

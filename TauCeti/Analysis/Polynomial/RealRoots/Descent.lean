@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.Analysis.Analytic.FiniteFamily
-public import TauCeti.Analysis.Polynomial.Conjugation
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Analysis.Analytic.FiniteFamily
+import TauCeti.Analysis.Polynomial.Conjugation
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Real descent of finite root labellings

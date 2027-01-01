@@ -6,14 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Normalization.Sequence
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Diffeomorph
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Class
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Constant
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Tangent
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.GlobalGeneration
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Pullback
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Diffeomorph
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Class
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Constant
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Tangent
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.GlobalGeneration
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Pullback
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The tangent bundle of `CPⁿ⁺¹` along a genus-zero map in the line class

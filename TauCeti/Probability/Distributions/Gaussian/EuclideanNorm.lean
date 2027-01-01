@@ -16,6 +16,7 @@ import TauCeti.Probability.Distributions.Gaussian.MixedMoments
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Moments of the Euclidean norm of a standard Gaussian vector

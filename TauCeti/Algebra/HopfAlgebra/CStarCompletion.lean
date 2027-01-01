@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.TensorMap
 public import Mathlib.RingTheory.HopfAlgebra.Basic
 import TauCeti.Algebra.HopfAlgebra.Cancellation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Coalgebra laws on C*-completions

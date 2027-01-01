@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.ExternalProductBlock
-public import TauCeti.LinearAlgebra.LinearPMap.ArrowCongr
+import TauCeti.LinearAlgebra.LinearPMap.ArrowCongr
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ArrowCongr
+import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The graded tensor sum on `L²` sections of external tensor products

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity
-public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
 public import TauCeti.Combinatorics.Graph.Connectivity.Component
-public import TauCeti.Combinatorics.Graph.Delete
+import TauCeti.Combinatorics.Graph.Delete
 public import TauCeti.Combinatorics.Graph.Incidence.Basic
-public import TauCeti.Data.ENat.Lattice
+import TauCeti.Data.ENat.Lattice
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
 
 /-!
 # Edge reachability and edge connectivity of multigraphs

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Ball.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Ball.Subcomplex
 public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Ball.Basic
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 /-!
 # Standard link pairs give locally flat subcomplexes

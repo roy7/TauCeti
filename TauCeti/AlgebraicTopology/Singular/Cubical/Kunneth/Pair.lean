@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Excisive
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Prod
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Prod
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Relative
 import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Left
+import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cubical Eilenberg–Zilber theorem for a product of pairs

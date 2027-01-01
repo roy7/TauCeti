@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Exterior comodules and restriction of representations

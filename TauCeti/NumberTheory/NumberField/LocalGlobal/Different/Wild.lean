@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Exponent
-public import TauCeti.NumberTheory.LocalField.Different.Wild
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.NatCastValuation
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Exponent
+import TauCeti.NumberTheory.LocalField.Different.Wild
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.NatCastValuation
+import TauCeti.RingTheory.DedekindDomain.Different.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+public import Mathlib.RingTheory.DedekindDomain.Different
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The wild different bound for number fields

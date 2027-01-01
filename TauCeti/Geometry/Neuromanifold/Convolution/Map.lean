@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Neuromanifold.Convolution.Polynomial
-public import TauCeti.Geometry.Neuromanifold.Polynomial.Map
+import TauCeti.Geometry.Neuromanifold.Polynomial.Map
 
 /-!
 # Scalar transport of polynomial convolutional networks

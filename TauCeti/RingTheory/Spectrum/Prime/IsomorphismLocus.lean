@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Module
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 
 /-!
 # The isomorphism locus of a linear map

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.UncenteredMaximalFunction
-public import TauCeti.MeasureTheory.Measure.Haar.Cube
+import TauCeti.MeasureTheory.Measure.Haar.Cube
 -- `TauCeti.MeasureTheory.Integral.Average` is imported privately: it supplies
 -- `TauCeti.setLAverage_le_div_mul_setLAverage_of_subset`, used only in proofs.
 import TauCeti.MeasureTheory.Integral.Average
+public import TauCeti.Analysis.InnerProductSpace.Cube
 
 /-!
 # Maximal functions over cubes

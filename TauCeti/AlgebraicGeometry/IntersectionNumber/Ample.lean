@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
 import TauCeti.AlgebraicGeometry.Curves.Degree.Ample
 import TauCeti.AlgebraicGeometry.Curves.Finite
 import TauCeti.AlgebraicGeometry.Fibers.Composition
@@ -16,6 +16,13 @@ import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Finite
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.ContractedCurve
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
 import TauCeti.Topology.KrullDimension.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.RingTheory.GradedAlgebra.FiniteType
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Ampleness of globally generated line bundles that are positive on curves

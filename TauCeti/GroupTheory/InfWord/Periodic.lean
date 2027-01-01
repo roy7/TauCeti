@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.InfWord.Basic
 import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Words with two periods

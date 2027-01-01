@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.Hensel
-public import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Hensel
+import TauCeti.RingTheory.Polynomial.Roots
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Derivative
 
 /-!
 # Finite ball partitions and root counts

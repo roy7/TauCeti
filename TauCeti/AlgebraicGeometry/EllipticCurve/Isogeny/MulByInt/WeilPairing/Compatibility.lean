@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
 -- Proof-only: `τ_P^* ∘ φ^* = φ^* ∘ τ_{φ(P)}^*` for a separable isogeny `φ`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Compatibility of the Weil pairings across levels

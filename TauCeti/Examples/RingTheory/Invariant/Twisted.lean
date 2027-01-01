@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Ring.Aut
 public import Mathlib.Data.Rat.Cast.CharZero
 public import TauCeti.RingTheory.Invariant.Twisted
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tests for twisted invariants

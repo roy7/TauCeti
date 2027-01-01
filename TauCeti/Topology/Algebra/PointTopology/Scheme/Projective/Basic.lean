@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
-public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.SchemePoints
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.ClosedImmersion
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.SchemePoints
+import TauCeti.Topology.Algebra.PointTopology.Scheme.ClosedImmersion
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Projective.Space
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Projective.Space
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedImmersion
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Points of projective schemes over a topological field

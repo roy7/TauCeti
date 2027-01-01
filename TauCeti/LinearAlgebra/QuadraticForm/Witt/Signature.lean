@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Signature
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.FundamentalIdeal
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Signature on Witt rings over ordered fields

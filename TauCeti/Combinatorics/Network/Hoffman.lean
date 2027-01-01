@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Combinatorics.Network.Shift
 public import TauCeti.Combinatorics.Network.AuxiliaryTerminals.Basic
-public import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.ShortestAugmentation
 import TauCeti.Algebra.Order.BigOperators.Sum.PosPart
+import TauCeti.Combinatorics.Network.AugmentingPath
+public import TauCeti.Combinatorics.Network.Flow
 
 /-!
 # Hoffman's feasibility theorem

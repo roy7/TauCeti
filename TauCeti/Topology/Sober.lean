@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.NoetherianSpace
 public import Mathlib.Topology.Sober
-public import TauCeti.Logic.Equiv.Set
+import TauCeti.Logic.Equiv.Set
 
 import TauCeti.Topology.Closure
 

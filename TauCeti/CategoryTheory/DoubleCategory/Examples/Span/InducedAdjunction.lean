@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Examples.Span.Composition
-public import TauCeti.CategoryTheory.DoubleCategory.Examples.Span.Transformation
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Doctrinal
+import TauCeti.CategoryTheory.DoubleCategory.Examples.Span.Composition
+import TauCeti.CategoryTheory.DoubleCategory.Examples.Span.Transformation
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Doctrinal
 public import Mathlib.CategoryTheory.Adjunction.Limits
+public import TauCeti.CategoryTheory.DoubleCategory.Examples.Span.Functor
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Adjunction.OplaxLax
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Basic
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Adjunctions induced on span double categories

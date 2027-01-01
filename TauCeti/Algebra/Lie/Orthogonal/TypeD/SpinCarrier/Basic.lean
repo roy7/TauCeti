@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Sl2
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.RootGenerator
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.RootGenerator
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.KostantLattice
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
 public import
   TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Points
 import TauCeti.Algebra.Lie.Sl2.Basic

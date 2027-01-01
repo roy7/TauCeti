@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Over
+import TauCeti.GroupTheory.GroupExtension.Over
 import Mathlib.GroupTheory.GroupExtension.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import TauCeti.GroupTheory.GroupExtension.Basic
 
 /-!
 # Extension equivalences parametrized by cocycles

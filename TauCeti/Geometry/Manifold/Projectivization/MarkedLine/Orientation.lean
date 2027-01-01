@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.Orientation
 public import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Evaluation
-public import TauCeti.LinearAlgebra.Quotient.Basic
-public import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.LinearAlgebra.Quotient.Prod
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The marked line through two points meets `H × {p} × {q}` with sign `+1`

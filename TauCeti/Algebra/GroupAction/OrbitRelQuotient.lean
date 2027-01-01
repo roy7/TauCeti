@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Group.Action.TypeTags
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Data.Setoid.Basic
+import TauCeti.Data.Setoid.Basic
 import TauCeti.GroupTheory.Index.Basic
 
 /-!

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle.Cohomology
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Cohomology
+import TauCeti.Geometry.Manifold.Morse.Boundary.Circle.Cohomology
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Cohomology
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Torus
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Cohomology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Top Morse cohomology and degree-one cup products of the two-torus

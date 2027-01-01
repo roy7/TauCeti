@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicTopology.EquivariantCohomology.Localization
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.DeformationRetract
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The localization theorem for smooth actions, in Borel equivariant cohomology

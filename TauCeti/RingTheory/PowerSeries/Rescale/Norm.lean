@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Ring.Basic
-public import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.Analysis.Normed.Ring.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Rescaling power series over a normed ring

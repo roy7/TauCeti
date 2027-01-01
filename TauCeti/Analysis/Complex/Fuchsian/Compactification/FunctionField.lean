@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Holomorphic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Meromorphic functions on a compactified Fuchsian quotient, read on the upper half-plane

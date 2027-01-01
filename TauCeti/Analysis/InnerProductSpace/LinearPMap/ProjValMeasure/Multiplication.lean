@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.IndicatorMultiplication
-public import TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.Spectrum
+import TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.Spectrum
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+public import TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.Basic
 
 /-!
 # The spectral measure of a real multiplication operator

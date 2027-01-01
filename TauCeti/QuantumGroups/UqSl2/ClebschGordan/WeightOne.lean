@@ -10,6 +10,8 @@ public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Basic
 import Mathlib.Tactic
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.Algebra.Bialgebra.Module.TensorProduct
+public import TauCeti.QuantumGroups.UqSl2.LadderModule.TensorBasis
+import TauCeti.QuantumGroups.UqSl2.TensorProduct
 
 /-! # Signed weight-one coordinates of the generic Clebsch–Gordan equivalence
 

@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Group.Subgroup.MulOpposite
 public import Mathlib.Topology.Algebra.Constructions
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The stabilizer of a connected component

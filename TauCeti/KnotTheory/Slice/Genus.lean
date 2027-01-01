@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Geometry.Manifold.Orientation.Basic
 public import Mathlib.Data.ENat.Lattice
 public import TauCeti.AlgebraicTopology.Singular.SurfaceGenus
 public import TauCeti.KnotTheory.Slice.Basic
 public import TauCeti.Geometry.Manifold.Orientation.ClosedBall
 import TauCeti.Analysis.Convex.Contractible
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The smooth slice genus of a knot

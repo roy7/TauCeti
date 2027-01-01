@@ -9,8 +9,9 @@ public import Mathlib.CategoryTheory.Monoidal.Cartesian.Basic
 public import Mathlib.CategoryTheory.Monoidal.Closed.InternalCurrying
 public import TauCeti.Topology.Category.CompactlyGenerated.Coreflection
 public import TauCeti.Topology.Category.TopCat.MappingSpace
-public import TauCeti.Topology.Category.TopCat.Monoidal
+import TauCeti.Topology.Category.TopCat.Monoidal
 import TauCeti.CategoryTheory.Monoidal.Closed.Unit
+public import Mathlib.Topology.AlexandrovDiscrete
 
 /-!
 # Convenient products and Cartesian closed structure on `CompactlyGenerated`

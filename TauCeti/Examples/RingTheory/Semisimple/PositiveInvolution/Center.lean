@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RingTheory.Semisimple.PositiveInvolution
-public import TauCeti.RingTheory.Semisimple.PositiveInvolution.Center
+import TauCeti.Examples.RingTheory.Semisimple.PositiveInvolution
+import TauCeti.RingTheory.Semisimple.PositiveInvolution.Center
 
 /-!
 # The centre of a simple algebra with a positive involution: examples

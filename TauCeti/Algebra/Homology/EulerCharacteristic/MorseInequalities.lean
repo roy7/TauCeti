@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.AlternatingSum
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
-public import TauCeti.Algebra.Polynomial.BigOperators
+import TauCeti.Algebra.BigOperators.AlternatingSum
+import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
+import TauCeti.Algebra.Polynomial.BigOperators
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.BigOperators.AlternatingSum
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
+public import Mathlib.Algebra.Polynomial.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Morse inequalities for chain complexes of modules

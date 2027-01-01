@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MarkedIdeal.ResidualPresentation
-public import TauCeti.RingTheory.MvPolynomial.LocalOrder
+import TauCeti.RingTheory.MvPolynomial.LocalOrder
 import Mathlib.Basic.ENNReal.Inv
 import TauCeti.RingTheory.MvPolynomial.Ideal.Point
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples of residual presentations

@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Injective
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Injective
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 import Mathlib.CategoryTheory.Abelian.Exact
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Zero
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.RingTheory.HopfAlgebra.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Left tensoring of comodules

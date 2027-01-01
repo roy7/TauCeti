@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 import TauCeti.Probability.Distributions.Gamma.StopLoss
 import TauCeti.MeasureTheory.Integral.StopLoss
+public import Mathlib.Probability.Distributions.Gamma
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Upper bounds for maxima of gamma variables of shape at most one

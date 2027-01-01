@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Remainder
+import TauCeti.Analysis.Calculus.FDeriv.Remainder
 public import TauCeti.Analysis.RoughPath.RoughIntegral.Basic
 
 /-!

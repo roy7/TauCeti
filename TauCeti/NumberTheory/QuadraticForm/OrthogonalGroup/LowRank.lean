@@ -11,6 +11,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Proper
 import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Compact.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Low-rank compact-open reference families

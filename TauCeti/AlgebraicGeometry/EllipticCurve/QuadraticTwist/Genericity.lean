@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Abelian
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.LargeImage
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.LargeImage
 public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.DecomposedGeneric
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Genericity
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.MarkedPoint
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
+public import Mathlib.GroupTheory.Nilpotent
+public import Mathlib.LinearAlgebra.SpecialLinearGroup
 
 /-!
 # Genericity of the quadratic twists `B_t`

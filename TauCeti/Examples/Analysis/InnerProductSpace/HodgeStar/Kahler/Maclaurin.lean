@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Maclaurin
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Maclaurin
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.TopPower
+public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Basic
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks: the Maclaurin form inequality

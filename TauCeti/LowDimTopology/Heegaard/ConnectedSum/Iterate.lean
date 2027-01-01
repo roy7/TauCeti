@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Quotient.Pi
-public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Flavor
-public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Homology
+import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Flavor
+import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Homology
+import TauCeti.LowDimTopology.Heegaard.LensSpace.Grading
+public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Minus
+public import TauCeti.LowDimTopology.Heegaard.Flavor.Homology
+public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Grading
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The flavored homology and the Maslov gradings of `Y # #ᵏ (S¹ × S²)`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Zeros
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Zeros
 public import TauCeti.Analysis.Complex.TargetCut
 public import TauCeti.LinearAlgebra.AffineSpace.MarkingStabilizer
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
@@ -13,6 +13,9 @@ import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Data.Set.Pairwise
 import TauCeti.Logic.Equiv.Set
+import TauCeti.Topology.Compactness.Compact
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transverse target cuts along families of sphere maps

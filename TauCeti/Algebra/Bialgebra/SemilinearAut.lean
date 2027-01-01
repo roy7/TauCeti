@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.Convolution
-public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
+import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
+public import TauCeti.Algebra.TensorProduct.BaseChange
 
 /-!
 # Semilinear automorphisms of bialgebras

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Order.Filter.AtTopBot.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Homeomorph
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
 
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
 import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Approximation
 import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Fatness
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 
 /-!
 # Smooth triangulations and secant maps on edgewise subdivisions

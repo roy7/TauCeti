@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.ModuliSpace
 import Mathlib.Geometry.Manifold.WhitneyEmbedding
 import TauCeti.Geometry.Symplectic.Floer.Compactness.LowerSemicontinuity
@@ -17,6 +17,15 @@ import TauCeti.Topology.Instances.Real.Periodic
 import TauCeti.Topology.MetricSpace.SeparatedBalls
 import TauCeti.Topology.Separation.Regular
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Sphere
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.PolarCoord
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Gromov compactness for the Floer spheres of the comparison family

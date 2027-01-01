@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovModule.BasisCoordinates
+import TauCeti.RingTheory.NovikovModule.BasisCoordinates
 import TauCeti.RingTheory.NovikovModule.Residue
 import TauCeti.Algebra.DirectSum.Internal
+public import TauCeti.RingTheory.NovikovSeries.Grading
 
 /-!
 # Finite total degree support of vector-valued Novikov series

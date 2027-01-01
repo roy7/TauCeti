@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Cocone.Equivalence
-public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.TwoFiberProduct
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.StrongTrans
+public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 
 /-!
 # The quotient stack of a groupoid object

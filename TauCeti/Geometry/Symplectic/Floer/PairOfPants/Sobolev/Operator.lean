@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Linearization
+import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Linearization
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Orbit
 
 /-!

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Optimization.GradientDescent.Basic
-public import TauCeti.Analysis.Optimization.PolyakLojasiewicz.Smooth
+import TauCeti.Analysis.Optimization.PolyakLojasiewicz.Smooth
+public import TauCeti.Analysis.Optimization.PolyakLojasiewicz.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Linear convergence of gradient descent under the Polyak–Łojasiewicz condition

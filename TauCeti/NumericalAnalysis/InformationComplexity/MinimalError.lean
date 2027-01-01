@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
 public import TauCeti.NumericalAnalysis.InformationComplexity.Basic
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Topology.Algebra.SeparationQuotient.Section
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.CommonKernel
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Rank
 
 /-!
 # The minimal error on the unit ball is the approximation number

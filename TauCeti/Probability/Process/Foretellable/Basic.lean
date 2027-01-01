@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Predictable.Announcing
-public import TauCeti.Topology.Order.Announces
+import TauCeti.Topology.Order.Announces
 import Mathlib.Order.PartialSups
 import TauCeti.Probability.Process.Stopping
 

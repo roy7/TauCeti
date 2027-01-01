@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.LinearMap
+import TauCeti.RepresentationTheory.LSPath.LinearMap
 public import TauCeti.RepresentationTheory.LSPath.StringLength
 import TauCeti.LinearAlgebra.Reflection
 

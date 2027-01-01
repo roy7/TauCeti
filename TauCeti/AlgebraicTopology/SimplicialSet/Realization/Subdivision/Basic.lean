@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.OrderComplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.OrderComplex
 public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.PiZero
 public import TauCeti.AlgebraicTopology.SimplicialSet.Subdivision
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
-public import TauCeti.Geometry.Convex.ConvexSpace.Barycenter
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
+import TauCeti.Geometry.Convex.ConvexSpace.Barycenter
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+public import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Realization of the subdivided standard simplex

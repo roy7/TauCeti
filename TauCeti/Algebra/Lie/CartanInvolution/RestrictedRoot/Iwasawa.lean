@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Positive
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Basic
 
 /-!
 # The triangular and Iwasawa decompositions of a real Lie algebra

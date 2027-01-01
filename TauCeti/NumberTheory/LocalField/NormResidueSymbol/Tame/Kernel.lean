@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.SymbolGroup
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Tame.Boundary
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Tame.Basic
+import TauCeti.NumberTheory.LocalField.Teichmuller
+import TauCeti.Algebra.CharP.LocalRing
 
 /-!
 # The norm-residue map and the tame boundary

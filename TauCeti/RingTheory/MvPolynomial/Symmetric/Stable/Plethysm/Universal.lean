@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The symmetric functions as the free special λ-ring, and associativity of plethysm

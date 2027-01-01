@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Hypergraph.Triadic.ExceptionalPrediction
-public import TauCeti.Combinatorics.Hypergraph.Colored.Stability
+import TauCeti.Combinatorics.Hypergraph.Colored.Stability
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Error parameters for induced colored counting

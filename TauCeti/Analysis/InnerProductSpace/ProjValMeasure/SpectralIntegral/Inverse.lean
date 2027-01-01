@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
 import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
 
 /-!
 # Reciprocals of unbounded spectral integrals

@@ -15,6 +15,12 @@ import TauCeti.Algebra.AlgebraicGroup.Isogeny.RootSpace
 import TauCeti.Algebra.AlgebraicGroup.Reductive.Isogeny
 import TauCeti.Algebra.AlgebraicGroup.Reductive.RootSpace
 import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Isogeny.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Isogenies that split over a maximal torus

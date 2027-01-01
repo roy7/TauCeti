@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TrivSqZeroExt.MapEquiv
+import TauCeti.Algebra.TrivSqZeroExt.MapEquiv
 public import TauCeti.Algebra.TrivSqZeroExt.SymmetricBimodule
 public import TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.Projective
-public import TauCeti.RingTheory.DedekindDomain.LocallyFree.RankPicard
+import TauCeti.RingTheory.DedekindDomain.LocallyFree.RankPicard
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
+public import TauCeti.RingTheory.DedekindDomain.LocallyFree.K0
+public import TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber
 
 /-!
 # Projective `K₀` of `ℤ[√-5]` as a ring

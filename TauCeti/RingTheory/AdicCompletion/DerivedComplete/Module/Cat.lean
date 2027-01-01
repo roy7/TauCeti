@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
+public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Derived complete objects of the module category

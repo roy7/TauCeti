@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.CutByBall.Basic
-public import TauCeti.Geometry.Euclidean.Volume.Polar
+import TauCeti.Analysis.BoundedVariation.CutByBall.Basic
+import TauCeti.Geometry.Euclidean.Volume.Polar
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Cutting a set by a ball: the Hausdorff form

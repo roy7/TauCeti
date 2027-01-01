@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 -- `Module.IsUnimodular` occurs in the statements below; the coordinate criterion
 -- `TauCeti.Module.isUnimodular_iff_exists_isUnit` is what the count runs on.
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
 -- `Nat.card` occurs in the statements below.
 public import Mathlib.SetTheory.Cardinal.Finite
 -- Non-public: the count `#R = #(R ⧸ 𝔪) · #𝔪` is used only inside the proofs.
@@ -19,6 +19,7 @@ import Mathlib.LinearAlgebra.Quotient.Card
 import Mathlib.Data.Set.Card
 -- Non-public: a field is finite if its group of units is.
 import TauCeti.Algebra.GroupWithZero.Units.Basic
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Counting units and unimodular vectors over a finite local ring

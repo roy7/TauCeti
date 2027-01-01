@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Coslice
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
 public import TauCeti.CategoryTheory.ComposableArrows.Under
 
 /-!

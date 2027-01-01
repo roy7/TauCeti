@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import TauCeti.RingTheory.WittVector.Dieudonne.Ring
+public import TauCeti.RingTheory.WittVector.Frobenius.Basic
 
 /-!
 # Dieudonné modules

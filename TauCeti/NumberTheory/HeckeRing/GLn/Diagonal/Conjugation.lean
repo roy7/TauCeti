@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Conjugation by `GL_n(ℤ)` and the double cosets of `SL_n(ℤ)`

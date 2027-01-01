@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sets.Opens
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+import TauCeti.Topology.Sets.Opens
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
 import TauCeti.AlgebraicGeometry.AdicSpace.Cont.DominatingUnit
 import TauCeti.RingTheory.Huber.OpenIdeal
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
 import TauCeti.RingTheory.Valuation.Annulus
 import TauCeti.Topology.Algebra.Ring.Ideal
 import TauCeti.Topology.Maps.GeneralizingMap
+public import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
 
 /-!
 # The rational basis of the adic spectrum

@@ -8,7 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Trace.Projective
 public import TauCeti.RepresentationTheory.Smooth.Hecke.Action
 public import TauCeti.RepresentationTheory.Stabilizer
-public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!

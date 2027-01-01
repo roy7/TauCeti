@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Perfect.Basic
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
 import TauCeti.Algebra.Homology.ModuleCat.Perfect.Semisimple
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Perfect objects on the spectrum of a local ring

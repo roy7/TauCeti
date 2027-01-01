@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Malliavin.Decomposition
+import TauCeti.Probability.Malliavin.Decomposition
 import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.AEMeasurable
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.MeasureTheory.Function.Lp.ScalarEvaluation
+public import TauCeti.Probability.Malliavin.Chaos.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert-valued Wiener chaos

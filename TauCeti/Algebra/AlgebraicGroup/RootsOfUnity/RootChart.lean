@@ -8,8 +8,9 @@ module
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import TauCeti.Algebra.AddCircle
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
 public import TauCeti.RingTheory.AdjoinRoot.RootChart.Basic
+public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
 
 /-!
 # The root-chart coaction over the group algebra of `ℤ/n`, and rational characters

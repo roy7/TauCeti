@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Inverse.BoundaryCluster
+import TauCeti.Analysis.Complex.Conformal.Inverse.BoundaryCluster
 public import TauCeti.Analysis.Complex.Conformal.Jordan.Domain
 import TauCeti.Analysis.Complex.Conformal.Caratheodory
 import TauCeti.Analysis.Complex.PlaneSeparation.Basic
 import TauCeti.Topology.JordanCurve.SmallArc
 import TauCeti.Topology.Frontier
 import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
+public import TauCeti.Topology.ClusterSet
 
 /-!
 # Preconnected approach regions for Jordan domains

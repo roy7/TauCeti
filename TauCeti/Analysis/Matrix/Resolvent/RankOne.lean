@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
-public import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
 import TauCeti.Analysis.Matrix.DotProduct
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Rank-one updates of Hermitian resolvents

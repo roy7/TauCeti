@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Tangent
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Tangent
 public import TauCeti.Geometry.Manifold.Morse.Circle
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Transition
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
-import TauCeti.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+public import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuation fields along paths of rotations of the circle

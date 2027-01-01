@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Normal
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
-public import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+import TauCeti.Analysis.Matrix.Normal
+import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
+import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+public import TauCeti.RepresentationTheory.SU2.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # Every element of `SU(2)` is conjugate into the maximal torus

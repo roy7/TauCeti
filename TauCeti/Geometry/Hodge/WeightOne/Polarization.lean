@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.HodgeForm
+import TauCeti.Geometry.Hodge.HodgeForm
+public import TauCeti.Geometry.Hodge.WeilOperator
 
 /-!
 # The Riemann bilinear relations in weight one

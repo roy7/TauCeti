@@ -10,6 +10,8 @@ public import TauCeti.Topology.JordanCurve.Path
 public import TauCeti.Topology.JordanCurve.Separation
 public import TauCeti.Topology.JordanCurve.SmallArc
 public import TauCeti.Topology.JordanCurve.Subcontinuum
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Jordan curves

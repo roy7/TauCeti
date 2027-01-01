@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Matrix.DotProduct
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.Data.Matrix.Composition
+import TauCeti.Data.Matrix.Composition
 import TauCeti.LinearAlgebra.Matrix.Rank.Idempotent
 
 /-!

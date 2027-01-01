@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.CanonicalElement
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.InverseHalves
+import TauCeti.QuantumGroups.HalfAlgebra.CanonicalElement
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.InverseHalves
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Kashiwara.Embedding
+public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 
 /-!
 # The components of the quantum Casimir

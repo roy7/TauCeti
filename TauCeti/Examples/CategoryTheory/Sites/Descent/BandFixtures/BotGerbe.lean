@@ -9,6 +9,17 @@ public import Mathlib.Data.ZMod.Basic
 public import Mathlib.GroupTheory.Perm.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Lift
 public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.BotGerbe
+public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
+public import Mathlib.CategoryTheory.SingleObj
+import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Local
+import TauCeti.CategoryTheory.Sites.Descent.Over
+import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
+import TauCeti.CategoryTheory.Sites.CoverPreserving
+import TauCeti.CategoryTheory.Sites.Descent.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.CategoryTheory.Codiscrete
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Aut.Conjugation
 
 /-!
 # Checks for constant gerbes on the point

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.CMField
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation
 
 /-!
 # The reflex norm of the complementary type

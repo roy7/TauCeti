@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Enumeration.Stage
-public import TauCeti.Computability.Partrec.FiniteSet
+import TauCeti.Computability.Partrec.FiniteSet
 import TauCeti.Computability.Primrec.FiniteSet
+public import Mathlib.Computability.RE
+public import Mathlib.Combinatorics.Colex
 
 /-!
 # The canonical stage enumeration of a c.e. set

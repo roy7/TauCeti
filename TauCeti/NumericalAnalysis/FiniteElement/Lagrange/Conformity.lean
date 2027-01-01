@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Conformity
+import TauCeti.NumericalAnalysis.FiniteElement.Conformity
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Space
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Convex.Combination
@@ -13,6 +13,10 @@ import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
 import TauCeti.Analysis.Sobolev.W1p.Extension
 import TauCeti.Analysis.Sobolev.WeakDeriv.LevelSet.FDeriv
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev conformity of Lagrange finite element spaces

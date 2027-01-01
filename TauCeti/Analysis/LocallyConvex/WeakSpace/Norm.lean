@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Convex
 public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Weak lower semicontinuity of norm energies

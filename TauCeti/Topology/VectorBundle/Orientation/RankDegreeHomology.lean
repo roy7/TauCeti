@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Thom.RankDegreeHomology
+import TauCeti.Topology.VectorBundle.Thom.RankDegreeHomology
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
 import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
 import TauCeti.Topology.Homotopy.Covering
+import TauCeti.Topology.VectorBundle.MayerVietoris.RankDegree
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # The homology of the Thom pair in the rank degree, with twisted coefficients

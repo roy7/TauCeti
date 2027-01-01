@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Invariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Invariance
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 
 /-!
 # The index of the linearized operator along the input-exchange family

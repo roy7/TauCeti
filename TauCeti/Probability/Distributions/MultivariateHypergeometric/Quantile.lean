@@ -5,8 +5,12 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypergeometric.Quantile
-public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Marginal
+import TauCeti.Probability.Distributions.Hypergeometric.Quantile
+import TauCeti.Probability.Distributions.MultivariateHypergeometric.Marginal
+public import TauCeti.Probability.Distributions.Hypergeometric.Basic
+public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quantiles of multivariate hypergeometric coordinates

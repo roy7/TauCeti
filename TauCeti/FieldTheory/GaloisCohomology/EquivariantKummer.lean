@@ -6,19 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Rep.Res
-public import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
+import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
 public import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import TauCeti.Data.ZMod.TrivialAction
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
-public import TauCeti.RepresentationTheory.QuotSMulTop
-public import TauCeti.RepresentationTheory.RankOneTwist
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
+import TauCeti.RepresentationTheory.QuotSMulTop
+import TauCeti.RepresentationTheory.RankOneTwist
 public import TauCeti.RepresentationTheory.RestrictScalars
 public import TauCeti.RepresentationTheory.TorsionBy
-public import TauCeti.RingTheory.RootsOfUnity.Basic
-public import TauCeti.RingTheory.RootsOfUnity.ZMod
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.ZMod
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
 
 /-!
 # The Kummer isomorphism on a fixing subgroup, and its Galois equivariance

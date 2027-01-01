@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.LopezEscobar
-public import TauCeti.MeasureTheory.MeasurableSpace.Invariants
+import TauCeti.ModelTheory.RelationalConfiguration.LopezEscobar
+import TauCeti.MeasureTheory.MeasurableSpace.Invariants
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The invariant σ-algebra of the coding space

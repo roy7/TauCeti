@@ -7,8 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.AdicCompletion
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 
 /-!
 # Levels of a type at a split place

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic
+import TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic
+public import TauCeti.KnotTheory.BraidWord.PDCode
 
 /-!
 # External arcs of a pair of consecutive braid crossings

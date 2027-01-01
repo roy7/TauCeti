@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExteriorDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExteriorDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 
 /-!
 # The alternating sum of a covariant derivative of a two-form

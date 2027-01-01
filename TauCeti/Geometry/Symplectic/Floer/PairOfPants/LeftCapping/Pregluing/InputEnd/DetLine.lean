@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
-public import TauCeti.Analysis.Sobolev.JetOperator.DetLine
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Coefficient
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
+import TauCeti.Analysis.Sobolev.JetOperator.DetLine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.Coefficient
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.DetLine
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
 
 /-!
 # The determinant line along the capped surface pre-glued at its input end

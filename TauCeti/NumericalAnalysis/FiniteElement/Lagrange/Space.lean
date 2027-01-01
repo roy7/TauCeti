@@ -11,6 +11,8 @@ import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.NumericalAnalysis.FiniteElement.BoundaryFacet
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Global Lagrange finite element spaces

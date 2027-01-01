@@ -5,7 +5,7 @@ Authors: Claude, Chris Birkbeck
 -/
 module
 
-public import TauCeti.Analysis.Contour.Curve.Circle.Basic
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
 public import TauCeti.Analysis.Contour.Winding.Number.Basic
 public import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 import TauCeti.Analysis.Contour.Winding.Number.Reparam
 import TauCeti.Analysis.Contour.Winding.Number.Scale
+import TauCeti.Analysis.Contour.Curve.Reparam
 
 /-!
 # The generalized winding number of a circle: `1` at the centre, `0` outside

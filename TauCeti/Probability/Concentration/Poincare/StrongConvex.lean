@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Integral.PrekopaLeindler.UniformConvex
 import TauCeti.Probability.Concentration.Poincare.CompactSupport
 import TauCeti.Probability.Moments.Convex
 import TauCeti.Probability.Moments.Variance.MGF
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Poincaré inequality for strongly log-concave measures

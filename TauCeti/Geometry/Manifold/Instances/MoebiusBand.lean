@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus
+public import TauCeti.Geometry.Manifold.Orientation.Basic
+public import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The open Möbius band

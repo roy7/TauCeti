@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Basic
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Basic
+public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Scheme
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 
 /-!
 # The integral type-C carrier as the symplectic group scheme

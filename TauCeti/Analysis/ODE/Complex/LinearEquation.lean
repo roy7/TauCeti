@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.Jet
-public import TauCeti.Analysis.ODE.Complex.System
+import TauCeti.Analysis.Complex.HolomorphicFunctions.Jet
+import TauCeti.Analysis.ODE.Complex.System
 public import Mathlib.Analysis.Calculus.Deriv.Prod
 public import Mathlib.Analysis.Calculus.FDeriv.Analytic
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.LinearAlgebra.Matrix.Companion.Basic
+import TauCeti.LinearAlgebra.Matrix.Companion.Basic
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.ODE.Gronwall.Uniqueness
+public import TauCeti.Analysis.Complex.HolomorphicFunctions.Basic
 
 /-!
 # Analytic scalar equations, companion systems, and disc initial-value theorems

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Epi
-public import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.Algebra.Algebra.Epi
+import TauCeti.RingTheory.AdicCompletion.Algebra
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.DeltaRing.Basic
 public import Mathlib.FieldTheory.Perfect
@@ -14,7 +14,7 @@ public import Mathlib.RingTheory.Etale.Basic
 
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Smooth.Flat
-import TauCeti.Algebra.CharP.Frobenius.PowRingHom
+public import TauCeti.Algebra.CharP.Frobenius.PowRingHom
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.DeltaRing.Completion
@@ -25,6 +25,8 @@ import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Smooth.AdicCompletion
 import TauCeti.RingTheory.Unramified.AdicCompletion
 import TauCeti.RingTheory.Unramified.Field
+public import Mathlib.Algebra.Algebra.Epi
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Frobenius of the completion of an étale algebra

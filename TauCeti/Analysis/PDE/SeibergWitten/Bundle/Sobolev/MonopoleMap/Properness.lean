@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.Configuration.GaugeOrbit
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.MonopoleMap.Compactness
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.MonopoleMap.Compactness
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential.Separable
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.Family
 import TauCeti.Topology.Maps.Proper.Sequential
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Properness of the projection from the Seiberg–Witten solutions modulo gauge

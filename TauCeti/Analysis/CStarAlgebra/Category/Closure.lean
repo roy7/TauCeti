@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
+import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
 public import TauCeti.CategoryTheory.Dagger.Standard
 public import TauCeti.Analysis.CStarAlgebra.ScalarPart
 import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.Analysis.CStarAlgebra.Category.Functor
+public import TauCeti.Analysis.CStarAlgebra.Category.Basic
 
 /-!
 # Positive closures of endomorphisms in C*-tensor categories

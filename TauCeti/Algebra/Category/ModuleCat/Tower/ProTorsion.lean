@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
-public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
+import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
+import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
+public import TauCeti.CategoryTheory.Functor.ProZero
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 
 /-!
 # `lim` and `lim¹` of pro-torsion towers

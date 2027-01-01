@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.Chow
-public import TauCeti.Analysis.Fourier.BooleanCube.DegreeOne
+import TauCeti.Analysis.Fourier.BooleanCube.Chow
+import TauCeti.Analysis.Fourier.BooleanCube.DegreeOne
 public import TauCeti.Geometry.Neuromanifold.MLP.Neuron
 import TauCeti.Data.Fintype.Lattice
+public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
 
 /-!
 # Chow's theorem for the single neuron

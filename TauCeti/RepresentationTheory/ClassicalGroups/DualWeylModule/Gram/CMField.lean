@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Adjoint
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Adjoint
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
 
 /-!
 # CM-field unitary invariance of the Weyl Gram pairing

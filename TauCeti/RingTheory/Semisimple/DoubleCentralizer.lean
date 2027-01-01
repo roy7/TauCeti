@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.RingTheory.SimpleRing.Basic
-public import TauCeti.LinearAlgebra.End.Centralizer.Basic
-public import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.LinearAlgebra.End.Centralizer.Basic
+import TauCeti.RingTheory.SimpleModule.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 
 /-!
 # The double centralizer theorem

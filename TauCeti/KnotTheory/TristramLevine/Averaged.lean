@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
-public import TauCeti.KnotTheory.TristramLevine.Continuity
-public import TauCeti.KnotTheory.TristramLevine.Metabolic
-public import TauCeti.KnotTheory.TristramLevine.SEquivalence
-public import TauCeti.Topology.Order.LeftRightLim
+import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
+import TauCeti.KnotTheory.TristramLevine.Continuity
+import TauCeti.KnotTheory.TristramLevine.Metabolic
+import TauCeti.KnotTheory.TristramLevine.SEquivalence
+import TauCeti.Topology.Order.LeftRightLim
+import TauCeti.KnotTheory.TristramLevine.Alexander
+public import TauCeti.KnotTheory.SeifertMatrix.SEquivalence
+public import TauCeti.KnotTheory.TristramLevine.Basic
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Order.LeftRightLim
 
 /-!
 # The averaged Tristram--Levine signature

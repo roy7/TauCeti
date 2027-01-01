@@ -10,6 +10,8 @@ public import Mathlib.Analysis.MellinTransform
 import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.Analysis.MellinTransform.TransformSideInversion
 import TauCeti.Analysis.SpecialFunctions.FoxH.Vertical
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Mellin transform of the Fox H-function

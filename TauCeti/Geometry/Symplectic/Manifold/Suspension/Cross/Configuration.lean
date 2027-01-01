@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Class
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Class
 import TauCeti.Geometry.Symplectic.Manifold.AreaHom
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Period
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Area
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Configurations of embedded curves of zero vertical period in a symplectic suspension

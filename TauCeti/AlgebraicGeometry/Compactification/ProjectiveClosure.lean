@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Compactification.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Quotient
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SchemeTheoreticallyDominant
 public import TauCeti.RingTheory.MvPolynomial.Homogenization
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 
 /-!
 # Projective closures of affine schemes of finite type

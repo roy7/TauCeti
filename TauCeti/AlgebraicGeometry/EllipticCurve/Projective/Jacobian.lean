@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Jacobian.Point
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Point
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Point
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Nonsingular
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Point
 
 /-!
 # Jacobian coordinates as homogeneous coordinates

@@ -7,12 +7,13 @@ module
 
 public import Mathlib.RingTheory.Perfectoid.FontaineTheta
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
-public import TauCeti.RingTheory.WittVector.AdicLift
+import TauCeti.RingTheory.WittVector.AdicLift
 
 import TauCeti.Algebra.Algebra.Hom.RingHom
 import TauCeti.RingTheory.Perfectoid.Untilt
 import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ring homomorphisms from a perfect ring into a tilt

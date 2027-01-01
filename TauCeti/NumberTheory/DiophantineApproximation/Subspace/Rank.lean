@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Span
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
 
 import TauCeti.Algebra.Order.BigOperators.Min
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SuccessiveMinima
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The rank of an approximation domain

@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Rigidified
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rigidified families in the degree-zero Picard sheaf

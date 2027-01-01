@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Stage.Relative
+import TauCeti.Computability.SingleOracle.Stage.Relative
 public import TauCeti.Computability.Staged.Partial
+public import TauCeti.Computability.SingleOracle.Stage
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Staged presentations of fixed-oracle computations

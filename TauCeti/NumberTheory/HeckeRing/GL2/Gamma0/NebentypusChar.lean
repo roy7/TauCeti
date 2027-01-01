@@ -5,9 +5,10 @@ Authors: Chris Birkbeck, Claude
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperUnit
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperUnit
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Coset
 public import Mathlib.Basic.Complex.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
 
 /-!
 # The twisting character of the `χ`-twisted `Γ₀(N)` Hecke ring

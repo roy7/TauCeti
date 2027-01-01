@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.UniversalConstruction.Trace
+import TauCeti.CategoryTheory.Linear.UniversalConstruction.Trace
+public import TauCeti.CategoryTheory.Linear.CyclicTrace
 
 /-!
 # Reconstruction from finite identity resolutions

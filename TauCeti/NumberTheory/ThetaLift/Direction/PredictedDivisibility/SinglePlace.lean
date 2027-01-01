@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ThetaLift.Direction.PredictedDivisibility.Basic
 import TauCeti.NumberTheory.ThetaLift.Direction.FiniteValuation
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Predicted divisibility for height-one columns at a single place

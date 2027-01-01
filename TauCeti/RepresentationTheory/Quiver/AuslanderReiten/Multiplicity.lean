@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.AlmostSplit
-public import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Quiver
-public import TauCeti.RepresentationTheory.Quiver.Representation.Radical
+import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.AlmostSplit
+import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Quiver
+import TauCeti.RepresentationTheory.Quiver.Representation.Radical
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Basic
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Arrow counts from almost-split sequences of quiver representations

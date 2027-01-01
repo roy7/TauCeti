@@ -8,9 +8,10 @@ module
 public import Mathlib.Data.Fintype.Perm
 public import Mathlib.Data.Nat.Factorial.Basic
 public import TauCeti.Combinatorics.ComparisonTree.Complexity
-public import TauCeti.Combinatorics.ComparisonTree.Counting
+import TauCeti.Combinatorics.ComparisonTree.Counting
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Analysis.SpecialFunctions.Log.Sum
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Lower bounds for comparison sorting

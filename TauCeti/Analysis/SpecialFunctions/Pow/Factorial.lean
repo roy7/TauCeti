@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.Geometric
+import TauCeti.Analysis.SpecialFunctions.Pow.Geometric
 import Mathlib.Data.Nat.Choose.Bounds
 import TauCeti.Data.Nat.Choose.Multinomial
 import TauCeti.Data.Nat.Factorial.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Real powers of factorial products

@@ -8,9 +8,10 @@ module
 public import Mathlib.RingTheory.Ideal.Operations
 public import Mathlib.RingTheory.SimpleModule.Basic
 public import TauCeti.Order.Superfluous
-public import TauCeti.RingTheory.Jacobson.Module
+import TauCeti.RingTheory.Jacobson.Module
 
 import Mathlib.LinearAlgebra.Quotient.Basic
+public import Mathlib.RingTheory.Jacobson.Radical
 
 /-!
 # Superfluous submodules

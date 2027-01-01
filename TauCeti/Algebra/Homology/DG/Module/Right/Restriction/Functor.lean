@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.Category
+import TauCeti.Algebra.Homology.DG.Module.Right.Category
 public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
-public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Cohomology
+import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Cohomology
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Basic
+public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
 
 /-!
 # Restriction functors for differential graded right modules

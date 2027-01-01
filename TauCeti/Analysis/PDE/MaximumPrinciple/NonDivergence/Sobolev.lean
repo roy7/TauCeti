@@ -10,6 +10,10 @@ import TauCeti.Analysis.Calculus.Morse.Linearization
 import TauCeti.Analysis.Matrix.Contraction
 import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Approximation of strong supersolutions and subsolutions by classical ones

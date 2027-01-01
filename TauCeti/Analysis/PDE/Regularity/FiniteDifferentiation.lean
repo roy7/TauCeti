@@ -5,9 +5,12 @@ Authors: Otis Chodosh, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.TestFunction
-public import TauCeti.Analysis.PDE.Regularity.DifferentiatedEquation
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Gradient
+import TauCeti.Analysis.PDE.EnergyForm.TestFunction
+import TauCeti.Analysis.PDE.Regularity.DifferentiatedEquation
+import TauCeti.Analysis.Sobolev.WeakDeriv.Gradient
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Differentiating divergence equations with finite coefficient regularity

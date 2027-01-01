@@ -8,6 +8,7 @@ module
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Order
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Maslov component of the grading of strand diagrams

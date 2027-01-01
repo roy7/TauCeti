@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.Topology.Algebra.InfiniteSum.UniformTail
+public import TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The feature operator of a continuous family of vectors

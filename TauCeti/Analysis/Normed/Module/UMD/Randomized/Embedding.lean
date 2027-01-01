@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Analysis.Normed.Module.RademacherSum.Embedding
+import TauCeti.Probability.Martingale.Basic
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Bochner
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Randomized bounds from embeddings of finite supremum spaces

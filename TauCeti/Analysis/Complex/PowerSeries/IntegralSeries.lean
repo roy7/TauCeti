@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Analytic.Uniformizes
-public import TauCeti.Analysis.Complex.Taylor.CauchyEstimate
+import TauCeti.Analysis.Complex.Taylor.CauchyEstimate
 public import TauCeti.RingTheory.PowerSeries.ScaledIntegral
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Integral series beyond the unit disc

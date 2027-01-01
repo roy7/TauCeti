@@ -5,17 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Asymptotics
-public import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
-public import TauCeti.Analysis.PDE.Vortex.EulerLagrange
+import TauCeti.Analysis.PDE.Vortex.Asymptotics
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.EulerLagrange
 public import TauCeti.Analysis.PDE.Vortex.Minimizer
-public import TauCeti.Analysis.PDE.Vortex.Regularity
-public import TauCeti.Analysis.PDE.Vortex.Smoothness
+import TauCeti.Analysis.PDE.Vortex.Regularity
+import TauCeti.Analysis.PDE.Vortex.Smoothness
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.PDE.Vortex.Dilation.Basic
+public import TauCeti.Analysis.PDE.Vortex.Background
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence of framed plane vortices with prescribed zeros

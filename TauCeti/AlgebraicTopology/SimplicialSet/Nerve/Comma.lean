@@ -10,8 +10,8 @@ public import Mathlib.CategoryTheory.Adjunction.Limits
 public import TauCeti.AlgebraicTopology.SimplicialSet.Comma
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Coslice
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
-public import TauCeti.CategoryTheory.Comma.Pullback
-public import TauCeti.CategoryTheory.Comma.StructuredArrow.Pullback
+import TauCeti.CategoryTheory.Comma.Pullback
+import TauCeti.CategoryTheory.Comma.StructuredArrow.Pullback
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 
 /-!

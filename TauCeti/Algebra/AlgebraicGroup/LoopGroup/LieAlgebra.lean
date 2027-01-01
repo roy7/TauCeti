@@ -7,13 +7,15 @@ module
 
 import TauCeti.RingTheory.LaurentSeries.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Commutator
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Commutator
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Values
 public import TauCeti.RingTheory.HahnSeries.DualNumber
 public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+public import TauCeti.Algebra.DualNumber.Iterated
 
 /-!
 # The Lie algebra of the formal loop group

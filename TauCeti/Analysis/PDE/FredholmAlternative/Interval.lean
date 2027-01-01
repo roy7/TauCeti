@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FredholmAlternative
-public import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+import TauCeti.Analysis.PDE.FredholmAlternative
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Analysis.PDE.IntervalDomain
+public import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The Fredholm alternative for `-u'' - κ u` on an interval

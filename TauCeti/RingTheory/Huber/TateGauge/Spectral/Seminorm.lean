@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
 public import TauCeti.RingTheory.Huber.TateGauge.NormDatum
+public import Mathlib.Analysis.Normed.Unbundled.SmoothingSeminorm
 
 /-!
 # The spectral seminorm of a Tate ring

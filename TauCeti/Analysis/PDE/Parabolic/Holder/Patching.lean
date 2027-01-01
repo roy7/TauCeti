@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Bilinear
-public import TauCeti.Analysis.Holder.Patching
+import TauCeti.Analysis.Holder.Patching
 
 /-!
 # Patching local bounds for order-two parabolic Hölder norms

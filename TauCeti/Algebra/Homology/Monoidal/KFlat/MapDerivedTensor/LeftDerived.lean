@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Map
 import TauCeti.CategoryTheory.Functor.Whiskering
+import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
 
 /-!
 # Left derived monoidal functors and derived tensor products

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
 public import TauCeti.RingTheory.Perfectoid.Basic
+import TauCeti.RingTheory.Perfection
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The almost Frobenius criterion for perfectoid Tate rings

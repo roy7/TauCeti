@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Rescaling the Haar measure of a Hecke algebra

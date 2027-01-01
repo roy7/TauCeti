@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
-public import TauCeti.RepresentationTheory.ExteriorPower
+import TauCeti.RepresentationTheory.ExteriorPower
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Exterior powers of linear automorphisms

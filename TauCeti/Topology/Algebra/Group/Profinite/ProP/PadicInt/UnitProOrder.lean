@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Invertible pro-order for the `p`-adic integers

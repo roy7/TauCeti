@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny.Conjugation
 public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Complex conjugation of CM ideal pairs

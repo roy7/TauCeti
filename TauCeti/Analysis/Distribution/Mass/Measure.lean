@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Mass.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
-public import TauCeti.MeasureTheory.Measure.ContentOfOpens
+import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+import TauCeti.MeasureTheory.Measure.ContentOfOpens
 import TauCeti.MeasureTheory.Integral.Lebesgue.Support
 import TauCeti.MeasureTheory.Measure.LevelSetCover
+import TauCeti.Analysis.Distribution.TestFunction.Basic
+public import Mathlib.MeasureTheory.Measure.Content
 
 /-!
 # The mass measure of a functional of locally finite mass

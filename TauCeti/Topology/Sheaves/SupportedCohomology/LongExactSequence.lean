@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Flasque.Module
+import TauCeti.Topology.Sheaves.Flasque.Module
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Sections
 import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 import TauCeti.CategoryTheory.Abelian.DiagramLemmas.Four
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The coefficient sequence for module-valued supported cohomology

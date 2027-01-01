@@ -8,6 +8,7 @@ module
 public import Mathlib.Data.PNat.Basic
 public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 import TauCeti.NumberTheory.LocalField.Unramified.BaseChange
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # The lattice of finite unramified extensions

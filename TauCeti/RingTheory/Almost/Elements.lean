@@ -14,8 +14,12 @@ public import Mathlib.CategoryTheory.Monad.Limits
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 public import Mathlib.RingTheory.Flat.CategoryTheory
 public import TauCeti.RingTheory.Almost.Hom
-public import TauCeti.RingTheory.Almost.Module.Basic
+import TauCeti.RingTheory.Almost.Module.Basic
 import Mathlib.CategoryTheory.Localization.Bousfield
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost elements and the left adjoint of almostification

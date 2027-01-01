@@ -7,6 +7,10 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Exp
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PowerSum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Two specializations of the symmetric functions

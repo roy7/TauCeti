@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Lie.CenterProjection
 public import TauCeti.Geometry.Lie.Adjoint.Compact
 public import TauCeti.Geometry.Lie.Adjoint.Module
 import TauCeti.Geometry.Lie.Subgroup.Center
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The projection onto the centre of the Lie algebra of a compact Lie group

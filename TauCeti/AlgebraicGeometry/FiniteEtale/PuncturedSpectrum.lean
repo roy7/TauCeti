@@ -14,6 +14,8 @@ import TauCeti.Algebra.Algebra.Pi
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Pullback
 import TauCeti.AlgebraicGeometry.FiniteEtale.MorphismProperty
 import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Connected
+import TauCeti.RingTheory.LocalRing.Spectrum
+import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # Finite étale covers of a punctured local spectrum

@@ -9,6 +9,21 @@ import TauCeti.RingTheory.CohenMacaulay.Ring
 import TauCeti.RingTheory.CohenMacaulay.TrivSqZeroExt
 import Mathlib.RingTheory.RegularLocalRing.Polynomial
 import Mathlib.Data.ZMod.Basic
+import TauCeti.RingTheory.Depth.TrivSqZeroExt
+import TauCeti.RingTheory.SerreCondition.Localization
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
+import TauCeti.RingTheory.Regular.LinearMap
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import TauCeti.RingTheory.RegularLocalRing.Locus
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.RingTheory.Ideal.Colon
+import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.LinearAlgebra.Span.Basic
 
 /-!
 # Tests for Cohen–Macaulay rings

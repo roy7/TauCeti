@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Fiber
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Block
 import TauCeti.Data.Fin.Tuple.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Algebraic gluing of Hurwitz fibres

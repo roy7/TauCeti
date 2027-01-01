@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Opens
 public import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Local functions acting on higher direct image presheaves

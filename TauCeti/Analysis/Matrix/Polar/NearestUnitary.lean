@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.Analysis.Matrix.Polar
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Polar
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # The unitary polar factor is the nearest unitary matrix

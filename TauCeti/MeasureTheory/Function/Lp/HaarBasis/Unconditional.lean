@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.Unconditional
+import TauCeti.Analysis.Normed.Module.Bases.Unconditional
 public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Basic
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Basic
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
@@ -14,6 +14,7 @@ import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Normed.Module.Bases.Basic
 
 /-!
 # Unconditionality of the Haar basis of `Lᵖ([0, 1])`

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.CentralPoint
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.TensorPower
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.TensorPower
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarPoint
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 
 /-!
 # The central involution of the representations of `SL₂`

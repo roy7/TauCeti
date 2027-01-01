@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.HeckeAlgebra.CoinducedCharacter
 public import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.Character
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Comparing a spherical representation to a character on a subgroup

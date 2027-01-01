@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # The half-spinor bundles and the determinant line of a smooth `Spinᶜ` structure are smooth

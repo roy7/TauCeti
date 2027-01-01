@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Galois
 import TauCeti.RingTheory.Perfection
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
 
 /-!
 # Compatible division points of a Tate curve

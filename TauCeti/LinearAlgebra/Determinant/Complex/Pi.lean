@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Determinant.Pi.Basic
 import TauCeti.LinearAlgebra.Complex.Finrank
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.Fin
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex orientations of determinant lines of finite products

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Hom -- for RingEquiv.instSubsingleton
+import TauCeti.Algebra.Ring.Hom -- for RingEquiv.instSubsingleton
 public import TauCeti.LinearAlgebra.Projectivization.Collineation
-public import TauCeti.LinearAlgebra.Projectivization.MapEq
+import TauCeti.LinearAlgebra.Projectivization.MapEq
 import TauCeti.LinearAlgebra.Dimension.ProperSubspace
 import TauCeti.LinearAlgebra.LinearIndependent.Triple
 import TauCeti.LinearAlgebra.Span.Basic

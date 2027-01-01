@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Interpolation.Bochner
 public import TauCeti.Probability.RandomSums.FirstChaos.Basic
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.ContinuousOn
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteLimit
 
 /-!
 # The compatible couple of two spaces of coefficient sums

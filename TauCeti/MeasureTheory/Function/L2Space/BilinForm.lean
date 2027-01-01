@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.BilinearMap
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.LinearMap
+public import Mathlib.MeasureTheory.Function.Holder
 
 /-!
 # The L² pairing induced by a linear map

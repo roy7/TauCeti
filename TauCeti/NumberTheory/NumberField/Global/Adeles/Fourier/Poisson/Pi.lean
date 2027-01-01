@@ -16,6 +16,7 @@ import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.LocallyConstant.Algebra
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.CosetDecomposition
 
 /-!
 # Poisson summation on `𝔸_K^ι`

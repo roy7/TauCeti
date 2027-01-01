@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-public import TauCeti.ModelTheory.OMinimal.Monotonicity
+import TauCeti.ModelTheory.OMinimal.Monotonicity
+public import TauCeti.ModelTheory.OMinimal.Basic
 
 /-!
 # An oscillating function is not definable

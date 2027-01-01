@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.ChainRule.Higher
-public import TauCeti.Analysis.Sobolev.Local.ChainRule.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.Local.ChainRule.Higher
+import TauCeti.Analysis.Sobolev.Local.ChainRule.PreciseRepresentative
+import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Sobolev.Local.Basic
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition of `W^{k+1,p}_loc` maps for `p > 2` without a continuity hypothesis

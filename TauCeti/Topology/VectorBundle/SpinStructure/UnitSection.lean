@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Inclusion
-public import TauCeti.Topology.FiberBundle.Principal.Reduction
+import TauCeti.Topology.FiberBundle.Principal.Reduction
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.UnitSection
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Inclusion
+import TauCeti.Topology.Algebra.CliffordAlgebra.RealForm
 
 /-!
 # Points of a `Spinᶜ` structure adapted to a unit section

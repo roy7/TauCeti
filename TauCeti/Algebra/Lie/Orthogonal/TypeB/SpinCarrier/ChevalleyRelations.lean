@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.IntegralMatrix
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.IntegralMatrix
 import TauCeti.Algebra.Lie.Orthogonal.TypeB.Serre.Relations
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.ChevalleyRelations
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
 import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple-root Chevalley relations of the type-B spin carrier

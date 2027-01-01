@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Basic
-public import TauCeti.Algebra.BigOperators.Ring.SquareZero
+import TauCeti.Algebra.BigOperators.Ring.SquareZero
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import TauCeti.Algebra.BigOperators.GroupWithZero.Action
 import Mathlib.Tactic.Abel
+import TauCeti.Algebra.BigOperators.Finset.Powerset
+public import Mathlib.Data.Finset.Powerset
 
 /-!
 # Divided powers of quadratic elements in anticommuting generators

@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Liouville.Flow.BoundaryTime
 public import TauCeti.Topology.Algebra.Module.HalfLine
 import TauCeti.Geometry.Manifold.Flow.SetFlowOut
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The relative skeleton of a stopped Liouville completion

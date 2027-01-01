@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Hasse
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Hasse
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
 
 /-!
 # The second Stiefel–Whitney class and the local Hasse invariant

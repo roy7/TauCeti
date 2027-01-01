@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.Polynomial.Basic
 public import Mathlib.Topology.ContinuousMap.Compact
 public import Mathlib.Topology.ContinuousMap.Polynomial
 public import TauCeti.Analysis.Approximation.HaarSpace.Basic
-public import TauCeti.Analysis.Normed.Module.FiniteDimension.InfDist
+import TauCeti.Analysis.Normed.Module.FiniteDimension.InfDist
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Order.Interval.Set.Infinite
 import Mathlib.RingTheory.Polynomial.DegreeLT

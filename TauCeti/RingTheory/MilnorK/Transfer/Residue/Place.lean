@@ -7,10 +7,15 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
-public import TauCeti.RingTheory.MilnorK.Transfer.Residue.Fibre
+import TauCeti.RingTheory.MilnorK.Transfer.Residue.Fibre
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
+public import TauCeti.RingTheory.MilnorK.Transfer.Tower
+public import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The residue formula for transfers at the places of a function field

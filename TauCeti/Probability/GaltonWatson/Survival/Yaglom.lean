@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Probability.Distributions.Exponential
 public import Mathlib.Topology.ContinuousMap.Bounded.Basic
-public import TauCeti.Probability.GaltonWatson.Survival.Basic
+import TauCeti.Probability.GaltonWatson.Survival.Basic
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Slope
 import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.Probability.GeneratingFunction.Complex
+import TauCeti.Probability.GaltonWatson.CriticalPGF
+import TauCeti.Probability.GaltonWatson.Extinction
+public import TauCeti.Probability.GaltonWatson.Process
 
 /-!
 # Yaglom's limit law for critical Galton–Watson processes

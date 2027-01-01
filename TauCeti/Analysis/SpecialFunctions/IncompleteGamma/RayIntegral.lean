@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.LegendreFraction
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Integral.Exp.Complex
+import Mathlib.Analysis.Analytic.Uniqueness
 
 /-!
 # The upper incomplete Gamma function as a Laplace integral along a ray

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit
-public import TauCeti.GroupTheory.GroupAction.Orbit.Card
+import TauCeti.GroupTheory.GroupAction.Orbit.Card
 public import TauCeti.LowDimTopology.Surface.Puncture.OuterAction
 public import TauCeti.LowDimTopology.Surface.Puncture.Permutation
 

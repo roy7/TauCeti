@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Cocycle.FurstenbergKesten
+import TauCeti.Dynamics.Cocycle.FurstenbergKesten
 public import TauCeti.Dynamics.Cocycle.SlowSubspace
+public import TauCeti.Dynamics.Cocycle.LyapunovExponent
+import TauCeti.Dynamics.Cocycle.Measure
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
 
 /-!
 # Singular value growth and the dimension of slow subspaces

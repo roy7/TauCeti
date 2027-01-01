@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Convex.Extreme
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Analysis.Convex.Strict.Extreme
 import TauCeti.Algebra.AddCircle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orbits and fixed points of the weight model

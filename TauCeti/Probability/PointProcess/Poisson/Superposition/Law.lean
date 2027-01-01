@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.Poisson.Construction
-public import TauCeti.Probability.PointProcess.Poisson.Superposition.Basic
+import TauCeti.Probability.PointProcess.Poisson.Superposition.Basic
 
 /-!
 # Superposition of Poisson laws

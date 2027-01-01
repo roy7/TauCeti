@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # Infinitesimal points of a group scheme

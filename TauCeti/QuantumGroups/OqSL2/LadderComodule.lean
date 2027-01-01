@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.OqSL2.Cap
-public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
-public import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.LinearAlgebra.TensorProduct.Separation
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Every positive ladder module `L_m⁺` is a finite `O_q(SL₂)`-comodule

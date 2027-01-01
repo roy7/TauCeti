@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Complement
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Iterated.Neighborhood
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Complement
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Iterated.Neighborhood
 import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Relative
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Tower
+public import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Borel–Moore homology of the complement of a subcomplex

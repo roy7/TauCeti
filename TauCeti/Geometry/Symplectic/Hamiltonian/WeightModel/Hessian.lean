@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
 import TauCeti.Data.Set.Card
+import TauCeti.Analysis.Calculus.Bilinear
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morse–Bott data of the components of the weight-model moment map

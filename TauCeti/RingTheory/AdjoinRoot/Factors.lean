@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.ChineseRemainder
+import TauCeti.RingTheory.AdjoinRoot.ChineseRemainder
 public import Mathlib.RingTheory.Norm.Defs
-public import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
+import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
 public import TauCeti.RingTheory.Polynomial.Factors
 
 import Mathlib.Algebra.GroupWithZero.Units.Equiv
@@ -22,6 +22,7 @@ import TauCeti.RingTheory.Ideal.Quotient.Totient
 import TauCeti.RingTheory.NormTrace.Pi
 import TauCeti.RingTheory.UniqueFactorizationDomain.NormalizedFactors
 import TauCeti.RingTheory.UniqueFactorizationDomain.SubsetProduct
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The field factors of `K[X] ⧸ (f)` and its square classes

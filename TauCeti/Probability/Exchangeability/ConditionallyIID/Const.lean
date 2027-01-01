@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
-public import TauCeti.Probability.Exchangeability.MixedIID.Const
+import TauCeti.Probability.Exchangeability.MixedIID.Const
+import TauCeti.Probability.Exchangeability.IID
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # Constant directing measures: the degenerate case of de Finetti

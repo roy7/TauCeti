@@ -24,6 +24,7 @@ import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Topology.UnitInterval.NNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The standard Brownian bridge on continuous paths

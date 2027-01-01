@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homol
 public import TauCeti.Geometry.Manifold.Boundary.Interior
 public import TauCeti.Geometry.Manifold.Opens
 public import TauCeti.Topology.Category.TopCat.Opens
+public import TauCeti.Geometry.Manifold.Boundary.Invariance
 
 /-!
 # Pulling back homological orientations along open embeddings

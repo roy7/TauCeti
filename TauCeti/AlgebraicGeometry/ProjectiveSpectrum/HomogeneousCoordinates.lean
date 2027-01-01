@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.HomogeneousLocalization
+import TauCeti.LinearAlgebra.SymmetricAlgebra.HomogeneousLocalization
 import TauCeti.RingTheory.Ideal.Span.Basic
+public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 
 /-!
 # Homogeneous coordinates and evaluation on standard projective charts

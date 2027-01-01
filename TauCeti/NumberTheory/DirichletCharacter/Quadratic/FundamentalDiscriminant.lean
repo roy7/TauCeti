@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LocalFactor
+import TauCeti.NumberTheory.DirichletCharacter.LocalFactor
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Classification
 import TauCeti.NumberTheory.DirichletCharacter.OddPrimePower.Quadratic
-import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
+import TauCeti.NumberTheory.MulChar.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Primitive quadratic characters are Kronecker characters

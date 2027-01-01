@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Subobject.Limits
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Exact.Abelian
 import TauCeti.CategoryTheory.Subobject.Image
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Image subobjects in abelian categories

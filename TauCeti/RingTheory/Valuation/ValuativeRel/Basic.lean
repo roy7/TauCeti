@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Valuation.Integers
 public import Mathlib.RingTheory.Valuation.ValuationSubring
 public import Mathlib.RingTheory.Valuation.ValuativeRel.Basic
-public import TauCeti.Algebra.CharP.LocalRing
+import TauCeti.Algebra.CharP.LocalRing
 import Mathlib.Algebra.CharP.Algebra
 
 /-!

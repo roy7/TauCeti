@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 public import Mathlib.CategoryTheory.Endomorphism
 public import Mathlib.RingTheory.AdicCompletion.Basic
 import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
 import TauCeti.AlgebraicGeometry.Scheme.FixedStalkMap
 import TauCeti.RingTheory.Filtration.FinitePeriod
+public import TauCeti.AlgebraicGeometry.Fibers
 
 /-!
 # Invariance of sections under finite-order endomorphisms

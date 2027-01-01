@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Separation.CompletelyRegular
 public import Mathlib.Topology.VectorBundle.Hom
 public import TauCeti.Analysis.CStarAlgebra.Module.Unitary
-public import TauCeti.Topology.VectorBundle.BundleMap
+import TauCeti.Topology.VectorBundle.BundleMap
 public import TauCeti.Topology.VectorBundle.ContinuousSection.CStarModule
 public import TauCeti.Topology.VectorBundle.Riemannian.Adjoint
 import Mathlib.Topology.ContinuousMap.ContinuousSqrt

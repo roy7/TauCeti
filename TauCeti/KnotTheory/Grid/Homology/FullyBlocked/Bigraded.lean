@@ -7,13 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import TauCeti.Algebra.Bigraded.Basic
-public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.KnotTheory.Grid.Grading.Complex
+import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.KnotTheory.Grid.Grading.Complex
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
 public import TauCeti.KnotTheory.Grid.Homology.Basic
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.Dimension.DirectSum
 import TauCeti.RingTheory.Idempotents.Module
+public import TauCeti.KnotTheory.Grid.Grading.Chain
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigrading of fully blocked grid homology

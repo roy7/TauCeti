@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Normed.Module.Ball.Radial.Cone
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
 public import TauCeti.Geometry.Sphere.Circle
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Lipschitz
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Reparametrization of filling area

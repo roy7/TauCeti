@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SIntegral
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SIntegral
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.NumberTheory.Height.Northcott
 import TauCeti.NumberTheory.Height.Rat
 import TauCeti.NumberTheory.NumberField.Global.Places.Rat
 import TauCeti.NumberTheory.Padics.AbsoluteValue
+import TauCeti.NumberTheory.NumberField.FinitePlace.InfinitePlace
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Normed.Ring.WithAbs
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.NumberTheory.Padics.PadicNorm
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Subspace Theorem for integer points

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Exponential.Generation
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `Ad`-invariant and `ad`-invariant subspaces in a connected Lie group

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Iterate
-public import TauCeti.LowDimTopology.Heegaard.Twisted.AddBasepoint
+import TauCeti.LowDimTopology.Heegaard.Twisted.AddBasepoint
 public import TauCeti.LowDimTopology.Heegaard.Twisted.LensSpace
 import TauCeti.Algebra.MonoidAlgebra.Exactness.Pi
 

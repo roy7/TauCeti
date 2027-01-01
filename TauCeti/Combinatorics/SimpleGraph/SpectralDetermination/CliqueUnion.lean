@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.CompleteMultipartite
+import TauCeti.Combinatorics.SimpleGraph.CompleteMultipartite
 public import TauCeti.Combinatorics.SimpleGraph.SpectralDetermination
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.Matrix.PosDef
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.RingTheory.Polynomial.Roots
+public import Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite
 
 /-!
 # Disjoint unions of complete graphs are determined by their spectra

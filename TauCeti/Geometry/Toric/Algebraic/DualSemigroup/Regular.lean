@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+public import TauCeti.Geometry.Toric.Algebraic.Regular
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 
 /-!
 # Regular coordinates on the dual semigroup of a toric cone

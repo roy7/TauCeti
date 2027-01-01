@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
 public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+public import TauCeti.Topology.Algebra.Module.ComplexSmulI
 
 /-!
 # Regularity of functions of smooth half-spinors

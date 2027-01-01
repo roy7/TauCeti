@@ -14,6 +14,7 @@ import TauCeti.Geometry.Convex.ConvexSpace.NNReal
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Projection
 import TauCeti.Probability.Distributions.Multinomial.Moments
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Gaussian law of one multinomial trial

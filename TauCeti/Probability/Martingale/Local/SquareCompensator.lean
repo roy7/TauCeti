@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.LocalProperty
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.Probability.Martingale.Local.Bounded
 import TauCeti.Probability.Martingale.Local.Stability
 import TauCeti.Probability.Martingale.Local.Version
+public import TauCeti.Probability.Process.StopIndicator
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Common stages of a local martingale and of a compensator of its square

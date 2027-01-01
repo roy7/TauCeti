@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.KullbackLeibler.Variational
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.InformationTheory.KullbackLeibler.Variational
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import Mathlib.Probability.Moments.SubGaussian
 import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Pinsker's inequality

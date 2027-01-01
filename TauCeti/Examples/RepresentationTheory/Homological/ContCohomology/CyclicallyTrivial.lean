@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.CyclicallyTrivial
+import Mathlib.Data.EReal.Inv
 
 /-!
 # A nonzero cyclically trivial class

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Data.Fintype.Fin
 public import Mathlib.Data.Fintype.Sum
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Diagram
+public import Mathlib.Combinatorics.Young.YoungDiagram
 
 /-!
 # Sums of Young diagrams

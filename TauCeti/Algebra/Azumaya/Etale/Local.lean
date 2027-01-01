@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.Basic
-public import TauCeti.Algebra.Azumaya.Descent
+import TauCeti.Algebra.Azumaya.Descent
 import TauCeti.Algebra.Azumaya.Fibre
 import TauCeti.Algebra.Azumaya.LocalSplitting
 import Mathlib.Algebra.Azumaya.Basic
 import Mathlib.Algebra.Azumaya.Matrix
 import Mathlib.RingTheory.Smooth.Flat
+public import Mathlib.Algebra.Azumaya.Defs
+public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 
 /-!
 # Azumaya algebras are the étale-local matrix algebras

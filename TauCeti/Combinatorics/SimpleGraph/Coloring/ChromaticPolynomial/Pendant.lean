@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Coloring.Pendant
+import TauCeti.Combinatorics.SimpleGraph.Coloring.Pendant
 import Mathlib.Algebra.Polynomial.Roots
 
 /-!

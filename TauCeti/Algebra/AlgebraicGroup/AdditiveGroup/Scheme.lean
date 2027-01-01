@@ -8,10 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.AffineSpace
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # The additive group scheme

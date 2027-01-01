@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.Algebra
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Subspace
-public import TauCeti.Topology.Algebra.Module.LocallyContractible
-public import TauCeti.Topology.CompactOpen
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Subspace
+import TauCeti.Topology.Algebra.Module.LocallyContractible
+import TauCeti.Topology.CompactOpen
 import TauCeti.Topology.Connected.LocallyPathConnected
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # Mapping spaces into neighbourhood retracts of vector spaces

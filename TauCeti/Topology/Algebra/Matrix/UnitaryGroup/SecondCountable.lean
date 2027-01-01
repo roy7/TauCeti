@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.SigmaCompact
-public import TauCeti.Topology.Algebra.Group.Units
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Instances.Matrix
-public import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.Topology.MetricSpace.Polish
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Countability, compactness and Polishness of matrix unitary groups

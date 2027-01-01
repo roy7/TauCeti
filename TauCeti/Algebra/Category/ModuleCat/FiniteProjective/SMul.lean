@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
-public import TauCeti.RingTheory.Finiteness.Nakayama.SMul
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.RingTheory.Finiteness.Nakayama.SMul
 import Mathlib.RingTheory.Flat.TorsionFree
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 
 /-!
 # Non-units acting invertibly on finitely generated projective modules

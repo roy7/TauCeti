@@ -8,11 +8,15 @@ module
 public import Mathlib.GroupTheory.Finiteness
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.MonoidAlgebra
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.WeightSupport
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.WeightSupport
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
 import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import Mathlib.Data.Set.Finite.Lemmas
 
 /-!
 # Tensor generation of the representations of a diagonalizable group

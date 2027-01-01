@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gompertz.PDF
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Gompertz cumulative distribution and hazard

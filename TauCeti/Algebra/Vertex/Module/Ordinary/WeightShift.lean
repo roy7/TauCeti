@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.Ordinary.Basic
 import TauCeti.Algebra.Vertex.Module.Identities
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Modes shift the weights of a weak module

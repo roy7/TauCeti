@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
-public import TauCeti.NumberTheory.FrobeniusRiesz.SmallPrimeSplitting
+import TauCeti.NumberTheory.FrobeniusRiesz.SmallPrimeSplitting
 import TauCeti.Data.ZMod.OrderOf
 import TauCeti.NumberTheory.FrobeniusRiesz.AuxiliaryPrimeSplitting
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.Quadratic.Galois
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Field
 import TauCeti.NumberTheory.NumberField.CMField.Extension
+public import TauCeti.NumberTheory.FrobeniusRiesz.AdmissiblePair
+import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
+public import Mathlib.NumberTheory.NumberField.CMField
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Splitting in dyadic hosts over their maximal real subfields

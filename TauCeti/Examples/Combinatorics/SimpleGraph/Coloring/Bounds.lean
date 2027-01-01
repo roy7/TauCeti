@@ -11,6 +11,8 @@ public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
 import TauCeti.Combinatorics.SimpleGraph.Coloring.ChvatalGraph
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Uniqueness
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of bounds on the chromatic number

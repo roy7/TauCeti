@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Polar
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Polar
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint
 import TauCeti.Analysis.Calculus.Morse.OneDimensional
 import TauCeti.Analysis.Calculus.Morse.Prod
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Integrable
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
+import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Circular orbits of planar central forces as singular points

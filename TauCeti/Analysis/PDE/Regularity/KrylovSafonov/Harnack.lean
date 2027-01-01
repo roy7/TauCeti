@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.WeakHarnack
+import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.WeakHarnack
 import TauCeti.Analysis.Convex.HarnackChain
 import TauCeti.Analysis.PDE.Regularity.KrylovSafonov.LocalMaximumPrinciple
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # The Harnack inequality of Krylov and Safonov

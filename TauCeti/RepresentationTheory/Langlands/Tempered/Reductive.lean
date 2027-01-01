@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Reductive.PositiveCenter
 public import TauCeti.RepresentationTheory.Langlands.Tempered.Basic
 import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Topology.Algebra.PointTopology.Separation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Essentially tempered crossed cocycles of complex reductive groups

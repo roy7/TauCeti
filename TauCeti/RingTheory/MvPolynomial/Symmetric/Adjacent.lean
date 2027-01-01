@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.GroupTheory.Perm.AdjacentSwap.Closure
+import TauCeti.GroupTheory.Perm.AdjacentSwap.Closure
 
 /-!
 # Symmetry from adjacent transpositions

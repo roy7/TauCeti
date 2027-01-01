@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.BasisChange
 public import TauCeti.Algebra.Module.ZLattice.Family.DiffeomorphProd
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Basis independence of the trivializations of a family of tori

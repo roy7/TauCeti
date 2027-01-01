@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Function
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Isogeny
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Isogeny
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.MarkedPoint
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cover function of the twist family pulled back to the constant curve

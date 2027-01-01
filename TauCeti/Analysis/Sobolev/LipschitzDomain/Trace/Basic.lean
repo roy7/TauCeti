@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Sobolev.LipschitzDomain.PartitionOfUnity
 import TauCeti.Analysis.Sobolev.Trace.Continuous
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local Sobolev traces in Lipschitz boundary charts

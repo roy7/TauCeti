@@ -10,12 +10,14 @@ public import Mathlib.LinearAlgebra.InvariantBasisNumber
 public import Mathlib.Topology.ContinuousMap.Algebra
 public import Mathlib.Topology.Instances.AddCircle.Real
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Length
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Basic
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Topology.Covering.FundamentalGroupCircle
 import TauCeti.AlgebraicTopology.AlexanderSpanier.Excision
 import TauCeti.Topology.Circle.AddCircle
 import TauCeti.Topology.Instances.AddCircle.Arc
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Relative
 
 /-!
 # The angle class of a map to the circle, and the cohomology of the circle

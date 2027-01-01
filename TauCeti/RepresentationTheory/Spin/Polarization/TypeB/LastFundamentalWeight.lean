@@ -5,11 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Basis
+import TauCeti.Algebra.Lie.HighestWeight.Basis
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basis
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Killing
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.CartanWeights
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.KostantLattice
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.CartanWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.KostantLattice
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.SpinWeight
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.GeneratorRelations
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+public import TauCeti.Algebra.Lie.Basis.Root
+public import TauCeti.Algebra.Lie.Basis.Cartan
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+public import TauCeti.Algebra.Lie.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The last-fundamental-weight vector in the type-B spin representation

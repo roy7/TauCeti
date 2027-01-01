@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Torsion.Basic
-public import TauCeti.Topology.Algebra.GroupAction.TypeTags
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.Topology.Algebra.GroupAction.TypeTags
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.ElementaryAbelian
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.ElementaryAbelian
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Extension
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Pullback
 public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Projective
+public import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # The continuous cohomology obstruction to a finite embedding problem

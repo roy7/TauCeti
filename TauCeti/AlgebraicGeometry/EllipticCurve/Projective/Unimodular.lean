@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Point
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Nonsingular
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Unimodular solutions of the projective Weierstrass equation

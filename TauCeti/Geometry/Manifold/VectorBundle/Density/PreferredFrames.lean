@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
-public import TauCeti.Geometry.Manifold.Density.Regularity
+import TauCeti.Geometry.Manifold.Density.Regularity
 public import TauCeti.Geometry.Manifold.VectorBundle.BaseSetChart
 import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Map
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.CoordChange
 import TauCeti.Topology.VectorBundle.Coordinates
+public import TauCeti.Geometry.Manifold.Density.Chart
+public import TauCeti.Geometry.Manifold.VectorBundle.Density
 
 /-!
 # Preferred frames of the dual-density bundle

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Slice
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Slice
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Twist
 import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 import TauCeti.Analysis.Convex.FeasibleDirection
@@ -20,6 +20,11 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Vertex
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
 import TauCeti.Geometry.Symplectic.Manifold.NeighborhoodGerm
 import TauCeti.GroupTheory.GroupAction.Free
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Face
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Automorphisms of a symplectic toric manifold over neighbourhoods of moment values

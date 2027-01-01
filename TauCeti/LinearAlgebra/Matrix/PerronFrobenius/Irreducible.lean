@@ -8,8 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 public import Mathlib.LinearAlgebra.Eigenspace.Zero
 public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # The Perron–Frobenius theorem for irreducible matrices

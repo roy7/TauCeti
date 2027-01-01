@@ -13,6 +13,8 @@ import TauCeti.Analysis.InnerProductSpace.SingularValues.SchurHorn
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten.Eigenvalues
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Basic.Real.ConjExponents
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Smoothness of the Schatten seminorms

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Realizing prescribed Newton slopes

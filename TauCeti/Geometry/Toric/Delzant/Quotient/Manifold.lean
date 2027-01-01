@@ -7,10 +7,10 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Geometry.Manifold.Algebra.Pi
-public import TauCeti.Geometry.Manifold.Algebra.TypeTags
+import TauCeti.Geometry.Manifold.Algebra.TypeTags
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Smooth
+import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Smooth
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Basic
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.IsManifold.Basic
@@ -18,6 +18,11 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
 import TauCeti.Topology.Discrete
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Delzant quotient is a smooth manifold

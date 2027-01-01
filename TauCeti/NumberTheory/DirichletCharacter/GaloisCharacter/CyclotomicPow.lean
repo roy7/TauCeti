@@ -7,7 +7,8 @@ module
 
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.NumberTheory.DirichletCharacter.GaloisCharacter
+import TauCeti.NumberTheory.DirichletCharacter.GaloisCharacter
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # A power of the cyclotomic character times a Dirichlet character

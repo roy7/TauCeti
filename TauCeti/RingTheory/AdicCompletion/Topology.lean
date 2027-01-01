@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdicCompletion.Topology
-public import TauCeti.RingTheory.AdicCompletion.Pow
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Adic topology and adic completeness

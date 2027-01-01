@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.FDeriv
-public import TauCeti.Analysis.Holder.OpenSet.Zero
-public import TauCeti.Analysis.Holder.Postcomposition
+import TauCeti.Analysis.Holder.OpenSet.FDeriv
+import TauCeti.Analysis.Holder.OpenSet.Zero
+import TauCeti.Analysis.Holder.Postcomposition
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
 import TauCeti.Analysis.Calculus.ContDiff.IsOpen
+public import TauCeti.Analysis.Holder.OpenSet.Basic
+import Mathlib.Analysis.Normed.Operator.Banach
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Nonlinear first-order operators on `C^{1,α}(Ω)`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
 public import TauCeti.NumberTheory.Padics.Complex.KummerChart.Basic
 
 import Mathlib.RingTheory.WittVector.DiscreteValuationRing
@@ -20,6 +20,12 @@ import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
 import TauCeti.RingTheory.Perfectoid.Untilt
 import TauCeti.RingTheory.PowerSeries.Adic.Surjective
 import TauCeti.RingTheory.PowerSeries.RingHom
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Existence of Kummer charts

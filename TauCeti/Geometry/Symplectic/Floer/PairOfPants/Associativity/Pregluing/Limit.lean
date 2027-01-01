@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Linearization
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Surjectivity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Limit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.Limit
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.EndEquation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.Action
 
 /-!
 # Members of the associativity family breaking at the output end are eventually glued solutions

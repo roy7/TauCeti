@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 public import Mathlib.Topology.Homotopy.Contractible
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+public import TauCeti.Geometry.Manifold.DeRham.Map
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Integrals of closed forms along homotopic maps

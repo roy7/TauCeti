@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
 public import TauCeti.Analysis.Sobolev.W1p.Zero
-public import TauCeti.LinearAlgebra.Complex.Module
-public import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
 import TauCeti.Analysis.Distribution.TestFunction.Lp
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm

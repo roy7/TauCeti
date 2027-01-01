@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
 public import TauCeti.Analysis.Calculus.Morse.Linearization
 public import TauCeti.Analysis.Optimization.GradientDescent.Basic
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.Gradient.Prod
+public import TauCeti.Topology.MetricSpace.Contracting
+public import TauCeti.Analysis.Calculus.ParametricFDeriv
 
 /-!
 # The gradient step of a parametrized family as a fixed-point map

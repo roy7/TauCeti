@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Analysis.Fourier.LpSpace
 public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
-public import TauCeti.Analysis.PDE.HeatKernel.Generator
+import TauCeti.Analysis.PDE.HeatKernel.Generator
 public import TauCeti.Analysis.Semigroups.Rescale
+public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat semigroup on `L²` as a Fourier multiplier

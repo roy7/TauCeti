@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CoordinateAction.Loop
-public import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
+import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
 public import TauCeti.Algebra.Lie.Current.CoordinateAction
 
 import TauCeti.RingTheory.LaurentSeries.Substitution.Form
+public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Loops and coordinate changes on the affine Lie algebra and its enveloping algebra

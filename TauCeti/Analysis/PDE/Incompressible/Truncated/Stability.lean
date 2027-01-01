@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.Truncated.Solution
-public import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation.BandLimited
+import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation.BandLimited
 import TauCeti.Analysis.Calculus.Deriv.Norm.Sq
 import TauCeti.Analysis.PDE.Incompressible.Convective.BesselPotential.Tame
 import TauCeti.Analysis.PDE.Incompressible.EulerHsSolution
 import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.PDE.Incompressible.Truncated.Convective
+import TauCeti.Analysis.Sobolev.BesselPotential.Duality
 
 /-!
 # Stability of the Fourier-truncated Navier–Stokes equations

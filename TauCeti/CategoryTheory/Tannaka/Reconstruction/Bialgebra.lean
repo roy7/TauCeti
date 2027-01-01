@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Transported.Bialgebra
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Equivalence
+import TauCeti.Algebra.Category.SemimoduleCat.Iso
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bialgebra of a braided fibre functor

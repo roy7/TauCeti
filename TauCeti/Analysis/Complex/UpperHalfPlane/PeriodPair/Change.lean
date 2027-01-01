@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Change
 
 import TauCeti.LinearAlgebra.Complex.Determinant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real linear change of normalized periods

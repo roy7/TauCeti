@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.PowerSeries.CharacteristicSeries
 public import TauCeti.RingTheory.PowerSeries.MultiplicativeSequence
 
 import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.PowerSeries.Rescale
 
 /-!
 # Coefficients of the Todd, L and Â polynomials

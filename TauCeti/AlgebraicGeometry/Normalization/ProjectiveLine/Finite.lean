@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Normalization.ProjectiveLine.Basic
-public import TauCeti.RingTheory.IntegralClosure.MvPolynomial
+import TauCeti.RingTheory.IntegralClosure.MvPolynomial
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
 import TauCeti.RingTheory.Algebraic.Basic
+public import TauCeti.RingTheory.Japanese
 
 /-!
 # Finiteness of the normalized projective line over its charts

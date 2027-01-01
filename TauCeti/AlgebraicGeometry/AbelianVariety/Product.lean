@@ -7,13 +7,13 @@ module
 
 public import Mathlib.SetTheory.Cardinal.NatCard
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
-public import TauCeti.AlgebraicGeometry.Geometrically.Integral.Over
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
+import TauCeti.AlgebraicGeometry.Geometrically.Integral.Over
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Trivial
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper.Over
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Pi
+import TauCeti.AlgebraicGeometry.Morphisms.Proper.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Pi
 import TauCeti.CategoryTheory.Monoidal.EqToHom
 
 /-!

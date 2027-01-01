@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Combinatorial
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.ChartedSpace
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Combinatorial
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.ChartedSpace
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # An atlas from spherical vertex links

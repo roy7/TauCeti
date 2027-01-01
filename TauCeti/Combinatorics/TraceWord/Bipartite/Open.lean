@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.TraceWord.Bipartite.Basic
 public import TauCeti.Data.Fin.Interleave
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Open bipartite words

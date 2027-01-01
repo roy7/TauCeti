@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Stabilization
+import TauCeti.AlgebraicGeometry.Curves.DualGraph.Stabilization
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.DualGraph.Contraction
+public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Iso
 
 /-!
 # Map-aware stabilization is independent of the order of contractions

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.MeasureTheory.Function.Lp.Order
+import TauCeti.MeasureTheory.Function.Lp.Order
 import Mathlib.Order.SuccPred.Nat
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Doob's L² maximal inequality

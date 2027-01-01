@@ -5,8 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Conjugation
-public import TauCeti.LinearAlgebra.Matrix.AlgEquiv.Center
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Conjugation
+import TauCeti.LinearAlgebra.Matrix.AlgEquiv.Center
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The scheme-theoretic center of the projective general linear group

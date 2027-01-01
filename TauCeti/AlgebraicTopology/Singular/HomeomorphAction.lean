@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.BaseChange
-public import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Coefficients.BaseChange
+import TauCeti.AlgebraicTopology.Singular.Contractible
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The action of homeomorphisms on singular homology

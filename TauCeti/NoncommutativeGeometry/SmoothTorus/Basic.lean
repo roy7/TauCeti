@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Asymptotics.RapidDecay
-public import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 public import Mathlib.Algebra.Star.Unitary
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Normed.Ring.InfiniteSum

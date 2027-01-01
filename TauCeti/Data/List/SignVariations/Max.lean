@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.List.Forall2
-public import TauCeti.Data.List.SignVariations.Filling
+import TauCeti.Data.List.Forall2
+import TauCeti.Data.List.SignVariations.Filling
+import TauCeti.Data.List.SignVariations.Basic
+public import Mathlib.Data.List.SignVariations
 
 /-!
 # Maximal sign variations of a vector

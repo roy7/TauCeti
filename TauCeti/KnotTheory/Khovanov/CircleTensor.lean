@@ -8,8 +8,11 @@ module
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 public import TauCeti.KnotTheory.Khovanov.EnhancedState.Basic
 public import TauCeti.KnotTheory.Khovanov.QuantumGrading
-public import TauCeti.RingTheory.PiTensorProduct.Equiv
+import TauCeti.RingTheory.PiTensorProduct.Equiv
 public import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
+import TauCeti.Algebra.Module.GradedModule.Basis
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Circle tensors and merge maps

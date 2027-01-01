@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Gamma.Real
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Envelope
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Envelope
 
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Analysis.Calculus.Deriv.ZPow
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Reciprocal
 import TauCeti.Analysis.SpecialFunctions.Log.Deriv
+public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Series
 
 /-!
 # Digamma and polygamma brackets from Stirling's series

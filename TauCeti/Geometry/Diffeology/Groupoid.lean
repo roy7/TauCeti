@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Diffeology.Manifold
-public import TauCeti.Geometry.Diffeology.Quotient
-public import TauCeti.Topology.CategoryTheory.Etale
-public import TauCeti.Topology.CategoryTheory.IsomorphismClasses
-public import TauCeti.CategoryTheory.IsomorphismClasses
-public import TauCeti.Geometry.Diffeology.Equiv
-public import TauCeti.Geometry.Manifold.Etale.Linearization
+import TauCeti.Geometry.Diffeology.Quotient
+import TauCeti.Topology.CategoryTheory.Etale
+import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+import TauCeti.CategoryTheory.IsomorphismClasses
+import TauCeti.Geometry.Diffeology.Equiv
+import TauCeti.Geometry.Manifold.Etale.Linearization
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
+import TauCeti.Geometry.Manifold.GroupAction.Linearization
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.CategoryTheory.Action
 
 /-!
 # The coarse diffeology of an étale groupoid

@@ -28,6 +28,9 @@ import TauCeti.RingTheory.Ideal.Cotangent.Artinian
 import TauCeti.RingTheory.Ideal.Cotangent.Span
 import TauCeti.RingTheory.Ideal.Idempotent.FG
 import TauCeti.RingTheory.Ideal.IsAugmentation
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The zeroth Fitting ideal of the augmentation ideal of a finite Hopf algebra

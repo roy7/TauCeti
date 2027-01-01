@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.SquaredDistance
+import TauCeti.Analysis.Calculus.Morse.SquaredDistance
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 -- Private: used only inside proofs.
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Squared distance from almost every point is a Morse function on an immersed manifold

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
-public import TauCeti.AlgebraicGeometry.Modules.Pushforward.Unit
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Unit
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 
 /-!
 # The structure sheaf as a direct image

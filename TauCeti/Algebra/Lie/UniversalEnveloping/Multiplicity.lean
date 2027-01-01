@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Algebra.Lie.DirectSum
 public import TauCeti.Algebra.Lie.Multiplicity
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Isotypic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
-public import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.Algebra.Lie.UniversalEnveloping.Isotypic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import TauCeti.RingTheory.Semisimple.Multiplicity
+public import TauCeti.Algebra.Lie.Isotypic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The multiplicity of an irreducible Lie module, through the enveloping algebra

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
-public import TauCeti.RingTheory.Idempotents.Projective
-public import TauCeti.Algebra.Module.Projective.Top
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.Algebra.Module.Projective.Top
 import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
+import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import TauCeti.RingTheory.Idempotents.Semiperfect
+import TauCeti.RingTheory.Idempotents.Corner.Local
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.RingTheory.Idempotents
+import Mathlib.RingTheory.Finiteness.Small
 
 /-!
 # Primitive idempotents and simple heads

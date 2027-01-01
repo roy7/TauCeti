@@ -7,7 +7,8 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeC.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Assembly
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullback of the type-C Steinberg map

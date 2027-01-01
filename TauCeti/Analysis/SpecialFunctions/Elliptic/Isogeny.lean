@@ -20,7 +20,13 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
 import TauCeti.Analysis.Meromorphic.Derivation
 import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Germ
 import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Place
-import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Isogenies of Weierstrass curves induced by lattice maps

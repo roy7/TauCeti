@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.Analysis.Normed.Lp.ProdLp.Rotation
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Graph
+import TauCeti.Analysis.Normed.Lp.ProdLp.Rotation
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Graph
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 
 /-!
 # Half-discs are Lipschitz domains

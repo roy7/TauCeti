@@ -7,11 +7,19 @@ module
 
 public import Mathlib.RepresentationTheory.Character
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularSequence
-public import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.Trace
+import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularSequence
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.Trace
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Trace
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.RepresentationTheory.Pseudoreflection
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The graded character of the coinvariant algebra

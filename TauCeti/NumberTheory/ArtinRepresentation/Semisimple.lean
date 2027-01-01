@@ -15,6 +15,8 @@ import TauCeti.RepresentationTheory.Compact.Semisimple
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Semisimplicity, irreducibility and characters of Artin representations

@@ -8,7 +8,8 @@ module
 public import TauCeti.Data.Finsupp.EmbDomain
 public import TauCeti.RepresentationTheory.KLR.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Parameters.Restrict
-public import TauCeti.RepresentationTheory.KLR.Restrict.Basic
+import TauCeti.RepresentationTheory.KLR.Restrict.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Fixed-content quiver Hecke algebras for arbitrary colour sets

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
+import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 public import TauCeti.NumberTheory.LocalField.MaximalPrime
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # Integral models along an extension of valued fields

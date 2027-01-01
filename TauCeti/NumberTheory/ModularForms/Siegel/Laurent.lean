@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.ModularForms.Siegel.FourierIndex
 public import Mathlib.Data.Finsupp.SMul
 import Mathlib.Data.Int.Interval
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Laurent slices of genus-two Fourier expansions

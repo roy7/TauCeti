@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.Order.LeadingCoefficient
 public import TauCeti.NumberTheory.NahmSeries.AnalyticSum.Basic
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.NumberTheory.NahmSeries.AnalyticSum.ResidueMajorant
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The order of a Nahm sum at infinity

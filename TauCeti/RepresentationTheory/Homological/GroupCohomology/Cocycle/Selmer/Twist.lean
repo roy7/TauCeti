@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 public import TauCeti.RepresentationTheory.MulDefectTwist
+import TauCeti.LinearAlgebra.Matrix.Module
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Selmer modules of twists by maps that are multiplicative only modulo an ideal

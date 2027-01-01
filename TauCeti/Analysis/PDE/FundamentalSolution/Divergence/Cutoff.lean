@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Kernel
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+import TauCeti.Analysis.Calculus.FDeriv.Comp
 
 /-!
 # The divergence kernel and cut-off functions

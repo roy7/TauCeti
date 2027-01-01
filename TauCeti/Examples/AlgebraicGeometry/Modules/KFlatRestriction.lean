@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.KFlat
+import TauCeti.AlgebraicGeometry.Modules.Derived.KFlat
 
 /-!
 # Checks for restriction of K-flat complexes to open subschemes

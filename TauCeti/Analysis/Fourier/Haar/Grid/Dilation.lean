@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Shift
+import TauCeti.Analysis.Fourier.Haar.Grid.Shift
 public import TauCeti.MeasureTheory.Function.Lp.Curry
-public import TauCeti.MeasureTheory.Integral.Bochner.Lp
+import TauCeti.MeasureTheory.Integral.Bochner.Lp
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
+public import TauCeti.Analysis.Fourier.Haar.Grid.Average
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Joint dilation and grid averages of Haar shifts

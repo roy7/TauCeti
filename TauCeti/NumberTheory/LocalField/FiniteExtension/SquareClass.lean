@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
-public import TauCeti.NumberTheory.LocalField.SquareClass
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.SquareClass
 
 import TauCeti.NumberTheory.LocalField.InertiaDegree
+public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.NatCastValuation
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 
 /-!
 # The number of square classes of a finite extension of a local field

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import Mathlib.Order.Interval.Set.UnorderedInterval
-public import TauCeti.Algebra.Ring.Semireal
+import TauCeti.Algebra.Ring.Semireal
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination

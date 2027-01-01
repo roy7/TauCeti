@@ -5,8 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
+import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import TauCeti.NumberTheory.ModularForms.CharacterDecomp
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The all-divisor newform basis and direct-sum decomposition of cusp forms

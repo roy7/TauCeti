@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.RingTheory.TensorProduct.Pi
-public import TauCeti.RingTheory.AdicCompletion.Prod
+import TauCeti.RingTheory.AdicCompletion.Prod
 public import TauCeti.RingTheory.Etale.Deformation.Completion
 public import TauCeti.RingTheory.Etale.Idempotent
 

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Exchanging class sums

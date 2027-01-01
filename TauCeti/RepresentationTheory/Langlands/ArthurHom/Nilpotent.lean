@@ -17,6 +17,10 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Rigidity
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
 import TauCeti.LinearAlgebra.End.MonodromyFiltration.Sl2
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Differential
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
 
 /-!
 # The nilpotent element of an Arthur homomorphism

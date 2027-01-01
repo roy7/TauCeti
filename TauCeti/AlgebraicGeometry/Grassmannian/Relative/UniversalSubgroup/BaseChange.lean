@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.FiniteLocallyFree.
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.UniversalSubgroup
 
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Pullback
+import TauCeti.CategoryTheory.Monoidal.Mon
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # Base change of the universal subgroup over the Hopf-ideal locus

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.ExactAt
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.ExactAt
 public import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram
 
 /-!

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
-public import TauCeti.Geometry.Manifold.DeRham.Wedge
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
-public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+import TauCeti.Geometry.Manifold.DeRham.Wedge
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
+import TauCeti.Geometry.Manifold.SmoothSingular.Period
 public import TauCeti.Geometry.Manifold.SmoothSingular.Torus
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Basic
 import TauCeti.Geometry.Manifold.DeRham.MappingTorus.TimeClass
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Periods of the suspension forms on the cross summand

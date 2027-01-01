@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Functoriality
-public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Equivalence
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Equivalence
 public import TauCeti.RepresentationTheory.GaloisLattice.Duality
+public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Functoriality
 
 /-!
 # Classification of tori by cocharacter lattices

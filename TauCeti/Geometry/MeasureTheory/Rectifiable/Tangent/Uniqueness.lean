@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Density
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Density
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Cone
 import TauCeti.Analysis.InnerProductSpace.InfDist
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 
 /-!
 # Uniqueness of approximate tangent planes of rectifiable sets

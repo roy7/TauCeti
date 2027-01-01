@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Cone.KTheory
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
+import TauCeti.Analysis.CStarAlgebra.Cone.KTheory
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
+public import TauCeti.Analysis.CStarAlgebra.Cone.Basic
+public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K₁` of a C⋆-algebra is `K₀` of its suspension

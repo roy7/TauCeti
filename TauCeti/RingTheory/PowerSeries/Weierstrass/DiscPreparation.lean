@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.GaussNorm.Radius
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.PowerSeries.GaussNorm.Radius
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
 import Mathlib.Analysis.Normed.Algebra.Ultra
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.GaussNorm.NearOne
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
 
 /-!
 # Normalised Weierstrass preparation on a closed disc

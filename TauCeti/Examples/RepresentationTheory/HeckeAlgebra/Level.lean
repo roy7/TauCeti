@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.NumberTheory.HeckeRing.Commensurated
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Commutativity
-public import TauCeti.RepresentationTheory.HeckeAlgebra.Level
+import TauCeti.NumberTheory.HeckeRing.Commensurated
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Commutativity
+import TauCeti.RepresentationTheory.HeckeAlgebra.Level
 
 /-!
 # Examples of Hecke functions over a nonarchimedean local field

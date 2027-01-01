@@ -8,6 +8,7 @@ module
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Cusp points and cusp orbits of a projective subgroup

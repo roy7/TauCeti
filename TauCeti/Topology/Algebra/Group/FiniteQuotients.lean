@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.OpenSubgroup
+import Mathlib.Data.Nat.Totient
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Continuous finite quotients of a topological group

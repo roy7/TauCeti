@@ -11,7 +11,8 @@ import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import Mathlib.Data.Fin.VecNotation
-public import TauCeti.Dynamics.FixedPoints.Topology
+import TauCeti.Dynamics.FixedPoints.Topology
+import TauCeti.Order.Iterate
 
 /-!
 # Scalar dynamics of the cubic and quintic Newton–Schulz iterations

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 public import Mathlib.Topology.Homotopy.HomotopyGroup
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex

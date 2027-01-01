@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.FiniteDimensional
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.GradedResolution
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.FiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.InfiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Superadditive
+import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Preprojective.InfiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Superadditive
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Koszulity of the preprojective algebras of non-Dynkin quivers

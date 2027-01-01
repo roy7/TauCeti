@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Limit
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Local
-public import TauCeti.MeasureTheory.Function.Lp.L1Convergence
+import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+import TauCeti.Analysis.Sobolev.WeakDeriv.Limit
+import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+import TauCeti.MeasureTheory.Function.Lp.L1Convergence
 public import TauCeti.MeasureTheory.Function.Lp.Order
-public import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedConvergence
+import TauCeti.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
@@ -20,6 +20,8 @@ import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Calculus.BumpFunction.Basic
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The chain rule and the positive part in `W^{1,p}(Ω)` for `p < ∞`

@@ -19,6 +19,7 @@ import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 -- `TauCeti.residueFieldAlgEquivOfSurjective`.
 import TauCeti.RingTheory.LocalRing.Card
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Units and unimodular vectors of the quotient by a power of a maximal ideal

@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Elem
 
 import TauCeti.Algebra.LinearRecurrence.OrderTwo
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The diagonal generators of the `Γ₀(N)` Hecke ring

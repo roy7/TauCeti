@@ -10,6 +10,8 @@ import TauCeti.Analysis.ODE.DiracSystem.ChainRule
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Topology.Algebra.Module.Star
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Symmetries of the Dirac fundamental matrix

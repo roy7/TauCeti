@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.OnePoint
-public import TauCeti.Topology.Compactification.OnePoint.SecondCountable
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.OnePoint
+import TauCeti.Topology.Compactification.OnePoint.SecondCountable
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Second countability of functions vanishing at infinity

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration.Core
+import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration.Core
 public import TauCeti.AlgebraicTopology.SimplicialSet.CoherentIso
+public import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Groupoid
+import TauCeti.CategoryTheory.Codiscrete
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Extending equivalence edges to coherent isomorphisms

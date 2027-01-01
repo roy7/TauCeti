@@ -12,6 +12,8 @@ import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.DirectSum.Component
 import TauCeti.Algebra.Module.GradedModule.Polynomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded flavor homologies and the bottom of the tower in `HF⁺`

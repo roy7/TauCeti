@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Index.Exponent
+import TauCeti.NumberTheory.NumberField.Index.Exponent
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+public import TauCeti.NumberTheory.NumberField.Index.Basic
+public import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
 
 /-!
 # Common index divisors

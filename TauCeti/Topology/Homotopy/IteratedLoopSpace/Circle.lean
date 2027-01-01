@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.Topology.Circle.BasedMapLift
-public import TauCeti.Topology.MappingSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.Topology.Circle.BasedMapLift
+import TauCeti.Topology.MappingSpace.Sphere.Basic
 import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Topology.Homotopy.IteratedLoopSpace.Basic
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # The higher iterated loop spaces of the circle are contractible

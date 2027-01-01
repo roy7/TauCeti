@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # First continuous cohomology with cyclic coefficients

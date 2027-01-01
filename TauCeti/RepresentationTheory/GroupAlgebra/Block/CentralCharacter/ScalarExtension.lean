@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter
-public import TauCeti.RingTheory.Idempotents.Corner.Line
-public import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter
+import TauCeti.RingTheory.Idempotents.Corner.Line
+import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
+public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Blocks with a central character stay blocks under scalar extension

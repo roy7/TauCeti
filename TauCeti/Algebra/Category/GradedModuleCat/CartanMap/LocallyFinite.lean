@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
 import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hom-finiteness and the Krull–Schmidt property for finite graded projectives

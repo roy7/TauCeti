@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.PrimeSum
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.PrimeSum
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.NumberTheory.Mertens.CofinalCutoff
+public import Mathlib.NumberTheory.PrimeCounting
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Ordered Euler products along squaring cutoffs

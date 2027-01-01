@@ -14,6 +14,7 @@ import TauCeti.Probability.Distributions.Stable.Mean
 import TauCeti.Probability.Distributions.Stable.NormalAttraction
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Moments.Tail.Basic
+import TauCeti.Probability.Distributions.Stable.Operations
 
 /-!
 # Stable limit theorems for summands with power-law tails

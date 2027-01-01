@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Basic
-public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Laurent
+import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Laurent
+public import TauCeti.Algebra.Polynomial.Laurent.TensorProduct
+import Mathlib.GroupTheory.GroupAction.Ring
 
 /-!
 # The PBW Rees algebra with the parameter inverted

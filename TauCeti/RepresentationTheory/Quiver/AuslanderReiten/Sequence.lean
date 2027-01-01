@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Existence
+import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Existence
 public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Presentation
 import TauCeti.CategoryTheory.AlmostSplit.Minimal
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 
 /-!
 # Almost-split sequences for quivers of finite representation type

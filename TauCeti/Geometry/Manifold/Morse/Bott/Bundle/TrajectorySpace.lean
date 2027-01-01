@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.FiberBundle.Trivialization
-public import TauCeti.Geometry.Manifold.Morse.Bott.Bundle.Transversality
+import TauCeti.Geometry.Manifold.Morse.Bott.Bundle.Transversality
 public import TauCeti.Geometry.Manifold.Morse.Bott.TrajectorySpace
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.Bott.Flow.Related
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Prod
+import TauCeti.Geometry.Manifold.Morse.Bott.StableManifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Trajectories of a lifted pseudo-gradient are base trajectories times the fibre

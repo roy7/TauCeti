@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.Degree
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.Degree
 public import TauCeti.AlgebraicGeometry.Fibers.Stalk
 public import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
@@ -13,6 +13,13 @@ import TauCeti.AlgebraicGeometry.Fibers.Dimension.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
 import TauCeti.AlgebraicGeometry.ResidueDegree
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
+public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Pushforward of principal cycles along morphisms with positive-dimensional fibres

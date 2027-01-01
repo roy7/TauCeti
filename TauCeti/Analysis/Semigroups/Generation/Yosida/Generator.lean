@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
 -- The bounded-operator Duhamel identity is used only inside the proofs below.
 import TauCeti.Analysis.Normed.Operator.Exponential
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.Yosida
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Identifying the generator of a Yosida limit semigroup

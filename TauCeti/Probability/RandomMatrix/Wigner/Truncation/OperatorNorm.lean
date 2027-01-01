@@ -14,6 +14,8 @@ import TauCeti.Probability.RandomMatrix.Wigner.Centering.Basic
 import TauCeti.Probability.RandomMatrix.Wigner.Truncation.HardThreshold
 import TauCeti.Probability.RandomMatrix.Wigner.Truncation.RowCount
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Probability.IdentDistrib.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 
 /-!
 # Operator-norm truncation of Wigner corners

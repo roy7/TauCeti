@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PiTensorProduct.Option
-public import TauCeti.Topology.LocallyConstant.CompactSupport.Eval
+import TauCeti.LinearAlgebra.PiTensorProduct.Option
+import TauCeti.Topology.LocallyConstant.CompactSupport.Eval
 public import TauCeti.Topology.LocallyConstant.CompactSupport.Prod
-public import TauCeti.Topology.LocallyConstant.CompactSupport.ScalarRight
+import TauCeti.Topology.LocallyConstant.CompactSupport.ScalarRight
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.LocallyConstant.Algebra
 import TauCeti.Topology.PiCurry
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # The Künneth formula for locally constant functions with compact support

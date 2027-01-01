@@ -7,11 +7,11 @@ module
 
 public import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
 public import TauCeti.Topology.MetricSpace.Length
-public import TauCeti.Topology.Path.Basic
+import TauCeti.Topology.Path.Basic
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.SpecialFunctions.Sqrt
-import TauCeti.Topology.Homotopy.Path
+public import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Radial geometry of asymptotic cone segments

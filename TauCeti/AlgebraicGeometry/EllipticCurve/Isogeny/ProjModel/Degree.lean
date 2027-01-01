@@ -11,6 +11,11 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.MulBy
 import TauCeti.AlgebraicGeometry.Curves.Morphism
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Degree
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Dominant
+import TauCeti.AlgebraicGeometry.Curves.HomOfAlgHom
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree and separability of the morphism of an isogeny

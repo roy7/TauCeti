@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Triplet
-public import TauCeti.Probability.Distributions.Stable.Tails
+import TauCeti.Probability.Distributions.Stable.Tails
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.PowSubExp
 import TauCeti.MeasureTheory.Group.Convolution.Tail
@@ -18,6 +18,8 @@ import TauCeti.Probability.InfinitelyDivisible.TailConvergence
 import TauCeti.Probability.InfinitelyDivisible.Gaussian
 import TauCeti.Probability.Moments.PowerTail
 import TauCeti.Probability.Moments.Tail.Basic
+import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Attraction to stable laws through power tails

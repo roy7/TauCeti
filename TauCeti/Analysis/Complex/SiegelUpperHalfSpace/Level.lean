@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.Algebra.Module.Torsion.Snake
 public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Family
-public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Stabilizer
+import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Stabilizer
 import TauCeti.Algebra.Module.Rat
-import TauCeti.Algebra.Module.ZLattice.Family.Stabilizer
+public import TauCeti.Algebra.Module.ZLattice.Family.Stabilizer
 import TauCeti.LinearAlgebra.Matrix.QuotSMulTop
+public import TauCeti.Algebra.Module.Torsion.Map
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Torsion of the fibres of the Siegel family and stabilizers

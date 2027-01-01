@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Pro.Under
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Basic
+public import TauCeti.CategoryTheory.Pro.Const.Hom
 
 /-!
 # Points of pro-simplicial sets

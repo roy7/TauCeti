@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.Map
-public import TauCeti.Analysis.Normed.Module.Bases.Basic
+import TauCeti.Analysis.Normed.Module.Bases.Map
+import TauCeti.Analysis.Normed.Module.Bases.Basic
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Topology.Algebra.InfiniteSum.ContinuousEval
+public import Mathlib.Analysis.Normed.Module.Bases
 
 /-!
 # Small perturbations in an ambient Banach space

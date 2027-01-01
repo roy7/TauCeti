@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.TensorProduct
-public import TauCeti.Algebra.Lie.Sl2.Generated
+import TauCeti.Algebra.Lie.Sl2.Generated
 -- Used only to show that the explicit Clebsch-Gordan vector has a nonzero coordinate.
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.Algebra.Lie.Sl2.Standard
 
 /-!
 # The Clebsch-Gordan rule for `sl₂`

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.Torus.TypeD
 import TauCeti.Data.Matrix.Mul
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The type `D` structures of knot complements

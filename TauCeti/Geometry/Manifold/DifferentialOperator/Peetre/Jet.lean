@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Jet
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Jet
+import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Jet.VanishingIdeal
+public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Basic
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Peetre's theorem through jet bundles

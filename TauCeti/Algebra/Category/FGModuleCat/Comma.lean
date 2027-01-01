@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
-public import TauCeti.CategoryTheory.Comma.Reflection.Indecomposable
+import TauCeti.CategoryTheory.Comma.Reflection.Indecomposable
 import TauCeti.Algebra.Category.FGModuleCat.DivisionRing
 import TauCeti.Algebra.Category.FGModuleCat.Zero
+public import TauCeti.CategoryTheory.Comma.Reflection.Vertex
 
 /-!
 # The vertex summand over a division ring

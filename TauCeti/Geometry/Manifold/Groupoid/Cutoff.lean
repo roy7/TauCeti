@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.Structures
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.Cutoff
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Cutoff
 public import TauCeti.Topology.CategoryTheory.Cutoff
-public import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+import TauCeti.Topology.CategoryTheory.IsomorphismClasses
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Fiber.Sum
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smooth cutoff functions for proper étale groupoids

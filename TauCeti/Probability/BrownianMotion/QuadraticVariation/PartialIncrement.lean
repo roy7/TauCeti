@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
 
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Algebra.BigOperators.Fin
@@ -13,6 +13,10 @@ import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Probability.Distributions.Gaussian.MixedMoments
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.BrownianMotion.Filtered
+public import Mathlib.Probability.BrownianMotion.Basic
+import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Sums of partial Brownian increments against full increments

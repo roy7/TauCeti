@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.FDRep.Balanced.Evaluation
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Simple.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The balanced tensor–Hom unit

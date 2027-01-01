@@ -7,8 +7,10 @@ module
 
 public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.WeakApproximation.Basic
+import Mathlib.RingTheory.Henselian
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # `μ₂` does not have weak approximation

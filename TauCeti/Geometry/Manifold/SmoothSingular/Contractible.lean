@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.AlgebraicTopology.SingularHomology.Basic
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
-public import TauCeti.Geometry.Manifold.SmoothSingular.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.SmoothSingular.Homotopy
 
 import TauCeti.Geometry.Manifold.ContMDiff.Contraction
 import TauCeti.Geometry.Manifold.SmoothSingular.ChainMap
+public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Smooth and singular chains of smoothly contractible manifolds

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Realization
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 
 import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 import Mathlib.Topology.UniformSpace.HeineCantor

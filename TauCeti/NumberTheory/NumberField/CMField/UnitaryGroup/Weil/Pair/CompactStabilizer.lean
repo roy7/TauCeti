@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct.FrameStabilizer
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct.FrameStabilizer
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary.SinglePlace
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
+public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact.FrameStabilizer
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Invariant functionals of the Weil representation of a pair at one infinite place

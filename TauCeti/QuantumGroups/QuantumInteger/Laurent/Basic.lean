@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Data.Int.Interval
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Detection
-public import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.Algebra.Polynomial.Laurent.Detection
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
 public import TauCeti.QuantumGroups.QuantumInteger.Basic
 public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
 
@@ -17,6 +17,7 @@ import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Polynomial.Laurent.AlgebraMap
 import TauCeti.Algebra.Polynomial.Laurent.Units
 import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+public import Mathlib.RingTheory.Algebraic.Defs
 
 /-!
 # Quantum integers as Laurent polynomials

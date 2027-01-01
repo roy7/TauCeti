@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Leibniz rule for the Bockstein

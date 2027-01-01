@@ -14,10 +14,12 @@ documentation below.
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ArrowCongr
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
-public import TauCeti.LinearAlgebra.LinearPMap.Shift
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ArrowCongr
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
+import TauCeti.LinearAlgebra.LinearPMap.Shift
+public import TauCeti.LinearAlgebra.LinearPMap.Conj
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # Bounded perturbations and unitary conjugation of partial linear maps

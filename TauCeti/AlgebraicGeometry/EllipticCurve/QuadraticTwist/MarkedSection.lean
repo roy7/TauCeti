@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.MarkedPoint
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Geom
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveLevel
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The marked section of a relative quadratic twist

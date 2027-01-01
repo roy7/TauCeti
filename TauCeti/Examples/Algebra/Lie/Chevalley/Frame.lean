@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Chevalley.Frame.Components
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
 import TauCeti.LinearAlgebra.RootSystem.RankTwo
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
+public import TauCeti.Algebra.Lie.Chevalley.Frame.Basic
 
 /-!
 # Checks for the comparison with a numbered Chevalley frame

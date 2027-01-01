@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
 import TauCeti.Probability.RandomSums.Norm.Dual
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds under weak and weak-star operator limits

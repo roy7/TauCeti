@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.Regularity.Partition.Energy
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Finpartition
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Energy
+public import TauCeti.Combinatorics.SimpleGraph.Density
 
 /-!
 # Finite partition energy as graphon partition energy

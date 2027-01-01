@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.BilinearForm.Prod
 public import TauCeti.LinearAlgebra.IntegralLattice.Even
 public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Orthogonal sums of finite families of integral lattices

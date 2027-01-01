@@ -7,10 +7,13 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Center.Abelian
 public import TauCeti.CategoryTheory.Monoidal.Center.Pivotal
-public import TauCeti.CategoryTheory.Monoidal.Center.Semisimple
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Ribbon.OfSpherical
-public import TauCeti.CategoryTheory.Preadditive.Schur
+import TauCeti.CategoryTheory.Monoidal.Center.Semisimple
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Ribbon.OfSpherical
+import TauCeti.CategoryTheory.Preadditive.Schur
 import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
+public import TauCeti.CategoryTheory.Monoidal.Braided.Ribbon.Basic
+public import TauCeti.CategoryTheory.Semisimple.Basic
 
 /-!
 # The centre of a spherical category is ribbon

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.BigOperators.Group.List.Basic
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
+import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Hurwitz
 import Mathlib.Data.List.FinRange
 import Mathlib.GroupTheory.FreeGroup.Reduce

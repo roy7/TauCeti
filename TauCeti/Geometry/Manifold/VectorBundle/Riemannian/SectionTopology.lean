@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Interpolation
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Cone
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The section-space topology on Riemannian metrics

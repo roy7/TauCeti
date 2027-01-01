@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.Bayes.EvidenceLowerBound.Basic
+import TauCeti.Statistics.Bayes.EvidenceLowerBound.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import TauCeti.Probability.ImportanceSampling.Basic
 
 /-!
 # The augmented proposal of importance-weighted variational inference

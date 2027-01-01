@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.StochasticHeatEquation.MildSolution.Basic
 public import TauCeti.Topology.MetricSpace.DirectedMetric.ForwardPair
 import Mathlib.Probability.Independence.Integration
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Four-parameter fields of linear stochastic heat equations

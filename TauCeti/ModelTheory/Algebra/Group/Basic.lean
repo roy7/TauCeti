@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.LanguageMap
 public import Mathlib.ModelTheory.Semantics
 public import Mathlib.Algebra.Group.MinimalAxioms
 public import Mathlib.Algebra.Group.Pi.Basic
 public import Mathlib.Algebra.Group.TypeTags.Basic
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Complexity
 import Mathlib.GroupTheory.FreeGroup.Reduce
 import Mathlib.Tactic.FinCases
+public import Mathlib.ModelTheory.Complexity
 
 /-!
 # The first-order language of groups

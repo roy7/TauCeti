@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The distributional sections of `Cᵏ` sections in `W^{k,p}`

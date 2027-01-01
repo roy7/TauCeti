@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AddCircle
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Metabolic
 import Mathlib.Tactic.ReduceModChar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rank-two dyadic generators `u^{(2)}(2^k)` and `v^{(2)}(2^k)`

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.AbsoluteValue.Extension.GeometricallyReduced
+import TauCeti.Analysis.AbsoluteValue.Extension.GeometricallyReduced
 import Mathlib.RingTheory.Norm.Transitivity
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.Analysis.AbsoluteValue.Equivalence
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 import TauCeti.FieldTheory.Separable.GeometricallyReduced
 import TauCeti.RingTheory.Artinian.EquivPi
+public import TauCeti.Analysis.AbsoluteValue.Extension.Basic
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 
 /-!
 # Extensions of a nonarchimedean absolute value in towers

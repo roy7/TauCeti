@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.FourierType.Duality
+import TauCeti.Analysis.Fourier.FourierType.Duality
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bilinear
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Lebesgue
 import TauCeti.Analysis.Fourier.Continuous
@@ -13,6 +13,7 @@ import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.Lp.BochnerDual
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
 import TauCeti.MeasureTheory.Function.SimpleFunc.Lp
+public import TauCeti.Analysis.Fourier.FourierType.Basic
 
 /-!
 # Lowering the Fourier type exponent

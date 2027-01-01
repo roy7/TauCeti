@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Wilks.Basic
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Probability.Moments.CompactDeterminacy
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Symmetry of Wilks' lambda law

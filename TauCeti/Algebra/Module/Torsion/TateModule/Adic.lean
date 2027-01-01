@@ -8,12 +8,13 @@ module
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Tower.PowerKernel
-public import TauCeti.Algebra.Module.LinearMap.End
-public import TauCeti.Algebra.Module.Submodule.Pointwise.IdealSpanSingletonPow
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.Algebra.Module.LinearMap.End
+import TauCeti.Algebra.Module.Submodule.Pointwise.IdealSpanSingletonPow
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Snake
 public import TauCeti.Algebra.Module.Torsion.TateModule
 import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
+import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
 
 /-!
 # The `ϖ`-adic Tate module of a module

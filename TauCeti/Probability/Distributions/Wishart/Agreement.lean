@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.CharFun
+import TauCeti.Probability.Distributions.Wishart.CharFun
 
 import TauCeti.Probability.Distributions.Wishart.Congruence
 import TauCeti.Probability.Distributions.Wishart.Rank
+public import TauCeti.Probability.Distributions.Wishart.Basic
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Identifying Wishart laws through their characteristic function

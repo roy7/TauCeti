@@ -14,6 +14,8 @@ import Mathlib.Geometry.RingedSpace.Stalks
 import TauCeti.Topology.Sheaves.Cech.LocallyZero
 import TauCeti.Topology.Sheaves.Cech.OpenSubspace
 import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # Shrinking the supports of Čech classes away from vanishing stalks

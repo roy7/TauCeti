@@ -5,8 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cokernel of the unit of coinduction

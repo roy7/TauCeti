@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.Control.Stabilizability
 public import TauCeti.LinearAlgebra.Matrix.Control.Regulator.Basic
-public import TauCeti.LinearAlgebra.Matrix.Control.ValueIteration
+import TauCeti.LinearAlgebra.Matrix.Control.ValueIteration
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Analysis.Matrix.PosDef

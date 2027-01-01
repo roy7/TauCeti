@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Order.BigOperators.Majorization.RobinHood
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Schubert.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Transvection
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Affine root curves in the lattice functor of `GL_n`

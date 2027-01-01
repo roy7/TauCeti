@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.IsPerfect
+import TauCeti.GroupTheory.IsPerfect
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Basic
 import TauCeti.Algebra.Group.Subgroup.Closure
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness of the second Janko permutation model

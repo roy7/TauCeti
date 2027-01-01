@@ -9,6 +9,11 @@ public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.ScottZhang.Basic
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.CellSeminorm
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.WeightBound
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Geometry.Euclidean.Volume.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cellwise stability of Scott–Zhang interpolation

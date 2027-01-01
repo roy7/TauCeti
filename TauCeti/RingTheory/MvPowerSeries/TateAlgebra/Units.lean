@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.Analysis.Normed.Ring.MulUnit
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
 import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.RingTheory.MvPowerSeries.Inverse
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+public import TauCeti.Analysis.Normed.Monoid.MulUnit
 
 /-!
 # Units of restricted power series

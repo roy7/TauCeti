@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Exact
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.GaloisDescent.Basic
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars

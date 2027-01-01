@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Matrix
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Vertical
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Vertical
+import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Vertical cycles and the special-fibre intersection matrix

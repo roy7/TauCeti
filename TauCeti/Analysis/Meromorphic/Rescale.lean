@@ -11,8 +11,9 @@ import TauCeti.Algebra.Algebra.Equiv
 public import TauCeti.Analysis.Meromorphic.LaurentSeries
 public import TauCeti.Analysis.Meromorphic.Pullback
 public import TauCeti.RingTheory.LaurentSeries.Rescale
-public import TauCeti.RingTheory.LaurentSeries.Valuation.Basic
+import TauCeti.RingTheory.LaurentSeries.Valuation.Basic
 public import TauCeti.Topology.ContinuousOn.PuncturedNhds
+public import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # Rescaling meromorphic germs at zero

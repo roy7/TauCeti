@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Star.Unitary
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
 import Mathlib.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The projection of the Bessel subgroup onto the unitary group of `X₀`

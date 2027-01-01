@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.TightFrame.Basic
+import TauCeti.NumberTheory.Cyclotomic.TightFrame.Basic
 import TauCeti.NumberTheory.Cyclotomic.Adjoin
+public import Mathlib.RingTheory.Trace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Complex.Norm
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tight frames from cyclotomic Galois orbits

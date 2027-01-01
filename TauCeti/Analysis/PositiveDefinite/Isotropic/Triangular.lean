@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PositiveDefinite.Isotropic.Basic
 import TauCeti.Analysis.PositiveDefinite.Function.Autocorrelation
 import TauCeti.MeasureTheory.Measure.Lebesgue.Integral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The triangular function is an isotropic correlation on the line only

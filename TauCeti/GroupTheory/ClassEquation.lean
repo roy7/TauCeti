@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.ClassEquation
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 import TauCeti.GroupTheory.Index.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.GroupTheory.Index
+public import Mathlib.Data.Rat.Defs
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # The class equation for a list of nonconjugate elements

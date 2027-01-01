@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.LineGraph
-public import TauCeti.Combinatorics.SimpleGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Johnson.Basic
 
 /-!

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
-public import TauCeti.CategoryTheory.Functor.Currying
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import TauCeti.CategoryTheory.Functor.Currying
 
 /-!
 # The simplicial homotopy of nerves induced by a natural transformation

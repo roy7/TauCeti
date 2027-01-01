@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Head
-public import TauCeti.Algebra.Coalgebra.Comodule.Schur
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Goursat
+import TauCeti.Algebra.Coalgebra.Comodule.Schur
+import TauCeti.Algebra.Coalgebra.Subcomodule.Goursat
+public import TauCeti.Algebra.Coalgebra.Comodule.Product
 
 /-!
 # Simple comodules with a one-dimensional weight space

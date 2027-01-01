@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
 public import TauCeti.RingTheory.LaurentSeries.Module.Rescale
-public import TauCeti.RingTheory.LaurentSeries.CompleteFiltration
+import TauCeti.RingTheory.LaurentSeries.CompleteFiltration
 public import Mathlib.RingTheory.AdicCompletion.Basic
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 public import Mathlib.RingTheory.Localization.BaseChange

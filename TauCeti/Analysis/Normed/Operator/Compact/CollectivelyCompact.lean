@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
-public import TauCeti.Analysis.Normed.Operator.Compact.Spectrum
-public import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
-public import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.Spectrum
+import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
+import TauCeti.Analysis.Normed.Ring.Units
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Collectively compact families of operators

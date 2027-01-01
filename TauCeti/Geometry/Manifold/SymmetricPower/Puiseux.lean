@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import TauCeti.Analysis.Complex.RootsOfUnity.Branches
@@ -13,6 +13,10 @@ import TauCeti.Analysis.Polynomial.Puiseux.Monic
 import TauCeti.Geometry.Manifold.SymmetricPower.Diagonal
 import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
 import TauCeti.Topology.Covering.PowerSubstitution
+public import TauCeti.Geometry.Manifold.SymmetricPower
+import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Puiseux parametrization and normalization of holomorphic curves in a symmetric power

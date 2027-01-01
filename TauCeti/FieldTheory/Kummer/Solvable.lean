@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.AbelRuffini
-public import TauCeti.FieldTheory.SplittingField.Basic
+import TauCeti.FieldTheory.SplittingField.Basic
 
 /-!
 # Binomial extensions have solvable automorphism groups

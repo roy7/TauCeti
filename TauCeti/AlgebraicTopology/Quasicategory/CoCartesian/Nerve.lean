@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
-public import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
-public import TauCeti.AlgebraicTopology.SimplicialSet.Coskeletal
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
+import TauCeti.AlgebraicTopology.SimplicialSet.Coskeletal
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
 import Mathlib.AlgebraicTopology.SimplicialSet.Coskeletal
 import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
 import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Composition
@@ -17,6 +17,10 @@ import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
 import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
 import TauCeti.CategoryTheory.ComposableArrows.Basic
 import TauCeti.CategoryTheory.FiberedCategory.HomLift
+public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # CoCartesian edges of the nerve of a functor

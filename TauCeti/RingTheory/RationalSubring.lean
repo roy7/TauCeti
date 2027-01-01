@@ -10,9 +10,12 @@ public import Mathlib.Algebra.Ring.Subring.Basic
 public import Mathlib.Data.Rat.Lemmas
 public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import Mathlib.Tactic.LinearCombination
-public import TauCeti.Data.Nat.Cast.Prime
+import TauCeti.Data.Nat.Cast.Prime
 public import TauCeti.RingTheory.Ideal.ScalarTorsion
 import TauCeti.Algebra.Regular.NatCast
+import TauCeti.Data.Nat.Cast.IsUnit
+import Mathlib.Algebra.EuclideanDomain.Basic
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # Rational elements of a commutative ring

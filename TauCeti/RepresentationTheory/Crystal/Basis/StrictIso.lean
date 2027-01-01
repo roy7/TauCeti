@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Crystal.Basis.Crystal
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.String.Basic
+public import TauCeti.RepresentationTheory.Crystal.Basis.String
 
 /-!
 # Strict isomorphisms between the crystals of crystal bases

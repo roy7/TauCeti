@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.StrongConvergence
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.StrongConvergence
 import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The compression bound for Schatten gauges

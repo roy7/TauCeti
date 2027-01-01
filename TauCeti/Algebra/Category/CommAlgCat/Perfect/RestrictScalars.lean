@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect
 public import TauCeti.Algebra.Category.Ring.Perfect
 public import Mathlib.CategoryTheory.Elements
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Change of base for perfect algebras

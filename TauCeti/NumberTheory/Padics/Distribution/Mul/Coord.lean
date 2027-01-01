@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Residue
 public import TauCeti.NumberTheory.Padics.Distribution.Topology
 public import TauCeti.NumberTheory.Padics.Measure.Weight
 import TauCeti.Order.Filter.Cofinite.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multiplication by the coordinate on locally analytic functions and distributions

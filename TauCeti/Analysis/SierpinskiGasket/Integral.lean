@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.Measure
-public import TauCeti.Analysis.SierpinskiGasket.PiecewiseHarmonic
+import TauCeti.Analysis.SierpinskiGasket.Measure
+import TauCeti.Analysis.SierpinskiGasket.PiecewiseHarmonic
 import Mathlib.Analysis.Convex.Integral
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.SelfSimilarMeasure
+public import TauCeti.Analysis.SierpinskiGasket.OscillationDecay
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # The integral of a harmonic function on the Sierpiński gasket

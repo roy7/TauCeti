@@ -12,6 +12,8 @@ public import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.LinearMap
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.RingTheory.SimpleModule.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The nilHecke action on polynomial coinvariants

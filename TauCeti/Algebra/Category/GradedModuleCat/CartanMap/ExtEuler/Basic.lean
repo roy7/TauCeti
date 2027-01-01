@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.HomCoordinate
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
-public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Sesquilinear
 import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The q-Euler form between graded projectives and finite graded modules

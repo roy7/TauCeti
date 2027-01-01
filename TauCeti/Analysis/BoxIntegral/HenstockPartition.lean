@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Basic
+import TauCeti.Analysis.BoxIntegral.Basic
+public import Mathlib.Analysis.BoxIntegral.Basic
 
 /-!
 # Gluing Henstock and McShane integrals along a finite box partition

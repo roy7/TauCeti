@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+import TauCeti.Analysis.Matrix.L2OpNorm
 import Mathlib.Analysis.Normed.Module.Alternating.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.Matrix.ConditionNumber
 import TauCeti.Analysis.Matrix.EckartYoung
 import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The determinant and the `ℓ²` operator norm

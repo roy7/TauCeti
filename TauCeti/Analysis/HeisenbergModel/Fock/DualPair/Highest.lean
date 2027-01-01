@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Derivative
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Derivative
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Staircase
+public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Basic
+public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 
 /-!
 # Weights of the unitary pair action on staircase products

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Coefficients
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Coefficients
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
 
 /-!
 # The index spectral sequence of a finite cocycle and of its row-finite form

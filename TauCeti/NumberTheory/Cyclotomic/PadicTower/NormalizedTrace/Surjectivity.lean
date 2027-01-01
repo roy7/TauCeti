@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Cyclotomic.PadicTower.NormalizedTrace.Level.Completion
 import TauCeti.Analysis.Normed.Field.NormalizedTrace.KernelSurjectivity
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+import Mathlib.Topology.Algebra.Nonarchimedean.Completion
 
 /-!
 # The cyclotomic difference on normalized-trace kernels

@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FormInner
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.BesselPotential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hodge decomposition of vector-valued one-forms

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
+public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
 
 /-!
 # Matrices preserving a symmetric matrix over a field

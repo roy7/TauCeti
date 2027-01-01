@@ -10,6 +10,11 @@ public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
 public import TauCeti.Topology.Order.Sublevel
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Disc
 import TauCeti.Geometry.Manifold.Morse.Stable.MorseChart
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.Geometry.Manifold.Morse.RelCWComplex
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Latour cells carry the homology of a fibration across a critical level

@@ -6,6 +6,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Evaluation of frames under a map to the structure sheaf

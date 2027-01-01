@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.KloostermanSum.Series
 import Mathlib.NumberTheory.Cyclotomic.Basic
 import Mathlib.RingTheory.RootsOfUnity.Minpoly
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 
 /-!
 # Integrality of the symmetric-power Kloosterman moments

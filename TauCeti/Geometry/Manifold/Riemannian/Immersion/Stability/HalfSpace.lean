@@ -9,7 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.HalfSpace
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Ambient
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.Analysis.Calculus.Hardy.HalfSpace
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
@@ -18,6 +18,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.TotallyGeodesic
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Half-spaces and the choice of test functions

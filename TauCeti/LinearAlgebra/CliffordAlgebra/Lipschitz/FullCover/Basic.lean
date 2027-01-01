@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.ReverseNorm
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Action
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Kernel
 import Mathlib.Algebra.Polynomial.Roots
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 
 /-!
 # The normalized Clifford full cover

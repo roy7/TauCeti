@@ -7,9 +7,11 @@ module
 
 public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
 public import TauCeti.KnotTheory.Grid.Stabilization.Components
-public import TauCeti.KnotTheory.Grid.Stabilization.SimplyBlocked.Grading
+import TauCeti.KnotTheory.Grid.Stabilization.SimplyBlocked.Grading
 public import TauCeti.KnotTheory.Grid.Stabilization.SimplyBlocked.Homology
 import Mathlib.LinearAlgebra.Dimension.Finrank
+public import TauCeti.KnotTheory.Grid.Stabilization.Grading
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bigraded stabilization invariance of simply blocked grid homology

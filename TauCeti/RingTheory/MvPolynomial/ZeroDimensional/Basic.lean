@@ -7,12 +7,13 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.LinearAlgebra.Eigenspace.Lmul
+import TauCeti.LinearAlgebra.Eigenspace.Lmul
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import TauCeti.Algebra.Algebra.Spectrum
 import TauCeti.LinearAlgebra.Eigenspace.Aeval
 import TauCeti.RingTheory.Artinian.Socle
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Multiplication eigenvalues and joint eigenvectors for zero-dimensional ideals

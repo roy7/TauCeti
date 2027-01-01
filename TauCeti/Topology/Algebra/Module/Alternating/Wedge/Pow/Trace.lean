@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
 import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # A two-form wedged with a power of a two-form on standard pairs

@@ -12,6 +12,7 @@ import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.LocalExtr
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The weak maximum principle on a strip with Neumann boundary conditions

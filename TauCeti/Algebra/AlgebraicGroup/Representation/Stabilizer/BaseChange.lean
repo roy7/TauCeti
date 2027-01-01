@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Stabilizers under corestriction and base change

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BoxFourier
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BoxFourier
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
 import TauCeti.Algebra.Algebra.NatCast
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Schrödinger model above a set of places disjoint from its conjugate

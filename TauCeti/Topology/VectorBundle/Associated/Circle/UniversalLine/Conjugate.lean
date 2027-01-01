@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.Associated.Circle.UniversalLine
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Conjugate
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The universal line pulls back to its conjugate

@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.CharacterTable.IdempotentDecomposition
-public import TauCeti.RepresentationTheory.Irreducible.Absolute
+import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.CharacterTable.IdempotentDecomposition
+import TauCeti.RepresentationTheory.Irreducible.Absolute
 import Mathlib.RingTheory.AlgebraTower
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.RepresentationTheory.BaseChange.NoetherDeuring
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
+public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
+import Mathlib.RepresentationTheory.Maschke
+import TauCeti.RingTheory.SimpleModule.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Primitive central idempotents of absolutely irreducible characters over any field

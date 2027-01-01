@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
+public import TauCeti.Geometry.Manifold.VectorBundle.Translate
+import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Magnetic shifts between levels of the cotangent moment map

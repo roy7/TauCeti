@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LocalizedModule.BaseChange
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
-public import TauCeti.RingTheory.TensorProduct.LiftEquiv
+import TauCeti.Algebra.Module.LocalizedModule.BaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.LiftEquiv
 public import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.Algebra.TensorProduct.BaseChange
+public import Mathlib.RingTheory.Localization.Module
+public import Mathlib.RingTheory.IsTensorProduct
 
 /-!
 # Algebra equivalences from base-change and localization comparisons

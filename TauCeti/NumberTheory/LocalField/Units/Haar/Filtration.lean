@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.LocalField.Units.Haar.Basic
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The normalized Haar measure of the higher unit groups

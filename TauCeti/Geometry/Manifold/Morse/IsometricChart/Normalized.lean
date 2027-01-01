@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.IsometricChart
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.NormalizedMetric
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Isometric normalized Morse charts

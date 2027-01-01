@@ -9,6 +9,8 @@ public import TauCeti.Statistics.Experiments.Density
 public import TauCeti.Statistics.Experiments.Tests
 import Mathlib.MeasureTheory.Measure.Decomposition.IntegralRNDeriv
 import TauCeti.Statistics.Testing.Threshold
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Neyman–Pearson lemma

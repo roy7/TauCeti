@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Flow
-public import TauCeti.Topology.Algebra.Module.ProjectionGraph
+import TauCeti.Topology.Algebra.Module.ProjectionGraph
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 
 /-!
 # Transporting graphs along a flow

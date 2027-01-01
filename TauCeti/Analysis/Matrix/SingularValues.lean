@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.Spectrum
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 import Mathlib.Analysis.InnerProductSpace.NormDet
 import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
@@ -17,6 +17,8 @@ import TauCeti.Analysis.InnerProductSpace.SingularValues.Symmetric
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Singular values and two-sided unitary matrix orbits

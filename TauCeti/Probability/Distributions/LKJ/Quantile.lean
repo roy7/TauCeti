@@ -5,11 +5,16 @@ Authors: Claude, Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.LKJ.Marginal
-public import TauCeti.Probability.Distributions.Beta.Quantile
+import TauCeti.Probability.Distributions.LKJ.Marginal
+import TauCeti.Probability.Distributions.Beta.Quantile
 
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
+public import TauCeti.Probability.Distributions.LKJ.Basic
+public import TauCeti.Probability.Distributions.LKJ.CoordinateIntegral
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of LKJ entries and partial correlations

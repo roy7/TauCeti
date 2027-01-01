@@ -10,12 +10,16 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Basic
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 public import TauCeti.NumberTheory.ModularForms.Integral.Basic
-public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 
 import Mathlib.NumberTheory.ModularForms.QExpansionInjective
 import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.AlgebraicGeometry.EllipticCurve.Invariants.Presentation
 import TauCeti.RingTheory.PowerSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
+import TauCeti.AlgebraicGeometry.EllipticCurve.Invariants.AlgebraicIndependent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Tate `q`-expansions of integral modular forms

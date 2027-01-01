@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 public import TauCeti.FieldTheory.GaloisCohomology.Cyclic
 public import TauCeti.FieldTheory.Galois.Complex
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
-public import TauCeti.RingTheory.Norm.Complex
+import TauCeti.RingTheory.Norm.Complex
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Order.Ring.Units
-import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Congr
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Congr
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
+import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The cohomological Brauer invariant of the reals

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Rational
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Rational
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.FieldTheory.KummerPolynomial
 import Mathlib.FieldTheory.Minpoly.Field
 import TauCeti.FieldTheory.Kummer.Extension
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The non-Galois cubic `ℚ₅(∛5)`

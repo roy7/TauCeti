@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.DecreasingRearrangement
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
+public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
 
 /-!
 # Transport on bands of the decreasing rearrangement

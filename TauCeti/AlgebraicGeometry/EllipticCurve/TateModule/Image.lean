@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.Lifting
 import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Full `ℓ`-adic image from full residual image

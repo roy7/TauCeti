@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Swap
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Swapping the arguments of Tor over a ring

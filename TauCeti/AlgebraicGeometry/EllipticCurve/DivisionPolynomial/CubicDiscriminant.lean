@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
-public import TauCeti.Algebra.CubicDiscriminant
+import TauCeti.Algebra.CubicDiscriminant
 
 /-!
 # The sharp discriminant divisibility for a model with `a₁ = a₃ = 0`

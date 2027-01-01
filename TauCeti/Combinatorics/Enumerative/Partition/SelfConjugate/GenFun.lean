@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Partition.DistinctParts.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.DistinctParts.Basic
 public import TauCeti.Combinatorics.Enumerative.Partition.SelfConjugate.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
@@ -18,6 +18,7 @@ import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.Analysis.SpecificLimits.OddGeometric
 import TauCeti.Combinatorics.Enumerative.Pentagonal.EulerFunction
 import TauCeti.RingTheory.PowerSeries.PiTopology
+public import TauCeti.Combinatorics.Enumerative.Partition.AnalyticGenFun
 
 /-!
 # The generating function of self-conjugate partitions on the unit disc

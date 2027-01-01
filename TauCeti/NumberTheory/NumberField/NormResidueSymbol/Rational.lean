@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 import TauCeti.NumberTheory.NumberField.NormResidueSymbol.Quadratic
 import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The quadratic norm-residue symbol of `ℚ` at `2`

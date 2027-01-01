@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.LukasiewiczBridge
+import TauCeti.Probability.GaltonWatson.LukasiewiczBridge
 public import TauCeti.Examples.Probability.GaltonWatson.ConditionedTree
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.MeasureTheory.Constructions.Pi

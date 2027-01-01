@@ -7,7 +7,8 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
-public import TauCeti.Topology.Homotopy.Monodromy.BasepointChange
+import TauCeti.Topology.Homotopy.Monodromy.BasepointChange
+public import Mathlib.Topology.Homotopy.Lifting
 
 /-!
 # The sign character of a covering with finite fibres

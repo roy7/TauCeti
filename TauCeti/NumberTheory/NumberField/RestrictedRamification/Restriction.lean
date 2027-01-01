@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.Quotient
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 import TauCeti.FieldTheory.Galois.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.FieldTheory.Galois.Profinite
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Restriction to `G_{K,S}`

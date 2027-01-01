@@ -8,8 +8,8 @@ module
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Maps
 public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 public import Mathlib.RingTheory.IsTensorProduct
-public import TauCeti.Algebra.GradedFunLike
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.Algebra.GradedFunLike
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Graded coefficient inclusion and images of the irrelevant ideal

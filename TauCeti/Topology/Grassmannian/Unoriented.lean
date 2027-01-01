@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
 public import TauCeti.Topology.Grassmannian.Tautological
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Unoriented Grassmannians as quotients of orientation covers

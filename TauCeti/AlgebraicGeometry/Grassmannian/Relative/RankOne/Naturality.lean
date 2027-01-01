@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne.UniversalQuotient
 public import TauCeti.AlgebraicGeometry.Modules.Epi
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Map
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Map
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
 
 /-!
 # Naturality of the identification of `G(1, E)` with `P(E)`

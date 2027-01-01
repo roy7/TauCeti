@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Cover
+import TauCeti.GroupTheory.DoubleCoset.Cover
+public import Mathlib.GroupTheory.DoubleCoset
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Checking double-coset transitions using subgroup normal forms

@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.HerbrandQuotient
+import TauCeti.NumberTheory.LocalField.UnitFiltration.HerbrandQuotient
 import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
 import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
 import TauCeti.RingTheory.Invariant.Units
+import TauCeti.NumberTheory.LocalField.UnitFiltration.TateCohomology
+import TauCeti.NumberTheory.LocalField.UnitFiltration.ValuationSequence
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The units of an unramified extension have no Tate cohomology

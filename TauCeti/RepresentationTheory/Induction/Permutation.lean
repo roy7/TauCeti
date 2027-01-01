@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.RepresentationTheory.Induction.Projection
-public import TauCeti.RepresentationTheory.Induction.Transitivity
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
-import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.RepresentationTheory.Induction.Projection
+import TauCeti.RepresentationTheory.Induction.Transitivity
+import TauCeti.RepresentationTheory.Rep.OfMulAction
+public import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 import TauCeti.RepresentationTheory.OfMulAction.Trace
+import TauCeti.RepresentationTheory.Induction.Basic
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The permutation representation as an induced representation

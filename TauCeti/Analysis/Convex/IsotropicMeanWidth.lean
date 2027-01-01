@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Zonotope.MeanWidth
-public import TauCeti.Analysis.InnerProductSpace.Frame.Basic
+import TauCeti.Analysis.Convex.Zonotope.MeanWidth
+import TauCeti.Analysis.InnerProductSpace.Frame.Basic
+public import TauCeti.Analysis.Convex.MeanWidth
+public import TauCeti.Probability.Distributions.Uniform.Sphere.AbsInner
+import TauCeti.Analysis.InnerProductSpace.Continuous
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mean width under a decomposition of the identity

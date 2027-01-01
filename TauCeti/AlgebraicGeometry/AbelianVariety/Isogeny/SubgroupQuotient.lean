@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
-public import TauCeti.AlgebraicGeometry.GroupScheme.TranslationQuotient
+import TauCeti.AlgebraicGeometry.GroupScheme.TranslationQuotient
 import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.SubgroupQuotient
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Quotient
+import TauCeti.AlgebraicGeometry.AbelianVariety.FaithfullyFlat
+public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Quotients of abelian varieties by finite subgroup schemes

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.DiscreteFoelner
-public import TauCeti.Probability.RandomWalk.Group.Cheeger
+import TauCeti.GroupTheory.Amenable.DiscreteFoelner
+import TauCeti.Probability.RandomWalk.Group.Cheeger
+public import TauCeti.Probability.RandomWalk.Group.Basic
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Kesten's amenability criterion

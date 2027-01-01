@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Hom
+import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Hom
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMatrix.Basic
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.RepresentationTheory.AsModule.Projective
@@ -14,6 +14,15 @@ import TauCeti.RepresentationTheory.GroupAlgebra.ProjectiveLift
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Semisimple
 import TauCeti.RepresentationTheory.OfModule
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Brauer reciprocity

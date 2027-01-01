@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.IntegralBorel
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Frobenius-fixed points of the torus of a Chevalley datum

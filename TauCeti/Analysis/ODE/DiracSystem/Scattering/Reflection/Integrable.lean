@@ -9,6 +9,8 @@ public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Limit
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.ODE.DiracSystem.Scattering.UniformLimit
 import TauCeti.Analysis.Normed.Field.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Uniform Dirac reflection limits for integrable potentials

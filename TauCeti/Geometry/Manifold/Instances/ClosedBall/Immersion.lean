@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Immersion.Interior
-public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Inclusion
+import TauCeti.Geometry.Manifold.Immersion.Interior
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Inclusion
+public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Immersions of closed balls at interior points

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.GroupTheory.GroupExtension.Basic
 public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
-public import TauCeti.AlgebraicTopology.Sphere.Zero
+import TauCeti.AlgebraicTopology.Sphere.Zero
 public import TauCeti.Topology.Homotopy.HomotopyClassGroup.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalMonoid
+import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalMonoid
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Free homotopy classes of maps from a sphere into a topological group

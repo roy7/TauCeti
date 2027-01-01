@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
-public import TauCeti.Analysis.InnerProductSpace.Complexification
-public import TauCeti.Analysis.InnerProductSpace.Compression
+import TauCeti.Analysis.InnerProductSpace.Complexification
+import TauCeti.Analysis.InnerProductSpace.Compression
 public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hyperbolic operators have Lyapunov forms

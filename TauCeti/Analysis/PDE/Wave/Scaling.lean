@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.Dilation
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Dilation
 public import TauCeti.Analysis.PDE.Wave.Propagator
+import TauCeti.Analysis.Fourier.LittlewoodPaley
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
 
 /-!
 # Scaling of the wave equation and the scaling-critical regularity

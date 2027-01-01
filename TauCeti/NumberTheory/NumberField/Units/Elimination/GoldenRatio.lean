@@ -8,6 +8,8 @@ module
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import Mathlib.NumberTheory.Real.GoldenRatio
 public import TauCeti.NumberTheory.NumberField.Units.Elimination.Basic
+import Mathlib.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 
 /-!
 # The elimination certificate at the golden ratio

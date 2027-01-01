@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Defs
-public import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.Topology.Algebra.UniformRing
+public import Mathlib.Topology.Algebra.UniformRing
 
 /-!
 # Maps out of the completion of a localisation

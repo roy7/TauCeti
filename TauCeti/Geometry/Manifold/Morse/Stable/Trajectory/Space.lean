@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.LevelCrossing
-public import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.Morse.Bott.LevelCrossing
 import TauCeti.Order.Interval.Set.Basic
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Dynamics.Flow.ConnectingOrbit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Spaces of unparametrized trajectories on a compact manifold

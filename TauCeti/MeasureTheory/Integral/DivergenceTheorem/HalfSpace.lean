@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 import TauCeti.MeasureTheory.Integral.DivergenceTheorem.CompactSupport
 public import Mathlib.Analysis.Calculus.ContDiff.Comp
-public import TauCeti.Analysis.Calculus.TangentCone.Basic
+import TauCeti.Analysis.Calculus.TangentCone.Basic
 public import Mathlib.Analysis.Normed.Group.Bounded
 
 /-!

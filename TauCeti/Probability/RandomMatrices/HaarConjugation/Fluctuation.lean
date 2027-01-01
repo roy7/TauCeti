@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.HaarConjugation.SchwingerDyson
+import TauCeti.Probability.RandomMatrices.HaarConjugation.SchwingerDyson
 import Mathlib.Algebra.Order.Chebyshev
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Matrix.Trace.Normalized
@@ -13,6 +13,11 @@ import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.Probability.RandomMatrices.HaarConjugation.Word
+import TauCeti.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Traces of centred words in Haar conjugated matrices

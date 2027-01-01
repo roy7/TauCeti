@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import Mathlib.Algebra.Order.Field.Basic
-public import TauCeti.Algebra.Order.Ring.Square
+import TauCeti.Algebra.Order.Ring.Square
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.FieldSimp

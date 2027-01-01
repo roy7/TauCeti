@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.UpperTriangular.Sum
+import TauCeti.RepresentationTheory.Coinvariants
 
 /-!
 # The Popa–Zagier period relation

@@ -19,6 +19,10 @@ import TauCeti.Basic.Real.ConjExponents
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Probability.RandomSums.Norm.Realification
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
+import TauCeti.Probability.RandomSums.Norm.Map
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Type and cotype of the Schatten classes

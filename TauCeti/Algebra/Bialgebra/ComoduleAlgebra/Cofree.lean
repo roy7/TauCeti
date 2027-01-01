@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Orbit
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Algebra.Bialgebra.FaithfullyFlat
 import TauCeti.Algebra.TensorProduct.MapLinear
+public import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Cofree comodule algebras and translations of the trivial torsor

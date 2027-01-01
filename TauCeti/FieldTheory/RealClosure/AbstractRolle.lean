@@ -5,13 +5,19 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.IVT
+import TauCeti.FieldTheory.RealClosure.IVT
 public import TauCeti.Algebra.Polynomial.Rolle
 import TauCeti.Algebra.Polynomial.LinearFactor.Basic
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Data.Finset.Max
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Polynomial Rolle over an abstract real closed field
 

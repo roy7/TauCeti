@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Maschke
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.CharacterTable.SimpleModuleCount
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.CharacterTable.SimpleModuleCount
 public import TauCeti.RepresentationTheory.Simple.FDRepClasses
-public import TauCeti.RepresentationTheory.Symmetric.Partitions
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Distinctness
+import TauCeti.RepresentationTheory.Symmetric.Partitions
+import TauCeti.RepresentationTheory.Symmetric.Specht.Distinctness
+public import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Specht modules classify the irreducible rational representations of `Sₙ`

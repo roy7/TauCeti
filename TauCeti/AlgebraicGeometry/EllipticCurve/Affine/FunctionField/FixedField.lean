@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Basis
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Basic
 import TauCeti.FieldTheory.RatFunc.FixedField
+public import TauCeti.FieldTheory.RatFunc.Map
 
 /-!
 # Fixed functions on a base-changed Weierstrass curve

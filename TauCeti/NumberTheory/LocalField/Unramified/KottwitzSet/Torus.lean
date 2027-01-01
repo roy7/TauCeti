@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.NewtonSlopes
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
 
 /-!
 # Kottwitz's set `B(T)` of an unramified torus

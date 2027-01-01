@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
-public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 public import TauCeti.Geometry.Lie.Subgroup.Units
 
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import TauCeti.Topology.Algebra.Group.Separation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Countable subgroups

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Action.TotalSpace
-public import TauCeti.Topology.FiberBundle.Principal.Reduction
-public import TauCeti.Topology.FiberBundle.Reduction
+import TauCeti.Algebra.Group.Action.TotalSpace
+import TauCeti.Topology.FiberBundle.Principal.Reduction
+import TauCeti.Topology.FiberBundle.Reduction
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist
 import TauCeti.Algebra.Group.Prod
 import TauCeti.Topology.FiberBundle.Trivialization
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Locally equivalent lifts differ by a twist

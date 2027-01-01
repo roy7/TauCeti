@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.KodairaThurston
-public import TauCeti.Geometry.Symplectic.Manifold.Quotient
+import TauCeti.Geometry.Symplectic.Manifold.Quotient
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The symplectic form of the Kodaira–Thurston manifold

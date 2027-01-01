@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.ExtendScalars.Monoidal
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.CompletedBaseChange.Basic
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Monoidal
+import TauCeti.CategoryTheory.Monoidal.Braided.Reflection
 
 /-!
 # Completed base change is a symmetric monoidal functor

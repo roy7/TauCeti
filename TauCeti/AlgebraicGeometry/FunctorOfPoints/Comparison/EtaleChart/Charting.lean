@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.EtaleChart.Intersection
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.EtaleChart.Intersection
 import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
 
 /-!
 # A presheaf with an atlas has a charting subfunctor

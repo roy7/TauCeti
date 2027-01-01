@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
-public import TauCeti.Combinatorics.SimpleGraph.Arborescence
+import TauCeti.Combinatorics.SimpleGraph.Arborescence
 import Mathlib.Order.Interval.Set.SurjOn
 import TauCeti.Probability.MarkovChain.CouplingFromThePast.Composition
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
 
 /-!
 # The first-entrance tree of a path

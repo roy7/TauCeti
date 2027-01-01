@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.SymmetricPower.HomotopyGroup
 public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
-public import TauCeti.Topology.VectorBundle.Complex.Clutching
+import TauCeti.Topology.VectorBundle.Complex.Clutching
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Chern
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Clutching
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The first Chern number of the symmetric powers of the Riemann sphere

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Units.Regulator
-public import TauCeti.NumberTheory.NumberField.Units.Log.Hyperplane
+import TauCeti.NumberTheory.NumberField.Units.Log.Hyperplane
 public import TauCeti.RepresentationTheory.Augmentation.Basic
 public import TauCeti.RepresentationTheory.BaseChange
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
-import TauCeti.Algebra.MonoidAlgebra.Basic
+public import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.NumberTheory.NumberField.Units.TensorProduct
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
 
 /-!
 # The logarithmic map of the units after extending scalars

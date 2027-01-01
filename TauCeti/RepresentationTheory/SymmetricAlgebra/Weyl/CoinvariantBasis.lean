@@ -8,6 +8,79 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Combinatorics
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.DividedDifference
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+public import TauCeti.LinearAlgebra.RootSystem.LongestElement
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Coinvariant.HilbertSeries
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularSequence
+import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularSequence
+import TauCeti.LinearAlgebra.SymmetricAlgebra.HilbertSeries
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Pseudoreflection
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularElement
+import TauCeti.RingTheory.PowerSeries.InvOneSubPow
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Product
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Character
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Prime
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Jacobian
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Ramification
+import TauCeti.RingTheory.Invariant.SemiInvariant
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.RegularEigenvector
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Pseudoreflection
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Tor
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.QuotientResolution
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import TauCeti.Algebra.Homology.Functor.AsFunctor
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.Single.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.RepresentationTheory.SymmetricAlgebra.ProductOfDegrees
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Molien
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Noetherian
+import TauCeti.RingTheory.Ideal.Inertia
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.LinearAlgebra.Charpoly.Dual
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.End.TensorProduct
+import TauCeti.LinearAlgebra.End.LocallyNilpotent.Commute
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.LinearAlgebra.Dual.Basic
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.Algebra.Ring.SquareZero
+import TauCeti.Algebra.Algebra.Operations
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # The Bernstein–Gelfand–Gelfand basis of the Weyl coinvariant algebra

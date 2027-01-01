@@ -13,6 +13,7 @@ public import Mathlib.Geometry.Manifold.Immersion
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Topology.Algebra.Star.RealModule
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # The unitary group of a finite-dimensional real normed star algebra

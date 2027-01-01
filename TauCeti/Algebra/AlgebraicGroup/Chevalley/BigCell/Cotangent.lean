@@ -13,6 +13,8 @@ import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Reductive.Over
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Product.Map
 import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # The torus and the root lines in the Lie algebra of a Chevalley group over the integers

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Operator
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.H2
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.H2
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Resolvent
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.Riemannian.Poisson
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Function.Lp.Integral.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Laplacian of a closed manifold as a self-adjoint operator on `L²`

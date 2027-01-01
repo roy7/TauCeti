@@ -8,13 +8,15 @@ module
 public import Mathlib.FieldTheory.AlgebraicClosure
 public import TauCeti.NumberTheory.Height.House
 public import TauCeti.NumberTheory.Transcendental.EFunction.Series
-public import TauCeti.RingTheory.Algebraic.Denominator
-public import TauCeti.RingTheory.PowerSeries.DFinite.Algebraic
-public import TauCeti.RingTheory.PowerSeries.DFinite.Borel
+import TauCeti.RingTheory.Algebraic.Denominator
+import TauCeti.RingTheory.PowerSeries.DFinite.Algebraic
+import TauCeti.RingTheory.PowerSeries.DFinite.Borel
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 import TauCeti.Algebra.Order.GroupWithZero.Pow
 import TauCeti.RingTheory.Algebraic.Basic
 import Mathlib.Order.Filter.AtTopBot.Floor
+public import TauCeti.RingTheory.PowerSeries.DFinite.Basic
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
 
 /-!
 # Siegel's E-functions

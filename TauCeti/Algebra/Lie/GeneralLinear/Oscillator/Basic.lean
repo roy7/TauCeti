@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.Algebra.MvPolynomial.PDeriv
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.Algebra.Lie.Matrix.Single
+import TauCeti.Algebra.Lie.Matrix.Single
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import Mathlib.Tactic.NoncommRing
 import TauCeti.Algebra.MvPolynomial.PDeriv

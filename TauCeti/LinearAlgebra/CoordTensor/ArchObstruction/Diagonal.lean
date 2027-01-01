@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CoordTensor.ArchObstruction.OfMatrix
+import TauCeti.LinearAlgebra.CoordTensor.ArchObstruction.OfMatrix
 import TauCeti.Analysis.Fourier.BooleanCube.Walsh
+public import TauCeti.LinearAlgebra.CoordTensor.ArchObstruction.Basic
+import TauCeti.LinearAlgebra.CoordTensor.ForcedValue
+public import TauCeti.LinearAlgebra.CoordTensor.LocalPrice
 
 /-!
 # The archimedean obstruction and the height inequality at a diagonal tensor

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.LinearOrder
+import TauCeti.ModelTheory.BackAndForth.LinearOrder
 public import TauCeti.Order.CmpCell
 public import Mathlib.Order.Hom.Set
+public import TauCeti.ModelTheory.BackAndForth.Equivalence
+public import Mathlib.ModelTheory.Order
 
 /-!
 # Back-and-forth equivalence of linear orders, interval by interval

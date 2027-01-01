@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Geometry.Lie.Interior
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 
 /-!
 # Flows of fundamental vector fields

@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Lie.Current.BaseChange.Completion
 public import TauCeti.Topology.Algebra.Module.CoefficientwiseContinuous
 
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Loops with coefficients in an algebra acting on the completed enveloping algebra

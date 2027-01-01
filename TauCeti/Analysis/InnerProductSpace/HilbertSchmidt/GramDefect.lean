@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.ProjectionBounds
 import TauCeti.LinearAlgebra.Dimension.RankNullity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Rank bounds from the Hilbert–Schmidt Gram defect

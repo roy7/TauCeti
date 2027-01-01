@@ -9,6 +9,12 @@ public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 public import TauCeti.Combinatorics.Enumerative.Partition.SelfConjugate.Basic
 public import TauCeti.Combinatorics.Young.Durfee
 import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Durfee squares of self-conjugate partitions

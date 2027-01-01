@@ -11,6 +11,7 @@ import TauCeti.Analysis.Normed.Module.RademacherSum.Hypercontractive
 import TauCeti.Probability.Distributions.Rademacher.Moment
 import Mathlib.Analysis.Normed.Module.Shrink
 import Mathlib.Topology.Order.Monotone
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Optimal universal Rademacher moment constants

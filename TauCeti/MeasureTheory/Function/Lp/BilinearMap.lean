@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import Mathlib.MeasureTheory.Function.Holder
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Bilinear maps with `L∞` coefficients on `Lᵖ` spaces

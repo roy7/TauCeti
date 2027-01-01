@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 import TauCeti.Analysis.Variational.QuadraticEnergy
+import TauCeti.Analysis.Normed.Operator.Coercive
 
 /-!
 # Variational solutions with a lifting

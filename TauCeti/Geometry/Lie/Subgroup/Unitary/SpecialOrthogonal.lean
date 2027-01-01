@@ -5,17 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialOrthogonal
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialOrthogonal
+import TauCeti.Geometry.Lie.Exponential.OneParameter
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
 
 public import TauCeti.Algebra.Lie.Orthogonal.CoadjointOrbit
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
 
 import TauCeti.Geometry.Lie.Adjoint.Units.Basic
 import TauCeti.Geometry.Lie.Functor
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The Lie algebra of the special orthogonal group

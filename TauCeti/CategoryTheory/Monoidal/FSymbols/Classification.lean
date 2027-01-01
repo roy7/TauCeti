@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Extraction
+import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Extraction
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Extraction
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Model
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Relabeling
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Relabeling
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Linear
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Linear
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reconstruction.Monoidal
 
 import TauCeti.CategoryTheory.Monoidal.Functor

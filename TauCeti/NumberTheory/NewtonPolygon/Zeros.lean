@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
-public import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
-public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
+import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.RingTheory.Valuation.NormNormalization
+import TauCeti.NumberTheory.NewtonPolygon.Entire
+public import TauCeti.RingTheory.PowerSeries.Taylor
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 
 /-!
 # Zeros of entire series on spheres and slope multiplicities

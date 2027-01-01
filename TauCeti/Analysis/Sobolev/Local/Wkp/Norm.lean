@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Local.Norm
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.Sobolev.Wkp.Chain
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `W^{k,p}` size and the norm of `W^{k,p}(Ω)`

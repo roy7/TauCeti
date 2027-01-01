@@ -7,8 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Finsupp.SumProd
 public import TauCeti.Algebra.Homology.SquareZero
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight
 public import TauCeti.RingTheory.MvPolynomial.ConstantCoeffReduction
+import TauCeti.LinearAlgebra.Finsupp.LSum
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded complexes of free modules over a polynomial ring modulo the variables

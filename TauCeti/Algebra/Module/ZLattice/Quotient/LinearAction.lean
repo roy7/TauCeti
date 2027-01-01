@@ -14,6 +14,7 @@ import Mathlib.Tactic.TypeStar
 import TauCeti.Geometry.Manifold.Algebra.Quotient
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # The integral linear action on a real torus

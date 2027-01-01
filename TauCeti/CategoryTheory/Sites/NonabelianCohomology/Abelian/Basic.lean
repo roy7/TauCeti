@@ -13,7 +13,7 @@ public import Mathlib.CategoryTheory.Sites.Abelian
 public import Mathlib.CategoryTheory.Sites.EpiMono
 public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Connecting
-public import TauCeti.GroupTheory.FreeAbelianGroup.Degree
+import TauCeti.GroupTheory.FreeAbelianGroup.Degree
 
 /-!
 # Torsors under abelian sheaves and injective embeddings

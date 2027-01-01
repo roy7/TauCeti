@@ -7,8 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
 import TauCeti.LinearAlgebra.Matrix.Congruence
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+import TauCeti.Algebra.HopfAlgebra.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The similitudes of a bilinear form, as a closed subgroup of `GLₙ`

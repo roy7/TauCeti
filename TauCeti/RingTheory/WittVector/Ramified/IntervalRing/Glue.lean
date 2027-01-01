@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Map
 import TauCeti.Analysis.Normed.Group.ControlledClosure
 import TauCeti.RingTheory.Localization.Defs
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing functions on two overlapping relative period annuli

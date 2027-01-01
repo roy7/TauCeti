@@ -9,6 +9,12 @@ public import Mathlib.SetTheory.Cardinal.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Generation
 import Mathlib.Topology.Separation.Connected
 import TauCeti.GroupTheory.Schreier
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The topological generator rank of a profinite group

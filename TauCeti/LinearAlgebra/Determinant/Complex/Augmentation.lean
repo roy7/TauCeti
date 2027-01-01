@@ -8,11 +8,14 @@ module
 public import Mathlib.Basic.Sign.Basic
 public import TauCeti.LinearAlgebra.Determinant.Augmentation
 public import TauCeti.LinearAlgebra.Determinant.Complex.Orientation
-public import TauCeti.LinearAlgebra.Determinant.DirectSum.Augmentation
-public import TauCeti.LinearAlgebra.Determinant.Pi.Augmentation
+import TauCeti.LinearAlgebra.Determinant.DirectSum.Augmentation
+import TauCeti.LinearAlgebra.Determinant.Pi.Augmentation
 import TauCeti.LinearAlgebra.Determinant.Complex.Pi
 import TauCeti.LinearAlgebra.Determinant.Complex.Prod
 import TauCeti.LinearAlgebra.Ray
+public import TauCeti.LinearAlgebra.Determinant.Pi.Map
+public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex sign of an orientation of an augmented map

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.SymbolCone
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
+import TauCeti.Analysis.PDE.CompressibleEuler.SymbolCone
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
+public import TauCeti.Analysis.PDE.CompressibleEuler.Symmetrizer
+public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Acoustical
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The symbol of the compressible Euler system and the acoustical form

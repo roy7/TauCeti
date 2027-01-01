@@ -11,6 +11,8 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.SymmetricAlgebra
 public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
+public import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Homogeneous polynomials in the matrix entries as symmetric powers

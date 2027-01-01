@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Langlands.ArthurHom.Prediction
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
 import TauCeti.NumberTheory.WeilNumber.Power
+public import Mathlib.Data.Rat.Init
 
 /-!
 # Checks for Arthur homomorphisms

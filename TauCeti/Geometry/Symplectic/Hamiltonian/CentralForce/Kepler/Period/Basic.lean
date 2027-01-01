@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Collision
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Collision
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
@@ -13,6 +13,13 @@ import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Tactic.Module
 import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Collision
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce
+import TauCeti.Analysis.InnerProductSpace.NormPow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Kepler's equation and the period of bound Kepler motions

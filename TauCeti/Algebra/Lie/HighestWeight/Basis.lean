@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basis.Borel
+import TauCeti.Algebra.Lie.Basis.Borel
 public import TauCeti.Algebra.Lie.Basis.Cartan
 public import TauCeti.Algebra.Lie.HighestWeight.Basic
 public import TauCeti.Algebra.Lie.Weights.WeightLattice
 import TauCeti.Algebra.Lie.Weights.Basic
+public import TauCeti.Algebra.Lie.Basis.Root
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Highest-weight vectors from a Lie algebra basis

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.QuadraticMap
+import TauCeti.NumberTheory.BinaryQuadraticForm.QuadraticMap
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Normalized change of variables for binary quadratic forms

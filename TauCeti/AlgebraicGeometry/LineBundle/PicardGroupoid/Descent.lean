@@ -5,9 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 public import TauCeti.AlgebraicGeometry.LineBundle.PicardGroupoid.Pseudofunctor
-public import TauCeti.CategoryTheory.Sites.Descent.Core
+import TauCeti.CategoryTheory.Sites.Descent.Core
+import TauCeti.CategoryTheory.Sites.Descent.IsStack
+public import Mathlib.CategoryTheory.Sites.Descent.IsStack
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-!
 # The fpqc and fppf stack of Picard groupoids

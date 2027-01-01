@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.PDE.Parabolic.SolutionOperator
+import TauCeti.Analysis.PDE.Parabolic.SolutionOperator
 import TauCeti.Analysis.PDE.Parabolic.EnergyEstimate.Basic
 import TauCeti.Analysis.PDE.Parabolic.Existence
 import Mathlib.MeasureTheory.Integral.Prod
+public import TauCeti.Analysis.Sobolev.EvolutionSpace.Basic
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The parabolic Dirichlet problem under a uniform Gårding inequality

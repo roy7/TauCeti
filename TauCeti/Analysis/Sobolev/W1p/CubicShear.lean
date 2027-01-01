@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Matrix.Contraction
+import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cubic shear: an `Lᵖ` isometry that is unbounded on `W^{1,p}`

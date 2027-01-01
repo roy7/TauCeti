@@ -9,6 +9,11 @@ public import Mathlib.Algebra.Lie.Solvable
 public import TauCeti.Algebra.Lie.Subalgebra.Complement
 import TauCeti.Algebra.Lie.Hom
 import TauCeti.Algebra.Lie.Solvable.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Solvability of the sum of a subalgebra and an abelian subspace normalizing it

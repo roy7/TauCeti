@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Character
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.ClosedImmersion
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 
 /-!
 # The centralizer of the diagonal torus in the special linear group

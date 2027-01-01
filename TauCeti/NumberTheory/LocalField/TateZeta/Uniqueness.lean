@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.TateZeta.Fourier
+import TauCeti.NumberTheory.LocalField.TateZeta.Fourier
+public import TauCeti.NumberTheory.LocalField.TateZeta.Normalized
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.CharEigendistribution
+public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Local uniqueness of eigendistributions at a nonarchimedean place

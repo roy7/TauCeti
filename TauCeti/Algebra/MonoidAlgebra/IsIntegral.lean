@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
+import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
-public import TauCeti.Algebra.Module.Torsion.Subgroup
+import TauCeti.Algebra.Module.Torsion.Subgroup
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Finiteness.Defs
 import Mathlib.RingTheory.Polynomial.IsIntegral

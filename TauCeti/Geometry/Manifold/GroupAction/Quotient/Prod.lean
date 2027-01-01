@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Submersion
 import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Orbit manifolds of equivariant products

@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.RayClass
 public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
 public import TauCeti.NumberTheory.LFunctions.Hecke.Data.Basic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Rat
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Primitive Hecke cards over the rationals

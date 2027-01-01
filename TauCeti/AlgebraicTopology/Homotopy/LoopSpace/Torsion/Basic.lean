@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.ModuloTorsion
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.ModuloTorsion
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Acyclic
 import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+public import TauCeti.Topology.PathSpace.Moore
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
+public import TauCeti.AlgebraicTopology.Singular.Reduced
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Lattice
+public import Mathlib.CategoryTheory.Limits.Sifted
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Module.Torsion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Detection of non-torsion higher homotopy groups in loop space homology

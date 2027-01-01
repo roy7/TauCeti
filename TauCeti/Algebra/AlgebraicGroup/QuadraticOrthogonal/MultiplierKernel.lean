@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.QuotientKernel
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.QuotientIso
+import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.QuotientKernel
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.QuotientIso
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Similitude
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The orthogonal group scheme is the kernel of the multiplier

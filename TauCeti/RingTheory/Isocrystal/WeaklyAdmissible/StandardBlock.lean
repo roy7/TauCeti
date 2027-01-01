@@ -8,14 +8,17 @@ module
 public import Mathlib.LinearAlgebra.StdBasis
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import TauCeti.Algebra.Module.Filtration.Basis
-public import TauCeti.RingTheory.Isocrystal.StandardBlock
-public import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.DegreeSum
+import TauCeti.RingTheory.Isocrystal.StandardBlock
+import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.DegreeSum
 import TauCeti.Algebra.GroupWithZero.Pi
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.LinearAlgebra.Span.UnitsSMul
 import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.WeightBasis
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.ZPow
+public import TauCeti.Algebra.Module.Filtration.TensorTraceFiltration
+public import TauCeti.RingTheory.Isocrystal.DecentBasis.NewtonHodge
+public import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Basic
 
 /-!
 # Weakly admissible filtrations on standard Frobenius blocks

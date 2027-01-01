@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Triangulable.Vertices
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.EulerCharacteristic
+import TauCeti.Topology.Triangulable.Vertices
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.EulerCharacteristic
+public import TauCeti.Topology.Triangulable.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite CW type of compact triangulable spaces

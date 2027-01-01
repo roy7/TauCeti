@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.Approximation
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.BesselApproximation
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.Approximation
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.BesselApproximation
 import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Strong approximation for a graded unitary unipotent group

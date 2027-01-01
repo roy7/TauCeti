@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Nondeg
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Flat.Neighborhood
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TorusLabel
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Flat.Core
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A square-zero torus counts with weight one for a flat almost complex structure

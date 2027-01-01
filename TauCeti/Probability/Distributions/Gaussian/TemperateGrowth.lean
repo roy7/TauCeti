@@ -15,6 +15,7 @@ import TauCeti.Probability.Concentration.Poincare.Gaussian.ContDiff
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian calculus for functions of temperate growth

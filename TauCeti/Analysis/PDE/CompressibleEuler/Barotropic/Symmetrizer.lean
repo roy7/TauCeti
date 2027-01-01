@@ -11,6 +11,7 @@ public import TauCeti.Analysis.PDE.CompressibleEuler.Symmetrizer
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Symmetrizer
 
 /-!
 # The barotropic Euler equations as a symmetric hyperbolic system

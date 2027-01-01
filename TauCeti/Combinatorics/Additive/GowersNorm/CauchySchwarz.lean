@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.Combinatorics.Additive.GowersNorm.Integrability
 
 /-!
 # The Gowers–Cauchy–Schwarz inequality for box norms

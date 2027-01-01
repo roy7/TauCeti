@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.Bianchi.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic
 import TauCeti.NumberTheory.Bianchi.Discrete
 import TauCeti.NumberTheory.Bianchi.Torsion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bianchi principal congruence subgroups as Kleinian groups

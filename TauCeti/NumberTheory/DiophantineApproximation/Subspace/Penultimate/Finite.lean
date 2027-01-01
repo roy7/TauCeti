@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Penultimate.Chain
-public import TauCeti.Order.Interval.Set.GreedyCover
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Penultimate.Chain
+import TauCeti.Order.Interval.Set.GreedyCover
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.FormCount
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Span
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Volume
 
 /-!
 # The penultimate-minimum theorem

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Shift
-public import TauCeti.Analysis.Fourier.Haar.PointwiseShift
-public import TauCeti.Analysis.Fourier.Haar.Grid.Decay
+import TauCeti.Analysis.Fourier.Haar.Grid.Shift
+import TauCeti.Analysis.Fourier.Haar.PointwiseShift
+import TauCeti.Analysis.Fourier.Haar.Grid.Decay
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Affine
 import TauCeti.MeasureTheory.Measure.Lebesgue.AffineLine
+public import TauCeti.Analysis.Fourier.Haar.Grid.Average
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pointwise Haar block shifts on the line

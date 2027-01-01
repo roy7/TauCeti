@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import TauCeti.Analysis.LocallyConvex.LatticeGauge.Basic
 public import TauCeti.RingTheory.AdicCompletion.Basis
-public import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.Topology.Algebra.Valued.NormedValued
 
 import Mathlib.RingTheory.Localization.Finiteness
 

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.EffectiveEpi.Basic
 public import Mathlib.CategoryTheory.Sites.Limits
-public import TauCeti.CategoryTheory.Sites.Subsheaf
+import TauCeti.CategoryTheory.Sites.Subsheaf
+public import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Effective epimorphic families of sheaves of sets

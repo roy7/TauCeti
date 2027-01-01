@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Concatenation
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
 public import TauCeti.RepresentationTheory.KLR.Content.Grading
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
+public import TauCeti.RingTheory.Idempotents.Corner.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded fixed-content cyclotomic scalar maps

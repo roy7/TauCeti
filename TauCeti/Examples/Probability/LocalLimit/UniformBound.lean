@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.UniformBound
+import TauCeti.Probability.LocalLimit.UniformBound
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import Mathlib.Probability.CentralLimitTheorem
 import TauCeti.Probability.Distributions.Cauchy.Basic

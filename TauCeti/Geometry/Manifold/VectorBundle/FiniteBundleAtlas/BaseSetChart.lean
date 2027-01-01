@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.Hom
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.ChartCutoffs
+import TauCeti.Geometry.Manifold.PartitionOfUnity.ChartCutoffs
 public import TauCeti.Geometry.Manifold.VectorBundle.Density
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.SquareChartPartition
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.LocalRep
+public import TauCeti.Geometry.Manifold.VectorBundle.BaseSetChart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Chart domains of a finite bundle atlas and the dual-density bundle

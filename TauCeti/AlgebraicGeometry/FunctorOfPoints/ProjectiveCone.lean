@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
-public import TauCeti.Algebra.Category.CommAlgCat.ProjectiveSpace
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
+import TauCeti.Algebra.Category.CommAlgCat.ProjectiveSpace
 public import TauCeti.RingTheory.NoetherNormalization.AffineChart
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.ProjectiveSpaceAtlas
-public import TauCeti.RingTheory.NoetherNormalization.Constant
-public import TauCeti.RingTheory.Ideal.Maps
-public import TauCeti.RingTheory.NoetherNormalization.Cone.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.ResidueField
+import TauCeti.RingTheory.NoetherNormalization.Constant
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.NoetherNormalization.Cone.Basic
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.ResidueField
 
 import TauCeti.RingTheory.Ideal.Span.Basic
 

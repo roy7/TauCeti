@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Homology.Double
 public import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
 public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCocone
-public import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
+import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Cohomology
 
 /-!
 # K-injective cochain complexes: closure properties and Hom-complex criteria

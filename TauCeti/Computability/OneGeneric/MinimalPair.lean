@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.OneGeneric.Jump
+import TauCeti.Computability.OneGeneric.Jump
 import TauCeti.Computability.Jump.Decide
 import TauCeti.Computability.OneGeneric.Existence
 import TauCeti.Computability.SingleOracle.Relative
+public import TauCeti.Computability.OneGeneric.Basic
+public import TauCeti.Computability.SetDegree
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Cone avoidance and low minimal pairs

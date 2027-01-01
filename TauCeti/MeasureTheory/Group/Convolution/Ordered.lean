@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Group.Convolution
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 
 /-!
 # Ordered multiplicative convolutions of measure sequences

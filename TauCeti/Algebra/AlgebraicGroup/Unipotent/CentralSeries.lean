@@ -13,6 +13,10 @@ import Mathlib.RingTheory.Bialgebra.Quotient
 import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.FunctorOfPoints
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Primitive
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The central series of a unipotent group with quotients in the additive group

@@ -9,7 +9,8 @@ public import Mathlib.Probability.ProbabilityMassFunction.Integrals
 public import Mathlib.Probability.ProbabilityMassFunction.Monad
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
-public import TauCeti.MeasureTheory.Integral.BoundedFn
+import TauCeti.MeasureTheory.Integral.BoundedFn
+public import TauCeti.Analysis.Normed.Lp.Infty
 
 /-!
 # Markov decision processes with bounded rewards

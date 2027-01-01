@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
-public import TauCeti.Probability.BrownianMotion.Bridge.Stopped
+import TauCeti.Probability.BrownianMotion.Bridge.Stopped
 public import TauCeti.Probability.GaltonWatson.Kernel
-public import TauCeti.Topology.ContinuousMap.Interpolate
+import TauCeti.Topology.ContinuousMap.Interpolate
 import TauCeti.Combinatorics.Tree.Plane.FirstPassage
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.BrownianMotion.Donsker
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.ProductMeasure
+public import TauCeti.Probability.BrownianMotion.Bridge.Standard
+public import TauCeti.Topology.ContinuousMap.Stopped
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 
 /-!
 # The Łukasiewicz path of independent offspring numbers converges to Brownian motion

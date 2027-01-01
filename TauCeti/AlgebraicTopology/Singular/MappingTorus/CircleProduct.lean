@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
-public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.BaseCircle
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.FirstCohomology
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.SecondCohomology
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.FirstCohomology
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.SecondCohomology
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 
 /-!
 # The first and second cohomology of `(ℝ / pℤ) × Y_φ`

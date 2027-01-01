@@ -9,7 +9,7 @@ public import Mathlib.Topology.Instances.AddCircle.Real
 public import Mathlib.Topology.TietzeExtension
 import Mathlib.Analysis.Normed.Group.AddCircle
 import Mathlib.Topology.GDelta.MetrizableSpace
-import TauCeti.Topology.Instances.AddCircle.Coe
+public import TauCeti.Topology.Instances.AddCircle.Coe
 
 /-!
 # Periodic Tietze extension

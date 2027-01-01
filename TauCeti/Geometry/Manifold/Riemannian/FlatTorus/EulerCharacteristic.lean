@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.LatticeQuotient
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.LatticeQuotient
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
 
 /-!
 # The Euler characteristic and the genus of the flat torus

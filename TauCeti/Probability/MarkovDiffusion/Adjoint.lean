@@ -9,6 +9,10 @@ public import TauCeti.Probability.MarkovDiffusion.Semigroup
 import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The adjoint of the test generator

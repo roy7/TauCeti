@@ -7,12 +7,19 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.Basic
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Positive
-public import TauCeti.Algebra.Lie.Current.Congruence.Tangent
+import TauCeti.Algebra.Lie.Current.Congruence.Tangent
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.BCH
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.Gauge
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Lie.InvariantForm.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.Module
+import TauCeti.Algebra.Lie.Current.ContinuousCohomology
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Exponential series for the adjoint action of the congruence subgroups

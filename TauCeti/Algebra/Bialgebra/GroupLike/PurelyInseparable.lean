@@ -5,12 +5,13 @@ Authors: Robert Joseph
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
-public import TauCeti.Algebra.Coalgebra.GroupLike.BaseChange
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
+import TauCeti.Algebra.Coalgebra.GroupLike.BaseChange
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
 import TauCeti.FieldTheory.PurelyInseparable.BaseChange
 import TauCeti.RingTheory.Flat.Amitsur.Basic
 import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 
 /-!
 # Purely inseparable descent of split bialgebras

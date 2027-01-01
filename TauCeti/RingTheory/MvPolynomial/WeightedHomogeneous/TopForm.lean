@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
 public import TauCeti.RingTheory.MvPolynomial.Initial.Weight
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Top forms of substitutions

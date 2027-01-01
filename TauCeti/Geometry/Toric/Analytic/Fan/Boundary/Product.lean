@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Product.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Naturality
+import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Naturality
+public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
 
 /-!
 # Boundary components of product toric realizations

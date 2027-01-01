@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
 import TauCeti.Algebra.Order.Field.HalfInteger
 import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.CosetNorm
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Shortest vectors in the discriminant cosets of `Dₙ`

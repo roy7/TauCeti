@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Congruence
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.IntegralUnits
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Congruence
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.IntegralUnits
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.TransitionKernel
 import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Reduction.Relative
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Reduction.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ray classes of local units at a product modulus

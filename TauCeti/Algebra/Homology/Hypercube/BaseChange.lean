@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import TauCeti.Algebra.Homology.Contraction.Linear.BaseChange
 public import TauCeti.Algebra.Homology.Hypercube.Transfer
-public import TauCeti.Algebra.Homology.SquareZero.Bockstein.Basic
+import TauCeti.Algebra.Homology.SquareZero.Bockstein.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.Algebra.Homology.SquareZero
 
 /-!
 # Change of coefficients for hypercubes of chain complexes

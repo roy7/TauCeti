@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre.TypeATwo.Basis
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.TypeATwo.Basis
 public import TauCeti.QuantumGroups.QuantumInteger.TypeATwoMonomial
 
 import TauCeti.LinearAlgebra.LinearIndependent.Unitriangular
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.TypeATwo.Basic
+public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
 
 /-!
 # The monomial basis of the half quantum algebra in type `A₂`

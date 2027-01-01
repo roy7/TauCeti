@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
 import TauCeti.Probability.Finance.LogSpot
 import TauCeti.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
+import TauCeti.Analysis.Calculus.Deriv.Second
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Prices reconstructed from bounded weighted log-spot maps

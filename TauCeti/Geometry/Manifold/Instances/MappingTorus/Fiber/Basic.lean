@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Submersion
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Submersion
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
 import TauCeti.Geometry.Manifold.Diffeomorph.Subtype
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Vertical
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import Mathlib.Analysis.RCLike.Lemmas
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The fibres of a smooth mapping torus

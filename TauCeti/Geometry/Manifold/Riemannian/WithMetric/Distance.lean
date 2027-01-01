@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Distance
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 public import TauCeti.Topology.MetricSpace.Length
 import Mathlib.Analysis.SpecialFunctions.Exp
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Distance.LocalComparison
 import TauCeti.Topology.Instances.ENNReal
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 
 /-!
 # Distance comparison and completeness for Riemannian metrics

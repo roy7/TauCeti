@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.PrescribedCycle
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.PrescribedCycle
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Cycles through prescribed vertices of a multigraph

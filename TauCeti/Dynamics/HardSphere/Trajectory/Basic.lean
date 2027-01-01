@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Scatter
 public import TauCeti.Dynamics.HardSphere.Configurations.SignedContact
 public import TauCeti.Dynamics.HardSphere.FreeFlow.Basic
-public import TauCeti.Topology.Codiscrete
+import TauCeti.Topology.Codiscrete
 import TauCeti.Dynamics.HardSphere.Configurations.Contact.SignedScatter
 import TauCeti.Order.Interval.Set.UnorderedInterval
 

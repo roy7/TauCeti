@@ -5,14 +5,20 @@ Authors: Chris Birkbeck, Claude
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
-public import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
 -- `mem_Gamma0_iff_dvd` and the Γ₀ unit-entry lemma, both only inside proofs.
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.ElementaryDivisors
 import TauCeti.NumberTheory.HeckeRing.GL2.AntiInvolution
 import TauCeti.Data.ZMod.Units
 import Mathlib.Data.Nat.Prime.Int
+public import TauCeti.NumberTheory.HeckeRing.Commutativity
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Atkin-Lehner anti-involution of the `Γ₀(N)` Hecke pair

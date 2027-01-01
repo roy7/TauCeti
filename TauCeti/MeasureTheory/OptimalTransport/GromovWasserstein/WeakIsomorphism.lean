@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
+import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
 import TauCeti.Dynamics.Ergodic.MeasurePreserving
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Weak isomorphism of measured kernels

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.UniversalFamily
-public import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
 
 /-!
 # The universal divisor of a represented divisor functor

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.Tower
-public import TauCeti.LinearAlgebra.Finsupp.Supported
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.Tower
+import TauCeti.LinearAlgebra.Finsupp.Supported
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Basic
 
 /-!
 # Semi-free resolutions of differential graded left modules

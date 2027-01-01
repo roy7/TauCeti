@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The class function `kTypeChar` is an irreducible character

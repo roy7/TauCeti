@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Smooth
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Separated
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Smooth
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Separated
 public import TauCeti.AlgebraicGeometry.Hilbert.RelativeDivisor
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.FiniteFlatDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Addition
 
 /-!
 # Properness and geometric integrality of the scheme of effective divisors of a curve

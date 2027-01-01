@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Plus
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
+import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
 import TauCeti.RingTheory.Huber.LocalizationTopology.Valuation
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 /-!
 # The adic spectrum of a rational localisation lies over the rational subset

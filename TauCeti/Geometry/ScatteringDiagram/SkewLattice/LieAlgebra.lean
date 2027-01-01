@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SkewForm.Radical
+import TauCeti.Algebra.Lie.SkewForm.Radical
 public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.Basic
+public import TauCeti.Algebra.Lie.SkewForm.Grading
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Lie algebra of a skew lattice datum

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.CylinderShear
-public import TauCeti.Geometry.Manifold.DeRham.NormedSpace
+import TauCeti.Geometry.Manifold.DeRham.NormedSpace
 public import TauCeti.Geometry.Manifold.DeRham.RealLine
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
 public import TauCeti.Geometry.Symplectic.Manifold.Cylinder
 import TauCeti.Geometry.Manifold.DeRham.Cylinder
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Compactly supported flux on the cylinder

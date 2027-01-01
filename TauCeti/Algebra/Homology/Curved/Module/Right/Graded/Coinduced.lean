@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
-public import TauCeti.Algebra.Category.GradedModuleCat.Coinduced
+import TauCeti.Algebra.Category.GradedModuleCat.Coinduced
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Free
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Injective.Basic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Injective
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Coinduced curved right modules from graded right modules

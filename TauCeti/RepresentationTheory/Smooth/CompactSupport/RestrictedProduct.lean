@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
 public import TauCeti.Topology.LocallyConstant.CompactSupport.RestrictedProduct
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Translation of factorizable test functions on a restricted product

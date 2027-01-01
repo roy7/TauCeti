@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.Basic
 
 import Mathlib.Analysis.MeanInequalities
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 
 /-!
 # Gauss norms on ramified Witt vectors for a compact interval of exponents

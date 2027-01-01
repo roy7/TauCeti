@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.List.Perm.Basic
-public import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
 public import TauCeti.CategoryTheory.Monoidal.ListTensor
-public import TauCeti.Data.List.Sort
+import TauCeti.Data.List.Sort
 import Mathlib.Order.Extension.Linear
 
 /-!

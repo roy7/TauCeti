@@ -19,6 +19,8 @@ import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Bound
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Trace.Integrability
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Truncation
 import TauCeti.Probability.RandomMatrix.SpectralMoment.Extremes
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The largest eigenvalue of a sample covariance matrix

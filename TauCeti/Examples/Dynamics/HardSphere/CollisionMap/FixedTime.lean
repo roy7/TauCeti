@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.TwoBody.Collision.FixedTime
-public import TauCeti.Examples.Dynamics.HardSphere.CollisionMap.Basic
+import TauCeti.Examples.Dynamics.HardSphere.CollisionMap.Basic
 import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Dynamics.HardSphere.TwoBody.Collision.Differential
 
 /-!
 # Examples: the derivative of the two-body map at a fixed time

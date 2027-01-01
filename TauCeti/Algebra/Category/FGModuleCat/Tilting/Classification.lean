@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Correspondence
+import TauCeti.Algebra.Category.FGModuleCat.Tilting.Correspondence
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Representatives
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.AdditiveClosure
+public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
 
 /-!
 # The Auslander–Reiten correspondence on basic isomorphism classes

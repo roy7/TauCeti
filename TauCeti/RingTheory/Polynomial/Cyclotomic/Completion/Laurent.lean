@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.Algebra.Group.Units.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The unit `q` and the Laurent map of a cyclotomic completion

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 import TauCeti.Algebra.AlgebraicGroup.Connected.Descent
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Connected
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Geometric connectedness of Mumford–Tate groups

@@ -11,7 +11,7 @@ public import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.SpecialFunctions.Log.ProdPowDvd
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
-public import TauCeti.NumberTheory.ArithmeticFunction.Zeta
+import TauCeti.NumberTheory.ArithmeticFunction.Zeta
 public import Mathlib.NumberTheory.Harmonic.Bounds
 import TauCeti.Analysis.SpecialFunctions.Log.SumLogDiv.AddPow
 import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Basic

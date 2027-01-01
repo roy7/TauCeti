@@ -5,13 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Coisotropic.Neighborhood
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Graph
-public import TauCeti.Geometry.Symplectic.Manifold.NeighborhoodGerm
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Coisotropic.Neighborhood
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Graph
+import TauCeti.Geometry.Symplectic.Manifold.NeighborhoodGerm
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diagonal
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
+public import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+import TauCeti.Topology.FiberBundle.Countable
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weinstein's Lagrangian neighbourhood theorem

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.LocalEstimate
-public import TauCeti.Geometry.Manifold.Flow.Periodic
+import TauCeti.Geometry.Manifold.Flow.Periodic
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.ConleyZehnder
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
@@ -19,6 +19,7 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.AsymptoticLoop
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Frame
 import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Height
 import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Floer operator along a PSS plane in a manifold is Fredholm

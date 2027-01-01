@@ -11,6 +11,7 @@ import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Manifold.Morse.Cell.NegativeDisc
 import TauCeti.Topology.Maps.IsInducing
 import TauCeti.Topology.MetricSpace.Pseudo.Prod
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Uniform widths for families of Morse cells

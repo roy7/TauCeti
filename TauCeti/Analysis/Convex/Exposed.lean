@@ -8,8 +8,10 @@ module
 public import Mathlib.Analysis.Convex.Exposed
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.Topology.Algebra.ContinuousAffineEquiv
-public import TauCeti.Analysis.Convex.Extreme
-public import TauCeti.Order.Filter.Extr
+import TauCeti.Analysis.Convex.Extreme
+import TauCeti.Order.Filter.Extr
+import TauCeti.Analysis.Convex.Intrinsic
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Exposed sets, relative interiors and continuous affine equivalences

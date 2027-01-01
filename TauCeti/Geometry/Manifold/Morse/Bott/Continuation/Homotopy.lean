@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.Algebra.Homology.ShortComplex.Abelian
 public import TauCeti.Geometry.Manifold.Morse.Bott.Continuation.Basic
+import TauCeti.Data.ZMod.NegOnePow
 
 /-!
 # Homotopies of continuation maps of Bott complexes

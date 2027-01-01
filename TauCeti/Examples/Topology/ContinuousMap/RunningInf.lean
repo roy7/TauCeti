@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.RunningInf
+import TauCeti.Topology.ContinuousMap.RunningInf
 
 /-!
 # Examples: the running infimum of a continuous path

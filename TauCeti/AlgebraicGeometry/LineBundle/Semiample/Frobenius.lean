@@ -11,6 +11,9 @@ import TauCeti.AlgebraicGeometry.Frobenius.Perfection.LineBundle
 import TauCeti.AlgebraicGeometry.Frobenius.Thickening
 import TauCeti.AlgebraicGeometry.IdealSheaf.Power
 import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Frobenius
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semiampleness in positive characteristic: thickenings and perfection

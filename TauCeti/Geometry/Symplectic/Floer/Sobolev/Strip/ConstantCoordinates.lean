@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SymmetricPower.Torus
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.Bigon
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.Cons
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.IndexOne
+import TauCeti.Analysis.Polynomial.SymmetricPower.Torus
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.Bigon
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.Cons
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.IndexOne
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.Rectangle
 import TauCeti.Analysis.Polynomial.RootLocation
 import TauCeti.Analysis.SpecialFunctions.Complex.LineRotation
 import TauCeti.Data.Sym.Pair
 import TauCeti.LinearAlgebra.Span.Range
 import TauCeti.Topology.MetricSpace.Thickening
+import TauCeti.Analysis.Polynomial.SymmetricPower.Cons
 
 /-!
 # Holomorphic bigons and rectangles with constant coordinates are regular

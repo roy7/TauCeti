@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Quotient.Limit
-public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Extreme
+import TauCeti.Analysis.CStarAlgebra.Action.KMS.Extreme
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.WalkEndpoints
+public import TauCeti.Analysis.VonNeumannAlgebra.Factor
+public import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trace von Neumann algebra of the Jones algebra is a factor

@@ -8,8 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cells
 public import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
 public import TauCeti.AlgebraicTopology.Singular.Twisted.FlatSection
+import TauCeti.Topology.Homotopy.TopCat.Path
 
 /-!
 # The components of the fibres of a Serre fibration

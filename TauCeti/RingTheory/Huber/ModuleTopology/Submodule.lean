@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.RingTheory.Huber.ClosedSubmodule
 import TauCeti.RingTheory.Noetherian.LinearMap
 import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.RingTheory.Huber.OpenMapping
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
+import Mathlib.Topology.Baire.CompleteMetrizable
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Closedness and canonical topology of finite submodules via separating functionals

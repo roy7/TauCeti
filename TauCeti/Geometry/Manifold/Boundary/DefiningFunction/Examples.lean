@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Inclusion
 public import TauCeti.Geometry.Manifold.Instances.Icc.Boundary
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.Instances.Icc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary defining functions of the closed ball and of closed intervals

@@ -11,6 +11,9 @@ import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.DirectSum
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Additivity of K-groups

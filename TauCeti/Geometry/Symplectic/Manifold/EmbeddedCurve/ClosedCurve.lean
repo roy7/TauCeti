@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Coincidence
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cycles of closed pseudoholomorphic curves and embedded curves

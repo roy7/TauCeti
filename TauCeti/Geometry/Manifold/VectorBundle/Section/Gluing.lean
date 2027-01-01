@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Seminorm
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Seminorm
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Smooth sections as closed compatible tuples of frame coordinates

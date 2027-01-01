@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
-public import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
-import Mathlib.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
+public import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Changes of coordinates in equations over groups

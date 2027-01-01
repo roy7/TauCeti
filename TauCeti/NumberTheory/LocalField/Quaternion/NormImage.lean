@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Representation
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Representation
+public import TauCeti.Algebra.Quaternion.NormForm
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The image of the reduced norm of a quaternion algebra over a local field

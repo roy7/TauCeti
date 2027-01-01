@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Tangent
-public import TauCeti.Geometry.Manifold.Instances.OpenBall.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.Stable.Tangent
+import TauCeti.Geometry.Manifold.Instances.OpenBall.Diffeomorph
 public import TauCeti.Geometry.Manifold.Measure
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Geometry.Manifold.Sard.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+public import TauCeti.Analysis.Normed.Module.Ball.Opens
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stable and unstable manifolds are embedded open discs

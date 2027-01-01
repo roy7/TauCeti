@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.FinitePresentation
+import TauCeti.Algebra.Category.CommAlgCat.FinitePresentation
 public import TauCeti.RingTheory.StrictHenselization.Algebra
+import TauCeti.RingTheory.StrictHenselization.Filtered
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Isomorphisms of finitely presented algebras over pointed étale neighbourhoods

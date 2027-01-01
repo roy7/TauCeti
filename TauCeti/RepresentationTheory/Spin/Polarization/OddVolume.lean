@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.Spin.LineSign
 -- inside proofs.
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
 import TauCeti.LinearAlgebra.End.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The odd volume element on an adapted spinor module

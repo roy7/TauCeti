@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Algebra.Module.LinearMap.Index
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.BundleMap
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.BundleMap
 public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Eigenbundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+public import Mathlib.Algebra.Module.LinearMap.Index
+public import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The Atiyah–Hitchin–Singer operator and the abelian deformation operator are elliptic

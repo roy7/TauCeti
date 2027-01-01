@@ -9,19 +9,22 @@ module
 -- action at a diagonal
 -- matrix; this module also re-exports `Mathlib.RepresentationTheory.Character`, hence
 -- `Representation`.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Torus
+import TauCeti.RepresentationTheory.ClassicalGroups.Torus
 -- The determinant powers, the worked one-dimensional example at the end of the file.
 public import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
 -- The characters `TauCeti.weightChar` of a split torus, and their injectivity in weight.
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 -- The independence of the joint eigenspaces of a representation, indexed by characters.
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 -- Pointwise commutation of commuting endomorphisms (`Commute.apply_apply`).
 import TauCeti.Algebra.Group.Semiconj
 -- The complement of a member of an independent spanning family by the others.
 import TauCeti.Order.SupIndep
 -- `Subrepresentation`, whose weight spaces are the traces of the ambient ones.
 public import Mathlib.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
+import TauCeti.Algebra.BigOperators.ZPow
 
 /-!
 # Weights of the diagonal torus of the general linear group

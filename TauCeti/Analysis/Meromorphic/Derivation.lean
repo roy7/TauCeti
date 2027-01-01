@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.LaurentSeries
-public import TauCeti.Analysis.Meromorphic.Polynomial
+import TauCeti.Analysis.Meromorphic.Polynomial
 public import TauCeti.Analysis.Meromorphic.Pullback
 public import Mathlib.Algebra.Polynomial.Derivative
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs

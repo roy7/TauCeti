@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Shapiro
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Shapiro
 public import TauCeti.RepresentationTheory.Induction.Projection
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Homology of the tensor product with an induced representation

@@ -7,12 +7,16 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Maximal.Topology
 public import TauCeti.RingTheory.Affinoid.Basic
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Jacobson
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Nullstellensatz
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Jacobson
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Nullstellensatz
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.Spectrum.Maximal.Topology
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Jacobson.Ring
 
 /-!
 # Maximal ideals of affinoid algebras

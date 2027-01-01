@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.Graded.Sign
 public import TauCeti.Geometry.Convex.Cone.Chamber
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sign subalgebras in strict dual chambers

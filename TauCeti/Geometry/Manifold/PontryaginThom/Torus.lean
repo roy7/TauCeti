@@ -13,6 +13,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 import TauCeti.Geometry.Manifold.PontryaginThom.Shriek
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The Pontryagin–Thom collapse of a circle in the torus

@@ -5,10 +5,11 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 import TauCeti.Topology.Algebra.Nonarchimedean.FirstCountable
 import TauCeti.Topology.Algebra.OpenMapping.Complete
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
 
 /-!
 # An open map out of a nonarchimedean group stays open, and an open surjection stays surjective

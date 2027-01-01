@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 
 /-!
 # High horodiscs in a Fuchsian quotient

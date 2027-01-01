@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Algebra.Lie.Weights.Chevalley.System
-public import TauCeti.Algebra.Lie.Weights.Dimension
-public import TauCeti.Algebra.Lie.Weights.StructureConstant.Opposite
+import TauCeti.Algebra.Lie.Weights.Dimension
+import TauCeti.Algebra.Lie.Weights.StructureConstant.Opposite
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Lie.Weights.Killing
+import TauCeti.Algebra.Lie.Weights.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A Chevalley involution exists exactly when the structure constants are the Chevalley integers

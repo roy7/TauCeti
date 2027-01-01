@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Derivative
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Ring.Basic
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Taylor bounds for the difference between a scalar and a dilation

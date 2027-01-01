@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Abelian.RightDerived
 public import TauCeti.CategoryTheory.Monoidal.Rigid.ProjectionFormula
 
 import TauCeti.CategoryTheory.Monoidal.Rigid.Exact
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+public import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The tensor identity for the right derived functors of a right adjoint

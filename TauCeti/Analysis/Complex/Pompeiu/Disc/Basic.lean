@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyKernel
+import TauCeti.Analysis.Complex.CauchyKernel
 public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.Complex.Pompeiu.Radial
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls

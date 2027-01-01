@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Field.Defs
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.Data.Nat.Prime.Defs
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Group.Subgroup.ModularLaw
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.Coset.Card

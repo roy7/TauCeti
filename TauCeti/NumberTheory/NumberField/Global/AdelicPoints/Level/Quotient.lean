@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
 public import TauCeti.Topology.Algebra.Group.DoubleCoset
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Level quotients

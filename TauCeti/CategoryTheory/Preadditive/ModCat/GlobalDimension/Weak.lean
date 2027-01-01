@@ -7,12 +7,14 @@ module
 
 public import TauCeti.CategoryTheory.Abelian.GlobalDimension
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Dimension
-public import TauCeti.CategoryTheory.Preadditive.ModCat.VonNeumannRegular
+import TauCeti.CategoryTheory.Preadditive.ModCat.VonNeumannRegular
 
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Colimits
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Swap
+public import TauCeti.CategoryTheory.VonNeumannRegular
+import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
 
 /-!
 # Weak global dimension of a preadditive category

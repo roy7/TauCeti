@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.CountBasis
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.ChangeOfMeasure
+import TauCeti.MeasureTheory.Function.Lp.CountBasis
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.ChangeOfMeasure
 public import TauCeti.MeasureTheory.Measure.Count.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Measure.Count.MeasurePreserving
 import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 import TauCeti.MeasureTheory.Measure.Prod
+public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Trim.Inclusion
+public import TauCeti.MeasureTheory.Function.RnDerivL2Isometry
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: transported kernels on two and three points

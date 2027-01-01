@@ -21,6 +21,7 @@ import Mathlib.RingTheory.TensorProduct.Free
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Independence
 import TauCeti.RepresentationTheory.Lattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations over principal ideal domains are determined by their closed fibres

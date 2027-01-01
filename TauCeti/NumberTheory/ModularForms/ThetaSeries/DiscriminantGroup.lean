@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.DiscriminantCharacter
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.SlashActions
+import TauCeti.Algebra.Module.ZLattice.Scaling
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # Coset theta series on the discriminant group

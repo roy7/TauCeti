@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.EMetricSpace.MetricCoupling.Infimum
+import TauCeti.Topology.EMetricSpace.MetricCoupling.Infimum
 public import TauCeti.Topology.MetricSpace.GromovHausdorff.Correspondence
 import TauCeti.Topology.EMetricSpace.Basic
+public import TauCeti.Topology.EMetricSpace.MetricCoupling
 
 /-!
 # Correspondences and metric couplings

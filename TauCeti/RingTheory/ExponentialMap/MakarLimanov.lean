@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.ExponentialMap.Constructions
-public import TauCeti.RingTheory.ExponentialMap.Degree
+import TauCeti.RingTheory.ExponentialMap.Constructions
+import TauCeti.RingTheory.ExponentialMap.Degree
 import TauCeti.RingTheory.ExponentialMap.Polynomial
 import TauCeti.RingTheory.ExponentialMap.Rank
+public import TauCeti.RingTheory.Subring.FactoriallyClosed
+public import TauCeti.RingTheory.ExponentialMap.Invariants
 
 /-!
 # The Makar-Limanov and Derksen invariants

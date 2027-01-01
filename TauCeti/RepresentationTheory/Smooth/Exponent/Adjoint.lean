@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Exponent
-public import TauCeti.RepresentationTheory.Smooth.UOperator.Adjoint
+import TauCeti.RepresentationTheory.Smooth.UOperator.Adjoint
 
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
 import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
 
 /-!
 # Exponents from invariant sesquilinear forms and `U`-operator eigenvectors

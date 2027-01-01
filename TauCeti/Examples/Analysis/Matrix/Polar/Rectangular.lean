@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar.Rectangular
+import TauCeti.Analysis.Matrix.Polar.Rectangular
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Checks for the canonical polar factor of a matrix

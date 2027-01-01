@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
-public import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Gluing
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Gluing
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Lifting
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Topological invariance of the small étale site for thickenings

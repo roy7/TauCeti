@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.OfRowLens
-public import TauCeti.Combinatorics.Young.Partitions
-public import TauCeti.Combinatorics.Young.LittlewoodRichardson.Yamanouchi
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+import TauCeti.Combinatorics.Young.OfRowLens
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.LittlewoodRichardson.Yamanouchi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+public import TauCeti.Combinatorics.Young.Yamanouchi
+public import TauCeti.Combinatorics.Young.LittlewoodRichardson.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
+public import TauCeti.Combinatorics.Young.BetaNumbers
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Littlewood–Richardson rule in Stembridge's form

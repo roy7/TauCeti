@@ -9,6 +9,8 @@ public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Complex.PhragmenLindelof.ProductEdge
 import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Vertical
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gamma quotients on vertical lines

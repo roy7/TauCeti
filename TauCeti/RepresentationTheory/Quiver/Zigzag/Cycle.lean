@@ -9,8 +9,9 @@ public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Exterior
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Monodromy
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.VertexFixing
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.VertexFixing
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Data.Fin.Basic
 
 /-!
 # The skew-zigzag algebras of the cycles

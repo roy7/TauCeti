@@ -7,13 +7,18 @@ module
 
 public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
-public import TauCeti.Algebra.Algebra.Subalgebra.Basic
+import TauCeti.Algebra.Algebra.Subalgebra.Basic
 import Mathlib.Algebra.Module.BigOperators
 import Mathlib.Data.Multiset.Fintype
 import Mathlib.RingTheory.Polynomial.Vieta
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Nat.Factorial.NatCast
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Newton's identities for a multiset and the variation of Newton coefficients

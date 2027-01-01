@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.AreaFormula
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Chart.EuclideanCoordinates
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Integral.FiberCardinality
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Riemannian volume and Hausdorff measure of an immersed manifold

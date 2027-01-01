@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unique continuation for holomorphic differentials

@@ -13,6 +13,10 @@ import TauCeti.RingTheory.LocalRing.Basic
 import TauCeti.RingTheory.LocalRing.Card
 import TauCeti.RingTheory.LocalRing.Quotient
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Congruence subgroup indices over local rings

@@ -11,6 +11,8 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.LinearEquiv
 import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 import TauCeti.Analysis.Distribution.TestFunction.TensorDensity
 import TauCeti.Topology.Algebra.Module.Span
+public import TauCeti.Analysis.Distribution.TestFunction.Prod
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
 
 /-!
 # Density of tensor products of Schwartz functions

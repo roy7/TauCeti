@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Coprime
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Devissage
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Formula
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Induced
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.ModularInduction
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Coprime
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Devissage
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Formula
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Induced
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.ModularInduction
 
 import TauCeti.GroupTheory.OrderOfElement.Cauchy
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Tate's local Euler characteristic formula

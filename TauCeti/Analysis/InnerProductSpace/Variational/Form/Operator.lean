@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Inverse
-public import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Inverse
+import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 public import TauCeti.Analysis.Semigroups.Generation.Form
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import TauCeti.Analysis.Semigroups.Dissipative.Hilbert
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Inverse
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The operator of a form that is coercive after a shift

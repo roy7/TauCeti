@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 public import Mathlib.Algebra.Homology.DerivedCategory.KInjective
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
-public import TauCeti.Algebra.Homology.EssentiallySmall
+import TauCeti.Algebra.Homology.EssentiallySmall
 
 /-!
 # K-injective replacements in the derived category

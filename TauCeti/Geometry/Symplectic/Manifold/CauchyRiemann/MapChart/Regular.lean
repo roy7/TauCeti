@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.GraphTube
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.GraphTube
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Basic
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
 import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
@@ -17,6 +17,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Linearization
+public import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.FiberwiseDeriv
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic curves near a regular curve

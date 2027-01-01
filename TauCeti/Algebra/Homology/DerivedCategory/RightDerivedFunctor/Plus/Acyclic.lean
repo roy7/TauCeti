@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.LongExactSequence
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.LongExactSequence
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Plus.Basic
 -- The component formula `Functor.rightDerivedFunctorPlusUnit_app` mentions auxiliary proofs
 -- that are private to its module.
 import all Mathlib.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlus
+public import Mathlib.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlus
+public import Mathlib.CategoryTheory.Abelian.RightDerived
 
 /-!
 # Right acyclic objects and Leray's acyclicity lemma

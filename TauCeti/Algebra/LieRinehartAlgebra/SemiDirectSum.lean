@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Lie.SemiDirect
 public import TauCeti.Algebra.Lie.Abelian
 public import TauCeti.Algebra.Lie.Derivation.Abelian
 public import TauCeti.Algebra.LieRinehartAlgebra.EnvelopingAlgebra.Module
+import TauCeti.Algebra.LieRinehartAlgebra.Hom
 
 /-!
 # The semidirect sum of a Lie–Rinehart algebra and a representation

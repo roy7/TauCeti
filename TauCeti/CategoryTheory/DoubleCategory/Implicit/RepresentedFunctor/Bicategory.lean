@@ -9,7 +9,7 @@ public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.
 import TauCeti.CategoryTheory.Iso.HEq
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.GeneratorFunctor
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Bicategory
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Represented double functors on generator bicategories

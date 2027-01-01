@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Transfer
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Transfer
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Norm
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compatibility of finite abelian global Artin maps in towers

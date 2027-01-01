@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Flat
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # The holonomy group and the restricted holonomy group

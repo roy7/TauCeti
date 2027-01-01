@@ -10,6 +10,8 @@ public import TauCeti.Algebra.MvPolynomial.Laurent.Branch
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Algebra.MvPolynomial.Laurent.TorusMultiplicity
 import TauCeti.FieldTheory.FunctionField.Specialization
+import TauCeti.Algebra.MvPolynomial.Laurent.FiniteType
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Branches at infinity and finiteness of torus zero sets

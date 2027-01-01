@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Error
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Restriction
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.FloerOperator
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 
 /-!
 # The linearized operator along the neck of the pre-glued composition

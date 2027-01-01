@@ -6,7 +6,7 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
-public import TauCeti.Condensed.Light.Free
+import TauCeti.Condensed.Light.Free
 public import TauCeti.Condensed.Light.LocallyConstant
 public import TauCeti.Topology.Category.LightProfinite.AsLimit
 

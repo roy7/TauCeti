@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra.IntSubring
 public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral Monsky–Washnitzer algebra is the integral subring of `K⟨X⟩†`

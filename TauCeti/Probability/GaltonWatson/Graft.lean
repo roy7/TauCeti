@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.WeakConvergence
+import TauCeti.Combinatorics.Tree.Plane.WeakConvergence
 public import TauCeti.Probability.GaltonWatson.KestenTree.Basic
 import TauCeti.Probability.GaltonWatson.SubtreeIndependence
+public import TauCeti.Combinatorics.Tree.Plane.Graft
 
 /-!
 # Grafting on Kesten's tree

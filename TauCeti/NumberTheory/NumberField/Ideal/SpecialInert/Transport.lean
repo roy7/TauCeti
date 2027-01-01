@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Transport
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Transport
 public import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert.VerySpecial
 import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport

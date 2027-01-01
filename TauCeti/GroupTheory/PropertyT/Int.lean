@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.PropertyT.Foelner
+import TauCeti.GroupTheory.PropertyT.Foelner
 import TauCeti.GroupTheory.Amenable.Int
+public import TauCeti.GroupTheory.PropertyT.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The integers do not have property (T)

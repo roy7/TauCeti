@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import Mathlib.RingTheory.Coalgebra.IsFrobenius
-public import TauCeti.Algebra.Coalgebra.Basic
+import TauCeti.Algebra.Coalgebra.Basic
 import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
 
 /-!

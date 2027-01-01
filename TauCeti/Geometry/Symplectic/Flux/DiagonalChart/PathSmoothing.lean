@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
-public import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.WeakWhitney
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
+import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.WeakWhitney
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
 import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.InductiveLimit
@@ -14,6 +14,18 @@ import TauCeti.Geometry.Manifold.VectorBundle.FiberScaling
 import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart.LocallyContractible
 import TauCeti.Topology.Algebra.Group.PathInduction
 import TauCeti.Topology.Homotopy.Path
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart.WeakWhitney
+import TauCeti.Geometry.Symplectic.Flux.DiagonalChart
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Neighborhood
+public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.CompactSupport
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Reparam
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Path
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuous paths of symplectomorphisms are homotopic to smooth symplectic isotopies

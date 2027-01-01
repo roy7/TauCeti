@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 public import Mathlib.Analysis.InnerProductSpace.NormPow
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
-public import TauCeti.Analysis.Calculus.ContDiff.Homogeneous
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.Calculus.ContDiff.Homogeneous
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.Analysis.Normed.Module.Normalize
 public import Mathlib.Topology.MetricSpace.Holder
@@ -25,6 +25,9 @@ import TauCeti.Analysis.Normed.Module.Normalize.FDeriv
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Homogeneous
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Real powers of the norm

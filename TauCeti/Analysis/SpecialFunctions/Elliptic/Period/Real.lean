@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.RealPeriod
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Conjugation
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Conjugation
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
 -- Proof-only: real derivatives of complex functions.
 import Mathlib.Analysis.Complex.RealDeriv
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The period lattice of a real elliptic curve

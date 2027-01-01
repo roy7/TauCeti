@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearForm.CentralBaseChange
-public import TauCeti.LinearAlgebra.BilinearForm.Transfer
+import TauCeti.LinearAlgebra.BilinearForm.Transfer
 public import TauCeti.RingTheory.Trace.Projective
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Orthogonality under trace transfer

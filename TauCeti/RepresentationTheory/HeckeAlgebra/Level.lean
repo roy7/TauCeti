@@ -7,12 +7,14 @@ module
 
 public import Mathlib.GroupTheory.DoubleCoset
 public import TauCeti.RepresentationTheory.HeckeAlgebra.DoubleCoset
-public import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
+import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Transpose
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.GroupTheory.DoubleCoset.Inv
 import TauCeti.GroupTheory.DoubleCoset.Orbits
+public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hecke functions and the Hecke algebra of a level

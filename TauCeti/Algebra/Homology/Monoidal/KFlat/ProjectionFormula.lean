@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.ProjectionFormula
+import TauCeti.Algebra.Homology.Monoidal.Tensor.ProjectionFormula
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
 public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic

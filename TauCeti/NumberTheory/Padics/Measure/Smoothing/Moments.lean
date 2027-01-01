@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.Moments
+import TauCeti.NumberTheory.Padics.Measure.Moments
 public import TauCeti.RingTheory.PowerSeries.SmoothingSeries
+public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
+import Mathlib.Algebra.Order.Field.Power
 
 /-!
 # The moments of the smoothed Bernoulli measure on `ℤ_p`

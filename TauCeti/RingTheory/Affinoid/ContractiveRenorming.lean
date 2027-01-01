@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.Affinoid.Restricted
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.RingTheory.Huber.Normed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Contractive renorming of affinoid homomorphisms

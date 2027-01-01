@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.Tensor.Along
-public import TauCeti.Algebra.HopfAlgebra.FiniteDual.BaseChange.Basic
+import TauCeti.Algebra.HopfAlgebra.FiniteDual.BaseChange.Basic
+public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Functoriality
 
 /-!
 # Finite duals and base change along a ring homomorphism

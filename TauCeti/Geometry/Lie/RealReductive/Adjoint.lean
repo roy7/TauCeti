@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Lie.RealReductive.Basic
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Lie.CartanInvolution.Spectral
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The adjoint kernel for a Cartan involution

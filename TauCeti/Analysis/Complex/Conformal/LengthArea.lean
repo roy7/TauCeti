@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
-public import TauCeti.Analysis.Complex.Conformal.Area
+import TauCeti.Analysis.Complex.Conformal.Area
 public import TauCeti.MeasureTheory.Integral.Circle.LIntegral
-public import TauCeti.MeasureTheory.Integral.Lebesgue.MeasurableHull
+import TauCeti.MeasureTheory.Integral.Lebesgue.MeasurableHull
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.ContDiff
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The length–area inequality for a holomorphic map

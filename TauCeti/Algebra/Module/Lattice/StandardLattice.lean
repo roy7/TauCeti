@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import Mathlib.RingTheory.IsTensorProduct
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 import Mathlib.LinearAlgebra.Dual.BaseChange
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Algebra.SMulDistribClass
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Range
 import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # The standard lattice of a scalar extension

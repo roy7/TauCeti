@@ -7,8 +7,9 @@ module
 
 import TauCeti.RingTheory.HahnSeries.Inverse
 public import TauCeti.RingTheory.LaurentSeries.RatFunc
-public import TauCeti.FieldTheory.RatFunc.RescaleEval
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import TauCeti.FieldTheory.RatFunc.RescaleEval
+import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import TauCeti.FieldTheory.RatFunc.LeadingCoeff
 
 /-!
 # Determinant data at the fixed points of a rational shift

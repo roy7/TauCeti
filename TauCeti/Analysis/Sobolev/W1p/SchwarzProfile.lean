@@ -7,10 +7,15 @@ module
 
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 public import TauCeti.Analysis.Sobolev.W1p.PolyaSzego
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Radial
+import TauCeti.Analysis.Sobolev.WeakDeriv.Radial
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.Geometry.Euclidean.Volume.Polar
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The radial profile of the Schwarz rearrangement of a `W^{1,1}` function

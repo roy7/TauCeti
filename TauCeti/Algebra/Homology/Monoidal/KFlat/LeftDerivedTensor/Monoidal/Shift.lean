@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Monoidal
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Shift
 public import TauCeti.CategoryTheory.Monoidal.Braided.Shift
 import TauCeti.CategoryTheory.Monoidal.TensorBifunctor
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Shift
 
 /-!
 # Shifts in the monoidal derived category

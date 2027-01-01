@@ -8,6 +8,8 @@ module
 import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedAnnulus
 import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
 import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.FiniteCWType
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Finite CW models of the closed disc and annulus

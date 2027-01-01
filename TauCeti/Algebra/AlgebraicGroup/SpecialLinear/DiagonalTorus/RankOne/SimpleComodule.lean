@@ -11,6 +11,7 @@ import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Conjugation
 import TauCeti.Algebra.Coalgebra.Comodule.Schur
 import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 
 /-!
 # Simple representations of the normalizer of the diagonal torus of `SL₂`

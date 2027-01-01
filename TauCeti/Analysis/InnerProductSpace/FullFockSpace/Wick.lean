@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.FullFockSpace.Basic
-public import TauCeti.Combinatorics.NoncrossingPartition.Pairing
+import TauCeti.Combinatorics.NoncrossingPartition.Pairing
 import TauCeti.Data.Finset.Basic
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
+public import TauCeti.Order.Partition.Pairing
 
 /-!
 # The vacuum Wick formula on full Fock space

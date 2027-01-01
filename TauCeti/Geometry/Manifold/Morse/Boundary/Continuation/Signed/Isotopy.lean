@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.ChainMap
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Digon
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Digon
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Reparam
 import TauCeti.Geometry.Manifold.Diffeomorph.Family
 import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Generic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.ChainMap
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Hom
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Isotopic continuations agree on Morse homology

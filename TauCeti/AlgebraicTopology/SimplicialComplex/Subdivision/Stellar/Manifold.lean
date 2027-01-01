@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Link
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
 
 /-!
 # Combinatorial manifolds under stellar subdivision

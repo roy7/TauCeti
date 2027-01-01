@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.L1Space.CenteredMoment
-public import TauCeti.Probability.Distributions.Gaussian.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Moments
-public import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import TauCeti.MeasureTheory.Function.L1Space.CenteredMoment
+import TauCeti.Probability.Distributions.Gaussian.Basic
+import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Gaussian integration by parts

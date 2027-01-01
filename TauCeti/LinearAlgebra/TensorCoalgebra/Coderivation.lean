@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Range
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
+import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Splice
 
 /-!

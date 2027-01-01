@@ -10,6 +10,8 @@ public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
 import TauCeti.Probability.DeFinetti.ViaL2.BlockFactorization
 import TauCeti.Probability.DeFinetti.ConditionalCommonEnding
 import TauCeti.Probability.Process.Tail.ConditionalLaw.BlockCylinder
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Conditional i.i.d.-ness of a contractable process, via `L²`

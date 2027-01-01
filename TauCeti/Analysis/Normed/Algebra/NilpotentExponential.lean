@@ -21,6 +21,7 @@ import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Analysis.Normed.Algebra.Exponential.Spectrum
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Finite exponentials and logarithms as continuous and analytic maps

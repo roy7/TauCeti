@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.ProperAction
+import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.ProperAction
 public import TauCeti.NumberTheory.ModularForms.Siegel.ArithmeticSubgroup
 import Mathlib.Topology.Algebra.Group.DiscontinuousSubgroup
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.SymplecticGroup
+public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace
 
 /-!
 # Arithmetic subgroups act properly discontinuously on the Siegel upper half space

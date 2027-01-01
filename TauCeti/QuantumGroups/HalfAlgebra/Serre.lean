@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Basic
-public import TauCeti.QuantumGroups.HalfAlgebra.DividedPower
+import TauCeti.QuantumGroups.HalfAlgebra.DividedPower
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Sum
 

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Basic
+import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Basic
 public import TauCeti.KnotTheory.Grid.Commutation.Decomposition
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Annular orientations in the pentagon chain-map equation

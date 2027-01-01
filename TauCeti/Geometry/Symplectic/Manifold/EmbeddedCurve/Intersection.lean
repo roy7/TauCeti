@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Support
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Support
 public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
-public import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
+public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Disjoint embedded pseudoholomorphic curves have intersection number zero

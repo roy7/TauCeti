@@ -11,6 +11,7 @@ public import Mathlib.LinearAlgebra.Finsupp.LSum
 public import Mathlib.LinearAlgebra.Quotient.Basic
 import TauCeti.RingTheory.Binomial
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The derivative quotient of the mode space

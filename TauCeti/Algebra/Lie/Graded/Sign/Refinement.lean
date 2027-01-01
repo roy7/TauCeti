@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.Sign.Factorization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Changes of signs in truncated BCH factorizations

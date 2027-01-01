@@ -13,6 +13,7 @@ import TauCeti.Analysis.Matrix.Control.AsymptoticControllability
 import TauCeti.Analysis.Matrix.Control.UnobservableMotions
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Control.Hautus
 
 /-!
 # Examples of Schur stabilizability and detectability

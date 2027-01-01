@@ -5,11 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Fpqc
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+import TauCeti.AlgebraicGeometry.Descent.Fpqc
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effective fpqc descent of finite locally free schemes

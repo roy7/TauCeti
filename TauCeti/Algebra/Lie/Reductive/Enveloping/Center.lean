@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Reductive.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.ComplementaryIdeals
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The enveloping algebra and its center for a reductive Lie algebra

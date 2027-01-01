@@ -18,6 +18,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Submersion
 import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.MFDeriv.Basic
 
 /-!
 # The covariant derivative of a section in a fibrewise chart

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.DiscreteSeries.BumpFunctions
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
 import TauCeti.RepresentationTheory.Continuous.Integrated.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smearings of an orbit and the derived action

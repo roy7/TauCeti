@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.LocalFrame
 import Mathlib.Analysis.Complex.RealDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame.Orthonormal
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ConnectionForm
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Differentiating frame coordinates with a metric connection

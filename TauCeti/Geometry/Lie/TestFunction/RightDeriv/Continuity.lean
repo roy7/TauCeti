@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Basic
-public import TauCeti.Geometry.Lie.TestFunction.Continuity
+import TauCeti.Geometry.Lie.TestFunction.Continuity
 public import TauCeti.Geometry.Lie.TestFunction.RightDeriv.Basic
-public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
+import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
 import TauCeti.Geometry.Lie.InvariantVectorField.Deriv
 import TauCeti.Topology.Compactness.Normed
+import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
 
 /-!
 # Continuity of right differentiation of test functions

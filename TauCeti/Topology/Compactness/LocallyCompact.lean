@@ -10,7 +10,7 @@ public import Mathlib.Topology.Connected.Basic
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 public import Mathlib.Topology.Order.OrderClosed
 public import Mathlib.Topology.Sets.Opens
-public import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Topology.Constructions.SumProd
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Topology.Order.Compact
 import Mathlib.Topology.Order.IntermediateValue

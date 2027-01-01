@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Lidskii.SingularValues
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.SpanProjection
+import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Lidskii.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues.SpanProjection
+import TauCeti.Analysis.InnerProductSpace.FanDominance
+public import TauCeti.Analysis.InnerProductSpace.KyFan
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mirsky's theorem: best low-rank approximation in unitarily invariant seminorms

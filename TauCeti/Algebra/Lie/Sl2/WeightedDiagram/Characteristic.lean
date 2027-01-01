@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Multiplicity
-public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Opposition
-public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Uniqueness
-public import TauCeti.Algebra.Lie.Weights.Eigenspace
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Multiplicity
+import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Opposition
+import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Uniqueness
+import TauCeti.Algebra.Lie.Weights.Eigenspace
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Candidate
+import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Basic
+public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
+public import Mathlib.Algebra.Lie.Weights.RootSystem
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The characteristic of a zero-inclusive `sl₂` triple

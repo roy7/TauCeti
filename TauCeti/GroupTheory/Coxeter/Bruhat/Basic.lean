@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
-public import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 public import Mathlib.Order.RelSeries
 public import Mathlib.Order.Interval.Finset.Defs
 import Mathlib.Data.List.GetD
 import Mathlib.Data.List.Sublists
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.Coxeter.Length
+public import Mathlib.GroupTheory.Coxeter.Inversion
 
 /-!
 # The Bruhat order on a Coxeter group

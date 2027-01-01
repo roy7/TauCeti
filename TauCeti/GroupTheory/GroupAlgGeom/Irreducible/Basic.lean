@@ -7,9 +7,10 @@ module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
 public import TauCeti.GroupTheory.GroupAlgGeom.Zariski
-public import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
+import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
 public import Mathlib.Topology.Irreducible
 import Mathlib.Topology.Bases
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Irreducible algebraic sets and discrimination

@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Lie.GeneralLinear.UpperRightBlock.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.LeadingMinor.DiagonalBlocks
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Algebraic raising operators from leading principal minors

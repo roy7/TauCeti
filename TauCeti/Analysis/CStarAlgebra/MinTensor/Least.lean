@@ -14,6 +14,8 @@ import TauCeti.Analysis.CStarAlgebra.Representation.VectorFunctional
 import TauCeti.Analysis.CStarAlgebra.State.Excision
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The minimal norm is the least C*-norm

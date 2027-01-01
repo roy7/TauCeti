@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.Analysis.InnerProductSpace.Dual
-import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.RingTheory.KoszulComplex.Basic
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Data.Set.PowersetCard
 
 /-!
 # Alternating forms on a real inner product space

@@ -19,6 +19,8 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.Polynomial.Monic.RootAdjacent
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Taylor
 
 /-!
 # Taylor rigidity of cyclotomic completions

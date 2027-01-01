@@ -9,6 +9,26 @@ public import TauCeti.Analysis.InnerProductSpace.Variational.Compatibility
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
 import TauCeti.Analysis.Normed.Operator.Coercive
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.InnerProductSpace.Variational.Fredholm
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.Fredholm.SmallPerturbation
+import TauCeti.Analysis.Normed.Operator.Compact.RieszTheory
+import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+import TauCeti.Analysis.Fredholm.Adjoint
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Analysis.InnerProductSpace.Dual
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Examples for the compatibility condition: an ℝ² witness and the coercive case

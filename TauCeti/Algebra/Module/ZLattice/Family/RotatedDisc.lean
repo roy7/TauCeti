@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Order
-public import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.Algebra.Module.Torsion.Snake
 public import TauCeti.Algebra.Module.ZLattice.Family.AffineQuotient
 public import TauCeti.Algebra.Module.ZLattice.Family.Stabilizer
 public import TauCeti.Analysis.Complex.RootsOfUnity.Manifold
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Cyclic affine actions on families of tori over a rotated disc

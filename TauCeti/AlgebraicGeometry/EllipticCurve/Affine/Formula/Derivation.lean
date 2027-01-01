@@ -6,7 +6,8 @@ Authors: Chris Birkbeck, The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Derivation.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Formula
 
 /-!
 # Derivations and the addition law on a Weierstrass curve

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.LinearAlgebra.Dual.BaseChange
 public import Mathlib.LinearAlgebra.Contraction
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # Tensor coordinates for points of a vector group

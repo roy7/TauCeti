@@ -5,9 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
 import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.CriticalPoints
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Localized quadratic heat inequalities

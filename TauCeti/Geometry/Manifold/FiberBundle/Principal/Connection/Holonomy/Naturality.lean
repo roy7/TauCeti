@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Flat
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 
 /-!
 # Naturality of the holonomy representation of a flat connection

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.FieldTheory.GaloisCohomology.TateTwist
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Basic
-public import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
+import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.TensorPower
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
 
 /-!
 # The root contraction `μₙ ⊗ μₙ → μₙ` and its dependence on the root

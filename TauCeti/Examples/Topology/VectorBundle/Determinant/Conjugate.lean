@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Determinant.Conjugate
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Clients of native determinant conjugation

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Algebra.Algebra.Equiv
+import TauCeti.Algebra.Algebra.Equiv
 public import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
 import TauCeti.Algebra.Group.Subgroup.MapMul
 import TauCeti.Algebra.Module.ZMod.CharacterSeparation

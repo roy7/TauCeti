@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Automorphism.Finite
+import TauCeti.FieldTheory.FunctionField.Automorphism.Finite
 public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.BranchPlaces
+import TauCeti.FieldTheory.IntermediateField.Restrict
+import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finiteness of the automorphism group of a hyperelliptic function field

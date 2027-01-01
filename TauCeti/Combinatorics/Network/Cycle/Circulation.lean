@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Decomposition
+import TauCeti.Combinatorics.Network.Decomposition
 public import TauCeti.Combinatorics.Network.Degree
 public import TauCeti.Combinatorics.Network.DirectedCycle
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Algebra.Order.Group.Int
 
 /-!
 # Directed cycles through circulations and balanced arrow families

@@ -16,6 +16,7 @@ import TauCeti.Dynamics.Ergodic.MeasureEntropy.Iterate
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.UpperSemicontinuous
 import TauCeti.Dynamics.TopologicalEntropy.OrbitTracking
 import TauCeti.InformationTheory.PartitionEntropy.Finite
+import TauCeti.MeasureTheory.MeasurableSpace.Sum
 
 /-!
 # Measure entropy of entropy-expansive maps

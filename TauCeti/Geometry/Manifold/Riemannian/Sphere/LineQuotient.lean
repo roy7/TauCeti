@@ -9,10 +9,15 @@ public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Instances.Sphere.LineQuotient
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
-import TauCeti.Geometry.Manifold.Algebra.SMul.IntUnitsReal
+public import TauCeti.Geometry.Manifold.Algebra.SMul.IntUnitsReal
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+public import TauCeti.Geometry.Manifold.Instances.Sphere.IntUnitsAction
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The round metric on the antipodal sphere-line quotient

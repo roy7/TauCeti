@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Components
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Components
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Basic
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.PeakedSection
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ClosedPoint
@@ -14,6 +14,18 @@ import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.SeparablyClosedPoints
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.Data.Fin.Rev
+public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.Blowup
+public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The twist of a line bundle by the branch points on a component of a prestable curve

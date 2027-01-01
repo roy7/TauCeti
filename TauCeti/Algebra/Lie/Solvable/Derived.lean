@@ -7,6 +7,7 @@ module
 
 import TauCeti.Algebra.Lie.Solvable.NilpotentAction
 public import TauCeti.Algebra.Lie.Nilradical
+import Mathlib.Algebra.Lie.Engel
 
 /-!
 # The derived algebra of a solvable Lie algebra

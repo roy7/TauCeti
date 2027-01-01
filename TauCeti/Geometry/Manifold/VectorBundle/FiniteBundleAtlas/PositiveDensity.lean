@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
-public import TauCeti.Geometry.Manifold.ExtChartAt.SelfModel
+import TauCeti.Geometry.Manifold.ExtChartAt.SelfModel
 public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
 
 /-!
 # Positive density measures read in a finite bundle atlas

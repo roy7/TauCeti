@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Brauer.Induction
-public import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
+import TauCeti.RepresentationTheory.Induction.Brauer.Induction
+import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.RepresentationTheory.CharacterTable.CoefficientAction
+public import TauCeti.RepresentationTheory.Induction.Ideal
+public import TauCeti.GroupTheory.Elementary
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Brauer's induction theorem over a field of definition

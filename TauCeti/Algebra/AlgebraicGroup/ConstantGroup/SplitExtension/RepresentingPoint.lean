@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.NormalLift
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.NormalLift
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
 public import TauCeti.CategoryTheory.Monoidal.Functor.RepresentingPoint
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Trivial
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Representation
 
 /-!
 # The representing point of a split extension

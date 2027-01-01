@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Products
-public import TauCeti.CategoryTheory.Monoidal.Limits
+import TauCeti.CategoryTheory.Monoidal.Limits
+public import Mathlib.CategoryTheory.Monoidal.Category
+public import Mathlib.CategoryTheory.Limits.Preserves.Basic
 
 /-!
 # The tensor product of two coproducts

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.AddSubgroup.RationalSpan
-public import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.Algebra.Group.AddSubgroup.RationalSpan
+import TauCeti.Geometry.Convex.Cone.Alternative
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import TauCeti.Data.Matrix.DotProduct
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Algebra.Group.Subgroup.Defs
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # Positive weights orthogonal to integer subgroups

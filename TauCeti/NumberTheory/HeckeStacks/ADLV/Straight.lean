@@ -6,16 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Straight
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Straight
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
-public import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Levi.Fundamental
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.NewtonPoint
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
+public import Mathlib.RingTheory.WittVector.Isocrystal
+import Mathlib.Analysis.Normed.Field.Instances
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # Affine Deligne–Lusztig sets of straight elements for `GL_n`

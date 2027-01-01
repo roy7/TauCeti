@@ -12,6 +12,8 @@ import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Geometry.Manifold.Immersion.Family
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Realizing compactly supported fields by variations of immersions

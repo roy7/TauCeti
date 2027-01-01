@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Tangent
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Pure
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.Equivariance
 import TauCeti.LinearAlgebra.End.MonodromyFiltration.Sl2
 import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Sl2Triple
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight element of a pure parameter

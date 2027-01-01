@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.ComplexLineCone
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Mass control of approximately positive fields by a taming form

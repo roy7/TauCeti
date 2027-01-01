@@ -9,10 +9,12 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import TauCeti.LinearAlgebra.Projectivization.Forms
 public import TauCeti.NumberTheory.Height.Class
 public import TauCeti.NumberTheory.Height.GeneralizedGlobalField.NormalizedHeight
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Projective.Nullstellensatz
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Projective.Nullstellensatz
 import TauCeti.FieldTheory.IntermediateField.Algebraic
 import TauCeti.NumberTheory.Height.GeneralizedGlobalField.CoordinateChange
 import TauCeti.NumberTheory.Height.Monomials
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import Mathlib.RingTheory.Nullstellensatz
 
 /-!
 # Normalized heights under projective forms

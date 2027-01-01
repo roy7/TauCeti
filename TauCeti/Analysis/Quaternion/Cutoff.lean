@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
-public import TauCeti.Analysis.Quaternion.Integral
+import TauCeti.Analysis.Quaternion.Integral
 public import TauCeti.Analysis.Quaternion.Kernel
 
 /-!

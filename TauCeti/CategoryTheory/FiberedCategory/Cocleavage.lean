@@ -9,6 +9,8 @@ public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 public import TauCeti.CategoryTheory.FiberedCategory.Cleavage
 public import TauCeti.CategoryTheory.FiberedCategory.Opposite
+public import TauCeti.CategoryTheory.FiberedCategory.Fiber
+import Mathlib.Tactic.SetLike
 
 /-!
 # Cocleavages and pushforward functors between fibres

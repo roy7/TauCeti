@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.LinearAlgebra.Submodule.Quotient
 
 /-!
 # Kernel-modulo-image models of homology

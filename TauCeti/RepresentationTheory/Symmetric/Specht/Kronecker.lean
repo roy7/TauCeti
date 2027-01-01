@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 public import TauCeti.RepresentationTheory.LinearCharacter.Tensor
 public import TauCeti.RepresentationTheory.Symmetric.Specht.SignTranspose
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Transposing the factors of a Kronecker product of Specht modules

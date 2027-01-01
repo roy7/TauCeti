@@ -12,6 +12,7 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
 import TauCeti.Algebra.Algebra.Hom.Ker
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Character
+import Mathlib.Analysis.Calculus.DSlope
 
 /-!
 # Point-vanishing and non-evaluation maximal ideals of global holomorphic functions

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Complex.Circle.LinearIsometry
 public import TauCeti.MeasureTheory.Group.Circle
 import TauCeti.Analysis.Complex.LinearIsometryGroup
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
 
 /-!
 # Isometries of the plane preserve arclength on directions

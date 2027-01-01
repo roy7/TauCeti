@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.Sign
 public import TauCeti.AlgebraicGeometry.Shtuka.TwoLeg.BaseChange
 import TauCeti.CategoryTheory.Functor.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Two-leg shtukas as global shtukas

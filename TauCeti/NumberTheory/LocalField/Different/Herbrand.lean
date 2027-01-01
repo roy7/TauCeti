@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Hilbert
-public import TauCeti.NumberTheory.LocalField.Different.Trace
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
+import TauCeti.NumberTheory.LocalField.Different.Trace
 public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
 import TauCeti.NumberTheory.LocalField.Herbrand.Bounds
+public import TauCeti.NumberTheory.LocalField.Different.Basic
 
 /-!
 # The trace below the Herbrand shift

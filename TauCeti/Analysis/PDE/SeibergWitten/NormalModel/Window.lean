@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.UniformInverse
-public import TauCeti.Analysis.PDE.Vortex.Divisor.Smooth
+import TauCeti.Analysis.PDE.Vortex.Divisor.Smooth
+public import TauCeti.Analysis.PDE.Vortex.Divisor.Family
 
 /-!
 # The frozen normal model over a window of divisors

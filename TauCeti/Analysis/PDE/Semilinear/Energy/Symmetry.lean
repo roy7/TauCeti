@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.Semilinear.Energy.Basic
 public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Symmetry
+import TauCeti.MeasureTheory.Function.Lp.Star
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Invariance of the energy under the symmetries of `\dot H^1`

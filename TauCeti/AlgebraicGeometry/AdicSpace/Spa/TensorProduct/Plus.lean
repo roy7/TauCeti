@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
-public import TauCeti.RingTheory.Huber.TensorProduct.Plus
+import TauCeti.RingTheory.Huber.TensorProduct.Plus
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Changing plus rings in completed tensor spectra

@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.Algebra.Lie.Coadjoint
-public import TauCeti.Algebra.Lie.InvariantForm.Basic
+import TauCeti.Algebra.Lie.InvariantForm.Basic
 
 /-!
 # Root planes and the coadjoint orbit through a torus element

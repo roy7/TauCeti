@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.GroupTheory.Coxeter.Geometric.Sign
-public import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Geometric.Sign
+import TauCeti.GroupTheory.Coxeter.Restriction
+public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+public import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # Transport of the geometric representation along maps of index types

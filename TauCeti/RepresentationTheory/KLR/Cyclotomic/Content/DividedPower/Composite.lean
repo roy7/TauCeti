@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Composite
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Divided-power decomposition of the `m`-fold composite of `Eᵢ`

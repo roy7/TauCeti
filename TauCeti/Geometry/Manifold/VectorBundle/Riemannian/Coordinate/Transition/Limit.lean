@@ -5,13 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Limit
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Limit
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Bilinear.Convergence
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Coordinate metric compatibility under smooth transition limits

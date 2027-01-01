@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Haar.Grid.Average
-public import TauCeti.Analysis.Fourier.Haar.HilbertBound
+import TauCeti.Analysis.Fourier.Haar.HilbertBound
 import TauCeti.Analysis.SpecificLimits.ZPow
+import TauCeti.Analysis.Fourier.Haar.PointwiseTruncation
+public import TauCeti.Analysis.Fourier.Haar.Petermichl
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Geometric
+import TauCeti.Analysis.Convolution.LogarithmicScale
 
 /-!
 # Logarithmic random-grid representations of Haar convolution averages

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Strip.Operator
-public import TauCeti.Analysis.Sobolev.Strip.Rellich
+import TauCeti.Analysis.Sobolev.Strip.Operator
+import TauCeti.Analysis.Sobolev.Strip.Rellich
+public import TauCeti.Analysis.Sobolev.Strip.Basic
+public import TauCeti.Analysis.Sobolev.JetOperator
 
 /-!
 # Peetre's argument for first-order operators on the strip with boundary conditions

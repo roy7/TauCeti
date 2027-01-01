@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.Basic
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.Exact
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.Exact
 import TauCeti.AlgebraicGeometry.Modules.Derived.Locality
 public import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Pullback

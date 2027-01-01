@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
 public import Mathlib.Analysis.Normed.Lp.PiLp
 public import TauCeti.Analysis.CStarAlgebra.Matrix.Schatten
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale

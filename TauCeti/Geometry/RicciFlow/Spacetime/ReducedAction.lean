@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.RicciFlow.Spacetime.Product.Basic
 public import TauCeti.Geometry.RicciFlow.ReducedAction.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Curve.Prod
 
 /-!
 # Reduced action on an ordinary product spacetime

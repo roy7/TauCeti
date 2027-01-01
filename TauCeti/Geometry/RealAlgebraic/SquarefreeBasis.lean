@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Basic
+import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Basic
 public import TauCeti.Geometry.RealAlgebraic.SignInvariant
 import TauCeti.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.MvPolynomial.Nilpotent
 import Mathlib.Basic.Sign.Basic
+public import TauCeti.RingTheory.Polynomial.SquarefreeBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Reconstructing signs from a squarefree basis

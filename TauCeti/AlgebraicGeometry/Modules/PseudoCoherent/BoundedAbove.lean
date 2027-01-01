@@ -12,6 +12,8 @@ import TauCeti.Algebra.Homology.ModuleCat.FiniteFreeResolution.LocalizationSpan
 import TauCeti.Algebra.Homology.ModuleCat.PseudoCoherent
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
 import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
+import TauCeti.AlgebraicGeometry.Cohomology.Basic
 
 /-!
 # Pseudo-coherence of bounded above affine complexes

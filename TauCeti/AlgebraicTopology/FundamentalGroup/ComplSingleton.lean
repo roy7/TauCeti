@@ -8,12 +8,15 @@ module
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import Mathlib.LinearAlgebra.Dimension.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 import TauCeti.Geometry.Manifold.Connected
 import TauCeti.GroupTheory.Coprod.Basic
 import TauCeti.Topology.Closure
 import TauCeti.Topology.OpenPartialHomeomorph.SimplyConnected
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Deleting a point from a manifold of dimension at least three

@@ -5,10 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Prod
 public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator.Rescale
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Prod.Complete
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Completeness and nonnegative curvature of shrinking cylinder slices

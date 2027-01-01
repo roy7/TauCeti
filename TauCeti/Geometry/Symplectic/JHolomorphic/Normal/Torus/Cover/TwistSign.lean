@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwoPowerCover
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwoPowerCover
 import Mathlib.Data.Nat.Factorization.Basic
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.OddDegree
 import TauCeti.GroupTheory.Index.DvdPow
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
+public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Cover
+import TauCeti.GroupTheory.Index.DomRestrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The twisted determinant signs of the covers of a torus of every finite degree

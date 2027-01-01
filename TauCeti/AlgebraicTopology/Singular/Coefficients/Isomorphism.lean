@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.Bockstein
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
+import TauCeti.AlgebraicTopology.Singular.Coefficients.Bockstein
+import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
 public import Mathlib.Algebra.CharP.Defs
 public import Mathlib.Data.Nat.Prime.Defs
 public import Mathlib.RingTheory.Localization.FractionRing
@@ -26,6 +26,15 @@ import TauCeti.Algebra.Module.Torsion.Domain
 import TauCeti.AlgebraicTopology.Singular.Coefficients.FlatBaseChange
 import TauCeti.AlgebraicTopology.Singular.Coefficients.RestrictScalars
 import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.QuotSMulTop
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Isomorphisms on homology and change of coefficients

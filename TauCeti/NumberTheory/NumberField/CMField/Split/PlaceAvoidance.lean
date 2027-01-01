@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.PrimeDensity
 import TauCeti.NumberTheory.NumberField.CMField.Split.ImaginaryQuadratic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Split places outside a finite set

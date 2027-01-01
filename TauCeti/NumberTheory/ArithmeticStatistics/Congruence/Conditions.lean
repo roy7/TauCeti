@@ -17,6 +17,7 @@ import Mathlib.RingTheory.MvPolynomial.Tower
 import Mathlib.Topology.Metrizable.Basic
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.NumberTheory.EulerProduct.Zeta
+import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # Congruence conditions on coefficient lattices

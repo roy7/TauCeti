@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.HodgeTensor
-public import TauCeti.Geometry.Hodge.MumfordTate.Reductive
+import TauCeti.Geometry.Hodge.MumfordTate.Reductive
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Basic
+import TauCeti.Geometry.Hodge.MumfordTate.Stabilizer
+import TauCeti.Geometry.Hodge.MumfordTate.HodgeComponent
+public import TauCeti.Geometry.Hodge.MumfordTate.Basic
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Fixed
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Mumford–Tate group of a polarizable Hodge structure fixes its Hodge tensors

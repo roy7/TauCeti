@@ -11,10 +11,11 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.OpenImmersion
 public import Mathlib.AlgebraicGeometry.Fiber
 public import Mathlib.AlgebraicGeometry.FunctionField
-public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
-public import TauCeti.CategoryTheory.Comma.Over.Aut
-public import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.CategoryTheory.Comma.Over.Aut
+import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Generic and special fibres

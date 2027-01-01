@@ -8,8 +8,8 @@ module
 public import Mathlib.NumberTheory.NumberField.AdeleRing
 public import Mathlib.Topology.Algebra.IsOpenUnits
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.InfinitePlace
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
-public import TauCeti.Topology.Homeomorph.Pi
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.Topology.Homeomorph.Pi
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
 

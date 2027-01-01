@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.NegativePlane
+import TauCeti.LinearAlgebra.CliffordAlgebra.NegativePlane
 
 import TauCeti.Algebra.CentralSimple.Quaternion
 import TauCeti.LinearAlgebra.Matrix.TensorProduct
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 
 /-!
 # Eight-step periodicity for real Clifford algebras

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Gram.Basic
+import TauCeti.LinearAlgebra.Matrix.Gram.Basic
 import Mathlib.LinearAlgebra.Matrix.Nonsingular
 import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 import TauCeti.LinearAlgebra.Matrix.Determinant.AddSmulOne
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Positivity of Gram determinants

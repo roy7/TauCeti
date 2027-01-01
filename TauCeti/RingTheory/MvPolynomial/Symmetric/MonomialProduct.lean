@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The product rule for the monomial symmetric polynomials

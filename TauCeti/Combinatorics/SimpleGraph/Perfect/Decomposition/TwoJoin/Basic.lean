@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Subgraph
 import TauCeti.Combinatorics.SimpleGraph.Walk.Maps
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
 
 /-!
 # Paths and blocks of a 2-join

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
+import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.Metrizable
+public import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # Relative primitives

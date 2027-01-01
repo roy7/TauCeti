@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # The second cohomology of the deformation complex

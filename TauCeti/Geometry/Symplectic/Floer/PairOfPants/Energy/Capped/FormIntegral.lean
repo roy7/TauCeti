@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Neck
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Neck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder
 import TauCeti.Geometry.Symplectic.Floer.Compactness.FormIntegral
 import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.FormIntegral
@@ -16,6 +16,14 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Plane.FormIntegral
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Topology.Instances.Real.Periodic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Plane
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Integrals of closed two-forms along the comparison family

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.CentralLimitTheorem.Lindeberg
+import TauCeti.Probability.CentralLimitTheorem.Lindeberg
 public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # The central limit theorem for Poisson-binomial laws

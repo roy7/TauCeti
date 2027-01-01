@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.GlobalDimension
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Dimension
+import TauCeti.Algebra.Module.ProjectiveCover.GlobalDimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Dimension
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Dimension
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.GlobalDimension
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+public import TauCeti.RingTheory.GlobalDimension
+import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 
 /-!
 # Global dimension of a quasihereditary ring

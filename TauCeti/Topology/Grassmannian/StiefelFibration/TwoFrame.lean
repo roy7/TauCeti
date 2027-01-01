@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.Antipodal
-public import TauCeti.Topology.Grassmannian.StiefelFibration.Exact
-public import TauCeti.Topology.Grassmannian.StiefelFibration.ForgetLast
+import TauCeti.AlgebraicTopology.Sphere.Antipodal
+import TauCeti.Topology.Grassmannian.StiefelFibration.Exact
+import TauCeti.Topology.Grassmannian.StiefelFibration.ForgetLast
 import Mathlib.Data.ZMod.QuotientGroup
 import TauCeti.Analysis.InnerProductSpace.Sphere.Trigonometric
+public import TauCeti.Topology.Grassmannian.ForgetLast
+public import TauCeti.Topology.Grassmannian.FrameQuotient
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
 
 /-!
 # The two-frame Stiefel manifolds of odd-dimensional spaces

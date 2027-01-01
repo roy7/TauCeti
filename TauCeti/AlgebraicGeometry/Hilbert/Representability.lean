@@ -5,7 +5,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.OpenImmersion
+import TauCeti.AlgebraicGeometry.Hilbert.OpenImmersion
 
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Hilbert.Affine.Representability
@@ -13,6 +13,11 @@ import TauCeti.AlgebraicGeometry.Hilbert.Sheaf
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.AlgebraicGeometry.Sites.Big.OpenRepresentability
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Representability of Hilbert functors by affine charts

@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Final.Nerve
+import TauCeti.AlgebraicTopology.Quasicategory.Final.Nerve
 public import TauCeti.AlgebraicTopology.Quasicategory.Final.TrivialFibrationCancellation
-public import TauCeti.AlgebraicTopology.SimplexCategory.JoinVertex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Prod
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.ULift
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplexCategory.JoinVertex
+import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Prod
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.ULift
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.WeaklyContractible
 
 /-!
 # Sifted quasicategories

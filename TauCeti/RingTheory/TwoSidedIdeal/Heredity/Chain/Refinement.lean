@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Basic
-public import TauCeti.RingTheory.TwoSidedIdeal.LeftPerfect
+import TauCeti.RingTheory.TwoSidedIdeal.LeftPerfect
+public import TauCeti.RingTheory.TwoSidedIdeal.Idempotent
+public import TauCeti.RingTheory.Jacobson.LeftPerfect
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # Refining chains of idempotent ideals to heredity chains

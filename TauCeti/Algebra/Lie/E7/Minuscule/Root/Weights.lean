@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
 public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Differential
-public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Support
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Support
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 
 /-!
 # Adjoint weights of the numbered E₇ root differentials

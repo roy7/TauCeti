@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.FormalSupport
 
 import TauCeti.CategoryTheory.ObjectProperty.Extensions
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Coherent modules with formal support

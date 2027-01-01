@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Basic
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Algebra.ArraySymmetry
 import TauCeti.Algebra.Order.BigOperators.Group.Finset

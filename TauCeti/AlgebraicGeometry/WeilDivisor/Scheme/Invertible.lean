@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.Regular
+import TauCeti.AlgebraicGeometry.Scheme.Regular
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The sheaf of a principal Weil divisor is a line bundle

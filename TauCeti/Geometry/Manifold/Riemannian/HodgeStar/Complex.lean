@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Complexification
 public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.HermitianValued
+import TauCeti.Topology.Algebra.Module.Alternating.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 
 /-!
 # The complex-linear and conjugate Hodge stars of complex-valued forms

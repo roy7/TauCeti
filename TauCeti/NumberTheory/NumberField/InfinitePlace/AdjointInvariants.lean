@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.RepresentationTheory.OfGL.Involution
+import TauCeti.RepresentationTheory.OfGL.Involution
 
 import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+public import TauCeti.RepresentationTheory.OfGL
+public import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The archimedean adjoint dimensions of a Galois representation

@@ -7,11 +7,20 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.RingTheory.Henselization.ValuedField
-public import TauCeti.RingTheory.Valuation.PValuation.Characterization
+import TauCeti.RingTheory.Valuation.PValuation.Characterization
 public import TauCeti.RingTheory.Valuation.PValuation.PadicallyClosed
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.RingTheory.Valuation.PValuation.Henselization
 import TauCeti.RingTheory.Valuation.PValuation.SameRank
+import TauCeti.RingTheory.Valuation.PValuation.CoarseValueGroup
+import TauCeti.RingTheory.Valuation.PValuation.Core
+public import TauCeti.RingTheory.Valuation.Away
+import TauCeti.RingTheory.Henselization.Local
+public import TauCeti.Algebra.Order.Group.Presburger
+import TauCeti.RingTheory.Etale.IndEtale
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Existence and uniqueness of p-adic closures

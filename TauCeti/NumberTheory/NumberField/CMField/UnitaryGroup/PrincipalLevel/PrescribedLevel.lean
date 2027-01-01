@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Support
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Support
 
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 
 /-!
 # Principal levels with prescribed prime divisors inside an open subgroup

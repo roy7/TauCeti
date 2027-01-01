@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
 
 import TauCeti.Data.Matrix.Block
+public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
 
 /-!
 # Elementary conjugacy of equivalent idempotents

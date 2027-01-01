@@ -10,6 +10,7 @@ import Mathlib.Analysis.Complex.TaylorSeries
 import TauCeti.Analysis.Calculus.IteratedDeriv.Leibniz
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Wronskian
+import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.WeberEquation
 
 /-!
 # Maclaurin series of the solutions of the oscillatory Weber equation

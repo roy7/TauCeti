@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.CentralAugmentation
+import TauCeti.Algebra.Lie.UniversalEnveloping.CentralAugmentation
 public import TauCeti.Algebra.Lie.OfAssociative
 import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Adjoint-nilpotent elements in central-augmentation quotients

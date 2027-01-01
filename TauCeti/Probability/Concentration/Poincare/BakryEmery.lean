@@ -17,6 +17,11 @@ import TauCeti.MeasureTheory.Integral.PrekopaLeindler.UniformConvex
 import TauCeti.Probability.Concentration.Poincare.CompactSupport
 import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Topology.Order.OrderClosed
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # The Bakry–Émery logarithmic Sobolev inequality

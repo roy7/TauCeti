@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Limits
 public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Basic
 public import TauCeti.Algebra.Algebra.Prod
-public import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Algebra.MvPolynomial.Lift
 import Mathlib.Data.Set.Card
 
 /-!

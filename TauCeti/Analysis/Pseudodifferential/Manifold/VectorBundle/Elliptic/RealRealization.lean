@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Regularity
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Real
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernel, cokernel and determinant line of the real realization of a real elliptic operator

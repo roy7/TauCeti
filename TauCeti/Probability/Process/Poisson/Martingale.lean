@@ -11,6 +11,8 @@ import Mathlib.Probability.ConditionalExpectation
 import TauCeti.Probability.Distributions.Poisson.Basic
 import TauCeti.Probability.Martingale.ContinuousStopping
 import TauCeti.Probability.Martingale.SecondMoment
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Process.Stopping
 
 /-!
 # Compensated Poisson martingales

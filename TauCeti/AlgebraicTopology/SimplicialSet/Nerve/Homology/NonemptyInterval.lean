@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 public import TauCeti.Order.Interval.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Homotopy
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.TheoremA
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # The homology of the poset of closed intervals

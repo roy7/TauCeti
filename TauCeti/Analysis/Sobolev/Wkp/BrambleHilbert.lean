@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Seminorm
-public import TauCeti.Analysis.Sobolev.Wkp.Remainder
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Seminorm
+import TauCeti.Analysis.Sobolev.Wkp.Remainder
 import TauCeti.Analysis.Convex.Star
+public import TauCeti.Analysis.Sobolev.Wkp.AveragedTaylor
+import TauCeti.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # The Bramble–Hilbert lemma

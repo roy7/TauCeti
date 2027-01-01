@@ -7,9 +7,13 @@ module
 
 public import TauCeti.ModelTheory.AutGroup
 public import TauCeti.ModelTheory.RelationalConfiguration.Relabel
-public import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
 public import Mathlib.GroupTheory.GroupAction.Blocks
 import TauCeti.GroupTheory.GroupAction.Orbit.Invariant
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Isomorphism of relational configurations

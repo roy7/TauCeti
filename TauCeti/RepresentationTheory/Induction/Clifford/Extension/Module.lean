@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Multiplicity
 public import TauCeti.Algebra.CrossedProduct.Noncommutative.Module
 public import TauCeti.CategoryTheory.Linear.Endomorphism
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Crossed-product modules on Clifford multiplicity spaces

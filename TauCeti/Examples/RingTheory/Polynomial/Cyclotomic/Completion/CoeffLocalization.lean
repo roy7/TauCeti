@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.CoeffLocalization
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.CoeffLocalization
 import TauCeti.RingTheory.Localization.Int
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Checks for localizing the coefficients of a cyclotomic completion

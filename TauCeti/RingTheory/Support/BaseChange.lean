@@ -5,11 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Torsion
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
-public import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.FittingIdeal.Determinant
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.Ideal.Colon
+public import Mathlib.RingTheory.Support
+public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 
 /-!
 # Supports and annihilators of modules after scalar extension

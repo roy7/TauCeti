@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Gap
+import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Gap
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Signature
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Fin.PrefixCount
 import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Rank
+public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Centers
 
 /-!
 # Doubled parameters of the theta-lift grids

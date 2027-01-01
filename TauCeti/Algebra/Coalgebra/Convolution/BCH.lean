@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Convolution.Ideal
+import TauCeti.Algebra.Coalgebra.Convolution.Ideal
 public import TauCeti.Algebra.Lie.BCHGroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Baker–Campbell–Hausdorff formula in a convolution algebra

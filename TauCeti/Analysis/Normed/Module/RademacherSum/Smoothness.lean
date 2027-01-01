@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
 import Mathlib.Algebra.Group.Units.Equiv
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 
 /-!
 # Rademacher sums in smooth spaces

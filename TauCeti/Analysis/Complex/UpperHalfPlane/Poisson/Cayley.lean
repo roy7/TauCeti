@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
 public import Mathlib.MeasureTheory.Integral.CircleAverage
 public import TauCeti.MeasureTheory.Group.Circle
@@ -13,6 +13,9 @@ import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Probability.Distributions.Cauchy.CayleyAngle
+import TauCeti.MeasureTheory.Measure.CayleyAngle
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Poisson integral at `i` as a circle average

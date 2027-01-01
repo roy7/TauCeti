@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Product
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Product
+public import Mathlib.Data.ZMod.Basic
 
 /-!
 # Examples of batched stage-2 detection

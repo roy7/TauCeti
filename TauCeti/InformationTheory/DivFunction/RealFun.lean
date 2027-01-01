@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Convex.Deriv
 import TauCeti.Topology.Instances.ENNReal.DenseRange
 import TauCeti.Topology.Order.NeighborhoodBasis
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The real function of a divergence function and its supporting lines

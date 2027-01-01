@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.MarkovChain.Product.Coordinate.Kernel
 import TauCeti.Probability.Concentration.EfronStein
+import TauCeti.Probability.Moments.Variance
 
 /-!
 # The spectral gap of a coordinate-update chain

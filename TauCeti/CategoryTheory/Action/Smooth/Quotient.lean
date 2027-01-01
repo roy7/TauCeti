@@ -7,6 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.Sites.DenseSubsite.Basic
 public import TauCeti.CategoryTheory.Action.Smooth.Site
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Detecting sheaf isomorphisms on transitive smooth sets

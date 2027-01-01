@@ -8,7 +8,7 @@ module
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 public import TauCeti.Topology.VectorBundle.SpinStructure.CliffordModule
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Sign
-public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Topology.VectorBundle.TensorProduct.Basic
 import TauCeti.Topology.VectorBundle.Associated.Extension
 import TauCeti.Topology.VectorBundle.Associated.Tensor
 

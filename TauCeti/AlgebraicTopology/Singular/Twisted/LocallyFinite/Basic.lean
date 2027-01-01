@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Coeff
 public import Mathlib.Topology.Compactness.LocallyFinite
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.LocallyFinite.Basic
+import TauCeti.Topology.LocallyFinite.Basic
 
 /-!
 # Locally finite singular chains and Borel–Moore homology

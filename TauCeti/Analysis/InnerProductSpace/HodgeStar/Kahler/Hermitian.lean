@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.ComplexStructure
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.ComplexStructure
 import TauCeti.Analysis.Normed.Module.Basic
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hermitian part of a two-form and its extreme eigenvalues in dimension four

@@ -11,6 +11,9 @@ import TauCeti.Topology.Connected.CompletelyMetrizable
 import TauCeti.Topology.JordanCurve.Separation
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
 import TauCeti.Topology.UnitInterval.PathConnected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Topology.Connected.LocallyPathConnected
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Dendrites

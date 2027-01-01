@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Wishart.Basic
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.GramCone
-public import TauCeti.MeasureTheory.Measure.Support
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.GramCone
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Dirac
 public import TauCeti.Analysis.Matrix.CovariancePseudoInverse
 import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Analysis.Matrix.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # Exact supports of Gaussian-Gram Wishart laws

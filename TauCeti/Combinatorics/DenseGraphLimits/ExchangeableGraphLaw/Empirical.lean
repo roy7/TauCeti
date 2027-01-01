@@ -6,10 +6,11 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Mixture
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Unbiased
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.HomDensity
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Unbiased
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.HomDensity
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Empirical mixing measures of an exchangeable graph law

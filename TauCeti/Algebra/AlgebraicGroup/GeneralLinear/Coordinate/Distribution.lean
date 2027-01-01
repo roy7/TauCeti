@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Distribution.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
-public import TauCeti.RingTheory.MvPolynomial.SamuelJet.Basis
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
+import TauCeti.RingTheory.MvPolynomial.SamuelJet.Basis
 import TauCeti.RingTheory.Etale.AugmentedQuotient
 import TauCeti.RingTheory.Etale.Coordinates
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+public import TauCeti.Data.Finsupp.Weight
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Identity jets and finite-order distributions of the general linear group

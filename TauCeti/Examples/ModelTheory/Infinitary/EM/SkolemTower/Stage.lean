@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.EM.SkolemTower.Stage
-public import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.Order
+public import Mathlib.ModelTheory.Order
 
 /-!
 # Regression examples: the finite stages of the Skolem tower

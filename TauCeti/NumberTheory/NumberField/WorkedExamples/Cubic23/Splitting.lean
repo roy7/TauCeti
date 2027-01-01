@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
-public import TauCeti.NumberTheory.NumberField.Ideal.KummerDedekind
-public import TauCeti.NumberTheory.NumberField.Frobenius.CycleType
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
+import TauCeti.NumberTheory.NumberField.Ideal.KummerDedekind
+import TauCeti.NumberTheory.NumberField.Frobenius.CycleType
 import Mathlib.NumberTheory.NumberField.Discriminant.Different
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.FinCases
@@ -15,6 +15,15 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Polynomial.SpecificDegree
 import TauCeti.FieldTheory.GaloisGroups.FactorDegrees
 import TauCeti.NumberTheory.NumberField.Index.Exponent
+public import TauCeti.RingTheory.Polynomial.FactorDegrees
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import TauCeti.GroupTheory.Perm.Partition
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
+public import Mathlib.RingTheory.Ideal.Int
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Splitting of small primes in the cubic field of discriminant −23

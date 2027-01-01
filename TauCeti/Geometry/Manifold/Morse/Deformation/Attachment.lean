@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
-public import TauCeti.Geometry.Manifold.Morse.Deformation
-public import TauCeti.Topology.Homotopy.Extension.Pushout
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Topology.Homotopy.Extension.Pushout
 import TauCeti.Topology.Homotopy.DeformationRetract
+public import TauCeti.Topology.Homotopy.Extension.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.FiniteLimits
 
 /-!
 # Moving an attachment across regular collars

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Deviation
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Graded
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Graded
 import TauCeti.Topology.Algebra.Group.Profinite.Hopfian
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
 
 /-!
 # Basis modifications of a free pro-`p` group and the maps `δ`

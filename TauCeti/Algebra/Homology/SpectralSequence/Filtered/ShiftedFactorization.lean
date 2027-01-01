@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 

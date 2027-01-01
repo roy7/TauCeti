@@ -7,6 +7,8 @@ module
 
 import Mathlib.GroupTheory.Perm.Support.Basic
 public import TauCeti.KnotTheory.Grid.Differential.Square.Disjoint
+import TauCeti.KnotTheory.Grid.Differential.Square.Backtracking
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
 
 /-!
 # Side-column overlap in two-step rectangle decompositions

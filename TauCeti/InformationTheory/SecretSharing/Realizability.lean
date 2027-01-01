@@ -5,9 +5,10 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.InformationTheory.SecretSharing.UnionInter
+import TauCeti.InformationTheory.SecretSharing.UnionInter
 import Mathlib.Algebra.Group.Fin.Basic
 import Mathlib.Order.UpperLower.Closure
+public import TauCeti.InformationTheory.SecretSharing
 
 /-!
 # Realizable access structures

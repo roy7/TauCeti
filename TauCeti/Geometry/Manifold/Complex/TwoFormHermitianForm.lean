@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Hermitian form of a real two-form on a complex manifold

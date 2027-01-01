@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Lift
+import TauCeti.Algebra.Lie.BaseChange.Lift
 public import TauCeti.Algebra.Lie.Unitary.Form
 import TauCeti.LinearAlgebra.Complex.RealForm
 

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Types.Filtered
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Sections of filtered colimits of sheaves

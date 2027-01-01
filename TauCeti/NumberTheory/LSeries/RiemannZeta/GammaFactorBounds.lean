@@ -5,7 +5,8 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.SectorialDigamma
+import TauCeti.Analysis.SpecialFunctions.Gamma.SectorialDigamma
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 
 /-!
 # Bounds for the Riemann zeta gamma factor

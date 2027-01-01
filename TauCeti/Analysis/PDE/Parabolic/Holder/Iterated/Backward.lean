@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Operator
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeReversal
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeReversal
 import Mathlib.Analysis.Normed.Operator.Prod
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The backward parabolic operator at every order

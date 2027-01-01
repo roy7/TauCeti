@@ -5,9 +5,11 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.LoopBracket
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.LoopBracket
 import TauCeti.Algebra.Vertex.Borcherds.Basic
 public import Mathlib.Algebra.Module.Rat
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The vector commutator on mode generators

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.WittenLaplacian
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.CompactResolvent
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.CompactResolvent
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Basic
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Regularity
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # Elliptic regularity and compact resolvent of the Witten Laplacian on `L²` forms

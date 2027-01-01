@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.BaseChange
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.BaseChange
 public import TauCeti.Algebra.Homology.ModuleCat.Perfect.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.ChangeOfRings
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+public import Mathlib.CategoryTheory.Functor.Derived.LeftDerived
 
 /-!
 # Base change of perfect complexes

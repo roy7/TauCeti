@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Projection.Lazard.Basic
-public import TauCeti.RingTheory.MvPolynomial.Discriminant.Lazard
+import TauCeti.RingTheory.MvPolynomial.Discriminant.Lazard
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Lazard projection conditions for products

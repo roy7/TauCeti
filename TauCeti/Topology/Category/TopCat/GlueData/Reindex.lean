@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Category.TopCat.GlueData.Map
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Subfamilies of open gluing data

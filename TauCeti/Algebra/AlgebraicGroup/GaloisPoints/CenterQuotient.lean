@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Center.Commutative
 public import TauCeti.Algebra.AlgebraicGroup.Center.RepresentableQuotient
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Quotient
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The quotient by the center on points and on nonabelian `H¹`

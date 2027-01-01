@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.RatFunc.Basic
 public import Mathlib.RingTheory.PowerSeries.Trunc
-public import TauCeti.LinearAlgebra.Matrix.Hankel
+import TauCeti.LinearAlgebra.Matrix.Hankel
 public import TauCeti.RingTheory.PowerSeries.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.Polynomial.Basic

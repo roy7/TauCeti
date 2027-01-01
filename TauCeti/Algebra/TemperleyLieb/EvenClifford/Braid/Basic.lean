@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.EvenClifford.Quotient
-public import TauCeti.KnotTheory.TemperleyLieb
+import TauCeti.KnotTheory.TemperleyLieb
 
 import TauCeti.Analysis.Complex.Sqrt
+public import TauCeti.Algebra.TemperleyLieb.JonesDelta
+public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Braid units in the even Clifford model at `δ = √2`

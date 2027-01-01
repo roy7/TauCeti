@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
+import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.Data.ENNReal.Inv
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddHaar
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+public import TauCeti.Analysis.FunctionalSpaces.SobolevInequality
 
 /-!
 # The embedding `H¹(E, F) → L⁴(E, F)` in dimensions two to four

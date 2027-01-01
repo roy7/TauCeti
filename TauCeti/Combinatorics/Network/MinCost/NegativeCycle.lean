@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Decomposition
+import TauCeti.Combinatorics.Network.Decomposition
 public import TauCeti.Combinatorics.Network.MinCost.Basic
 
 /-!

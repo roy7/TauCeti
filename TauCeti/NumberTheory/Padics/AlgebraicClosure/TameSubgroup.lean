@@ -13,6 +13,7 @@ import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.Data.Nat.GCD
 import TauCeti.GroupTheory.OrderOfElement.Cauchy
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.RootsOfUnity
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The tame subgroup of `Gal(PadicAlgCl p / ℚ_[p])`

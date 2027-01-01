@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
-public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.PrimeWindow
+import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.PrimeWindow
 import TauCeti.Analysis.SpecialFunctions.LogIntegral.Rpow
 import TauCeti.NumberTheory.Chebyshev.PrimeCountAP.Window
 import TauCeti.NumberTheory.Chebyshev.RefinedProgressions
 import TauCeti.NumberTheory.MulChar.Real
+public import TauCeti.NumberTheory.Chebyshev.ResidueClass
+public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.Char
 
 /-!
 # Relative cancellation of Jacobi sums on prime windows

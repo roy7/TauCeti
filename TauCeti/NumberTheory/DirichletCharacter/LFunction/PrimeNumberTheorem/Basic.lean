@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 import TauCeti.Analysis.Calculus.LogDeriv
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.ZeroFreeRegion
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Remainder
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.VonMangoldt
 import TauCeti.NumberTheory.LSeries.SmoothedSum.ZeroFreeRegion
+public import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The prime number theorem for a fixed Dirichlet character

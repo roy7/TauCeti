@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.SecondCohomology
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.FirstChernClass
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.SecondCohomology
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.FirstChernClass
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.EulerClass
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical class of a symplectic suspension

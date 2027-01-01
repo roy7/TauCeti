@@ -14,6 +14,7 @@ import TauCeti.Analysis.Normed.Module.DoubleDual
 import TauCeti.Analysis.Normed.Module.Dual.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Functoriality
 import TauCeti.Topology.MetricSpace.SimultaneousApproximation
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Goldstine's theorem and norm approximation from the bidual

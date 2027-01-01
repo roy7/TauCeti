@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Coaction
-public import TauCeti.GroupTheory.CrossedCocycle.Functor
+import TauCeti.GroupTheory.CrossedCocycle.Functor
 
 /-!
 # Inflation of invariant functions on crossed cocycles

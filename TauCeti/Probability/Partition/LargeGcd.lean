@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Partition.Anatomy
-public import TauCeti.Probability.Partition.Law
+import TauCeti.Probability.Partition.Law
 import TauCeti.Analysis.PSeries
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.NumberTheory.Harmonic.Bounds
+public import TauCeti.MeasureTheory.MeasurableSpace.Partition
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # Large common divisors of two small parts

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Section
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Section
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.VectorExtension
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SectionProduct
 
 /-!
 # A vector extension is a twisted product

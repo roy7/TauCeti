@@ -8,11 +8,16 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Scheme
 public import TauCeti.Algebra.CharP.Frobenius.Bialgebra
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.SpecialIsogeny
-public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Dominant
+import TauCeti.Algebra.AlgebraicGroup.Isogeny.Dominant
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
 import TauCeti.RingTheory.RingHom.Power
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The exceptional endomorphism of the symplectic group scheme

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.RingTheory.Polynomial.DegreeLT
 import TauCeti.RingTheory.Polynomial.Resultant.Product
 import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
 import TauCeti.Algebra.BigOperators.Finset.Pairs
+public import TauCeti.RingTheory.Polynomial.RootEnumeration
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # The discriminant of a binary form of fixed degree

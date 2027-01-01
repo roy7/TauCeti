@@ -15,6 +15,8 @@ import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Frontier
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Filling in the bounded complementary components of a set

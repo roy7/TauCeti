@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
-public import TauCeti.Analysis.Matrix.PosSemidef.Basic
-public import TauCeti.Analysis.Matrix.PosSemidef.Determinant
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 
 /-!
 # The overlapping-family Gram determinant inequality

@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.Logarithm.Rescale
 public import TauCeti.RingTheory.FormalGroup.TopNilpotentPoint.Ideal
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The integral logarithm on ideal points

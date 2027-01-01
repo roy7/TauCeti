@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Algebra.Functoriality
+import TauCeti.AlgebraicGeometry.Modules.Algebra.Functoriality
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.DirectSum
+public import TauCeti.AlgebraicGeometry.Modules.Algebra.RegularFunctions
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Scaling the extension of a module map to the symmetric algebra

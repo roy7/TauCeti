@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.FiniteChange
-public import TauCeti.Combinatorics.Tiling.Lozenge.Flip
-public import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
+import TauCeti.Combinatorics.Tiling.Lozenge.FiniteChange
+import TauCeti.Combinatorics.Tiling.Lozenge.Flip
+import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
+public import TauCeti.Combinatorics.Tiling.Lozenge.Lattice
 
 /-!
 # Checks: finite changes preserve lozenge counts

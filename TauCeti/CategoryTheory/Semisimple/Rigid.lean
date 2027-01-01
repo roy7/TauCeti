@@ -11,6 +11,8 @@ public import TauCeti.CategoryTheory.Simple.Rigid
 import TauCeti.CategoryTheory.Monoidal.Preadditive.OfRigid
 import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
 import TauCeti.CategoryTheory.Simple.Endomorphism
+import TauCeti.CategoryTheory.Semisimple.Finrank
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
 
 /-!
 # Duality in a finite semisimple rigid category

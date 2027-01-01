@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
+import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
 public import TauCeti.LinearAlgebra.TensorProduct.Separation
 public import TauCeti.Topology.Algebra.Module.Complement
 import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
@@ -14,6 +14,9 @@ import TauCeti.LinearAlgebra.Determinant.DirectSum.Comm
 import TauCeti.LinearAlgebra.Determinant.Segment
 import TauCeti.LinearAlgebra.Determinant.ShortExactProd
 import TauCeti.LinearAlgebra.Ray
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+import TauCeti.Analysis.Normed.Operator.Splitting.Family
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The determinant-line isomorphism of stabilized linear gluing

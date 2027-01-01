@@ -8,9 +8,13 @@ module
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The ideal sheaf of an effective Cartier divisor is invertible

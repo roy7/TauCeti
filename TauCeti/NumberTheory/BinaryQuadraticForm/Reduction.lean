@@ -14,6 +14,7 @@ import TauCeti.Algebra.QuadraticDiscriminant
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
 import TauCeti.NumberTheory.Modular.Stabilizer
+import TauCeti.NumberTheory.Modular.Orbits
 
 /-!
 # The Hurwitz class number counts classes of forms

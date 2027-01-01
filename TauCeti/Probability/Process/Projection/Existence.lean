@@ -9,6 +9,8 @@ public import TauCeti.Probability.Process.Optional
 public import TauCeti.Probability.Process.Projection.Optional
 import TauCeti.Probability.Martingale.ContinuousStopping
 import TauCeti.Probability.Martingale.RightLimit
+import TauCeti.Probability.Process.StoppedValue.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Existence of the optional projection

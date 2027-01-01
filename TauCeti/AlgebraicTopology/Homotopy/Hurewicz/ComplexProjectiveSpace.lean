@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Exact
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 
 /-!
 # The second integral homology of complex projective space

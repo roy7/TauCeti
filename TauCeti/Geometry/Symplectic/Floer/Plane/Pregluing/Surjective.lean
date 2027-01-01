@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Cokernel
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Cokernel
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 
 /-!
 # The linearized operator along a pre-glued PSS plane is onto

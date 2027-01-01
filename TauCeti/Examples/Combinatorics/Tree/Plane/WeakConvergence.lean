@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.WeakConvergence
+import TauCeti.Combinatorics.Tree.Plane.WeakConvergence
 import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
+public import TauCeti.Combinatorics.Tree.Plane.Graft
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+public import Mathlib.MeasureTheory.Measure.Dirac.Def
 
 /-!
 # Examples: convergence in distribution of plane trees

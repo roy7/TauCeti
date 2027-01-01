@@ -11,6 +11,9 @@ public import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 import TauCeti.CategoryTheory.Linear.Nilpotent
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Endomorphism
 
 /-!
 # The semisimplification of a pivotal category

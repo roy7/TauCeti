@@ -10,6 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.LinearMap
 -- Private: `InnerProductSpace.rankOne_comp` and `ContinuousLinearMap.adjoint` are used only inside
 -- proofs.
 import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # The trace coefficient of an operator against a continuous representation

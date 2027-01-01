@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Theta.GammaIntegral
+import TauCeti.NumberTheory.LFunctions.Theta.GammaIntegral
 public import TauCeti.NumberTheory.LFunctions.Theta.Mellin.Kernel
 public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Cone
 import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.Algebra.Group.Units.Countable
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.Analysis.MellinTransform
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 
 /-!
 # Unit-orbit unfolding and the Mellin transform over a unit cone

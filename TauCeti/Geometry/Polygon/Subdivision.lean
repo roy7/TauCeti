@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Algebra.Order.Floor.Ring
 public import TauCeti.Geometry.Polygon.DoublePoint
-public import TauCeti.Geometry.Polygon.Simple
+import TauCeti.Geometry.Polygon.Simple
+import TauCeti.Logic.Equiv.Fin.Rotate
 
 /-!
 # Subdividing an edge of a polygon

@@ -11,6 +11,7 @@ import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.Algebra.MonoidAlgebra.KillCompl
 
 import all TauCeti.RepresentationTheory.KLR.UniversalCoefficients.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Universal coefficients for filtered quiver Hecke parameters

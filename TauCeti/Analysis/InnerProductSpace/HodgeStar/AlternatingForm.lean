@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 public import TauCeti.Analysis.InnerProductSpace.Orientation
 import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Hodge star of alternating forms

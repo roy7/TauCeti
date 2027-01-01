@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Affinoid
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Affinoid
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
 
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
 
 /-!
 # Affinoid charts of a fibre product of adic spaces

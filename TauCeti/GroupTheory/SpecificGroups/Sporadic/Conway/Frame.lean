@@ -8,6 +8,10 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Frame
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The stabilizer of the coordinate frame of the Leech lattice

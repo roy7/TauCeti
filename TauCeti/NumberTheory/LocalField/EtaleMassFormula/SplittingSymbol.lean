@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
-public import TauCeti.Data.Multiset.Filter
-public import TauCeti.RepresentationTheory.Symmetric.ClassSize
+import TauCeti.Data.Multiset.Filter
+import TauCeti.RepresentationTheory.Symmetric.ClassSize
+public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # Splitting symbols and their automorphism weights

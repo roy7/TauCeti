@@ -6,10 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.VectorSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 
 /-!
 # Full curvature norm of a Riemannian product

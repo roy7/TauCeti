@@ -7,10 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Cube.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Cube.Pullback
 import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.Finite.GroupScheme
 import TauCeti.Data.Int.MulPred
+public import TauCeti.AlgebraicGeometry.LineBundle.Cube.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Integer multiplication is finite on a proper group scheme with an ample class of trivial cube

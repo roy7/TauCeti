@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Inv
-public import TauCeti.Geometry.Manifold.Projectivization.Map
-public import TauCeti.LinearAlgebra.Projectivization.CoordinateHyperplane
+import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.LinearAlgebra.Projectivization.CoordinateHyperplane
 
 import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+public import TauCeti.LinearAlgebra.ExtendByZero
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The coordinate line of projective space

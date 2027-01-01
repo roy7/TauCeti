@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Foliation.EndpointMap
+import TauCeti.Geometry.Manifold.Foliation.EndpointMap
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import TauCeti.Analysis.SpecialFunctions.ConcaveTruncation
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Step
+public import TauCeti.Geometry.Manifold.Foliation.Sliding.Basic
+import TauCeti.Geometry.Manifold.Foliation.AdaptedChart
+public import TauCeti.Geometry.Manifold.Foliation.Transversal
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Existence of slidings

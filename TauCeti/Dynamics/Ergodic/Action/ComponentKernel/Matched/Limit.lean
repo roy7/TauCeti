@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Matched.Basic
 import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Recovering symmetries from limits of matched starting points

@@ -8,11 +8,13 @@ module
 public import TauCeti.CategoryTheory.Bicategory.ProarrowEquipment.Basic
 public import TauCeti.CategoryTheory.Bicategory.ProarrowEquipment.Framed
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.TightBicat
-public import TauCeti.CategoryTheory.FiberedCategory.Opposite
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.FiberedCategory.Opposite
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 public import Mathlib.CategoryTheory.InducedCategory
 public import Mathlib.CategoryTheory.IsoCat
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
+public import TauCeti.CategoryTheory.Bicategory.Basic
+import Mathlib.CategoryTheory.Adjunction.Basic
 
 /-!
 # Pseudo double categories from proarrow equipments

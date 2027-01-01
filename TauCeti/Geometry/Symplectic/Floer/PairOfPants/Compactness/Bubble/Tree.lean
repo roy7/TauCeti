@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Regularity
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A bubble tree at every bubbling point of Floer pairs of pants in a closed manifold

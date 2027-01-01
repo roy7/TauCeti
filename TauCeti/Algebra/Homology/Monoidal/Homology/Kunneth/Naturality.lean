@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.SpectralSequence
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Naturality
-public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 
 /-!
 # Naturality of the Künneth spectral sequence

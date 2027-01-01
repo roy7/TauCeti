@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Basis.SMul
+import TauCeti.LinearAlgebra.Basis.SMul
 public import TauCeti.RingTheory.NovikovModule.NovikovComplex
 
 /-!

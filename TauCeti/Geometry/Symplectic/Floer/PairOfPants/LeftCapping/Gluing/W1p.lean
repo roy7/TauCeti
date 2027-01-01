@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Gluing
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
 
 /-!
 # Gluing a cylinder operator into the input end of the capped surface, on `W^{1,p}`

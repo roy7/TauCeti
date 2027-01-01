@@ -7,11 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Mon
 public import Mathlib.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
-public import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Iterated cup products of classes of degree one

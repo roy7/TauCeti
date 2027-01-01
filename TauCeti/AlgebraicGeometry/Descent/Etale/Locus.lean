@@ -11,6 +11,7 @@ import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
 import TauCeti.CategoryTheory.MorphismProperty.Descent
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Finite morphisms étale over a locus, under faithfully flat base change

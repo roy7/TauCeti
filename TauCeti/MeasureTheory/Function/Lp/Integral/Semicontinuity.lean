@@ -5,13 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.BilinearMap
+import TauCeti.MeasureTheory.Function.Lp.BilinearMap
 public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Analysis.Normed.Module.WeakSpace.Semicontinuity
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Weak lower comparison for quadratic integrals

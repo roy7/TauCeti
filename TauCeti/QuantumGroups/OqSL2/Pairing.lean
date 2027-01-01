@@ -7,14 +7,17 @@ module
 
 public import TauCeti.QuantumGroups.OqSL2.Star
 public import TauCeti.QuantumGroups.UqSl2.FundamentalRep
-public import TauCeti.QuantumGroups.UqSl2.Hopf
-import TauCeti.QuantumGroups.UqSl2.Channel.Native
+import TauCeti.QuantumGroups.UqSl2.Hopf
+public import TauCeti.QuantumGroups.UqSl2.Channel.Native
 import TauCeti.Algebra.Coalgebra.Convolution.Scalar
 import TauCeti.Algebra.HopfAlgebra.Antipode
 import Mathlib.RingTheory.MatrixAlgebra
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import TauCeti.Analysis.Complex.StarSqrt
+import TauCeti.Algebra.HopfAlgebra.Star
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hopf pairing of `U_q(sl₂)` and `O_q(SL₂)`

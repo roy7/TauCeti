@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.Laurent.Regular
+import TauCeti.FieldTheory.RatFunc.Laurent.Regular
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.LinearAlgebra.Basis.BarInvariant
+public import TauCeti.Algebra.Polynomial.Laurent.RatFunc
+public import TauCeti.FieldTheory.RatFunc.Specialization
+public import TauCeti.FieldTheory.RatFunc.Mobius
 
 /-!
 # Laurent polynomials of bounded order at zero and at infinity

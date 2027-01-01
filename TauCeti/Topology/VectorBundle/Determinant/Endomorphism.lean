@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Instances.Sign
+public import Mathlib.Topology.VectorBundle.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The determinant of a fibrewise endomorphism of a vector bundle

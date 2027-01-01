@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Geometry.Convex.Cone.Dual
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Pushforward
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Pushforward
 import Mathlib.Analysis.Convex.Cone.Dual
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveCone
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Pullback
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The relative nef cone

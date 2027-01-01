@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Filtration.RightCont
+import TauCeti.Probability.Process.Filtration.RightCont
 public import Mathlib.MeasureTheory.Measure.AbsolutelyContinuous
 public import Mathlib.MeasureTheory.MeasurableSpace.EventuallyMeasurable
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Topology.Order.IsLUB
+public import Mathlib.Probability.Process.Filtration
 
 /-!
 # Augmenting a filtration by ambient null sets

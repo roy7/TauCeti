@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Aut
-public import TauCeti.Combinatorics.Graph.Serre.Card
+import TauCeti.Combinatorics.Graph.Serre.Card
 import Mathlib.Basic.Finite.Sum
 
 /-!

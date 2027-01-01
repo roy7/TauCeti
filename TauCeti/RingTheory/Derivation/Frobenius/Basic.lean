@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.CharP.Frobenius
 public import Mathlib.Algebra.Field.Subfield.Basic
 public import TauCeti.Algebra.CharP.Frobenius.Image
-public import TauCeti.RingTheory.Derivation.Basic
-public import TauCeti.RingTheory.Derivation.IntermediateField
+import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.RingTheory.Derivation.IntermediateField
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # Derivations and the Frobenius image

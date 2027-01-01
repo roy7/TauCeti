@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Fibers.Density
-public import TauCeti.AlgebraicGeometry.FiniteEtale.MorphismProperty
+import TauCeti.AlgebraicGeometry.Fibers.Density
+import TauCeti.AlgebraicGeometry.FiniteEtale.MorphismProperty
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+public import Mathlib.AlgebraicGeometry.Fiber
 
 /-!
 # Uniqueness of extension across a fibrewise nowhere dense subset

@@ -9,6 +9,7 @@ public import TauCeti.Dynamics.NBody.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Dynamics.NBody.LagrangeJacobi
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # The virial theorem for the Newtonian `n`-body problem

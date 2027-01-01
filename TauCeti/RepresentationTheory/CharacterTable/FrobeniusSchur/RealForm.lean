@@ -8,10 +8,12 @@ module
 -- `Mathlib.Analysis.Complex.Polynomial.Basic` supplies the `IsAlgClosed ℂ` instance the
 -- Frobenius-Schur trichotomy asks for.
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Trichotomy
-public import TauCeti.RepresentationTheory.InvariantForm.SumOfConjugates
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Trichotomy
+import TauCeti.RepresentationTheory.InvariantForm.SumOfConjugates
+import TauCeti.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.RealForm
+public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Frobenius-Schur indicator of a representation realizable over the reals

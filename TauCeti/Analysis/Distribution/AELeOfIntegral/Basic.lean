@@ -16,6 +16,7 @@ import TauCeti.Analysis.Distribution.AELeOfIntegral.ContMDiff
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.MeasureTheory.Integral.Bochner.Regular
 import TauCeti.Topology.MetricSpace.Thickening
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Pointwise bounds on a density from its pairings with test vector fields

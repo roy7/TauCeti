@@ -7,20 +7,22 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Supported
 public import Mathlib.RingTheory.WittVector.Frobenius
-public import TauCeti.RingTheory.DeltaRing.Basic
+import TauCeti.RingTheory.DeltaRing.Basic
 public import TauCeti.RingTheory.DeltaRing.Distinguished
-public import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
 public import TauCeti.RingTheory.WittVector.Primitive.Basic
 public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
-public import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.WittVector.Units
 
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.RingTheory.DeltaRing.Free
 import TauCeti.RingTheory.Perfect.PerfectClosure
 import TauCeti.RingTheory.WittVector.AdicLift
-import TauCeti.RingTheory.WittVector.Dwork
+public import TauCeti.RingTheory.WittVector.Dwork
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Ramified.PTypical
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Witt vectors are the cofree `δ`-rings

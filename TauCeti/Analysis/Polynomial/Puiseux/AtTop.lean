@@ -15,6 +15,8 @@ import Mathlib.RingTheory.Polynomial.ScaleRoots
 import TauCeti.Analysis.Polynomial.Puiseux.Monic
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.RingTheory.Polynomial.ScaleRoots
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Puiseux branches at infinity

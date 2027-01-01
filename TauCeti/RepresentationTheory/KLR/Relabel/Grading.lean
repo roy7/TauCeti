@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Relabel.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
 public import Mathlib.Algebra.Module.Submodule.Equiv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded colour relabelling of quiver Hecke algebras

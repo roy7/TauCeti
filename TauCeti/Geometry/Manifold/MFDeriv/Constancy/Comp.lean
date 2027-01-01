@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.ContMDiffMap
 public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Composites of nonconstant maps

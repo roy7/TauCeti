@@ -9,11 +9,16 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Localization
 public import Mathlib.CategoryTheory.Localization.Linear
 public import Mathlib.CategoryTheory.Sites.Abelian
-public import TauCeti.CategoryTheory.Abelian.SerreClass.Linear
+import TauCeti.CategoryTheory.Abelian.SerreClass.Linear
 import TauCeti.CategoryTheory.Abelian.SerreClass.MorphismProperty
 import TauCeti.CategoryTheory.Localization.Predicate
-public import TauCeti.CategoryTheory.Sites.Linear
+import TauCeti.CategoryTheory.Sites.Linear
 public import TauCeti.RingTheory.Almost.BasicSetup
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Sheaves of almost modules

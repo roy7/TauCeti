@@ -9,7 +9,7 @@ public import Mathlib.Combinatorics.Quiver.Covering
 public import Mathlib.Combinatorics.SimpleGraph.AdjMatrix
 public import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 public import Mathlib.Combinatorics.SimpleGraph.Maps
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Doubled quivers of simple graphs

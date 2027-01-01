@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.EReal.Quantale
+import TauCeti.Data.EReal.Quantale
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
+import TauCeti.Algebra.Order.Quantale
+import TauCeti.Data.EReal.Operations
 
 /-!
 # Infimal transforms for extended costs

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
-public import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import TauCeti.Algebra.Homology.ModuleCat.Biprod
 import TauCeti.Geometry.Manifold.Metrizable
 import TauCeti.Algebra.Homology.HomologySequenceBiprod
+public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Mayer–Vietoris sequence of compactly supported de Rham complexes

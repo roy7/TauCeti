@@ -17,6 +17,10 @@ import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.SecondCountable
+import Mathlib.Topology.Category.TopCat.EpiMono
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Maps and homotopies out of pushouts in `TopCat`

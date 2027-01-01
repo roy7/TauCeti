@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Statistics.Learning.Online.Halving
 public import TauCeti.Statistics.Learning.Online.Thresholds
+import TauCeti.Statistics.Learning.Online.StandardOptimalLearner
 
 /-!
 # Examples: mistakes, the halving learner and the ranking of the standard optimal learner

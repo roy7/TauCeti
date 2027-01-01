@@ -7,15 +7,19 @@ module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.RingTheory.RingHom.Etale
-public import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Derivation
+import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Derivation
 import Mathlib.Algebra.Polynomial.Derivation
-import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.RingTheory.Kaehler.TensorProduct
 import Mathlib.Topology.Algebra.Valued.WithZeroMulInt
 import TauCeti.RingTheory.Derivation.FormallyEtale
 import TauCeti.RingTheory.Kaehler.FormallyEtale
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.TensorProduct.Quotient
+public import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.Ideal.Extended
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Coordinate derivations of the completed generic field

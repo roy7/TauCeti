@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Period
-public import TauCeti.Probability.Kernel.Reachability
-public import TauCeti.Probability.Kernel.Composition.ParallelComp
+import TauCeti.Probability.Kernel.Reachability
+import TauCeti.Probability.Kernel.Composition.ParallelComp
 public import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.Probability.MarkovChain.MarkovProperty
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Independent product chains

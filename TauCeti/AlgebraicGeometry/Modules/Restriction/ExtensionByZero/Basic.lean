@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExtensionByZero
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExtensionByZero
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.CategoryTheory.Adjunction.Triple
@@ -14,6 +14,7 @@ import Mathlib.Topology.Sheaves.Abelian
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Skyscraper
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
+import Mathlib.Algebra.Category.Grp.EpiMono
 
 /-!
 # Extension by zero from an open subscheme

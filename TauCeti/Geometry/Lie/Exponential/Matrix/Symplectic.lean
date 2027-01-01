@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
-public import TauCeti.Algebra.Lie.Symplectic.Basic
-public import TauCeti.Analysis.Matrix.Exponential.Log
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Matrix exponential lines in the symplectic group

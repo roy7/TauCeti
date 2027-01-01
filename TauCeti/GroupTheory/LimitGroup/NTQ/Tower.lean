@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.LimitGroup.NTQ.Basic
-public import TauCeti.GroupTheory.FreeGroup.Coprod
+import TauCeti.GroupTheory.FreeGroup.Coprod
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.GroupTheory.Coprod.Finiteness
 import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Normalized towers

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Category.Orbibundle.Metric
+import TauCeti.Geometry.Manifold.Category.Orbibundle.Metric
 public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
 public import TauCeti.Geometry.Manifold.Groupoid.Bisection
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.GroupAction.TangentRepresentation
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.CategoryTheory.ActionGroupoid.Effective
+public import TauCeti.Geometry.Manifold.Category.Orbibundle
+import TauCeti.Topology.CategoryTheory.Etale
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The tangent orbibundle of an étale Lie groupoid

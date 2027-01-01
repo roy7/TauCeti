@@ -8,10 +8,11 @@ module
 public import TauCeti.Geometry.Contact.Contactomorphism
 public import TauCeti.Geometry.Contact.StableHamiltonian.Flow
 public import TauCeti.Geometry.Contact.Hamiltonian
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow
-public import TauCeti.Geometry.Manifold.Flow.Monodromy
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow
+import TauCeti.Geometry.Manifold.Flow.Monodromy
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Flows of contact Hamiltonian and Reeb vector fields

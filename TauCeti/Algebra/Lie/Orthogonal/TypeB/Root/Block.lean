@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.SumGenerators
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.AllGenerators
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
 
 /-!
 # The even orthogonal block in the odd orthogonal Lie algebra

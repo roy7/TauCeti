@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.Noetherian.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
+public import TauCeti.Algebra.Coalgebra.Comodule.Product
 
 /-!
 # A common subcomodule for equal matrix coefficients

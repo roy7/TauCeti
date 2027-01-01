@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.CompactOpen
 public import TauCeti.Geometry.Diffeology.Equiv
-public import TauCeti.Geometry.Diffeology.Induced
-public import TauCeti.Geometry.Diffeology.Prod
+import TauCeti.Geometry.Diffeology.Induced
+import TauCeti.Geometry.Diffeology.Prod
+import TauCeti.Geometry.Diffeology.Basic
 
 /-!
 # Functional diffeologies

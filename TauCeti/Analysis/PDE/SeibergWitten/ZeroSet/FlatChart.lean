@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Covering
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Covering
 public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Monotonicity
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Monotonicity
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
 import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Monotonicity
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.CoveringNumbers
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Density of the defect energy for large-parameter solutions in a flat chart

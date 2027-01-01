@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.Exact
 public import TauCeti.Geometry.Symplectic.Cotangent.Fiberwise
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact graph translations in a linear cotangent space

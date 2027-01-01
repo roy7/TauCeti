@@ -5,21 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.LinearAlgebra.Exact
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.Algebra.Category.ModuleCat.Injective
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Homology.Disk
+import TauCeti.Algebra.Homology.Disk
 public import Mathlib.CategoryTheory.ObjectProperty.Shift
 public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.LinearAlgebra.BilinearMap
 public import Mathlib.RingTheory.Finiteness.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Biprod
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 
 /-!
 # Totally acyclic complexes and Gorenstein-projective modules

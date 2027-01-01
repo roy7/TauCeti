@@ -11,6 +11,10 @@ import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Shortening
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.ExpKernel
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import Mathlib.Analysis.Normed.Module.Convex
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Normal neighborhoods along minimizing rays

@@ -8,8 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
 public import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
-public import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
-public import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
+import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # The canonical line bundle of a manifold

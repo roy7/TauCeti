@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Lie.Weights.RootSystem
 public import Mathlib.LinearAlgebra.RootSystem.BaseExists
-public import TauCeti.Algebra.Lie.Submodule.Finrank
-public import TauCeti.Algebra.Lie.Weights.Diagonalizable
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.LinearAlgebra.Dimension.DirectSum
 public import TauCeti.LinearAlgebra.RootSystem.Positive
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dimension count of the root-space decomposition

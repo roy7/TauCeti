@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.AnnularRing.Eval.Basic
-public import TauCeti.NumberTheory.Padics.AnnularRing.Gauge
+import TauCeti.NumberTheory.Padics.AnnularRing.Gauge
+public import TauCeti.RingTheory.Huber.TateGauge.Away
 
 /-!
 # Annulus evaluations and the `T`-adic Tate gauge on `H[1/T]`

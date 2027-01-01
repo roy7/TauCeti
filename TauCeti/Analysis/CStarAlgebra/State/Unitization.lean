@@ -12,6 +12,8 @@ import TauCeti.Algebra.Star.Basic
 import TauCeti.Analysis.StarAlgebra.GNS.Basic
 import TauCeti.Analysis.Real.Sqrt
 import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
+public import Mathlib.Algebra.Order.Star.Unitization
 
 /-!
 # Extending positive functionals to the unitization

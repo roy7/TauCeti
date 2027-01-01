@@ -8,10 +8,16 @@ module
 public import Mathlib.Algebra.Group.Irreducible.Defs
 public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.LineBundleClass
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Ample
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Ample
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
 import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Effective classes and negative curves on surfaces

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Iso
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morphisms of analytic Belyi pairs

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Order
-public import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Geometry.Manifold.Complex.Chart
 public import TauCeti.Geometry.Manifold.VectorBundle.PreferredChartReading
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Geometry.Manifold.ContMDiff.Analytic
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+public import Mathlib.Analysis.Analytic.Order
+public import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Vanishing order in analytic vector-bundle coordinates

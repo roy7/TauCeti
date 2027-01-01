@@ -7,19 +7,28 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.QExpansion
 public import Mathlib.RingTheory.Polynomial.Dickson
-public import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
-public import TauCeti.LinearAlgebra.Trace.Submodule
-public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CoefficientFormula
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.LinearAlgebra.Trace.Submodule
+import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CoefficientFormula
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Hecke
-public import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
-public import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
 
 import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
 import TauCeti.NumberTheory.ModularForms.FiniteDimensional
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CoefficientCriterion
 import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.NumberTheory.ModularForms.QExpansion.Positive
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import Mathlib.NumberTheory.ModularForms.Discriminant
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The Hecke eigenbasis and Eisenstein eigenform at level one

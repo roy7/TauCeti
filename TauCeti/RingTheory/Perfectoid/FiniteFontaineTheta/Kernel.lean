@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Surjective
+import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Surjective
+public import TauCeti.RingTheory.Perfectoid.FiniteFontaineTheta.Shifted
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Kernels of the finite Fontaine maps

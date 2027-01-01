@@ -11,6 +11,10 @@ public import TauCeti.RepresentationTheory.Tensor.Induction.Trace
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
 import TauCeti.GroupTheory.QuotientGroup.Index
 import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tensor induction in prime index

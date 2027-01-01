@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Specialization
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Specialization
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Symplectic.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Symplectic.Specialization
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.RatFunc
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.DivisionField
+public import TauCeti.FieldTheory.Hilbertian.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Symplectic isomorphisms of torsion of elliptic curves over `K(T)` and their specializations

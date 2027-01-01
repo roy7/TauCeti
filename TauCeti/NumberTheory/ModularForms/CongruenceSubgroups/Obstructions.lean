@@ -7,13 +7,18 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import TauCeti.GroupTheory.Subgroup.IsSubnormal
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Principal
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Principal
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.ZMod
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Solvable
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.CompositionFactors
 import TauCeti.LinearAlgebra.Projectivization.PSL.Simple
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Composition-factor obstructions for principal modular quotients

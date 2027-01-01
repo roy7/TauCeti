@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 public import TauCeti.AlgebraicTopology.Cohomology.Local.Orientation
-public import TauCeti.AlgebraicTopology.Cohomology.Local.Product
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Cross
+import TauCeti.AlgebraicTopology.Cohomology.Local.Product
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Cross
 public import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.AlgebraicTopology.Cohomology.Cross.Product
+public import TauCeti.AlgebraicTopology.Cohomology.Local.Cross
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+public import TauCeti.LinearAlgebra.Orientation.Prod
+import Mathlib.Combinatorics.Matroid.Init
+public import TauCeti.LinearAlgebra.Dimension.Prod
 
 /-!
 # Products of oriented local cohomology generators

@@ -8,13 +8,16 @@ module
 public import Mathlib.LinearAlgebra.Basis.Flag
 public import Mathlib.LinearAlgebra.Matrix.Action
 public import Mathlib.LinearAlgebra.StdBasis
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.PartialFlagOrbit
+import TauCeti.LinearAlgebra.GeneralLinearGroup.PartialFlagOrbit
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 import Mathlib.Algebra.BigOperators.Ring.Nat
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.LinearAlgebra.Basis.Flag
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubspaceOrbit
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Block triangular groups as stabilizers of partial flags

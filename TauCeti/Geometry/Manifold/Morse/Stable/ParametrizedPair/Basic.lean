@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
-public import TauCeti.Geometry.Manifold.TangentCone.Prod
-public import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Pair
+import TauCeti.Geometry.Manifold.TangentCone.Prod
+import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.LinearAlgebra.Submodule.Prod.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # The Morse–Smale condition for a one-parameter family of pairs

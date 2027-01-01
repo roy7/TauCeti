@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Bernoulli.Lattice
-public import TauCeti.Probability.Renewal.Bernoulli.Measure
-public import TauCeti.Probability.Renewal.Bernoulli.OneOrTwo
-public import TauCeti.Probability.Renewal.Lattice.Blackwell
+import TauCeti.Probability.Renewal.Bernoulli.Lattice
+import TauCeti.Probability.Renewal.Bernoulli.Measure
+import TauCeti.Probability.Renewal.Bernoulli.OneOrTwo
+import TauCeti.Probability.Renewal.Lattice.Blackwell
 import Mathlib.Tactic.NormNum
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Renewal.Lattice.Renewal
+public import TauCeti.Probability.Renewal.Lattice.Basic
+public import TauCeti.Probability.Renewal.Measure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Bernoulli
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: renewal masses of lattice laws

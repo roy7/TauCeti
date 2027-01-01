@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.Indicator
-public import TauCeti.MeasureTheory.Function.Lp.Restriction
-public import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.MeasureTheory.Function.Lp.Restriction
+import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Function.Lp.Integral.Disjoint
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Averaging over the cells of a finite partition in `Lᵖ`

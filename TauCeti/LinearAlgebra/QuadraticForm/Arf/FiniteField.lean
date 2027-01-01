@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Trace
-public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.RingTheory.Trace.Basic
@@ -20,6 +20,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.UInvariant.TotallyIsotropic
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Nonsingular
 import TauCeti.LinearAlgebra.Trace.RestrictScalars
 import TauCeti.RingTheory.Finite.ArtinSchreier
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Quadratic Lagrangians and the absolute-trace Arf invariant over a finite field

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.FixedPoints.Basic
-public import TauCeti.Order.Iterate
-public import TauCeti.Topology.Order.Monotone.Convergence
+import TauCeti.Order.Iterate
+import TauCeti.Topology.Order.Monotone.Convergence
+public import Mathlib.Topology.Order.OrderClosed
 
 /-!
 # Monotone iteration

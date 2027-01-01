@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.HomologicalFunctor
+import TauCeti.CategoryTheory.GrothendieckGroup.HomologicalFunctor
 public import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Small
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Homology.Shift
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # `K₀` of a bounded heart

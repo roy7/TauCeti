@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.IrwinHall.Cdf
+import TauCeti.Probability.Distributions.IrwinHall.Cdf
 public import TauCeti.Probability.Quantile
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.IrwinHall.Basic
 
 /-!
 # Quantiles of Irwin–Hall laws

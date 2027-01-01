@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolution
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Matrix
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ModuleResolution
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The graded Cartan matrix and the q-Euler matrix

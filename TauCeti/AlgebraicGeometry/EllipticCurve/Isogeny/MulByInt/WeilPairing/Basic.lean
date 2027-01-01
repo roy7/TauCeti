@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.KummerCharacter
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.KummerCharacter
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.DivisorPullback
 -- Proof-only: the divisors `n(T) - n(O)` and `(P + Q) - (P) - (Q) + (O)` are principal.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.TorsionDivisor
@@ -18,6 +18,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Galois
 -- Proof-only: `τ_P^*` moves the place of `Q` to that of `Q - P`, and `div (τ_P^* g) = τ_P • div g`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
 import TauCeti.FieldTheory.FunctionField.Divisor.Automorphism
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Sum
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weil pairing

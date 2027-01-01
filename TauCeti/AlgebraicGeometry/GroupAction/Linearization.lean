@@ -7,10 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 public import Mathlib.CategoryTheory.Monoidal.Mod
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
-public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.AlgebraicGeometry.LineBundle.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linearised sheaves of modules

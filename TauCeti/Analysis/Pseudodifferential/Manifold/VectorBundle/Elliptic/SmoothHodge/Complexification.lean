@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth Hodge theory of a complexified real elliptic complex

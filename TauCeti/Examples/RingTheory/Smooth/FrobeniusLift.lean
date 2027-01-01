@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
-public import TauCeti.RingTheory.DeltaRing.PadicInt
-public import TauCeti.RingTheory.DeltaRing.Polynomial
+import TauCeti.RingTheory.DeltaRing.PadicInt
+import TauCeti.RingTheory.DeltaRing.Polynomial
 public import TauCeti.RingTheory.Smooth.FrobeniusLift
-public import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+public import Mathlib.RingTheory.WittVector.Complete
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for Frobenius-compatible lifts of residue points

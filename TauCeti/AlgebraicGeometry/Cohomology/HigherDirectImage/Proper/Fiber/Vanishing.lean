@@ -5,12 +5,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Rank
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Zero
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Rank
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Zero
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.Restrict
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 
 /-!
 # Base change from fibre vanishing for proper families

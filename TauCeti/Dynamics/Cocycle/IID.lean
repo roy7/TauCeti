@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.ProductMeasure
-public import TauCeti.Dynamics.Cocycle.PositiveEntries
+import TauCeti.Dynamics.Cocycle.PositiveEntries
 public import TauCeti.Probability.Process.PathLaw.Basic
 import TauCeti.Dynamics.Cocycle.FurstenbergKesten
 import TauCeti.Probability.Ergodic.Bernoulli.Shift
+public import TauCeti.Dynamics.Cocycle.LyapunovExponent
 
 /-!
 # Products of independent random matrices

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
-public import TauCeti.Data.Int.Interval
+import TauCeti.Data.Int.Interval
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse complex as the complex of a graded matrix

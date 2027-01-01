@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Quaternion.Fuchsian.PositiveUnits
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
 import Mathlib.Topology.Algebra.IntermediateField
 import TauCeti.Topology.Algebra.Group.DenseRange
 import TauCeti.Topology.DenseRange
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # Density at a real splitting of a quaternion algebra

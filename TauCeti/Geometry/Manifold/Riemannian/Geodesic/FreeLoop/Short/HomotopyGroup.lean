@@ -6,10 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Length
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Length
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Short.Basic
 import TauCeti.Topology.Homotopy.GenLoop.Homotopic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Triviality of short free-loop families

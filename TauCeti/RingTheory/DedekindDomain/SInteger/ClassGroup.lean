@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.ClassGroup.ExtendedHom
-public import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
-public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Factorization
+import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.RingTheory.DedekindDomain.SInteger.Factorization
+public import TauCeti.RingTheory.ClassGroup.Basic
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 
 /-!
 # The class group of the `S`-integers

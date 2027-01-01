@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.Positive
-public import TauCeti.Algebra.Lie.InvariantForm.RankOne
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Decomposition
-public import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import TauCeti.Algebra.Lie.InvariantForm.Positive
+import TauCeti.Algebra.Lie.InvariantForm.RankOne
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Decomposition
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+public import Mathlib.Geometry.Manifold.Algebra.LeftInvariantDerivation
+public import Mathlib.Geometry.Manifold.GroupLieAlgebra
+public import TauCeti.Geometry.Lie.Basic
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+public import Mathlib.Algebra.Lie.TraceForm
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+public import Mathlib.Algebra.Lie.Classical
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # The Lie algebra of a compact Lie group

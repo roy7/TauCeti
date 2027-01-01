@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
-public import TauCeti.Probability.BrownianMotion.Martingale
-public import TauCeti.Probability.Process.Filtration.Comp
-public import TauCeti.MeasureTheory.Function.Lp.Order
+import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+import TauCeti.Probability.BrownianMotion.Martingale
+import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.MeasureTheory.Function.Lp.Order
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Probability.Martingale.MaximalInequality.L2
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Order.Monotone.Basic
+public import TauCeti.Probability.Process.QuadraticVariation
+public import TauCeti.Probability.BrownianMotion.Filtered
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Maximal errors of Brownian quadratic sums

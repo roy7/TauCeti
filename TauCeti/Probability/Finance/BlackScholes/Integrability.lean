@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.BlackScholes.Hedge
-public import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.Cdf

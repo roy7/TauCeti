@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.BaseChange
 import Mathlib.LinearAlgebra.Dimension.Localization
 import Mathlib.RingTheory.Flat.Localization
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 
 /-!
 # Invariants under free scalar extension

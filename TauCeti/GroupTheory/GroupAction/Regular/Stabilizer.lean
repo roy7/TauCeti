@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.MultiplePrimitivity
-public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.GroupTheory.Complement.Overgroups
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.GroupTheory.Complement.Overgroups
 public import TauCeti.GroupTheory.GroupAction.Regular.Basic
 public import TauCeti.GroupTheory.GroupAction.SubMulAction
 

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.CriticalLine
+import TauCeti.NumberTheory.LFunctions.Zeros.CriticalLine
 
 import TauCeti.Analysis.Complex.GrowthOrder.Zero.Summability
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Growth
 import TauCeti.NumberTheory.LFunctions.Zeros.Divisor
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+import TauCeti.Analysis.Meromorphic.Divisor
 
 /-!
 # The zero multiset of the completed Riemann zeta function

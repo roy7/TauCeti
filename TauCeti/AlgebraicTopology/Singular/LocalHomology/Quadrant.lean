@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Model
-public import TauCeti.Topology.Homotopy.QuadrantComplement
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Model
+import TauCeti.Topology.Homotopy.QuadrantComplement
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Neighborhood
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
 
 /-!
 # Local homology of compact sets in manifolds with corners

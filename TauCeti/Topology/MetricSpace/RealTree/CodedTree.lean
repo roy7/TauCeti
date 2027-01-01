@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.CodedTree
-public import TauCeti.Topology.MetricSpace.RealTree.FourPoint
+import TauCeti.Topology.MetricSpace.RealTree.FourPoint
 import TauCeti.Topology.UnitInterval
 import TauCeti.Topology.MetricSpace.RealTree.Median
+public import TauCeti.Topology.MetricSpace.RealTree.Basic
 
 /-!
 # Trees coded by continuous functions are real trees

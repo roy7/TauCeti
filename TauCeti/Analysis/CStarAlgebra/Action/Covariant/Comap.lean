@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Functoriality
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Normed
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Normed
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.FullSeminorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pullback of covariant representations

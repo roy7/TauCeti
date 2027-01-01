@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.XiAdicCompletion
+import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.XiAdicCompletion
 public import TauCeti.RingTheory.Perfectoid.ACris.Basic
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Logarithm
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Equivariance
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
 import TauCeti.RingTheory.Perfectoid.BDeRham.QuotientPow
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The map `A_cris → B_dR⁺`

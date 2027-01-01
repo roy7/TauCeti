@@ -9,12 +9,13 @@ public import TauCeti.Probability.GaltonWatson.TotalProgeny
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 public import Mathlib.Probability.Distributions.Binomial
 public import Mathlib.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.RandomWalk.HittingTime
+import TauCeti.Probability.RandomWalk.HittingTime
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import TauCeti.MeasureTheory.Measure.TotalVariation.Coupling
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.RandomWalk.ExplorationCoupling
+import TauCeti.Probability.Independence.ConvolutionPower
 
 /-!
 # The walk form of the total progeny of a Galton–Watson process

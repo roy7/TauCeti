@@ -14,6 +14,7 @@ import TauCeti.Algebra.Lie.Weights.Basic
 -- Non-public: finite generation of Lie submodules and the ascending chain condition, used only in
 -- the closure under submodules and in `TauCeti.IsCategoryO.wellFoundedGT`.
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Noetherian.Basic
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The BGG category `O`

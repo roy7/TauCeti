@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Legendre
 public import TauCeti.Geometry.Symplectic.Hamiltonian.FreeParticle
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import TauCeti.Analysis.InnerProductSpace.Dual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generating functions of free motion

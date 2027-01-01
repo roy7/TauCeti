@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Adjunction.Limits
 public import TauCeti.CategoryTheory.Monoidal.Center.Induction.End
 public import TauCeti.CategoryTheory.Monoidal.Center.Preadditive
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The right adjunction for induction into the Drinfeld centre

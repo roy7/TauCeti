@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.FormalScheme.StrictComplex.GrothendieckGroup
 public import TauCeti.AlgebraicGeometry.FormalScheme.StrictComplex.Tensor
 import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.QuasiIso
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+public import TauCeti.Algebra.Homology.Bifunctor.Basic
+import Mathlib.Algebra.Homology.GrothendieckAbelian
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
 
 /-!
 # The cup product on the Gillet–Soulé groups of a formal scheme

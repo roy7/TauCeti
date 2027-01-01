@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosSemidef.Determinant
+import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.Matrix.GramFactorization
 import TauCeti.FieldTheory.IsAlgClosed.Embedding
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+public import Mathlib.Analysis.Complex.Order
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Covolume bounds for complex families in rational coordinates

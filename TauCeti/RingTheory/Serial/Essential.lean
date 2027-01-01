@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Serial.Basic
-public import TauCeti.RingTheory.Uniserial.Essential
-public import TauCeti.RingTheory.Uniserial.Radical
+import TauCeti.RingTheory.Uniserial.Essential
+import TauCeti.RingTheory.Uniserial.Radical
 import TauCeti.RingTheory.Serial.Existence
+import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.Length
 
 /-!
 # Essential extensions over Nakayama rings

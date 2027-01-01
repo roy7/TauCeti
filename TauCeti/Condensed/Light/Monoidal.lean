@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import Mathlib.Condensed.Light.Monoidal
-public import TauCeti.CategoryTheory.Sites.Monoidal.Exact
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
 
 import Mathlib.Condensed.Light.Epi
 

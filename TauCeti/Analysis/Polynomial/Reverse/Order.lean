@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.CurveOrder
+import TauCeti.Analysis.MvPolynomial.CurveOrder
 public import Mathlib.Algebra.Polynomial.Reverse
 public import Mathlib.RingTheory.Polynomial.IntegralNormalization
 import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Analysis.Analytic.Polynomial
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Ambient order in reciprocal polynomial coordinates

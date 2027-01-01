@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Algebra.ScaleRoots
 import TauCeti.RingTheory.AdjoinRoot.Finite
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite algebras over affinoid algebras

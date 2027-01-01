@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Algebra.Lie.GeneralLinear.Borel
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
 public import Mathlib.LinearAlgebra.Matrix.Trace
 -- Private: `fin_cases` is used only inside proofs.
 import Mathlib.Tactic.FinCases
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
 
 /-!
 # The three-dimensional Heisenberg Lie algebra

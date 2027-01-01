@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Quaternion.BrauerClass
-public import TauCeti.NumberTheory.HilbertSymbol.Pfister
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
+import TauCeti.NumberTheory.HilbertSymbol.Pfister
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
 import Mathlib.NumberTheory.Padics.LocalField
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
 import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # The anisotropic quaternary form and the quaternion division algebra over a local field

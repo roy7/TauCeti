@@ -14,6 +14,9 @@ import TauCeti.Algebra.Category.ModuleCat.Quotient
 import TauCeti.Algebra.Homology.Ext.Coproduct
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Ext
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!
 # Detecting extensions on the support of a module

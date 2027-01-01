@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.AlgebraicTopology.DoldKan.HomotopyEquivalence
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 import Mathlib.Tactic.Abel
 import TauCeti.AlgebraicTopology.SimplicialObject.Elementwise
 

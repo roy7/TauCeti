@@ -6,11 +6,13 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.Condensed.Light.Measures
-public import TauCeti.Condensed.Light.Solid.Projective
+import TauCeti.Condensed.Light.Solid.Projective
 
 import Mathlib.CategoryTheory.Presentable.Retracts
 import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.Condensed.Light.Solid.Discrete
+public import TauCeti.Condensed.Light.Solid.Basic
+public import Mathlib.CategoryTheory.Presentable.Finite
 
 /-!
 # Measures on a light profinite set are compact projective light solid modules

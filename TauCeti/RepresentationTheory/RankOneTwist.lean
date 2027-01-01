@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import TauCeti.RepresentationTheory.Character.Twist
 public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.LinHom.Basic
+import TauCeti.RepresentationTheory.LinHom.Basic
 
 /-!
 # Rank-one twists

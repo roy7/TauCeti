@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank.Approximation
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.Amplification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank.Approximation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.Amplification
 public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Amplified operators of order `0` are norm limits of operators of order `-∞` from `H^r(M × N)`

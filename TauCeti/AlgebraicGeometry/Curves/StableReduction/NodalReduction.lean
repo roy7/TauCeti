@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Prestable
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.BaseChange
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Prestable
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.BaseChange
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.DVRExtension.Tower
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Prestable
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Nodal reduction of curves

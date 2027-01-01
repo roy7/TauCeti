@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LargeDeviations.Contraction
+import TauCeti.Probability.LargeDeviations.Contraction
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Data.EReal.Operations
 import TauCeti.Probability.LargeDeviations.RateFunction
 import TauCeti.Topology.Constructions.Pi
+public import TauCeti.Probability.LargeDeviations.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 /-!
 # The Dawson–Gärtner theorem for sequence spaces

@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Continued.Convexity
+import TauCeti.NumberTheory.LFunctions.Continued.Convexity
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.Polynomial.AtInfinity
+import TauCeti.NumberTheory.LFunctions.Continued.Edges
+public import TauCeti.NumberTheory.LFunctions.Continued.Basic
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
+public import TauCeti.NumberTheory.LFunctions.Data.AnalyticConductor.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.FiniteOrder
+public import TauCeti.Analysis.Complex.VerticalStrip.Growth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Growth of continued and completed L-functions on vertical strips

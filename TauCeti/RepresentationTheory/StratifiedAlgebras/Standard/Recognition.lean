@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Recognizing trace kernels from flags

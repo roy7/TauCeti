@@ -7,6 +7,9 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Expand
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.TwoAlphabetMap
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The diagonal series in the power sums in two alphabets

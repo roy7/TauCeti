@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Complex.CartanUniqueness
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The biholomorphisms of the unit ball are the maps of `PU(1, n)`

@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basis
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
 import TauCeti.Algebra.Lie.Orthogonal.TypeB.Killing
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.SerrePresentation
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The pinned type-B Lie algebra as split odd orthogonal matrices

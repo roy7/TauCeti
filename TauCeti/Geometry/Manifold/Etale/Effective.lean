@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.IneffectiveKernel
+import TauCeti.Geometry.Manifold.Etale.IneffectiveKernel
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Topology
 
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.Geometry.Manifold.Etale.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The smooth effective quotient presentation

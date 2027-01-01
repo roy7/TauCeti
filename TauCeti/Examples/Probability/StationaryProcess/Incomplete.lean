@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.StationaryProcess.WienerKhinchin
+import TauCeti.Probability.StationaryProcess.WienerKhinchin
 import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.MeasureTheory.Function.Lp.Deriv
+public import TauCeti.Probability.StationaryProcess.Spectral.Measure
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Stationary families in an incomplete space

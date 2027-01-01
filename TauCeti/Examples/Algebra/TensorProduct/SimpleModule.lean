@@ -9,8 +9,10 @@ public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.Matrix.Action
 public import Mathlib.RingTheory.SimpleModule.Rank
-public import TauCeti.Algebra.TensorProduct.SimpleModule
-public import TauCeti.RingTheory.Semisimple.MatrixDivisionRing
+import TauCeti.Algebra.TensorProduct.SimpleModule
+import TauCeti.RingTheory.Semisimple.MatrixDivisionRing
+public import TauCeti.Algebra.TensorProduct.Module
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Checks for the factorization of simple modules over a tensor product of matrix algebras

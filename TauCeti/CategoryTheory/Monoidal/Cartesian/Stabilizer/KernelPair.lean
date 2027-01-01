@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Basic
-public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
 /-!

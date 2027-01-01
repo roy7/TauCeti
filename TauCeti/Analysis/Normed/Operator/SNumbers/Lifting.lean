@@ -13,6 +13,7 @@ import Mathlib.Topology.Algebra.SeparationQuotient.FiniteDimensional
 import Mathlib.Topology.Algebra.SeparationQuotient.Section
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Isometry
+import TauCeti.Analysis.Normed.Module.Quotient
 
 /-!
 # Pietsch's lifting identity for Kolmogorov numbers

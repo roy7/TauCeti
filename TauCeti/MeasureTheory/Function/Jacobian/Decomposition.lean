@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.Analysis.Normed.Module.RelativeApproximation
+import TauCeti.Analysis.Normed.Group.RelativeApproximation
 
 /-!
 # Injective pieces of a differentiable map

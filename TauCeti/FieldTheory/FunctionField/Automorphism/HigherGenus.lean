@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Automorphism.WeierstrassGaps
-public import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.Count
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Finite
+import TauCeti.FieldTheory.FunctionField.Automorphism.WeierstrassGaps
+import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.Count
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Finite
+import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.TotalWeight
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.WeierstrassGaps
+import TauCeti.FieldTheory.FunctionField.Automorphism.Finite
+public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finiteness of the automorphism group in genus at least two

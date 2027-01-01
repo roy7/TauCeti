@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Shapiro
+import TauCeti.RepresentationTheory.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Shapiro
+public import Mathlib.RepresentationTheory.FiniteIndex
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.RepresentationTheory.RelativeNorm
 
 /-!
 # Transfer in group homology

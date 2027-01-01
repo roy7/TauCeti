@@ -16,6 +16,12 @@ import Mathlib.LinearAlgebra.Matrix.CharP
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Algebra.Lie.AdjointAction.Frobenius
 import TauCeti.Algebra.Polynomial.Derivative
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.GroupTheory.SpecificGroups.Cyclic
+import Mathlib.RingTheory.Polynomial.Basic
 
 /-!
 # Jacobson's formula

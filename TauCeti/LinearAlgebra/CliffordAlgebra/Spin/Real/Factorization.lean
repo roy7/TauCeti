@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 import Mathlib.Analysis.Real.Sqrt
 import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real Spin elements as products of unit vectors

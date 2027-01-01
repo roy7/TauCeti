@@ -7,9 +7,17 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Barycenter.Uniqueness.Euclidean
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PopulationBarycenter
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Barycenter.Uniqueness.Euclidean
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PopulationBarycenter
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FrechetMean
+import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Barycenter
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import TauCeti.Analysis.InnerProductSpace.OrthogonalLine.HausdorffDimension
+import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Existence and uniqueness of quadratic Euclidean Wasserstein barycenters

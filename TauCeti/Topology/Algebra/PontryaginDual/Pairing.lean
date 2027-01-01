@@ -10,9 +10,10 @@ public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 public import Mathlib.Topology.Algebra.Group.OpenMapping
 public import Mathlib.Topology.Algebra.PontryaginDual
 public import Mathlib.Topology.Baire.LocallyCompactRegular
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.Topology.Algebra.PontryaginDual
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.PontryaginDual
 import TauCeti.Algebra.Group.AddChar.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Pontryagin self-duality of a vector space through a pairing

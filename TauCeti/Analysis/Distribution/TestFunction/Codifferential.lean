@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
 public import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
 import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The codifferential of test forms

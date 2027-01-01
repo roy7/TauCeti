@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
+import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
 public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Extension
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Extension
 import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Unit
@@ -15,6 +15,13 @@ import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalField
 import TauCeti.NumberTheory.LocalField.Units.Shell
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantField
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.Topology.Algebra.UniformRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Compactness of the unit quotient of a holomorphy ring

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Ramsey.Basic
 public import TauCeti.Combinatorics.Ramsey.Hypergraph
-public import TauCeti.Combinatorics.SimpleGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Graph Ramsey numbers as hypergraph Ramsey numbers

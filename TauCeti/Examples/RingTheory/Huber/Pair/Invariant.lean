@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Ring.Action.End
 public import TauCeti.RingTheory.Huber.Pair.Invariant
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.RingTheory.Huber.Prod
+public import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.Topology.Algebra.ConstMulAction
 
 /-!
 # Tests: the invariant Huber pair

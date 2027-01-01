@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.SlashActions
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import Mathlib.NumberTheory.Modular
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.Complex.Periodic.Basic
@@ -18,6 +18,8 @@ import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.Two
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Transformation
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.Eta
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.GammaTwo.Basic
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.JInvariant
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The modular `λ` function as an eta quotient

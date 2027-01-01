@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Category.ModuleCat.Replete
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Exact
 public import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
 public import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
+import TauCeti.Algebra.Category.ModuleCat.Products
 
 /-!
 # The categorical and the concrete connecting maps of towers of modules

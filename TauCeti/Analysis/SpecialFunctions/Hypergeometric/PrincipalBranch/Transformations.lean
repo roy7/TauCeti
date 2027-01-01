@@ -9,6 +9,7 @@ public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.B
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.EulerTransformation
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.Pfaff
 
 /-!
 # Pfaff's and Euler's transformations on the principal cut plane

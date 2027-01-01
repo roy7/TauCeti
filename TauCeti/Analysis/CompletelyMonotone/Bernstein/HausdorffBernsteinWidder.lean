@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Laplace
-public import TauCeti.Analysis.CompletelyMonotone.Laplace.Convolution
+import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Laplace
+import TauCeti.Analysis.CompletelyMonotone.Laplace.Convolution
+public import TauCeti.Analysis.CompletelyMonotone.Laplace.Representation
 
 /-!
 # Hausdorff--Bernstein--Widder theorem

@@ -4,13 +4,16 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.RingTheory.PowerSeries.Trunc
 public import Mathlib.RingTheory.PowerSeries.Inverse
 
 public import TauCeti.RingTheory.PowerSeries.NaturalCoefficients
-public import TauCeti.RingTheory.PowerSeries.EulerTransform
-public import TauCeti.RingTheory.PowerSeries.InvOneSubPow
+import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.RingTheory.PowerSeries.InvOneSubPow
 public import Mathlib.Combinatorics.Enumerative.Partition.GenFun
+import TauCeti.RingTheory.PowerSeries.PiTopology
+public import Mathlib.RingTheory.PowerSeries.Expand
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Colored Euler factors and finite denominators

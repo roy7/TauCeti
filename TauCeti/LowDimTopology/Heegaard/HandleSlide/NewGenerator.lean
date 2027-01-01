@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.AlphaPosition
-public import TauCeti.LowDimTopology.Heegaard.HandleSlide.HatDifferential
-public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Nice
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.Nice
+public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Opposite
 
 /-!
 # The new generators of a handle slide and the rectangles joining them

@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Normal
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Pullback
 import TauCeti.Geometry.Manifold.BumpFunction
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.ReproducingFamily
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.SmulLeft
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pullback of distributional sections in the normal topology

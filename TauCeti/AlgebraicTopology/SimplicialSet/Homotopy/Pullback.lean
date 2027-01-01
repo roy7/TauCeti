@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Homotopies into pullbacks

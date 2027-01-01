@@ -9,6 +9,34 @@ public import Mathlib.RepresentationTheory.Semisimple
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Semisimple
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
+import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.Data.Fintype.BigOperators
+import TauCeti.RingTheory.Semisimple.Burnside
+import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+import TauCeti.RepresentationTheory.Intertwining.Conj
+import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RingTheory.Semisimple.Schur
+import TauCeti.LinearAlgebra.End.Centralizer.Basic
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Algebra.Order.BigOperators.GroupWithZero.Finset
+import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.LinearAlgebra.Trace.Pi
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # Semisimplicity over the image algebra

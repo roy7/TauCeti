@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.CartanSubalgebra
 public import Mathlib.Algebra.Lie.EngelSubalgebra
 public import Mathlib.Algebra.Lie.SkewAdjoint
 public import TauCeti.Geometry.Symplectic.Orientation
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 import Mathlib.LinearAlgebra.Center
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
@@ -20,6 +20,8 @@ import TauCeti.Algebra.Lie.SkewAdjoint
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.End.SquareZero
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic Lie algebra of a symplectic plane

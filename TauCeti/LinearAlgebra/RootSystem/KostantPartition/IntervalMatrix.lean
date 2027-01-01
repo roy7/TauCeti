@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
+import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
+public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
 
 /-!
 # The type-A interval matrix

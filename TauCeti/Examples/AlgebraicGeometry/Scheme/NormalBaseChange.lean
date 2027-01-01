@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.FieldTheory.Separable.FractionRing.Polynomial
+import TauCeti.FieldTheory.Separable.FractionRing.Polynomial
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.Analysis.Complex.IsIntegral
+public import Mathlib.Algebra.CharP.IntermediateField
 
 /-!
 # Checks for normality under separably generated base change of the ground field

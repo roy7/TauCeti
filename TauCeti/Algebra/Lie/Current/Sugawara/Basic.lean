@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Center
+import TauCeti.Algebra.Lie.Current.Center
 public import TauCeti.Algebra.Lie.Current.NormalOrder.Basic
 public import TauCeti.Algebra.Lie.Killing.Duality
 
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # Segal--Sugawara modes in the completed enveloping algebra

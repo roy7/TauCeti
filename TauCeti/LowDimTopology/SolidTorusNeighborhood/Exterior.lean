@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Sigmoid
-public import TauCeti.Geometry.Manifold.Boundary.BicollarSide
-public import TauCeti.Geometry.Manifold.Instances.Torus
+import TauCeti.Geometry.Manifold.Boundary.BicollarSide
+import TauCeti.Geometry.Manifold.Instances.Torus
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Basic
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.Analysis.Normed.Module.Ball.Radial.Equiv
 import TauCeti.Topology.Constructions.Basic
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
 
 /-!
 # Knot exteriors from solid-torus neighbourhoods

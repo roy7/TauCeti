@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Ideal
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Joint
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Factorial.Taylor
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The finite Taylor maps

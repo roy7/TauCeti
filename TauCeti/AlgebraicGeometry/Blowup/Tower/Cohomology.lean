@@ -8,13 +8,14 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.AlgebraicGeometry.Scheme.Normal
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 
 import TauCeti.AlgebraicGeometry.Birational.Irreducible
 import TauCeti.AlgebraicGeometry.Blowup.Tower.Domination
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Cohomology
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # First cohomology of the structure sheaf of normal modifications of regular surfaces

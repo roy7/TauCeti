@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Cocompact
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 
 /-!
 # The adelic Bessel group is unimodular

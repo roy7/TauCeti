@@ -10,6 +10,7 @@ import Mathlib.Algebra.Order.Interval.Set.Group
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Analysis.Real.Sqrt
 import TauCeti.Analysis.Normed.Ring.ApproximateUnit
+import TauCeti.Topology.ApproximateUnit
 
 /-!
 # Increasing approximate units: images and uniform convergence

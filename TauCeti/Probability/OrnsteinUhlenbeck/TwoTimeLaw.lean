@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.OrnsteinUhlenbeck.Mehler
+import TauCeti.Probability.OrnsteinUhlenbeck.Mehler
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
 import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
+public import TauCeti.Probability.OrnsteinUhlenbeck.Basic
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # The stationary Ornstein–Uhlenbeck two-time law

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Cylinder
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Grading
-public import TauCeti.Geometry.Symplectic.Floer.Cap.RelativeChern.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.RelativeChern.Basic
+public import TauCeti.Topology.VectorBundle.Complex.CylinderClutching
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The relative first Chern number of a capped cylinder or pair of pants at cap classes

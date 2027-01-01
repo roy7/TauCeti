@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.TopDimension
-public import TauCeti.AlgebraicGeometry.Curves.Image.Basic
+import TauCeti.AlgebraicGeometry.Chow.TopDimension
+import TauCeti.AlgebraicGeometry.Curves.Image.Basic
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
 import TauCeti.AlgebraicGeometry.Curves.Morphism
 import TauCeti.AlgebraicGeometry.Curves.Normalization
 import TauCeti.AlgebraicGeometry.IntersectionNumber.ProjectionFormula
 import TauCeti.AlgebraicGeometry.Scheme.ConstantOnClosed
+public import TauCeti.AlgebraicGeometry.Chow.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Intersection numbers along maps from curves

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Transverse
-public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Manifold
+import TauCeti.Geometry.Manifold.Morse.Gluing.Transverse
+import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Manifold
 import TauCeti.Topology.Instances.Real.IcoScale
+public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing a parametrized intersection at the source and at the target

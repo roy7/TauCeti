@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The extension of `𝔽_p` by `𝔽_p` attached to a character

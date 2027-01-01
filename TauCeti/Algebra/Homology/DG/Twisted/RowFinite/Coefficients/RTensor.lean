@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.RTensor.Basic
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
-public import TauCeti.LinearAlgebra.DirectSum.Finsupp
-public import TauCeti.Algebra.Homology.GradedCochainComplex.Tensor
+import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import TauCeti.Algebra.Homology.GradedCochainComplex.Tensor
 -- The coefficient complex and its filtration stages are graded cochain complexes; the cochain
 -- maps of this file are built on that description, which stays hidden from consumers.
 import all TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 import all TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 /-!
 # Twisted complexes with coefficients in a tensor product

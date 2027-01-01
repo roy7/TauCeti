@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Units.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalPowers
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Powers
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.UnitPower
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Chevalley's theorem on congruence subgroups of units

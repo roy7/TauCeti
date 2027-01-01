@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Rep.Prod
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Rep.Prod
 
 /-!
 # Products of finite representations through universe shrinking

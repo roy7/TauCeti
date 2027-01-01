@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Character.Spherical
-public import TauCeti.RepresentationTheory.CharacterTable.Convolution
-public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandPair
+import TauCeti.RepresentationTheory.CharacterTable.Convolution
+import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandPair
 import TauCeti.GroupTheory.Coset.Card
+import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
+public import TauCeti.Algebra.MonoidAlgebra.FiniteConvolution
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Orthogonality of spherical functions

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.Units
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
+import TauCeti.Data.ZMod.Units
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Degeneracy
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
 public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 
 /-!
 # The eigenvalue system of a good Hecke eigenform

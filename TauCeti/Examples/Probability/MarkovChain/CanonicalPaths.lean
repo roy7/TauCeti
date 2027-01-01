@@ -5,7 +5,9 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Examples.LazyCycle.GeodesicPaths
+import TauCeti.Probability.MarkovChain.Examples.LazyCycle.GeodesicPaths
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples: canonical paths on the lazy walk on the cycle

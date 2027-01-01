@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Tower
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.BaseChange.Basic
+import TauCeti.Algebra.Algebra.Tower
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.BaseChange.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.HomogeneousFibre.Basic
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Homogeneous fibres of fixed-content cyclotomic algebras

@@ -5,7 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Scalar.Positivity
+import TauCeti.Geometry.RicciFlow.Scalar.Positivity
+import TauCeti.Geometry.RicciFlow.Scalar.Comparison
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scalar curvature on compact ancient and eternal Ricci flows

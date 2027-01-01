@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # The ramified primes of a cyclotomic compositum

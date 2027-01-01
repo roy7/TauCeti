@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation.ModuleCat
+import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation.ModuleCat
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.TotalComplex.RowAugmentation
+import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Classes of a total complex which come from a map of bicomplexes

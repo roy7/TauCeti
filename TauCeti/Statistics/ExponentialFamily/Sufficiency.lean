@@ -9,6 +9,8 @@ public import TauCeti.Statistics.ExponentialFamily.Basic
 public import TauCeti.Statistics.Sufficiency.Basic
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Statistics.Sufficiency.Factorization
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Sufficiency in exponential families

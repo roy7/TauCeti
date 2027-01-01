@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Lie.GeneralLinear.Fock
 import TauCeti.Algebra.Lie.GeneralLinear.Radical
 import TauCeti.Algebra.Lie.Reductive.CompleteReducibility
 import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+public import Mathlib.Algebra.CharP.Invertible
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Complete reducibility for the general linear Lie algebra and its CAR module

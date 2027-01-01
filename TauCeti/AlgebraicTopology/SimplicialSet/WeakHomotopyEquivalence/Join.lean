@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.SimplicialSet.Join.Associator
 import TauCeti.AlgebraicTopology.SimplicialSet.Join.Cylinder
 import TauCeti.AlgebraicTopology.SimplicialSet.Join.Op
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Cones are weakly contractible

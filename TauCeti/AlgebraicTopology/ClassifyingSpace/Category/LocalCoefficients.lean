@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Localization
 public import TauCeti.AlgebraicTopology.LocalCoefficient
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Local coefficient systems on the classifying space of a category

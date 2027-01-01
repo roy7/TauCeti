@@ -7,16 +7,22 @@ module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Analysis.RCLike.Extend
-public import TauCeti.Analysis.Calculus.DerivativeTest
+import TauCeti.Analysis.Calculus.DerivativeTest
 public import TauCeti.Analysis.Calculus.Morse.Index
-public import TauCeti.Analysis.Calculus.SecondDerivative
-public import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.LinearAlgebra.Complex.Finrank
 public import TauCeti.LinearAlgebra.Complex.LeviForm
 
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Topology.MetricSpace.ContinuousRadius
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Levi form of a real function on a complex vector space

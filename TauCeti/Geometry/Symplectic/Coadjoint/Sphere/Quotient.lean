@@ -7,13 +7,20 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
 public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
-public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
 
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Action
 import TauCeti.Geometry.Symplectic.Coadjoint.Homogeneous
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Geometry.Manifold.Degree.Integral
+public import TauCeti.Geometry.Symplectic.Manifold.Sphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The coadjoint orbits of `SO(3)` as spheres with their area forms

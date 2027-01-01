@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkh
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Separable
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Space.Polish
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov.Support
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
 
 /-!
 # Two topologies on the compact spaces whose measure has full support

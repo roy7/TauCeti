@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.SemiFredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transversality
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transversality
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 
 /-!
 # Hamiltonian variations along a pair of pants with continuation necks detect the cokernel

@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Homology.HomologicalComplex
 public import TauCeti.RingTheory.Connection.DeRham
 
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
-import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 import TauCeti.LinearAlgebra.ExteriorAlgebra.ModuleValued
 
 /-!

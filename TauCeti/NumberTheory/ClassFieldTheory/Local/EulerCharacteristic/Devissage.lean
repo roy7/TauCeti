@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.SMulCommClass
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Additivity
-public import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Additivity
+import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
+import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Reducing the local Euler characteristic formula to prime coefficients

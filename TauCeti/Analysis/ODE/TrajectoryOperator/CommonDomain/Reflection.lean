@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
 public import TauCeti.Analysis.Sobolev.GraphStep.Reflection
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.MeasureTheory.Group.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reflection of the trajectory operator over a common domain

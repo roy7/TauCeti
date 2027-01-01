@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Suzuki.Finite
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Transversal
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Suzuki.Finite
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Transversal
 import TauCeti.Algebra.Group.Subgroup.Finite
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Presentation
 
 /-!
 # Recognition of the presented group of `Suz`

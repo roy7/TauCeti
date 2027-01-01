@@ -19,6 +19,7 @@ import TauCeti.Analysis.Distribution.TestFunction.Divergence
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.PlaneWave
 import TauCeti.Analysis.PDE.Incompressible.StationaryEuler
+import TauCeti.Analysis.Calculus.FDeriv.Smul
 
 /-!
 # Checks: shear, strain and Beltrami flows

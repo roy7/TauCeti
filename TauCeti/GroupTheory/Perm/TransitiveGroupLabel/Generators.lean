@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
 import Mathlib.GroupTheory.Perm.Closure
+import TauCeti.GroupTheory.Perm.SylowFive
+public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 
 /-!
 # Generators of the reference transitive groups in degree at most five

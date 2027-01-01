@@ -7,9 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.NumberTheory.Padics.RatCast
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.NumberTheory.Padics.RatCast
 import Mathlib.NumberTheory.Padics.RingHoms
+public import TauCeti.Data.Nat.Prime.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Lattices in a rational vector space are determined by their localizations

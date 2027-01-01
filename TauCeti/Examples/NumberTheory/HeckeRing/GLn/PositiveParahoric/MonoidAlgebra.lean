@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.NumberTheory.HeckeRing.GLn.PositiveParahoric.MonoidAlgebra
+import TauCeti.NumberTheory.HeckeRing.GLn.PositiveParahoric.MonoidAlgebra
 
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.PositiveMonoid
+public import Mathlib.NumberTheory.HeckeRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks: the Hecke ring of the positive parahoric monoid as a monoid algebra

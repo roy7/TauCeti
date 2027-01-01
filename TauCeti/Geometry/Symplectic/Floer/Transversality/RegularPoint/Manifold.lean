@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.RegularPoint.Coordinate
-public import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Transversality.RegularPoint.Coordinate
+import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation.Manifold
 import TauCeti.Analysis.Calculus.LocalPotentials
 import TauCeti.Dynamics.Flow.Translation
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Vanishing
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Slice
 import TauCeti.Topology.Codiscrete
 import TauCeti.Topology.Connected.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.RegularPoint
+import TauCeti.Topology.Instances.Real.SliceInjective
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Regular points of Floer cylinders in a manifold

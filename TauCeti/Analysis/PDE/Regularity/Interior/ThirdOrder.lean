@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.HigherOrder
-public import TauCeti.Analysis.PDE.Regularity.Interior.Estimate
+import TauCeti.Analysis.PDE.Regularity.HigherOrder
+import TauCeti.Analysis.PDE.Regularity.Interior.Estimate
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Analysis.InnerProductSpace.Lipschitz
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
@@ -18,6 +18,14 @@ import TauCeti.MeasureTheory.Function.Lp.BoundedFactor
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.Topology.EMetricSpace.Lipschitz
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
+import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.Leibniz
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The interior `H³` estimate

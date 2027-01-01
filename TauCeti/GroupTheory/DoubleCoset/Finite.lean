@@ -10,13 +10,14 @@ public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.GroupTheory.Coset.Card
 public import Mathlib.GroupTheory.DoubleCoset
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.GroupTheory.DoubleCoset.Orbits
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.GroupTheory.DoubleCoset.Fiber
 import TauCeti.GroupTheory.DoubleCoset.Inv
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Finiteness of the double-coset quotient

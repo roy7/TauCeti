@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Torsion
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.CyclicTwo
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.CyclicTwo
 
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.FieldTheory.GaloisCohomology.FiniteOrder
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.InfinitePlace
+public import TauCeti.Algebra.AddCircle
 
 /-!
 # Local Tate duality and Euler characteristic at archimedean places

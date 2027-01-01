@@ -9,6 +9,10 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDisc
 public import TauCeti.RepresentationTheory.Tensor.Induction.Smooth
 public import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Basic
 public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Transitivity of discrete tensor induction

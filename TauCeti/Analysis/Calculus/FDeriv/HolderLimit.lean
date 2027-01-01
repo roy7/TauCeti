@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Analysis.Holder.Interpolation
+import TauCeti.Analysis.Holder.Interpolation
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Hölder control and locally uniform derivative limits

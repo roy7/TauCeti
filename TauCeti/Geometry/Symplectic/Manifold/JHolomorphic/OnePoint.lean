@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic maps of the Riemann sphere

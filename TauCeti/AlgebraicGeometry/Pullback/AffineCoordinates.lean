@@ -10,9 +10,9 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import Mathlib.CategoryTheory.Comma.Over.Pullback
 public import Mathlib.Algebra.Category.Ring.Colimits
-public import TauCeti.AlgebraicGeometry.Pullback.Over
-public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Affine
+import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Affine
 public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!

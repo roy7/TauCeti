@@ -5,12 +5,15 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Growth
-public import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
-public import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Growth
+import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
+import TauCeti.Analysis.MellinTransform.Basic
 public import Mathlib.MeasureTheory.Integral.Gamma
 public import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Complex.GrowthOrder
+public import Mathlib.Analysis.MellinTransform
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 
 /-!
 # Growth bounds for Mellin tails with exponential decay

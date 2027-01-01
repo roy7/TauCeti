@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants.Restriction
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Conjugation
+import TauCeti.RepresentationTheory.Coinvariants.Restriction
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Conjugation
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Bar.H1
 
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.Quotient
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # The Hochschild–Serre edge isomorphism for relative `H₁`

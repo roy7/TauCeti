@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FamilyLinearAction
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FamilyLinearAction
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
 
 /-!
 # Universal projective translation of a Hopf comodule

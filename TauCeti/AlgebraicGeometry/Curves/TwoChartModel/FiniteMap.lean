@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Finite
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Curve
+import TauCeti.AlgebraicGeometry.Curves.Finite
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Curve
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Map
+import TauCeti.AlgebraicGeometry.Curves.Morphism
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite morphisms between two-chart models

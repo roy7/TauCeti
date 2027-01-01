@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.MeasureTheory.Varifold.Bundle.FirstVariation.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Support
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak barriers on Grassmann-bundle varifolds

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
-public import TauCeti.AlgebraicTopology.Singular.Reduced
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import Mathlib.LinearAlgebra.Trace
+import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Exterior powers of the first homology of a commutative topological monoid

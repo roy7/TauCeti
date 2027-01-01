@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
 
 import TauCeti.Algebra.Polynomial.RingDivision
 import TauCeti.RingTheory.AdjoinRoot.Basic
@@ -14,6 +14,7 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
 
 /-!
 # Units of cyclotomic completions

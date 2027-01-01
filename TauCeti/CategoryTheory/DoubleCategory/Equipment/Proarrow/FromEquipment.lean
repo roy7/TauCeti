@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.ProarrowEquipment.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Pseudofunctor
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Adjunction.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Adjunction.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Sliding.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.TightBicat
 

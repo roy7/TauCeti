@@ -5,10 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Statistics.PACBayes.BernoulliMoment
-public import TauCeti.Statistics.PACBayes.ChangeOfMeasure
-public import TauCeti.Statistics.PACBayes.Hoeffding
+import TauCeti.Statistics.PACBayes.BernoulliMoment
+import TauCeti.Statistics.PACBayes.ChangeOfMeasure
+import TauCeti.Statistics.PACBayes.Hoeffding
 import Mathlib.Analysis.Convex.Integral
+public import TauCeti.Statistics.PACBayes.Risk
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
 
 /-!
 # Catoni's PAC-Bayesian bounds at a fixed inverse temperature

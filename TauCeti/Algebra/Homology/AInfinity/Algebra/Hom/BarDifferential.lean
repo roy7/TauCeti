@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Strict
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
 
 /-!
 # Strict morphisms preserve the bar differential split

@@ -9,6 +9,10 @@ public import TauCeti.GroupTheory.Coxeter.DemazureProduct
 public import TauCeti.GroupTheory.TitsSystem.Coxeter
 
 import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Demazure product and products of Bruhat cells

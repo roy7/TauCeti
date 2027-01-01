@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Growth
-public import TauCeti.Topology.Algebra.InfiniteSum.NatInt
+import TauCeti.Topology.Algebra.InfiniteSum.NatInt
 public import Mathlib.RingTheory.LaurentSeries
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Laurent expansions at a Fuchsian cusp

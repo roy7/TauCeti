@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.Realization.Basic
 public import TauCeti.QuantumGroups.QuantumInteger.TwoColored
+import TauCeti.LinearAlgebra.Reflection
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rank-two part of a realization

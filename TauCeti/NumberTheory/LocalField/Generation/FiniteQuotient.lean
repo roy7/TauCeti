@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
-public import TauCeti.NumberTheory.LocalField.Generation.Layer
+import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import TauCeti.NumberTheory.LocalField.Generation.Layer
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.LayerTateModule.Decomposition
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.RelationModule.Cohomology
+public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Generators of finite quotients of a local absolute Galois group

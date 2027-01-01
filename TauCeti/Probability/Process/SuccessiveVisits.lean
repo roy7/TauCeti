@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.Probability.Process.HittingTime
-public import TauCeti.Probability.Process.SuccessorArray
+import TauCeti.Probability.Process.SuccessorArray
 public import TauCeti.Combinatorics.Enumerative.ExcursionProcess
 import Mathlib.MeasureTheory.MeasurableSpace.NCard
 import TauCeti.Probability.Process.StoppedValue.Basic

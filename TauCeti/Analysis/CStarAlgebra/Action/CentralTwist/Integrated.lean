@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Covariant
 public import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Normed
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Star
+import TauCeti.Analysis.CStarAlgebra.Completion
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integrated ⋆-representations of twisted covariant pairs

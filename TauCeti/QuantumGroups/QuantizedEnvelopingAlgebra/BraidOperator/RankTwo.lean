@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Relation
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Relation
 
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Strings
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The braid relations of Lusztig's braid operators in rank two

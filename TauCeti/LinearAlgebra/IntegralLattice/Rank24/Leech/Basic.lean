@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Golay
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Index
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Index
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Isotropic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Leech lattice from Construction B and an odd shift

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Jacobi.Bounds
+import TauCeti.Analysis.SpecialFunctions.Jacobi.Bounds
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.Analysis.SpecialFunctions.Integrability.Basic
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Topology.Order.Compact
+public import TauCeti.Analysis.SpecialFunctions.Jacobi.Equation
 
 /-!
 # The Jacobi transform

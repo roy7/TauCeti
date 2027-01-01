@@ -10,6 +10,9 @@ public import TauCeti.KnotTheory.Foam.ClosedWeb.Labeled
 public import TauCeti.Combinatorics.RibbonGraph.Faces
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.Dynamics.PeriodicPts.Bool
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Face lengths and small faces of closed webs

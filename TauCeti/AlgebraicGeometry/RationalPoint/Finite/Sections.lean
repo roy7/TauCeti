@@ -5,12 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RationalPoint.Affine
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.RationalPoint.Affine
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.Algebra.Algebra.Pi
 import Mathlib.AlgebraicGeometry.Limits
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-!
 # Sections of finite schemes over a field

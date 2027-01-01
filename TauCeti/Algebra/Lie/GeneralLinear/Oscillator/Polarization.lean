@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.DualPair
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Fischer.Basic
 import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Highest
 import TauCeti.Algebra.MvPolynomial.PDeriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polarisations of highest harmonic polynomials on the Fock module

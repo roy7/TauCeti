@@ -11,6 +11,10 @@ import TauCeti.Analysis.Fredholm.LevelSet.Parametrization
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Zeros
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SemiFredholm
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The space of pseudoholomorphic curves near a regular curve

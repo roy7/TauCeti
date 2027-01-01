@@ -16,6 +16,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.Analysis.Fourier.FourierTransformDeriv
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Parametric Fourier decay for smooth amplitudes with complex exponential phases

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.Topology.Algebra.Group.Basic
-public import TauCeti.GroupTheory.Coset.Pullback
+import TauCeti.GroupTheory.Coset.Pullback
 
 /-!
 # Measures of coset stabilizers

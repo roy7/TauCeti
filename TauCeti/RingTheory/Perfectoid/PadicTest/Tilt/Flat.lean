@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
-public import TauCeti.RingTheory.Valuation.AdicSeparated
+import TauCeti.RingTheory.Valuation.AdicSeparated
 import TauCeti.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.AdicCompletion.Perfection
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Flatness of tilts of tests

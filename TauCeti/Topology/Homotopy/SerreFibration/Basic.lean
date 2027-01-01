@@ -8,9 +8,11 @@ module
 public import Mathlib.CategoryTheory.MorphismProperty.LiftingProperty
 public import Mathlib.Topology.Category.TopCat.Monoidal
 public import Mathlib.Topology.Category.TopCat.Sphere
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Topology.Category.TopCat.Pullback
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.Category.TopCat.Pullback
 public import TauCeti.Topology.Homotopy.Lifting.Basic
+public import TauCeti.Topology.Category.TopCat.Fiber
+public import Mathlib.Topology.Category.TopCat.Limits.Pullbacks
 
 /-!
 # Serre fibrations

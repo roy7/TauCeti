@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicTopology.Singular.GeneratedBy
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
 public import TauCeti.Topology.Convenient.KContinuousMul
+public import TauCeti.Topology.Category.TopCat.MonObj
+public import TauCeti.Topology.Convenient.CompactlyGenerated
+public import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Pontryagin product for multiplications continuous on compactly generated spaces

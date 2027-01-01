@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Translation
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projective orbit morphisms under restriction of representations

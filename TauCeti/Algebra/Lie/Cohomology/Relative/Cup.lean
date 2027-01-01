@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.ModuleCat.Bilinear
 public import TauCeti.Algebra.Lie.Cohomology.Cup
 public import TauCeti.Algebra.Lie.Cohomology.Relative.Map
 import TauCeti.LinearAlgebra.Alternating.Basic
+import TauCeti.LinearAlgebra.Alternating.Conormal.Basic
 
 /-!
 # The cup product on relative Lie algebra cohomology

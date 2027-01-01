@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExteriorPower.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExteriorPower.Stalk
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 

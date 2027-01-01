@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Basic
 import Mathlib.CategoryTheory.PathCategory.MorphismProperty
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.EqToHom
 
 /-!
 # Source reflection preserves indecomposability

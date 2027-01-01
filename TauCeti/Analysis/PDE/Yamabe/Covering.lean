@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Yamabe.Sobolev
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Covering
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Yamabe quotient under finite Riemannian coverings

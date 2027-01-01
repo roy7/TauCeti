@@ -14,6 +14,7 @@ import Mathlib.Topology.PartitionOfUnity
 import TauCeti.MeasureTheory.Integral.CompactlySupported
 import TauCeti.MeasureTheory.Measure.Prokhorov
 import TauCeti.MeasureTheory.Measure.Vague
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Varifold convergence

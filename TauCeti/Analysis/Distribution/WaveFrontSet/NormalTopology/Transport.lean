@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
 import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transport along linear isometries in the normal topology

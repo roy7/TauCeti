@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.KleinBottle
 public import TauCeti.Geometry.Manifold.Morse.Bott.Complex
 import Mathlib.Data.ZMod.QuotientRing

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coroot
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.B2.Realization
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.CharacterMap
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The special isogeny of the rank-two symplectic B₂ Chevalley datum

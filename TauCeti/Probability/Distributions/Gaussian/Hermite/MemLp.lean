@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Hermite.Basic
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
-public import TauCeti.RingTheory.Polynomial.Hermite.Real
+import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
+import TauCeti.RingTheory.Polynomial.Hermite.Real
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # `L²` membership of the Hermite polynomials against a Gaussian measure

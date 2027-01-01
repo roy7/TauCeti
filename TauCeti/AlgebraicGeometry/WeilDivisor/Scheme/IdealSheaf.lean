@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Ideal sheaves of effective Weil divisors

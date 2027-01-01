@@ -9,6 +9,7 @@ public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.B
 import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # The Gauss function at poles of the lower Gamma factor

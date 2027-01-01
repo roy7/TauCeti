@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.LocalEquations
+import TauCeti.AlgebraicGeometry.CartierDivisor.LocalEquations
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Basic
+import TauCeti.AlgebraicGeometry.Scheme.Regular
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Weil divisor associated with a Cartier divisor

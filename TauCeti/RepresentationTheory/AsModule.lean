@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Algebra
 public import Mathlib.CategoryTheory.Skeletal
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.Algebra.MonoidAlgebra.MapDomain
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Isomorphism of representations and of the modules they carry

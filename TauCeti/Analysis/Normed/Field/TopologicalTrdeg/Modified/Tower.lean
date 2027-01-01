@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Field.TopologicalTrdeg.Modified.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Field.Amalgamation
 import TauCeti.Analysis.Normed.Field.TopologicalTrdeg.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The modified topological transcendence degree in towers and after base change

@@ -9,6 +9,11 @@ public import TauCeti.NumberTheory.Padics.Distribution.Amice.Character
 public import TauCeti.NumberTheory.Padics.Distribution.Convolution
 public import TauCeti.NumberTheory.Padics.Measure.Weight
 import TauCeti.NumberTheory.Padics.AddChar.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Twisting locally analytic functions and distributions by additive characters

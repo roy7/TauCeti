@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Lie.Prod
 public import TauCeti.Algebra.Lie.Abelian
-public import TauCeti.Algebra.Lie.Hom
-public import TauCeti.Algebra.Lie.KacMoody.Functoriality
+import TauCeti.Algebra.Lie.Hom
+import TauCeti.Algebra.Lie.KacMoody.Functoriality
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.CentralSplitting
+public import TauCeti.Algebra.Lie.KacMoody.Basic
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Central splittings of presented Kac–Moody algebras

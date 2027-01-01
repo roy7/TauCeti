@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Sobolev
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct.Integral
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct.Integral
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich.BesselPotential
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Schrödinger operators with Sobolev potentials

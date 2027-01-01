@@ -21,6 +21,7 @@ import TauCeti.Algebra.Category.FGModuleCat.RepresentationFinite
 import TauCeti.Algebra.Category.ModuleCat.Injective.LeftAlmostSplit
 import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
 import TauCeti.CategoryTheory.AlmostSplit.Finiteness
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 
 /-!
 # The first Brauer–Thrall conjecture

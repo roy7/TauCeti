@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
 public import TauCeti.Geometry.Manifold.Instances.KleinBottle
-public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
 public import TauCeti.Topology.Homotopy.Monodromy.Quotient
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality

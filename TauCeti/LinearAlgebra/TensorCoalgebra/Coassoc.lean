@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Associator
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
+public import TauCeti.LinearAlgebra.TensorCoalgebra.Basic
 
 /-!
 # Reduced deconcatenation is coassociative

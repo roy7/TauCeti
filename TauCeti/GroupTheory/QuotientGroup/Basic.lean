@@ -10,9 +10,9 @@ public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.QuotientGroup.Basic
-public import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.BigOperators.Group.List
 public import TauCeti.Algebra.Group.Subgroup.Finite
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 import Mathlib.GroupTheory.GroupAction.FixedPoints
 
 /-!

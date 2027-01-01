@@ -10,6 +10,8 @@ import TauCeti.FieldTheory.Galois.Profinite
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.RingTheory.Invariant.Profinite.Inertia
+import Mathlib.FieldTheory.Galois.Infinite
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The image of an inertia group in a finite Galois quotient

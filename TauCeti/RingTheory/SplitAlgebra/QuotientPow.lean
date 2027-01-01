@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Jacobson.Ideal
-public import TauCeti.RingTheory.Ideal.ArtinRees
+import TauCeti.RingTheory.Ideal.ArtinRees
 public import TauCeti.RingTheory.SplitAlgebra.Basic
+public import Mathlib.RingTheory.Ideal.Quotient.PowTransition
 
 /-!
 # Splittings modulo powers of an ideal

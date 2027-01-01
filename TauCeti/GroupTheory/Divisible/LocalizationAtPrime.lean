@@ -11,6 +11,7 @@ public import TauCeti.GroupTheory.Divisible.MaxDivisible
 
 import TauCeti.GroupTheory.Divisible.RatModule
 import TauCeti.RingTheory.Regular.IsSMulRegular
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Divisibility of modules over `ℤ_(p)`

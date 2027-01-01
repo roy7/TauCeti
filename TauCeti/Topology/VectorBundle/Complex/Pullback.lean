@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Complex.Structure
-public import TauCeti.Topology.VectorBundle.Pullback.Hom
+import TauCeti.Topology.VectorBundle.Pullback.Hom
+public import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling back a complex structure on a vector bundle

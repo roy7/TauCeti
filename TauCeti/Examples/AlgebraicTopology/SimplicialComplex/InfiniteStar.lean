@@ -6,6 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.LocallyFinite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyCompact
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyFinite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
 
 /-!
 # The infinite star

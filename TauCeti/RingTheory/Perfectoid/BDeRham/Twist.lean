@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Thickening
 public import TauCeti.RingTheory.RingHom.SquareZero
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Twisting multiplication by `μ` on the second Fontaine thickening

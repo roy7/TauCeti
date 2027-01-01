@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.MeanVariance
+import TauCeti.Probability.Distributions.Gaussian.MeanVariance
 public import TauCeti.Probability.Moments.Determinacy
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
 import TauCeti.MeasureTheory.Integral.Dilation
@@ -16,6 +16,10 @@ import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.Probability.Distributions.Gaussian.SmallBall
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Distributions.Gaussian.Basic
+public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moments of the real Gaussian distribution

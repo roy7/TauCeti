@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Log.PosLog
 public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 public import TauCeti.Dynamics.Cocycle.Basic
-public import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.IsOpenUnits
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # The backward cocycle

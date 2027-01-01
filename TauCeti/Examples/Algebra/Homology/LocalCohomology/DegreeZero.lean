@@ -9,8 +9,10 @@ public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 public import Mathlib.RingTheory.Noetherian.Nilpotent
 public import Mathlib.RingTheory.Spectrum.Prime.Basic
-public import TauCeti.Algebra.Homology.LocalCohomology.DegreeZero
+import TauCeti.Algebra.Homology.LocalCohomology.DegreeZero
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+public import Mathlib.Algebra.Homology.LocalCohomology
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Examples: local cohomology in degree zero

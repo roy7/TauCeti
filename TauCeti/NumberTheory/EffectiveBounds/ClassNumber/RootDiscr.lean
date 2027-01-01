@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.EffectiveBounds.ClassNumber.Basic
+import TauCeti.NumberTheory.EffectiveBounds.ClassNumber.Basic
+public import Mathlib.NumberTheory.NumberField.ClassNumber
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic class-number bounds

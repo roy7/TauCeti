@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.LinearFactor.Triangular
+import TauCeti.LinearAlgebra.Matrix.LinearFactor.Triangular
 public import TauCeti.LinearAlgebra.Matrix.LinearFactor.Twisted.Step
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Triangular discrete Schlesinger steps

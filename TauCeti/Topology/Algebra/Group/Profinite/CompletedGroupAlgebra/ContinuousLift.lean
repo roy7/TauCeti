@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Algebra
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
 public import TauCeti.Topology.Algebra.Module.Compact
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The universal property of the completed group algebra for continuous homomorphisms

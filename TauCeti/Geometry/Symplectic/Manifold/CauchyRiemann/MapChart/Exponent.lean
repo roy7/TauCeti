@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Exponential
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Fredholm
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Fredholm
 import TauCeti.Analysis.Fredholm.Regularity.ZeroSet
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Existence
 import TauCeti.Geometry.Symplectic.Finrank
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Zeros
+public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic curves near a curve do not depend on the Sobolev exponent

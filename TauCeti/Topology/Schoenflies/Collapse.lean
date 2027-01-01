@@ -14,6 +14,8 @@ import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
 import TauCeti.Analysis.InnerProductSpace.Hemisphere
 import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Collapsing the outside of a bicollar onto two poles

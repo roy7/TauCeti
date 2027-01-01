@@ -9,11 +9,17 @@ public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
-public import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.Basic
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Analysis.Normed.Group.BallSphere
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed characteristics of spheres

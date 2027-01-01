@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward.Contraction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward.Contraction
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Density
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.ProperPushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.ProperPushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Pushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pushforward
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pushforward of bundle-valued distribution densities in the normal topology

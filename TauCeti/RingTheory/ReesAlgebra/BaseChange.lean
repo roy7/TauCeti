@@ -8,14 +8,17 @@ module
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.PolynomialAlgebra
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+import TauCeti.RingTheory.MvPolynomial.Ideal
 public import TauCeti.RingTheory.ReesAlgebra.Grading
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
 
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.RingTheory.IsTensorProduct
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
+public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+import TauCeti.Algebra.GradedFunLike
 
 /-!
 # Base change of the Rees algebra

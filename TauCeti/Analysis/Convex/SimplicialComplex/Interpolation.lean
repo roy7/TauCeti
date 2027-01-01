@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
-public import TauCeti.Analysis.Normed.Affine.Interpolation
+import TauCeti.Analysis.Normed.Affine.Interpolation
 import Mathlib.Data.Set.UnionLift
 import Mathlib.Topology.LocallyFinite
 import TauCeti.Analysis.Convex.SimplicialComplex.Basic
+public import Mathlib.Analysis.Normed.Group.AddTorsor
+public import Mathlib.Topology.Algebra.ContinuousAffineMap
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Interpolation of vertex values on geometric simplicial complexes

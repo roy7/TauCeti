@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Represented
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Torsor
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Represented
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Torsor
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Generated
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import TauCeti.AlgebraicGeometry.Quotient.Affine
+public import TauCeti.RingTheory.Etale.Torsor.Basic
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+import TauCeti.CategoryTheory.Sites.Canonical
 
 /-!
 # Quotient sheaves of pre-relations through the graphs of a torsor

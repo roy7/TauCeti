@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.FormOfType
+import TauCeti.Topology.Algebra.Star.Unitary
 
 /-!
 # Right convolution over the real points of bounded automorphic functions

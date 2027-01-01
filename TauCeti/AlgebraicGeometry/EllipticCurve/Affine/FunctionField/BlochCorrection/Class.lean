@@ -13,6 +13,9 @@ public import TauCeti.FieldTheory.FunctionField.TameKernel.ConstantSymbols
 import TauCeti.Algebra.Module.LocalizedModule.Away.Int
 -- Proof-only: `F` is the exact constant field of `F(W)`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bloch's classes in `K₂` of an elliptic curve

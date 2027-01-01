@@ -12,6 +12,12 @@ import Mathlib.Analysis.InnerProductSpace.Laplacian
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.QuadraticLeviForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Examples: the complex Laplacian of a Kähler metric

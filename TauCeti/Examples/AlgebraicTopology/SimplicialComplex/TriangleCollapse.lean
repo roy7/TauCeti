@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cone
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.EulerChar
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cone
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.EulerChar
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homotopy
+public import TauCeti.AlgebraicTopology.SimplicialComplex.EulerPoincare
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Collapsing a triangle to a vertex, and the non-collapsible boundary

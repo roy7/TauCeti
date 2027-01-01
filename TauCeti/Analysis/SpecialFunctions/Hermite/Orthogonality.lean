@@ -12,9 +12,9 @@ public import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.RingTheory.Polynomial.Hermite.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Basic
-public import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
-public import TauCeti.RingTheory.Polynomial.Hermite.Derivative
+import TauCeti.Probability.Distributions.Gaussian.Basic
+import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
+import TauCeti.RingTheory.Polynomial.Hermite.Derivative
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 
 /-!

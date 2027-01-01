@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
+import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
+public import Mathlib.Topology.MetricSpace.Antilipschitz
 
 /-!
 # Continuity of right inverses of a family of antilipschitz maps

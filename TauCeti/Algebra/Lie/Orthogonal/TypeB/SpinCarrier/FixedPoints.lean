@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Frobenius
-public import TauCeti.FieldTheory.Finite.SepClosedSubfield
+import TauCeti.FieldTheory.Finite.SepClosedSubfield
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Frobenius-fixed points of the full-weight type-B spin carrier

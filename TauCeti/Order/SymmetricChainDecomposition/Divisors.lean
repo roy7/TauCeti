@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Factorization.Divisors
-public import TauCeti.Order.SymmetricChainDecomposition.ProductOfChains
+import TauCeti.Data.Nat.Factorization.Divisors
+import TauCeti.Order.SymmetricChainDecomposition.ProductOfChains
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Sperner's theorem for divisors

@@ -10,7 +10,7 @@ public import Mathlib.Data.Set.Card
 import TauCeti.Algebra.Group.BackwardDiff
 import TauCeti.Algebra.Group.ForwardDiff.Basic
 import TauCeti.Combinatorics.Enumerative.ExponentialFormula.SetPartitions
-import TauCeti.Order.Partition.Fibre
+public import TauCeti.Order.Partition.Fibre
 
 /-!
 # Maps by their number of values, and surjections, are counted by Stirling numbers

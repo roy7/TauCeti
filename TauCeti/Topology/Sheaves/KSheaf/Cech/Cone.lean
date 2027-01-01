@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Lattice
-public import TauCeti.CategoryTheory.Thin
+import TauCeti.CategoryTheory.Thin
 public import TauCeti.Order.CompleteLattice.MulticoequalizerDiagram
 public import TauCeti.Topology.Sheaves.CoverSystems
-public import TauCeti.Topology.Sheaves.KSheaf.ShortExact
+import TauCeti.Topology.Sheaves.KSheaf.ShortExact
+public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
+public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The augmented Čech complex of a finite family of compact sets

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.DeterminantDivisor
-public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Smith
+import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Smith
 import TauCeti.Algebra.Module.Lattice.ElementaryDivisors.DirectSum
 import TauCeti.LinearAlgebra.Prod
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Direct sums of local lattices of vector bundles

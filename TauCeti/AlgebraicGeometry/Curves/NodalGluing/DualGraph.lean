@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Iso
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Connected
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Iso
-public import TauCeti.Data.Set.Card
+import TauCeti.Data.Set.Card
 
 /-!
 # The dual graph of a glued nodal curve

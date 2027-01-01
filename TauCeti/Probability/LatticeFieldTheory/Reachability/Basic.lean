@@ -14,6 +14,7 @@ public import TauCeti.Probability.RandomField.TestFunction
 import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import TauCeti.MeasureTheory.Measure.Portmanteau
+public import TauCeti.Probability.LatticeFieldTheory.Gaussian
 
 /-!
 # Reachable random fields

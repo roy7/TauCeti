@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Comp
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
-public import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
-public import TauCeti.Topology.ContinuousMap.Ascoli
-public import TauCeti.Analysis.Calculus.Equicontinuity
+import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
+import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Analysis.Calculus.IteratedFDeriv.PointwiseConvergence

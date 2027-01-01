@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.VertexSeparation
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingHeight
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.FilledInterior
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.VertexSeparation
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingHeight
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.FilledInterior
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.EdgeIntersection.Converse
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
+public import TauCeti.Topology.FilledHull
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A Schwarz--Christoffel map onto a nonconvex polygon

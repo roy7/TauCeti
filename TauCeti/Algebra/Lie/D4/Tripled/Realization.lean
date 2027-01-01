@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.Lie.D4.Tripled.Datum
 public import TauCeti.Algebra.Lie.D4.Tripled.Frobenius
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Realization of the tripled D₄ Chevalley datum

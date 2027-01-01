@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney.Pi
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Transverse
+import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney.Pi
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Transverse
+public import TauCeti.Topology.FiberBundle.Pi
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A product of first Chern classes with one transverse common zero

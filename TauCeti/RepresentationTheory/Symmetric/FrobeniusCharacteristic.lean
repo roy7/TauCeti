@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
-public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.YoungRule
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Basis
+import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
+import TauCeti.RepresentationTheory.Symmetric.PermutationModule.YoungRule
+import TauCeti.RepresentationTheory.Symmetric.Specht.Basis
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HallInner
+import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+public import TauCeti.RepresentationTheory.Symmetric.ClassSize
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The finite-variable Frobenius characteristic and Frobenius's formula

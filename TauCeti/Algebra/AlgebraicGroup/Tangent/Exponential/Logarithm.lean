@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
+import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
 public import TauCeti.RingTheory.Derivation.UnipotentLog
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Basic
+import TauCeti.LinearAlgebra.End.TensorProduct
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Logarithms of locally unipotent points

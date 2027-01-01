@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Filtered.Final
 public import Mathlib.Topology.Sheaves.Functors
 public import Mathlib.Topology.Sheaves.KSheaf
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.Sets.Compacts
 public import TauCeti.Topology.Sheaves.KSheaf.Equivalence
 public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
 

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
-public import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.FiniteField
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
+import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.FiniteField
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
 import Mathlib.Algebra.Algebra.ZMod
 import TauCeti.LinearAlgebra.QuadraticForm.Arf.FiniteField
 import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.LowRank
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
 
 /-!
 # Quaternary quadratic forms over finite fields

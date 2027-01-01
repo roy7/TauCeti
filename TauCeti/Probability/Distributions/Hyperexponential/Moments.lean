@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Hyperexponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Moments of hyperexponential distributions

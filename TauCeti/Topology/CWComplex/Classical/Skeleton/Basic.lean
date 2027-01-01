@@ -9,7 +9,7 @@ public import Mathlib.Topology.CWComplex.Classical.Basic
 public import Mathlib.Topology.CWComplex.Classical.Finite
 public import Mathlib.Topology.Category.TopCat.Basic
 public import Mathlib.Topology.Path
-public import TauCeti.Topology.UnitInterval
+import TauCeti.Topology.UnitInterval
 
 /-!
 # Skeletal objects of relative CW complexes

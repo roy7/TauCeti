@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
+import TauCeti.Analysis.Normed.Module.UMD.Burkholder.Envelope
 public import TauCeti.Probability.Martingale.Transform.Simple
 import TauCeti.Probability.Martingale.Burkholder.Simple
 import TauCeti.Probability.Martingale.Difference.Lp.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.PhaseContraction
 import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # Predictable phase bounds for finite-range martingales

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Kummer.Degree
-public import TauCeti.FieldTheory.IntermediateField.RootsOfUnity
+import TauCeti.FieldTheory.IntermediateField.RootsOfUnity
 
 import Mathlib.FieldTheory.Relrank
 import TauCeti.Algebra.Group.PowerClassGroup.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Kummer extensions over an intermediate field

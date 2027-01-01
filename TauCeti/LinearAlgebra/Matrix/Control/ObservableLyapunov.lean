@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Matrix.Control.Hautus
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Lyapunov
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # Lyapunov inequalities for observable pairs

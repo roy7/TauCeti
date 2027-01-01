@@ -15,6 +15,7 @@ import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.Analysis.Contour.Argument.Deriv
 import TauCeti.Analysis.Contour.Argument.Lift
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Prüfer angles and the zeros of Sturm–Liouville solutions

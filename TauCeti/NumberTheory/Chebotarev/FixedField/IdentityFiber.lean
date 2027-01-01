@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
-public import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
+import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
+import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+public import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The identity fibre in a cyclic fixed field

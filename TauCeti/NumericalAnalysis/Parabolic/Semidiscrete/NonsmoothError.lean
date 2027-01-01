@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.Parabolic.EllipticInverse
-public import TauCeti.NumericalAnalysis.Parabolic.Semidiscrete.InverseError
+import TauCeti.NumericalAnalysis.Parabolic.EllipticInverse
+import TauCeti.NumericalAnalysis.Parabolic.Semidiscrete.InverseError
+public import TauCeti.NumericalAnalysis.Parabolic.RitzError
+import TauCeti.Analysis.PDE.Parabolic.Galerkin.InverseEvolution
+public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Semidiscrete
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Semidiscrete heat error for square-integrable initial data

@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
-public import TauCeti.Topology.CWComplex.Classical.RadialNeighborhood
+import TauCeti.Topology.CWComplex.Classical.RadialNeighborhood
 import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.Normed.Module.Convex
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # CW complexes are semilocally simply connected

@@ -6,10 +6,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.Algebra.Homology.Embedding.MapExtend
-public import TauCeti.Algebra.Homology.ModuleCat.Extend
+import TauCeti.Algebra.Homology.ModuleCat.Extend
 public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-!
 # Comparison of canonical homology base change maps

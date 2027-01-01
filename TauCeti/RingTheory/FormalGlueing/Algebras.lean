@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.FormalGlueing.Etale
-public import TauCeti.RingTheory.FormalGlueing.Reconstruction
-public import TauCeti.RingTheory.TensorProduct.AlgEquiv
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.FormalGlueing.Etale
+import TauCeti.RingTheory.FormalGlueing.Reconstruction
+import TauCeti.RingTheory.TensorProduct.AlgEquiv
 public import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import TauCeti.Algebra.Module.LocalizedModule.Pullback
 import TauCeti.RingTheory.Localization.Module
+import TauCeti.RingTheory.FormalGlueing.Finiteness
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import TauCeti.RingTheory.Ideal.Extended
 
 /-!
 # Formal glueing of algebras

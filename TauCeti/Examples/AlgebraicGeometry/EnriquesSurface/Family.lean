@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProjectivePlane
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProjectivePlane
 public import TauCeti.AlgebraicGeometry.EnriquesSurface.Family
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks on families of Enriques surfaces

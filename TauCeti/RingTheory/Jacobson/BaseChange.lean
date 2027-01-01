@@ -14,6 +14,9 @@ import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.Algebra.TensorProduct.MapLinear
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Semisimple.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Jacobson radical under extension of scalars

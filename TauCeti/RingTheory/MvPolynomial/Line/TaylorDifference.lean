@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.Group.ForwardDiff.List
 public import TauCeti.RingTheory.MvPolynomial.Line.IteratedDerivation
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Taylor differences of multivariate polynomials

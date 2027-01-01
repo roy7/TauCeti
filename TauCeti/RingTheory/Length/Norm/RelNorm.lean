@@ -11,6 +11,7 @@ import Mathlib.RingTheory.DedekindDomain.PID
 import TauCeti.RingTheory.DiscreteValuationRing.Length
 import TauCeti.RingTheory.Length.Norm.Basic
 import TauCeti.RingTheory.QuasiFinite.Basic
+import Mathlib.RingTheory.KrullDimension.PID
 
 /-!
 # The relative ideal norm over a discrete valuation ring

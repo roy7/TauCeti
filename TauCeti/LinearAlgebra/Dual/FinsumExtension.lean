@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Module.Pi
 public import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Data.Finsupp.Defs
 
 /-!
 # Extending finite sums linearly to all functions

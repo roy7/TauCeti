@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Plumbing.Cube.Sublevel
+import TauCeti.LowDimTopology.Plumbing.Cube.Sublevel
 public import TauCeti.LowDimTopology.Plumbing.OneVertex
-public import TauCeti.LowDimTopology.Plumbing.Signed.Differential
+import TauCeti.LowDimTopology.Plumbing.Signed.Differential
 import TauCeti.Algebra.Group.Pi.Lemmas
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The integral lattice complex of a plumbing graph with genus decorations

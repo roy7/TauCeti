@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.Localization.BaseChange
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.Algebra.Homology.Ext.Map.Surjective
@@ -18,6 +18,7 @@ import TauCeti.RingTheory.FormalGlueing.Injectivity
 import TauCeti.RingTheory.FormalGlueing.Torsion
 import TauCeti.RingTheory.Localization.Module
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Reconstructing modules by formal gluing

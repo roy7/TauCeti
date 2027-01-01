@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.LinearEquivProd
 public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
-public import TauCeti.Geometry.Manifold.ContMDiff.ContinuousLinearEquiv
+import TauCeti.Geometry.Manifold.ContMDiff.ContinuousLinearEquiv
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Trivializing a torus family by linear identifications of its lattices

@@ -10,6 +10,10 @@ import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.Combinatorics.BooleanFunction.Symmetrization
 import TauCeti.FieldTheory.RealClosure.IVT
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Threshold degree of symmetric Boolean functions

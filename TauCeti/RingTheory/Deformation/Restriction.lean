@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.Deformation.Lift
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction of lifts and of strict classes

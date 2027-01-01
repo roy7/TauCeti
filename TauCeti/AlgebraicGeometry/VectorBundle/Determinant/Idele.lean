@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Idele
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Degree
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Degree
+public import TauCeti.AlgebraicGeometry.VectorBundle.Degree
+public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.RationalTrivialization
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vector bundle degrees from determinant ideles

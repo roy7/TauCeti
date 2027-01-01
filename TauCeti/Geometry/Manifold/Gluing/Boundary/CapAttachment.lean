@@ -5,11 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Opens
+import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Boundary.Collar.ClosedBall.Smooth
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Sigma
+import TauCeti.Geometry.Manifold.Boundary.Collar.Sigma
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Transport
-public import TauCeti.Geometry.Manifold.Diffeomorph.Sigma
+import TauCeti.Geometry.Manifold.Diffeomorph.Sigma
 public import TauCeti.Geometry.Manifold.Gluing.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.UnitBall
 public import TauCeti.Geometry.Sphere.LinearIsometry
@@ -19,6 +19,11 @@ import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
 import TauCeti.Geometry.Manifold.Boundary.Interior
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+public import TauCeti.Geometry.Manifold.Boundary.Sigma
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Attaching smooth ball caps

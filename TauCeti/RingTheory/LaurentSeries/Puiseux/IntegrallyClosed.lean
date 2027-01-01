@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
+import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Basic
 
 /-!

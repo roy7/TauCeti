@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kronecker
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
-public import TauCeti.AlgebraicTopology.Singular.CrossProduct
+import TauCeti.AlgebraicTopology.Singular.CrossProduct
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
-public import TauCeti.AlgebraicTopology.Singular.EilenbergZilber
+import TauCeti.AlgebraicTopology.Singular.EilenbergZilber
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cross products in singular cohomology

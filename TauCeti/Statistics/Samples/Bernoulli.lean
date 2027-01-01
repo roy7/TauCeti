@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Distributions.Bernoulli.Basic
 public import Mathlib.Probability.Distributions.Binomial
-public import TauCeti.Statistics.Sufficiency.Factorization
+import TauCeti.Statistics.Sufficiency.Factorization
 public import TauCeti.Statistics.Completeness.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.MeasurableSpace.Finset
 import TauCeti.Probability.Distributions.PoissonBinomial.Count
 import TauCeti.RingTheory.Polynomial.Bernstein.Interval
 import Mathlib.Probability.Kernel.Composition.Lemmas
+public import TauCeti.Statistics.Sufficiency.Basic
+public import TauCeti.Statistics.Experiments.Density
 
 /-!
 # The number of successes in Bernoulli trials

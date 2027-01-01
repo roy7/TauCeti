@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
-public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.Algebra.Category.Grp.Zero
 import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
+import TauCeti.Algebra.Category.Grp.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Detecting finite generation by directed colimits

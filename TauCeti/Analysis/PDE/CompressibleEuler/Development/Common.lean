@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.Development.Maximal
-public import TauCeti.Analysis.PDE.CompressibleEuler.Development.Restriction
+import TauCeti.Analysis.PDE.CompressibleEuler.Development.Maximal
+import TauCeti.Analysis.PDE.CompressibleEuler.Development.Restriction
 public import TauCeti.Analysis.PDE.CompressibleEuler.Development.Uniqueness
 import TauCeti.Algebra.Group.Subgroup.Pointwise.Set
 import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.CausalPast
 import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Uniqueness
+public import TauCeti.Analysis.PDE.CompressibleEuler.CausalPast
 
 /-!
 # The maximal common development of two developments of the compressible Euler equations

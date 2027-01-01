@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Cohomology
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Cohomology
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois cohomology of split tori

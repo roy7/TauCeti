@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomSums.FirstChaos.Basic
-public import TauCeti.Probability.RandomSums.Realization
+import TauCeti.Probability.RandomSums.Realization
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+public import Mathlib.Probability.IdentDistrib
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Changing the realization and the exponent of random sums

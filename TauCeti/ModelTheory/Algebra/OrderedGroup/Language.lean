@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Algebra.Group.Basic
-public import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.Order
 public import Mathlib.Algebra.Group.PUnit
 import Mathlib.Tactic.FinCases
+public import Mathlib.ModelTheory.Order
 
 /-!
 # The language of ordered groups

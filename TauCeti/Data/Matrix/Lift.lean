@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Matrix.Basis
+import TauCeti.Data.Matrix.Basis
+public import Mathlib.Data.Matrix.Basis
 
 /-!
 # Algebra maps out of matrix algebras

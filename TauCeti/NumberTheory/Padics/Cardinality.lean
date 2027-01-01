@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.FieldEmbedding
-public import TauCeti.Topology.Bases
+import TauCeti.Analysis.Complex.FieldEmbedding
+import TauCeti.Topology.Bases
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import Mathlib.RingTheory.Algebraic.Cardinality
 public import Mathlib.Topology.Algebra.Module.Cardinality
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # The cardinality of `ℚ_[p]` and complex embeddings of `p`-adic coefficient fields

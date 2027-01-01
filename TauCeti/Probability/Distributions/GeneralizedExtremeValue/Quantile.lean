@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Cdf
+import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Cdf
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Quantiles of generalized extreme-value laws

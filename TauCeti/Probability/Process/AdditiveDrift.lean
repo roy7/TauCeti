@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.Stopping
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Additive drift and the mean of a stopping time

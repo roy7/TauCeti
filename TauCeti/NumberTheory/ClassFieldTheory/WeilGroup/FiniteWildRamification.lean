@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CrossedCocycle.FiniteWildRamification
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Discretization
+import TauCeti.GroupTheory.CrossedCocycle.FiniteWildRamification
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Discretization
 public import TauCeti.NumberTheory.LocalField.Tame.PadicCharacter
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.Ring.Compact
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
+public import TauCeti.GroupTheory.CrossedCocycle.WildCutoff
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # Langlands parameters have finite wild ramification

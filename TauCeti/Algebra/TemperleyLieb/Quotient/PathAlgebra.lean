@@ -10,6 +10,10 @@ public import TauCeti.Combinatorics.SimpleGraph.EndpointWalk
 public import TauCeti.Data.Matrix.Block
 import TauCeti.Algebra.GroupWithZero.Pi
 import TauCeti.LinearAlgebra.Matrix.Trace.Pi
+import Mathlib.Algebra.Star.Pi
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 /-! # Endpoint-graded path algebras of locally finite graphs
 
 Restricting `TauCeti.Algebra.TemperleyLieb.PathModel` to genuine `n`-step walks from `v₀` and

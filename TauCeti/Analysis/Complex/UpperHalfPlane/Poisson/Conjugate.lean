@@ -12,6 +12,8 @@ import TauCeti.Analysis.Fourier.ExpNegAbs
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Lp
 import TauCeti.MeasureTheory.Function.Sign
+import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.MeasureTheory.Integral.Exp.Decay
 
 /-!
 # The conjugate Poisson kernel of the upper half-plane

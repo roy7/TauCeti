@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.BirthDeath
+import TauCeti.Combinatorics.ElectricalNetwork.BirthDeath
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TwoWell
 import Mathlib.Tactic.FinCases
 import TauCeti.Examples.Combinatorics.ElectricalNetwork.SaddleLimit
+public import TauCeti.Combinatorics.ElectricalNetwork.Capacity
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The two-well network as a birth–death chain

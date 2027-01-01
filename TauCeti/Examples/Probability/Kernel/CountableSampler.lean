@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.CountableSampler
-public import TauCeti.Probability.Distributions.Geometric.Basic
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Kernel.CountableSampler
+import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Quantile.Discrete
 import Mathlib.Tactic.NormNum
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 
 /-!
 # Examples: endpoint conventions of cumulative-weight samplers

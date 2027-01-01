@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Graph.Labelling
+import TauCeti.Combinatorics.Tree.Plane.Graph.Labelling
 import TauCeti.Combinatorics.SimpleGraph.Prufer
+public import TauCeti.Combinatorics.SimpleGraph.Arborescence
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Examples: labelled plane trees over a rooted labelled tree

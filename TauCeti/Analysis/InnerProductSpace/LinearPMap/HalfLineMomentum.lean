@@ -10,7 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 public import Mathlib.Topology.Algebra.Module.LinearPMap
 public import TauCeti.Analysis.Distribution.TestFunction.Lp
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
 public import TauCeti.LinearAlgebra.LinearPMap.Shift
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Calculus.Deriv.Support

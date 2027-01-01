@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
 public import TauCeti.NumberTheory.NumberField.Global.Orders.RayClass
 import TauCeti.RingTheory.Ideal.Norm.Galois
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Conjugation acts on the Picard group of a quadratic order by inversion

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Torus
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
 import TauCeti.GroupTheory.Subgroup.NormalizingClosure
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LiftedWord
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.SimpleWeyl
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Weyl subgroup of Steinberg's presented group

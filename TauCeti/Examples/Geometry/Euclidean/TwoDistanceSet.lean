@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
-public import TauCeti.Geometry.Euclidean.TwoDistanceSet
+import TauCeti.Geometry.Euclidean.TwoDistanceSet
 import TauCeti.Analysis.InnerProductSpace.RegularSimplex
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Data.Matrix.DotProduct

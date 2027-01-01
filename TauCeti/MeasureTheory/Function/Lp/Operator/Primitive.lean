@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Restriction
-public import TauCeti.Topology.Instances.RealVectorSpace
+import TauCeti.MeasureTheory.Function.Lp.Restriction
+import TauCeti.Topology.Instances.RealVectorSpace
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RestrictIoo

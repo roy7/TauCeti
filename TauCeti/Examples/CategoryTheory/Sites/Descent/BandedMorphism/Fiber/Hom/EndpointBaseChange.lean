@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.EndpointBaseChange
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.SelfHom.Transport
+public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Checks for base change of the fibre morphism sheaves and endpoint transport

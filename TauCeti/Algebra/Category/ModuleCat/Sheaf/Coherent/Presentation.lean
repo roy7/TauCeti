@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Finsupp.LinearCombination.Ker
 import TauCeti.Topology.Sets.OpenCover
 import TauCeti.Topology.Sheaves.Over
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
 
 /-!
 # Kernels of maps from finite free modules and relations between germs

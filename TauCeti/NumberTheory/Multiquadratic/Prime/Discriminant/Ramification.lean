@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Compositum
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Compositum
 import TauCeti.NumberTheory.Multiquadratic.RamifiedPrimes
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
@@ -16,6 +16,8 @@ import TauCeti.RingTheory.Ideal.LiesOver
 import Mathlib.LinearAlgebra.Dimension.Localization
 import Mathlib.NumberTheory.RamificationInertia.Galois
 import Mathlib.RingTheory.Ideal.NatInt
+import TauCeti.NumberTheory.Multiquadratic.Degree
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
 
 /-!
 # Ramification in a compositum of prime-discriminant quadratic fields

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.ODE.TrajectoryOperator
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trajectory operator over the identity embedding

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.StochasticIntegral.Basic
+import TauCeti.Probability.PointProcess.Poisson.StochasticIntegral.Basic
+public import TauCeti.Probability.PointProcess.Poisson.StochasticIntegral.Elementary
 
 /-!
 # Example: the compensated Poisson integral of an indicator

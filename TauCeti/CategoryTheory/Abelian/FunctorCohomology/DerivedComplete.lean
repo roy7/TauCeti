@@ -8,12 +8,12 @@ module
 public import Mathlib.Algebra.Category.Grp.AB
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.FunctorCategory
-public import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Basic
 public import TauCeti.Algebra.Regular.SMul
-public import TauCeti.Algebra.Homology.DerivedCategory.Ext.Product
-public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithAction
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.Algebra.Homology.DerivedCategory.Ext.Product
+import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithAction
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic

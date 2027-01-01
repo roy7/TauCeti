@@ -8,6 +8,11 @@ module
 public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Semidiscrete
 public import TauCeti.NumericalAnalysis.Parabolic.Projection
 import TauCeti.Analysis.ODE.Gronwall.InnerDeriv
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Error of the spatially semidiscrete Galerkin method

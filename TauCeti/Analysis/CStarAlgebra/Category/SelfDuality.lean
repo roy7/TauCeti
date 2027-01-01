@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Category.Standard
+import TauCeti.Analysis.CStarAlgebra.Category.Standard
 public import TauCeti.CategoryTheory.Dagger.SelfDuality
 import TauCeti.Analysis.CStarAlgebra.Category.Idempotent
+public import TauCeti.Analysis.CStarAlgebra.Category.Basic
 
 /-!
 # Unitary self-dualities in C*-tensor categories

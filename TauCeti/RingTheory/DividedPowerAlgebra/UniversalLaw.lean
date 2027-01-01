@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowerAlgebra.Exp
+import TauCeti.RingTheory.DividedPowerAlgebra.Exp
 public import TauCeti.RingTheory.DividedPowerAlgebra.Grading
-public import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Component
 public import TauCeti.RingTheory.PolynomialLaw.Homogeneous
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.RingTheory.TensorProduct.Basic

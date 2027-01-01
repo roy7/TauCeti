@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Irreducible
 
 /-!
 # The differentiated rational Weyl modules are the irreducible `𝔤𝔩ₙ`-modules

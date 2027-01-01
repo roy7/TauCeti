@@ -13,6 +13,7 @@ public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.DecomposedGen
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Genericity
+public import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Genericity of the original elliptic endpoint

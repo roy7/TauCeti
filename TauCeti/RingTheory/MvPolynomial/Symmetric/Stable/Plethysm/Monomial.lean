@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.LambdaRing.MvPolynomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Plethysm with integral combinations of monomials

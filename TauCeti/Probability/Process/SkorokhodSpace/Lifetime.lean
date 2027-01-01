@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Dynamics.HittingTime
 public import Mathlib.Probability.Process.Stopping
-public import TauCeti.Probability.Process.SkorokhodSpace.Concat
+import TauCeti.Probability.Process.SkorokhodSpace.Concat
 public import TauCeti.Probability.Process.SkorokhodSpace.Filtration
 
 import TauCeti.Probability.Process.HittingTime
 import TauCeti.Probability.Process.HittingTime.Countable
 import TauCeti.Probability.Process.Stopping
 import TauCeti.Topology.Order.LeftRight
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # The lifetime of a càdlàg path

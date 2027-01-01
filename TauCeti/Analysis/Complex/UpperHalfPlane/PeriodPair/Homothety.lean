@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 import Mathlib.RingTheory.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homothety classes and multiplier orders of period pairs

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
 import TauCeti.Algebra.Squarefree
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
 import TauCeti.NumberTheory.Multiquadratic.RelativeDegree
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Basic
+public import Mathlib.Algebra.CharP.IntermediateField
 
 /-!
 # The candidate genus field over its quadratic base

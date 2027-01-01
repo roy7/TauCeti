@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Specialisation of the completed group algebra of `ℤ_pˣ` at a weight

@@ -8,6 +8,12 @@ module
 public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
 import TauCeti.GroupTheory.GroupAlgGeom.CoeffExtension
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Compatible equations and lifts to the generic point

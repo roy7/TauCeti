@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
 
 /-!
 # Ray class characters

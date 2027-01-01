@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Counting
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.Counting
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Basic
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.UnitIntervalEmbedding
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Sum
 
 /-!
 # Homomorphism densities on graphon space

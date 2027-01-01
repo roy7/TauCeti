@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.EvenGluedBasis
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.OddGluedBasis
 public import TauCeti.LinearAlgebra.Matrix.WeightSupport.Submodule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The glued basis of a graded space for either parity of the string

@@ -7,13 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
 public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Bounded
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Coproduct
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Coproduct
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Amplitude
 import Mathlib.CategoryTheory.Adjunction.Unique
 import TauCeti.CategoryTheory.Triangulated.TStructure.TExact
 import TauCeti.AlgebraicGeometry.Modules.Perfect.Compact
 import TauCeti.AlgebraicGeometry.Modules.Perfect.Generator
 import TauCeti.CategoryTheory.Triangulated.Compact.BrownRepresentability
+public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
+import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # The right adjoint of total direct image on quasi-coherent complexes

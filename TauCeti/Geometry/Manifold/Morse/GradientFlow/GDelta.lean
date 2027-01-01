@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Flow.StableTransversality
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.NegGradientFlow
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.SectionTopology
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.ExponentialDichotomy
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartSectionTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.OpenCondition
 import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero.Transverse
+import TauCeti.Geometry.Manifold.Morse.Hessian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The metrics with transverse stable and unstable manifolds form a `Gδ` set

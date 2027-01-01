@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Staircase
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Staircase
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
 public import TauCeti.LinearAlgebra.RootSystem.LongestElement
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.Presentation
 public import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.GroupTheory.Perm.Sign
 import TauCeti.GroupTheory.Perm.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Combinatorics
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 
 /-!
 # The Weyl group of `GL_(n+1)` on rational weights

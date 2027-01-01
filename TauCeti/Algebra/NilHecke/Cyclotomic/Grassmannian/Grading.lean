@@ -9,6 +9,12 @@ public import TauCeti.Algebra.NilHecke.Cyclotomic.Grading
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Grassmannian.Basic
 import TauCeti.Algebra.Module.GradedModule.Basis
 import TauCeti.Algebra.NilHecke.Matrix.Grading
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degrees in the Grassmannian basis of a cyclotomic nilHecke algebra

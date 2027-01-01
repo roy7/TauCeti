@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Vector.Filtered
+import TauCeti.Probability.BrownianMotion.Vector.Filtered
 import TauCeti.Probability.BrownianMotion.Vector.Regularity
 import TauCeti.Probability.Distributions.Gaussian.NullSets
 import TauCeti.Probability.Independence.ZeroOneLaw
 import TauCeti.Probability.Process.Filtration.Natural
+public import TauCeti.Probability.BrownianMotion.Vector.InnerProduct
+import TauCeti.Probability.Process.Filtration.RightCont
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Blumenthal's zero-one law and immediate visits of Brownian motion

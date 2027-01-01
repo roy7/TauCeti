@@ -7,8 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Quotient
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Affine.Submodule
-public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.BaseChange
+import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.BaseChange
 import TauCeti.AlgebraicGeometry.VectorBundle.Epimorphism
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Cover.Open
 
 /-!
 # The universal quotient of the relative Grassmannian

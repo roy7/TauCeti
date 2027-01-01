@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Homology with coefficients in the orientation system over a trivializing set

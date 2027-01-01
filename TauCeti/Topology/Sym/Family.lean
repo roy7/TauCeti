@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Sym.Family
-public import TauCeti.Topology.PiCurry
+import TauCeti.Topology.PiCurry
 public import TauCeti.Topology.Sym.Basic
 import TauCeti.Data.Fin.Sum
 

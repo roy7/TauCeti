@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.HopfModuleCat.Closed
-public import TauCeti.Algebra.Category.HopfModuleCat.Frobenius
-public import TauCeti.Algebra.Category.HopfModuleCat.Projective
+import TauCeti.Algebra.Category.HopfModuleCat.Frobenius
+import TauCeti.Algebra.Category.HopfModuleCat.Projective
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.CategoryTheory.Adjunction.Injective
+public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
 
 /-!
 # Injective and projective internal Homs

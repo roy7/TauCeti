@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Calculus.FDeriv.Add
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Matrix.Spectrum
-public import TauCeti.Analysis.InnerProductSpace.Spectral.KyFan.Gap
+import TauCeti.Analysis.InnerProductSpace.Spectral.KyFan.Gap
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import TauCeti.Algebra.Order.Group.Finite
@@ -19,6 +19,9 @@ import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 import TauCeti.Analysis.Matrix.Eigenvalues.Smooth
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.KyFan
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Algebra.BigOperators.Finset.PartialSum
 
 /-!
 # Ky Fan sums of Hermitian matrices are differentiable at a spectral gap

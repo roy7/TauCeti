@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.Cap.ChainMap
-public import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Summand
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Relative
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Action
 public import TauCeti.AlgebraicTopology.Singular.Twisted.AlexanderWhitney.Relative
+import TauCeti.Algebra.Homology.Bifunctor.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cap products with local coefficients

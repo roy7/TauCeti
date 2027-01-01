@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Arcosh
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Probability.LargeDeviations.RateFunction
+import TauCeti.Probability.LargeDeviations.RateFunction
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.SqSubSq
+public import TauCeti.Probability.LargeDeviations.Basic
 
 /-!
 # The rate function of the largest eigenvalue of the Gaussian beta ensemble

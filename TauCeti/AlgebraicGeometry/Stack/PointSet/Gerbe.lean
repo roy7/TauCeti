@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Stack.Gerbe.Over
 public import TauCeti.AlgebraicGeometry.Stack.PointSet.Topology
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Stack.LocallyEssSurj
+import TauCeti.AlgebraicGeometry.Stack.Yoneda
 
 /-!
 # Gerbes are homeomorphisms on points

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.DivergenceForm
+import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.DivergenceForm
 import TauCeti.Analysis.Holder.C2HolderBoundary.Chart
 import TauCeti.Analysis.PDE.Quasilinear.GradientEstimate
 import TauCeti.Analysis.PDE.Quasilinear.Regularity
@@ -15,6 +15,13 @@ import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Representative
 import TauCeti.MeasureTheory.Function.LpSeminorm.HolderOnWith
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
+public import TauCeti.Analysis.Holder.OpenSet.Frontier
+public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # The global `C^{2,α}` estimate for quasilinear divergence-form equations

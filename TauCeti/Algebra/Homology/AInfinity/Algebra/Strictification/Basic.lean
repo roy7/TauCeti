@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.CohomologicalUnit
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Iso
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Cohomology
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Iso
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Cohomology
 public import TauCeti.Algebra.Module.GradedModule.Dual.Basic
 -- Private: the limit constructions, the inductive gauge step, and projective dual extensions are
 -- implementation details of the strictification proofs and do not appear in exported signatures.
@@ -15,6 +15,11 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Limit
 import TauCeti.Algebra.Homology.AInfinity.Algebra.Limit
 import TauCeti.Algebra.Homology.AInfinity.Algebra.Strictification.UnitKilling
+import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Unit strictification for `A∞` algebras

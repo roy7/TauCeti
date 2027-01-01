@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.RegularFunctions
-public import TauCeti.AlgebraicGeometry.Modules.Dual
+import TauCeti.AlgebraicGeometry.Modules.Dual
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Pullback
 
 /-!
 # Sections of the pullback of a free sheaf

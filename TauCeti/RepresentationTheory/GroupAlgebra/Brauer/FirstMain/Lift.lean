@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.FirstMain
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Reduction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Brauer's first main theorem over `O`

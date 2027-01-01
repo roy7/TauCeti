@@ -9,6 +9,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import Mathlib.Probability.Kernel.Composition.Prod
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.Kernel.Randomization
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian location kernels

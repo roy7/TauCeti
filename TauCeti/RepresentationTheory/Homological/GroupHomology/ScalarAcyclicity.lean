@@ -13,6 +13,8 @@ import TauCeti.GroupTheory.GroupExtension.Splitting
 import TauCeti.RepresentationTheory.Homological.GroupHomology.CentralElement
 import TauCeti.RepresentationTheory.Homological.GroupHomology.CrossEffect
 import TauCeti.RepresentationTheory.Pi.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.InnerConjugation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar acyclicity and the homology of affine groups

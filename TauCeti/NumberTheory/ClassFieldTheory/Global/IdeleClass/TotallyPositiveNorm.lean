@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.TotallyPositive
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The kernel of the Artin symbol of a finite Galois extension on finite ideles

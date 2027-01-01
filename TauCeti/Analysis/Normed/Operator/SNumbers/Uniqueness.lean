@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
+import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Hilbert
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Factorization
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Uniqueness of s-number sequences on inner product spaces

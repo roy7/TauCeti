@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.IntegralOrder.Completion
+import TauCeti.RingTheory.IntegralOrder.Completion
 public import TauCeti.RingTheory.IntegralOrder.Ideles.Basic
 public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 public import TauCeti.RingTheory.IntegralOrder.Toral
@@ -14,6 +14,11 @@ import TauCeti.Algebra.Algebra.Subalgebra.Basic
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Lattice.Support
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.FaithfullyFlat
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Transported toral orders

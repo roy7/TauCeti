@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Different.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers

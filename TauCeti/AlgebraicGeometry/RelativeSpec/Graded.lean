@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.DirectSum
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
+import TauCeti.AlgebraicGeometry.RelativeSpec.Equivalence
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
+public import TauCeti.AlgebraicGeometry.RelativeSpec.Unit
+public import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
 
 /-!
 # Graded relative Spec

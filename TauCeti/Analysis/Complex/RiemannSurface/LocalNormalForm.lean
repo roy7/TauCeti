@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
-public import TauCeti.Analysis.Complex.LocalNormalForm
+import TauCeti.Analysis.Complex.LocalNormalForm
 public import TauCeti.Topology.Covering.LocalPower
 import TauCeti.Analysis.Complex.RiemannSurface.IdentityTheorem
+import TauCeti.Geometry.Manifold.Complex.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local power coordinates for holomorphic maps of Riemann surfaces

@@ -7,12 +7,15 @@ module
 
 public import TauCeti.RingTheory.DividedPowers.Padic.FontaineThetaReduction
 public import TauCeti.RingTheory.Perfectoid.AMax
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Perfectoid.Untilt
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius-twisted `W(S)`-algebra structures on `A_max` and `factorialDvdPowIdeal` quotients

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Comodule
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Comodule
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.WeightSupport
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
-public import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+import TauCeti.RepresentationTheory.FreeOfBasis
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.TensorProduct
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
 import TauCeti.Algebra.AlgebraicGroup.Representation.TensorProduct
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Basic
 
 /-!
 # Weights of representations of an extension of a finite group by a diagonalizable group

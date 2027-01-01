@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 public import TauCeti.Algebra.Homology.CochainComplex.NormalizedDecalage.Basic
+import Mathlib.Algebra.Homology.HomologicalComplexLimits
 
 /-!
 # Dieudonné complexes

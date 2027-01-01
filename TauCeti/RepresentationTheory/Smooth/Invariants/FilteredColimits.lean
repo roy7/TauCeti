@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
-public import TauCeti.RepresentationTheory.Smooth.Colimits
+import TauCeti.RepresentationTheory.Smooth.Colimits
 public import TauCeti.RepresentationTheory.Smooth.Invariants
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.CategoryTheory.Limits.Types.Filtered
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Invariants of smooth representations commute with filtered colimits

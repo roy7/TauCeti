@@ -12,6 +12,7 @@ import TauCeti.Algebra.Order.BigOperators.Fin
 import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 import TauCeti.Analysis.Matrix.LDL
 import TauCeti.Analysis.Matrix.SingularValues.Triangular
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Leading principal minors and eigenvalues of positive definite matrices

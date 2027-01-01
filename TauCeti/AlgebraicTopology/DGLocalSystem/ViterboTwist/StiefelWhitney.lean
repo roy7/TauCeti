@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.Kronecker.ModTwo
 public import TauCeti.AlgebraicTopology.DGLocalSystem.ViterboTwist.Basic
 public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
 public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Viterbo twist of the second Stiefel–Whitney class of the tangent bundle

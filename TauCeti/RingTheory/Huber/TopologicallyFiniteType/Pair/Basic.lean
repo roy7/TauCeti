@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.QuotientMapping
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.QuotientMapping
 
 import TauCeti.RingTheory.Huber.WeightedEval.OpenMapping
+public import TauCeti.RingTheory.Huber.QuotientMapping
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Completion
 
 /-!
 # Morphisms of Huber pairs topologically of finite type

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Volume
+import TauCeti.RepresentationTheory.ClassicalGroups.Volume
 public import TauCeti.RepresentationTheory.SU2.Basic
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Defining representations of subgroups of `SU(2)`

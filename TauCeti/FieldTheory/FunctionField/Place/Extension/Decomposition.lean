@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
+import TauCeti.FieldTheory.Galois.FixedField
 -- Proof-only: every place of the base has a place above it; positivity of the relative degree.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The decomposition group and the decomposition field of a place

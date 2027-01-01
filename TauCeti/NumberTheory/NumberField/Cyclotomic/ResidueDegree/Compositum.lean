@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.ResidueDegree.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.ResidueDegree.Basic
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Residue degrees after adjoining roots of unity

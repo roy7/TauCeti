@@ -7,6 +7,7 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.QExpansion
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The lattice sums of `ℤ τ + ℤ` are Eisenstein series

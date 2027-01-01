@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Interior.Estimate
-public import TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients
+import TauCeti.Analysis.PDE.Regularity.Interior.Estimate
+import TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients
 import TauCeti.Algebra.Order.GroupWithZero.Pow
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.PDE.Ellipticity.Integral
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Assembly
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The scaled interior `H^{k+2}` estimate

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Derivative
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Complex.UpperHalfPlane.Growth

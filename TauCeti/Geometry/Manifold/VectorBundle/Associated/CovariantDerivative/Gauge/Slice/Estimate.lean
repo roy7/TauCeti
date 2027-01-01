@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
 import TauCeti.Analysis.Normed.Operator.AffineExponential.Estimate
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Exponential
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gauge transform of a small one-form by a small section

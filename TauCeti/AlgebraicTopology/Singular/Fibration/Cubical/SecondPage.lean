@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Relative.Basic
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Serre
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.Naturality
+import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.Naturality
+public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.SecondPage
 
 /-!
 # The bottom row of the cubical Serre spectral sequence

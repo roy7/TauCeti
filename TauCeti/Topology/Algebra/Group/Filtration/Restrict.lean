@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 public import TauCeti.Topology.Algebra.Group.Filtration.Herbrand
 public import TauCeti.Topology.Algebra.Group.Filtration.Quotient
-public import TauCeti.Topology.Algebra.Group.Quotient.Compact
+import TauCeti.Topology.Algebra.Group.Quotient.Compact
 public import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Algebra.Group.Subgroup.Map
 

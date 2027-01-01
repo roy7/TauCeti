@@ -12,6 +12,49 @@ public import TauCeti.RepresentationTheory.Compact.Haar
 
 import Mathlib.GroupTheory.Perm.Centralizer
 import TauCeti.RepresentationTheory.Compact.Finite
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Continuous.LeftRegular.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Definite
+import TauCeti.RepresentationTheory.Compact.Integrated
+import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Conjugate
+import TauCeti.Analysis.InnerProductSpace.ConjOperator
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.RepresentationTheory.Continuous.TensorProduct
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+import TauCeti.RepresentationTheory.Continuous.InvariantComplement
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.Algebra.Group.Conj
+import TauCeti.Topology.Algebra.Group.Conjugacy
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.Data.Setoid.Basic
+import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # The distribution of conjugacy classes in a compact group

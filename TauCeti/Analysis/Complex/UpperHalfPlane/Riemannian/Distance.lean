@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Isometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Isometry
 public import TauCeti.Geometry.Manifold.Riemannian.Distance
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # The hyperbolic distance on `ℍ` is the Riemannian distance of the Poincaré metric

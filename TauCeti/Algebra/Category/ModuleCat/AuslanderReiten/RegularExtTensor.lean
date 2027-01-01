@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ExtTransposeTensor
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ExtTransposeTensor
 public import TauCeti.Algebra.Category.ModuleCat.Ext.LeftRegular
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.BimodAdjunction
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.ChangeBase
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.ChangeBase
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `Ext¹` as a tensor product with `Ext¹` into the regular module

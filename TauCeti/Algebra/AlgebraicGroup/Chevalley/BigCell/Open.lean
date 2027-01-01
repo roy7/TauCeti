@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coordinate
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.Basic
 public import TauCeti.LinearAlgebra.Matrix.LDU.Coordinates
 import Mathlib.AlgebraicGeometry.OpenImmersion
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The integral weight-block open of a Chevalley datum

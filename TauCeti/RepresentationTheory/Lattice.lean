@@ -9,12 +9,13 @@ public import Mathlib.GroupTheory.FiniteAbelian.Basic
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import Mathlib.RingTheory.Localization.BaseChange
 public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.Algebra.Module.LocalizedModule.Lift
+import TauCeti.Algebra.Module.LocalizedModule.Lift
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.RestrictScalars
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.RestrictScalars
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.RepresentationTheory.Intertwining.Transport
 import TauCeti.RepresentationTheory.Subrepresentation.Core
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lattices with equivalent localizations

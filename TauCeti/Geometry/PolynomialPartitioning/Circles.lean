@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.MvPolynomial.Degrees
 public import Mathlib.Data.Set.Card
 public import Mathlib.Geometry.Euclidean.Sphere.Basic
-public import TauCeti.Algebra.MvPolynomial.SignSets
+import TauCeti.Algebra.MvPolynomial.SignSets
 public import TauCeti.Geometry.Euclidean.SpherePolynomial
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Data.Set.Card.Arithmetic
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Module.Sphere
 import TauCeti.Geometry.Euclidean.Circle
 import TauCeti.RingTheory.MvPolynomial.Bezout.Points
 import TauCeti.Topology.Algebra.MvPolynomial.SignSets
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circles against the zero set of a polynomial

@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GL2.Classification.Basic
+import TauCeti.RepresentationTheory.GL2.Classification.Basic
 import TauCeti.Data.Fin.Basic
 import TauCeti.Data.ZMod.IntUnitsPower
 import TauCeti.Data.ZMod.Two
+public import TauCeti.RepresentationTheory.PrincipalSeries.GL2.GKModule
+public import TauCeti.RepresentationTheory.GL2.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.GL2.CompactWeight.WeightSpace.Compatible
+public import TauCeti.RepresentationTheory.GL2.CompactWeight.WeightSpace.Basic
+public import TauCeti.RepresentationTheory.DiscreteSeries.GL2.GKModule
+public import TauCeti.RepresentationTheory.GKModule.Compatible
+public import TauCeti.RepresentationTheory.GKModule.Hom
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Complex
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Isomorphisms between the irreducible admissible `(𝔤𝔩₂(ℂ), O(2))`-modules

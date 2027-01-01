@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
-public import TauCeti.Geometry.Manifold.Morse.GradientFlow
+import TauCeti.Geometry.Manifold.Morse.GradientFlow
 -- Private: the scalar and normed-space Łojasiewicz inequalities and the comparison lemma,
 -- Grönwall's inequality, the continuity of a `C¹` metric and the length of a curve as the integral
 -- of its speed are used only inside proofs; no declaration below exposes their APIs.
@@ -20,6 +20,10 @@ import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Trajectory
 import TauCeti.Topology.Maps.Proper.LocallyCompact
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Exponential convergence of a negative gradient trajectory on a manifold

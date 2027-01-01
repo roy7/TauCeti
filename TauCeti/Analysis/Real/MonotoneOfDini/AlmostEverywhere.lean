@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Analysis.Real.MonotoneOfDini
+import TauCeti.Analysis.Real.MonotoneOfDini
 import TauCeti.MeasureTheory.Covering.OneDim
+public import TauCeti.Analysis.Real.DiniDeriv
 
 /-!
 # Monotonicity from Dini derivatives almost everywhere

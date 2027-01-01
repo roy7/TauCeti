@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
-import TauCeti.Geometry.Contact.Reeb
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
+public import TauCeti.Geometry.Contact.Reeb
 import TauCeti.Geometry.Symplectic.Liouville.ContactType
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import TauCeti.Geometry.Contact.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The sign of the Reeb field on a hypersurface transverse to a Liouville field

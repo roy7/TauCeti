@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Estimate
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.KernelProjection
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Estimate
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.KernelProjection
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.BesselPotential
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Projection
+import TauCeti.Geometry.Manifold.Sobolev.BesselPotential
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The elliptic estimate between bundles on `H^{s,p}` without lower-order term

@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The rotations of `O(2)` as the circle group

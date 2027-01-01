@@ -7,8 +7,9 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import Mathlib.LinearAlgebra.Projectivization.Action
-public import TauCeti.Algebra.Group.TypeTags.Hom
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.Algebra.Group.TypeTags.Hom
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 /-!
 # Cuspidal cohomology of subgroups of `GL₂(K)`

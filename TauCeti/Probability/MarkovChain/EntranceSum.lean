@@ -8,6 +8,9 @@ module
 public import TauCeti.Probability.MarkovChain.CycleSum
 import TauCeti.MeasureTheory.Integral.Bind
 import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # Sums before the first entrance to a state

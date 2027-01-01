@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Path
+import TauCeti.Combinatorics.Tree.Plane.Interpolated.Path
+public import TauCeti.Topology.ContinuousMap.Vervaat
+public import TauCeti.Combinatorics.Tree.Plane.Vervaat
 
 /-!
 # Examples of Vervaat transforms of interpolated Łukasiewicz paths

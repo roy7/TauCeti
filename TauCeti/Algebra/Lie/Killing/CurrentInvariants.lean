@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
+import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
 public import TauCeti.Algebra.Lie.Sl2.Exponents
 public import TauCeti.RingTheory.JetAlgebra.Differential
 public import TauCeti.RingTheory.JetAlgebra.Grading
-public import TauCeti.RingTheory.JetAlgebra.Slice
-public import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.RingTheory.JetAlgebra.Slice
+import TauCeti.RingTheory.PowerSeries.EulerTransform
 import TauCeti.Algebra.Algebra.Subalgebra.Basic
 import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Arc
 import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Principal
@@ -20,6 +20,12 @@ import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 import TauCeti.RingTheory.AlgebraicIndependent.FiniteType
 import TauCeti.RingTheory.GradedAlgebra.HilbertSeries
 import TauCeti.RingTheory.GradedAlgebra.Subalgebra
+import TauCeti.Algebra.Lie.Sl2.Principal
+public import TauCeti.Algebra.Lie.Killing.CartanRestriction
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
+import TauCeti.Algebra.Lie.Weights.Killing
+public import Mathlib.RingTheory.PowerSeries.Inverse
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Invariants of the formal currents of a split semisimple Lie algebra

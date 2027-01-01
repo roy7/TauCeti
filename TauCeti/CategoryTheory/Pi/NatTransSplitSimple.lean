@@ -8,6 +8,11 @@ module
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 public import TauCeti.CategoryTheory.Pi.Multilinear
+import TauCeti.CategoryTheory.Pi.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Natural transformations between multilinear functors on split semisimple categories

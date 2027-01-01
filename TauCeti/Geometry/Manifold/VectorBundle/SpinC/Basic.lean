@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.HalfSpin
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Determinant
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
 public import TauCeti.Topology.VectorBundle.Associated.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Spinor bundles and the determinant line of a principal Spinᶜ(4)-bundle

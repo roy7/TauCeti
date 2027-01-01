@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Order.Filter.CountableInter
 public import TauCeti.ModelTheory.SetTheory.ZFSet
-public import TauCeti.ModelTheory.Ultrapower
+import TauCeti.ModelTheory.Ultrapower
 import Mathlib.SetTheory.ZFC.Ordinal
 import TauCeti.Data.Set.Lattice
 import TauCeti.Order.Filter.CountableInter
 import TauCeti.Order.Filter.Germ
 import TauCeti.Order.Filter.Ultrafilter
+public import Mathlib.ModelTheory.Ultraproducts
 
 /-!
 # The ultrapower of the universe of sets

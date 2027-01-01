@@ -12,6 +12,9 @@ public import TauCeti.Topology.Sheaves.Godement.Basic
 
 import TauCeti.Algebra.Homology.Embedding.ExtendSubobject
 import TauCeti.Algebra.Homology.TotalComplex.Basic
+import TauCeti.Topology.Sheaves.Flasque.Products
+import TauCeti.Topology.Sheaves.Flasque.Locality
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Totalized Godement resolutions

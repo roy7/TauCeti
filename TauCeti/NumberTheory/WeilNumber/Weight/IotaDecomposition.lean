@@ -10,8 +10,8 @@ public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.LinearAlgebra.Eigenspace.RootsFactor
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.LinearAlgebra.Eigenspace.RootsFactor
 public import TauCeti.NumberTheory.WeilNumber.Weight.Decomposition
 public import TauCeti.NumberTheory.WeilNumber.Weight.Spectrum
 
@@ -19,6 +19,7 @@ import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import TauCeti.LinearAlgebra.Charpoly.Inverse
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.NumberTheory.WeilNumber.Embedding
 
 /-!
 # Decomposition of a Frobenius module by real `ι`-weights

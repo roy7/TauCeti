@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Polar
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Polar
 public import TauCeti.MeasureTheory.Measure.HermitianMatrix.GramDensity
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Transport
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.Topology.MetricSpace.Polish.Matrix
 
 /-!
 # The compact-dual measure and the total mass of the Cayley measure of `U(n)`

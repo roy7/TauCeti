@@ -6,14 +6,28 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
 public import TauCeti.AlgebraicGeometry.Curves.Normalization
-public import TauCeti.AlgebraicGeometry.IrreducibleOfConnectedDomainStalk
+import TauCeti.AlgebraicGeometry.IrreducibleOfConnectedDomainStalk
 import TauCeti.AlgebraicGeometry.Cohomology.Clopen
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Geometrically.SepClosed
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Dense
+import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
+public import TauCeti.AlgebraicGeometry.Curves.Prestable
+import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+public import TauCeti.Topology.Irreducible
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dual graph of a prestable curve

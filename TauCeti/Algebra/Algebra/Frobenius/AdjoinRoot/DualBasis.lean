@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.PerfectPairing
 public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Handle
-public import TauCeti.RingTheory.AdjoinRoot.Horner
+import TauCeti.RingTheory.AdjoinRoot.Horner
+import TauCeti.Algebra.Polynomial.DivX
 
 /-!
 # Explicit dual bases and coproducts on monic polynomial quotients

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
 public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Integrated energies of self-dual and anti-self-dual forms

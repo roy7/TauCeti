@@ -8,12 +8,14 @@ module
 public import Mathlib.RepresentationTheory.Induced
 public import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Coset
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.Symmetric.SignCharacter
 public import TauCeti.RepresentationTheory.Tensor.External
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.RepresentationTheory.Induction.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Group-algebra specializations of the shuffle module

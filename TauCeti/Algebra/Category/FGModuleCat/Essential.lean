@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Injective
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
-public import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
-public import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
-public import TauCeti.CategoryTheory.Projective.Opposite
+import TauCeti.Algebra.Category.FGModuleCat.Injective
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
+import TauCeti.CategoryTheory.Projective.Opposite
 import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Basic
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.Logic.Small.Opposite
 import TauCeti.RingTheory.Artinian.Subalgebra
+public import TauCeti.RingTheory.Jacobson.Semiperfect
+public import TauCeti.CategoryTheory.Injective.Envelope
+public import TauCeti.CategoryTheory.Projective.Cover
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Projective covers and injective envelopes of finitely generated modules

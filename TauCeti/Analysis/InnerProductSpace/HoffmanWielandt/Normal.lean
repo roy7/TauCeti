@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.NormalOperator
+import TauCeti.Analysis.InnerProductSpace.NormalOperator
 public import TauCeti.Analysis.InnerProductSpace.SchurHorn
 
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.Convex.DoublyStochasticMatrix
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hoffman–Wielandt inequality for normal operators

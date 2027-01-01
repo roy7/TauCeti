@@ -5,14 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.L2Bounds
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.Weitzenbock
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.VectorEquation
+import TauCeti.Analysis.PDE.SeibergWitten.L2Bounds
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.Weitzenbock
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.VectorEquation
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism.ScalarOneForm
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.PointwiseBounds
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's coarse bounds for solutions of the large-parameter equations

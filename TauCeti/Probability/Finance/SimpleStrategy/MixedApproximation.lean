@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.SimpleStrategy.Approximation
-public import TauCeti.MeasureTheory.Function.LpSeminorm.WithDensity
+import TauCeti.Probability.Finance.SimpleStrategy.Approximation
+import TauCeti.MeasureTheory.Function.LpSeminorm.WithDensity
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 import Mathlib.MeasureTheory.Function.LpSeminorm.Trim
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+public import TauCeti.Probability.Process.Predictable.Measure
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Simultaneous drift and diffusion approximation of holdings

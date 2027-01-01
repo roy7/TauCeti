@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.ImaginaryOrder
-public import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
+import TauCeti.Analysis.Sobolev.BesselPotential.ImaginaryOrder
+import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Analysis.Complex.WeaklyHolomorphic
-import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
+public import TauCeti.Analysis.Sobolev.BesselPotential.ComplexOrder
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 
 /-!
 # The Bessel potentials of order with nonpositive real part as an analytic family on `Lᵖ`

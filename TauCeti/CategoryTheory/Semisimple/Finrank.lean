@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Linear.Biproduct
 public import TauCeti.CategoryTheory.Semisimple.Multiplicity
 
 /-!

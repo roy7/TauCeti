@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.OqSL2.CompactType
+import TauCeti.QuantumGroups.OqSL2.CompactType
 public import TauCeti.QuantumGroups.OqSL2.UniversalSeminorm
-public import TauCeti.Algebra.HopfAlgebra.Integral.Universal.Completion
+import TauCeti.Algebra.HopfAlgebra.Integral.Universal.Completion
 import TauCeti.Algebra.Star.Subalgebra
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose.Map
 import TauCeti.Topology.Algebra.StarSubalgebra
+import TauCeti.QuantumGroups.OqSL2.FundamentalComodule
+public import TauCeti.Algebra.HopfAlgebra.UniversalCompletion
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # The compact matrix quantum group SU_q(2)

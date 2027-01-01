@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Poisson.CountingPath
-public import TauCeti.Probability.Process.Poisson.JumpTimes
+import TauCeti.Probability.Process.Poisson.CountingPath
+import TauCeti.Probability.Process.Poisson.JumpTimes
 import TauCeti.Probability.Distributions.Exponential.PartialSums
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.PointProcess.OccurrenceTime.HittingTime
 import TauCeti.Probability.PointProcess.Poisson.Interarrival
+public import TauCeti.Probability.Process.Poisson.Filtered
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.Probability.Distributions.Exponential
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Interarrival times of filtered Poisson processes

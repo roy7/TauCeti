@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
-public import TauCeti.Geometry.Lie.UniversalCover
+import TauCeti.Geometry.Lie.UniversalCover
 import Mathlib.Algebra.Lie.CartanCriterion
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.CompactRealForm.Commute
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Lie.Adjoint.AdjointGroup
 import TauCeti.Geometry.Lie.Adjoint.Compact
 import TauCeti.Geometry.Lie.Covering
 import TauCeti.Geometry.Lie.Prod
+public import TauCeti.Geometry.Manifold.Instances.UniversalCover
+public import Mathlib.Geometry.Manifold.Algebra.LeftInvariantDerivation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The real rank of a Lie group

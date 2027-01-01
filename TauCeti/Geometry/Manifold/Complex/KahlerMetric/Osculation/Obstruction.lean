@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.KahlerMetric.Osculation.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Coordinate.Metric
 import Mathlib.LinearAlgebra.Basis.Fin
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.LinearAlgebra.BilinearForm.ContinuousProd
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # A Hermitian metric without osculating holomorphic coordinates

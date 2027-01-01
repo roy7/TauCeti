@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Operations
-public import TauCeti.RingTheory.Nilpotent.Exp.Ideal
+import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.Nilpotent.Exp.Ideal
 public import TauCeti.RingTheory.Nilpotent.Log
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.Module
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Baker–Campbell–Hausdorff formula through degree three

@@ -8,15 +8,18 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.LineBundle.Affine.Nonvanishing
 import TauCeti.AlgebraicGeometry.LineBundle.SectionRigidity
-public import TauCeti.AlgebraicGeometry.Scheme.AffinePointSection
+import TauCeti.AlgebraicGeometry.Scheme.AffinePointSection
 import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
-public import TauCeti.AlgebraicGeometry.Scheme.Sections.BaseChange
+import TauCeti.AlgebraicGeometry.Scheme.Sections.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.RingTheory.MvPolynomial.Localization.Basic
 import TauCeti.RingTheory.TensorProduct.LocalizationPolynomial
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.RingTheory.PicardGroup
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Affine.Basic
+public import TauCeti.AlgebraicGeometry.BaseChangeSection
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Line bundles over principal opens of affine space

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.PushoutI.Basic
-public import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.PushoutI.Basic
+import TauCeti.GroupTheory.PushoutI.Reduced
 public import TauCeti.GroupTheory.TrivialIntersection
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
 import TauCeti.Data.Int.DivMod
 import TauCeti.Data.Int.UnitStep
+public import Mathlib.GroupTheory.PushoutI
 
 /-!
 # Centralizers in an amalgamated product

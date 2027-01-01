@@ -6,10 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Etale
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Etale
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Unramified
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Smooth.Fiber
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # The conormal criterion for an étale finite locally free group scheme

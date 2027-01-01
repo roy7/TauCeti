@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.DG.Composition
 public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
 
 /-!
 # Composition of DG Hom complexes of cochain complexes

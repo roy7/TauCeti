@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal.Bundle
-public import TauCeti.Geometry.Manifold.Distribution.Horizontal
+import TauCeti.Geometry.Manifold.Distribution.Horizontal
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # The conformal symplectic normal bundle under contactomorphisms

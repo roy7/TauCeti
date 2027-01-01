@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Octad
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormEightVectors
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Octad
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.NormEightVectors
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Frame
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Sextet
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Golay
+import TauCeti.Data.ZMod.Two
+public import Mathlib.GroupTheory.IsPerfect
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Normal subgroups of the Conway group meeting the monomial subgroup

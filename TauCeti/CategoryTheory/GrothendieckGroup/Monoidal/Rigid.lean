@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Duality on the Grothendieck ring of a rigid category

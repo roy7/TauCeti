@@ -7,6 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
+import Mathlib.Order.Lattice.Nat
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Sums of a linearly independent family in a finite set

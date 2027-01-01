@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Local.Linear
-public import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
-public import TauCeti.Topology.Category.TopPair.ContinuousLinearEquiv
+import TauCeti.AlgebraicTopology.Cohomology.Local.Linear
+import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
+import TauCeti.Topology.Category.TopPair.ContinuousLinearEquiv
 public import TauCeti.Topology.VectorBundle.EulerClass
 public import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
 
 /-!
 # Thom classes of trivial and trivializable bundles

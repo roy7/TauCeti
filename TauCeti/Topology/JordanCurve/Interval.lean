@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.Topology.Instances.AddCircle.LiftIco
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Jordan curves parametrized by compact intervals

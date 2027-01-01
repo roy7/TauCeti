@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Body
+import TauCeti.Analysis.Convex.Body
+public import Mathlib.Analysis.Convex.Body
 
 /-!
 # Functionals on sets that are continuous on convex bodies

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RationalPoint.ResidueField
-public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+import TauCeti.AlgebraicGeometry.RationalPoint.ResidueField
+import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.FieldTheory.IsSepClosed
@@ -16,6 +16,13 @@ import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
 import TauCeti.FieldTheory.FunctionField.Consequences.SeparablePlace
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+public import TauCeti.FieldTheory.FunctionField.Place.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separable points on smooth proper curves

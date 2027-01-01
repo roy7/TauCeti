@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Link
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Link
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Euclidean
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.Cone.AmbientTest
 import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Integrability
+import TauCeti.Geometry.Manifold.Riemannian.Cone.CurvatureNorm
+public import TauCeti.Geometry.Manifold.Riemannian.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Ambient
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ambient stability of a cone over a closed spherical link

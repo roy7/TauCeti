@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Entire.DiscApproximation
+import TauCeti.RingTheory.PowerSeries.Entire.DiscApproximation
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.ZeroCount
 import TauCeti.RingTheory.PowerSeries.Order
+import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+import TauCeti.RingTheory.PowerSeries.Entire.Division
+public import TauCeti.RingTheory.PowerSeries.Entire.Topology
 
 /-!
 # Factorisation of entire series by their zeros

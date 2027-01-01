@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.GluedSolution
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Limit
+import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.GluedSolution
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Limit
+import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 
 /-!
 # PSS planes with a continuation neck converging to a broken configuration are glued solutions

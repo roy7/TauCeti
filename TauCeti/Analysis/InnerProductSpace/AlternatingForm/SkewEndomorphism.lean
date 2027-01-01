@@ -13,6 +13,7 @@ import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Trace
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
 import TauCeti.Analysis.Normed.Module.Alternating.Bilinear
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # A two-form and its metric-dual endomorphism

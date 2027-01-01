@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.Analysis.Convex.PathConnected
+import TauCeti.Analysis.Convex.PathConnected
 import TauCeti.Topology.Covering.LiftOn
 
 /-!

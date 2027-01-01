@@ -10,9 +10,10 @@ public import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.ProdComparison
 public import Mathlib.CategoryTheory.Limits.Shapes.KernelPair
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import Mathlib.CategoryTheory.Sites.PreservesLimits
-public import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
-public import TauCeti.CategoryTheory.Sites.EpiMono
-public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
+import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+public import TauCeti.CategoryTheory.Sites.QuotientSheaf
 
 /-!
 # The quotient sheaf of a product of equivalence relations

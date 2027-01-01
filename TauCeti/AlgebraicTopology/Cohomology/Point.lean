@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Algebra.Homology.SingleHomology
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.Point
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Point
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Singular cohomology of a point

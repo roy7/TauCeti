@@ -7,6 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The dual Lorentzian form

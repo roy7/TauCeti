@@ -5,12 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.MixedMoments
-public import TauCeti.Probability.Distributions.Multinomial.Measurability
-public import TauCeti.Probability.Distributions.Dirichlet.Measurability
+import TauCeti.Probability.Distributions.Dirichlet.MixedMoments
+import TauCeti.Probability.Distributions.Multinomial.Measurability
+import TauCeti.Probability.Distributions.Dirichlet.Measurability
 import TauCeti.MeasureTheory.Integral.Bind
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+public import TauCeti.Probability.Distributions.Multinomial.Basic
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The Dirichlet-multinomial distribution

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Int.Interval
+import TauCeti.Data.Int.Interval
 public import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
 
 /-!

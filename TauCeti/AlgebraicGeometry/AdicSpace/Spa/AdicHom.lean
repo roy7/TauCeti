@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
-public import TauCeti.RingTheory.Huber.PowerBounded
+import TauCeti.RingTheory.Huber.PowerBounded
 import Mathlib.RingTheory.Valuation.LocalSubring
 import TauCeti.RingTheory.Huber.Continuous.ValuativeCriterion
 import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.RingTheory.Huber.OpenIdeal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Adic homomorphisms and the analytic locus

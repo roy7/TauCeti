@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Basic
 public import Mathlib.Topology.Homotopy.Lifting
 public import Mathlib.Topology.Connected.PathConnected
 

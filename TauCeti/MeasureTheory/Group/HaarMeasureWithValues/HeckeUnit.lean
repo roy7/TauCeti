@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
-public import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Topology.Metrizable.Basic
 
 /-!
 # The Hecke algebra has an identity element exactly when the group is discrete

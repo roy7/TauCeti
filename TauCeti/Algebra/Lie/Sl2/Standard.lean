@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Basic
+import TauCeti.Algebra.Lie.Sl2.Basic
 public import TauCeti.Algebra.Lie.Sl2.WeightString
-public import TauCeti.Algebra.Lie.Subalgebra.Top
+import TauCeti.Algebra.Lie.Subalgebra.Top
 import TauCeti.Algebra.Group.Action.Pow
 
 /-!

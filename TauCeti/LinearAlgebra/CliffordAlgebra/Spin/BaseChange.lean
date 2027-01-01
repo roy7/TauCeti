@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.BaseChange
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.BaseChange
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Transvection
 public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.ParameterBaseChange
 

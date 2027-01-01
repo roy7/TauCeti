@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Frobenius.Isogeny
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion.BarsottiTate
 public import TauCeti.AlgebraicGeometry.GroupScheme.BarsottiTate.Frobenius
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Frobenius and Verschiebung on the torsion of an elliptic curve

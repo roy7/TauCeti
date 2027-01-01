@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SmulSub
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SmulSub
 import TauCeti.Analysis.Fredholm.ClosedRange
+public import TauCeti.LinearAlgebra.LinearPMap.SmulSub
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Fredholm shifts of a partial linear map, through its resolvent

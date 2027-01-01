@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.ClassEquation
+import TauCeti.GroupTheory.ClassEquation
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
 import Mathlib.Data.Finite.Perm
 import Mathlib.GroupTheory.Perm.Cycle.Type
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.GroupTheory.OrderOfElement.Basic
 
 /-!
 # Compressed class certificates in the symmetric group on three letters

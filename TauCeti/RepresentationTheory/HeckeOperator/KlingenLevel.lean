@@ -9,7 +9,7 @@ public import TauCeti.LinearAlgebra.Eigenspace.RootProjection
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.Cocharacter.Basic
 public import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
-public import TauCeti.RepresentationTheory.Smooth.Induction.KlingenLevel
+import TauCeti.RepresentationTheory.Smooth.Induction.KlingenLevel
 -- Non-public, used only in the proofs: the double cosets and the indices for the Klingen level, the
 -- Iwasawa decomposition, the symplectic matrices permuting the basis vectors, and the general
 -- results on double coset operators and `H`-maps.
@@ -23,6 +23,13 @@ import TauCeti.RepresentationTheory.Coinduced.Spherical
 import TauCeti.RepresentationTheory.HeckeOperator.Charpoly
 import TauCeti.RepresentationTheory.HeckeOperator.EquivariantMap
 import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.KlingenLevel
+import TauCeti.RepresentationTheory.Coinduced.Invariants
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.SymplecticSimilitude
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.KlingenLevel.Cocharacter
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.Smooth.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # The Hecke operator at Klingen level on representations induced from the Borel subgroup of `GSp`

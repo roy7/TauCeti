@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
-public import TauCeti.Topology.Spectral.ProConstructible
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
+import TauCeti.Topology.Spectral.ProConstructible
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
 
 /-!
 # Morphisms of adic spectra out of a Tate pair are generalizing

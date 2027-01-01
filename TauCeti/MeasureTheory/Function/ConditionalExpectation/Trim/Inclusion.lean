@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Pullback
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Pullback
 public import TauCeti.MeasureTheory.Measure.Trim
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondexpL2
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The inclusion `Lᵖ(m) → Lᵖ` of a sub-σ-algebra

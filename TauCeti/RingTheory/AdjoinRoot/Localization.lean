@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Adjoining a fraction `r / p` with coprime numerator and denominator

@@ -13,6 +13,9 @@ import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
 import TauCeti.RingTheory.Huber.ModuleTopology.Submodule
 import TauCeti.RingTheory.Noetherian.LinearMap
+import TauCeti.Topology.MetricSpace.Algebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite coordinates and closedness of finite submodules of `C₀`

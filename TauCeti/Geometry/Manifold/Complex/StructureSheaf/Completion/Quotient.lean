@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Completion.Basic
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.ClosedSubspace
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.AlgHom
 import TauCeti.RingTheory.AdicCompletion.Finite
 import Mathlib.RingTheory.MvPowerSeries.Equiv
 import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+import Mathlib.RingTheory.AdicCompletion.Completeness
 
 /-!
 # Completed local rings of closed analytic subspaces

@@ -11,6 +11,10 @@ import TauCeti.Algebra.Ring.QPochhammer.Basic
 import TauCeti.Algebra.Ring.QPochhammer.Saalschutz
 import TauCeti.QuantumGroups.QuantumInteger.Gaussian
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Algebra.EuclideanDomain.Field
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # An alternating sum of products of three Gaussian binomials

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.CheegerEnergy.Basic
-public import TauCeti.Analysis.Convex.SquareRootSeminorm
+import TauCeti.Analysis.Convex.SquareRootSeminorm
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import Mathlib.Topology.MetricSpace.Cauchy
 import Mathlib.MeasureTheory.Function.LpSpace.Complete

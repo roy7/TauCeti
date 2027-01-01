@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.StepApproximation
-public import TauCeti.Probability.Renewal.Truncation
-public import TauCeti.Analysis.SumIntegralComparisons
+import TauCeti.Probability.Renewal.StepApproximation
+import TauCeti.Probability.Renewal.Truncation
+import TauCeti.Analysis.SumIntegralComparisons
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Probability.Renewal.Equation
+import TauCeti.Basic.NNReal.Interval
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Passing interval limits through monotone forcing

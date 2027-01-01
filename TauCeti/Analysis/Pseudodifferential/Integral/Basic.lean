@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Quantization
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Parameter integration and quantization

@@ -12,6 +12,7 @@ import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Data.Fin.Rev
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signature and diagonalization of the graded Gram matrix

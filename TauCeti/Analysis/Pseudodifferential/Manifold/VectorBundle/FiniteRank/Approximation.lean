@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 import TauCeti.Analysis.Normed.Operator.Compact.OrthogonalProjection
 import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Approximation through `L²` by finite-rank operators and operators of order `-∞`

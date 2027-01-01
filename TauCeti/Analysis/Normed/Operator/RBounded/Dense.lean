@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
 import TauCeti.Probability.RandomSums.Bochner
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Testing family bounds on dense sets

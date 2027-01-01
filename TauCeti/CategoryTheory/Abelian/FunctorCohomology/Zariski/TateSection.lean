@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Grp.TateSection
-public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
+import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # Tensoring torsion coefficients with a cyclotomic Tate section is an `Ext`-equivalence

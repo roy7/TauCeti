@@ -7,9 +7,15 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.RingTheory.CongruenceModule.Basic
-public import TauCeti.RingTheory.FittingIdeal.Cotangent
+import TauCeti.RingTheory.FittingIdeal.Cotangent
 import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.RingTheory.FittingIdeal.Length
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import TauCeti.RingTheory.Ideal.Cotangent.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Cotangent spaces and congruence ideals

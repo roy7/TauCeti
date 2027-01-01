@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Majorization
+import TauCeti.Combinatorics.Majorization
 
 import Mathlib.Tactic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+public import Mathlib.Data.Fintype.Basic
 
 /-!
 # Uniqueness of the CAR staircase occupation weight

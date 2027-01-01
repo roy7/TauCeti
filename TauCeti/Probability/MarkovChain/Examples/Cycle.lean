@@ -6,16 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Fin.Basic
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
-public import TauCeti.Probability.Kernel.Posterior
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.Probability.Kernel.Posterior
 public import TauCeti.Probability.MarkovChain.ChainPath
 public import TauCeti.Probability.MarkovChain.Invariant
 public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
-public import TauCeti.Probability.MarkovChain.Mixing
-public import TauCeti.Probability.MarkovChain.Occupation
-public import TauCeti.Probability.MarkovChain.Period
+import TauCeti.Probability.MarkovChain.Mixing
+import TauCeti.Probability.MarkovChain.Occupation
+import TauCeti.Probability.MarkovChain.Period
 public import TauCeti.Probability.MarkovChain.StrongStationaryTime
 import TauCeti.Algebra.BigOperators.Field
+public import Mathlib.Probability.Kernel.Posterior
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Process.HittingTime.Orbit
+import TauCeti.Probability.MarkovChain.Visits
+public import TauCeti.Probability.Process.SuccessiveVisits
+import TauCeti.Probability.Process.SuccessorArray
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A deterministic finite-cycle chain

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Localization
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.IsMonoidalW
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.IsMonoidalW
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Basic
 
 /-!

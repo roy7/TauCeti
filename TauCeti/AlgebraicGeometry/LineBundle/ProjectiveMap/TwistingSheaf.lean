@@ -9,11 +9,13 @@ public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Section
 import TauCeti.AlgebraicGeometry.LineBundle.LocalBasis
 import TauCeti.AlgebraicGeometry.LineBundle.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Hom
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
 import TauCeti.CategoryTheory.Thin
 import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 
 /-!
 # Recovery of a line bundle from its morphism to projective space

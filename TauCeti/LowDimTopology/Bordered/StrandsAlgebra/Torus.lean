@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.PointedMatchedCircle
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.StrandCount
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The torus algebra

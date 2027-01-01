@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.HilbertPoly
-public import TauCeti.Data.Finsupp.HilbertSeries
-public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.HilbertFunction
+import TauCeti.Data.Finsupp.HilbertSeries
+import TauCeti.RingTheory.MvPolynomial.ToricIdeal.HilbertFunction
+import TauCeti.Algebra.MonoidAlgebra.Grading
+public import Mathlib.Algebra.MonoidAlgebra.Grading
+import Mathlib.Basic.ENNReal.Real
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Hilbert series of semigroup algebras generated in degree one

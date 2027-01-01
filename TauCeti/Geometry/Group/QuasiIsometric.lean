@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Group.WordMetric.QuasiIsometry
+import TauCeti.Geometry.Group.WordMetric.QuasiIsometry
 import Mathlib.GroupTheory.Schreier
+public import TauCeti.Topology.MetricSpace.Coarse.QuasiIsometry
+public import TauCeti.Geometry.Group.WordMetric.Space
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Quasi-isometric finitely generated groups

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.Determinant
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.OrientationReversing
-public import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.OrientationReversing
+import TauCeti.AlgebraicTopology.Singular.Sphere
 public import TauCeti.Geometry.Manifold.Instances.KleinBottle
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.BaseCircle
+import TauCeti.Topology.Instances.AddCircle.Loops
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The integral homology of the Klein bottle

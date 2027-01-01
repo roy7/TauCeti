@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.RungeKutta.Differentiability
+import TauCeti.Analysis.ODE.RungeKutta.Differentiability
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
 import TauCeti.Analysis.ODE.RungeKutta.Invariants
+public import TauCeti.Analysis.ODE.RungeKutta.Basic
 
 /-!
 # Symplectic Runge–Kutta methods

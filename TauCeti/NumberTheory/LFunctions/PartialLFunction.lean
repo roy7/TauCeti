@@ -13,6 +13,10 @@ import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.PolynomialRoots
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Partial L-functions of pure Frobenius-polynomial data

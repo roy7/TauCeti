@@ -13,6 +13,7 @@ import TauCeti.FieldTheory.PrimeToClosure
 import TauCeti.RingTheory.Kaehler.DeRham.FormallySmooth
 import TauCeti.RingTheory.Kaehler.DeRham.LogarithmicForms
 import TauCeti.RingTheory.MilnorK.Transfer.Splits
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
 
 /-!
 # Logarithmic forms of a field are differential symbols

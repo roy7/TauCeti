@@ -5,9 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Projection
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
+import TauCeti.Probability.Distributions.Gaussian.Projection
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
+public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Noncentral chi-squared laws of projections of a shifted standard Gaussian

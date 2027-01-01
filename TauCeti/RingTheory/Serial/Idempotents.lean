@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Serial.Basic
-public import TauCeti.RingTheory.Uniserial.Submodule
-public import TauCeti.RingTheory.Idempotents.Corner.Basic
+import TauCeti.RingTheory.Uniserial.Submodule
+import TauCeti.RingTheory.Idempotents.Corner.Basic
 import TauCeti.RingTheory.Idempotents.Corner.Local
 import TauCeti.RingTheory.Idempotents.Simple.Basic
+import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.RingTheory.Idempotents.Projective
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Testing left seriality on local idempotents

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Bochner.PointwiseOperator
+import TauCeti.MeasureTheory.Integral.Bochner.PointwiseOperator
 public import TauCeti.MeasureTheory.Integral.Pettis.Basic
 
 /-!

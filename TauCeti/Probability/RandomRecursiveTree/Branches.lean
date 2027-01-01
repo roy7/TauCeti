@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Constructions.Setoid
 public import TauCeti.Probability.RandomRecursiveTree.History
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
 
 /-!
 # The root branches of a growing recursive tree

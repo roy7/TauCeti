@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.ComplexPower
 import TauCeti.RingTheory.PowerSeries.Lagrange.Burmann
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # The coefficients of Laplace's method

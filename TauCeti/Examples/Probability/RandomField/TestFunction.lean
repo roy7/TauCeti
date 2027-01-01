@@ -7,11 +7,13 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.CompactlySupported
 public import TauCeti.Probability.Malliavin.Isonormal
-public import TauCeti.Probability.RandomField.TestFunction
+import TauCeti.Probability.RandomField.TestFunction
 
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Examples of linear random fields indexed by test functions

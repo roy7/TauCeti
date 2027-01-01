@@ -13,8 +13,9 @@ import Mathlib.Analysis.Normed.Ring.Finite
 import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.FieldTheory.Finite.Basic
-import Mathlib.NumberTheory.Ostrowski
+public import Mathlib.NumberTheory.Ostrowski
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inverses of natural numbers in a normed field

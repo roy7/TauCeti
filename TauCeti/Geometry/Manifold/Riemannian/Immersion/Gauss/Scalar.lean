@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 import TauCeti.Analysis.InnerProductSpace.Trace.Square
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bianchi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The scalar curvature of an isometric immersion

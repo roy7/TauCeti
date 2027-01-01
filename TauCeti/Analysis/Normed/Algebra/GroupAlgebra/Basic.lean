@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.Pointwise
+import TauCeti.MeasureTheory.Group.Convolution.Pointwise
 public import TauCeti.MeasureTheory.Group.Convolution.Star
+public import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The `L¹` group convolution Banach `⋆`-algebra

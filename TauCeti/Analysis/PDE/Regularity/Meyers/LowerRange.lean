@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Meyers.Cylinder
+import TauCeti.Analysis.PDE.Regularity.Meyers.Cylinder
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.PDE.DirichletProblem.Cutoff
 import TauCeti.Analysis.PDE.DirichletProblem.Duality
 import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The lower range of Meyers' theorem degenerates with the ellipticity ratio

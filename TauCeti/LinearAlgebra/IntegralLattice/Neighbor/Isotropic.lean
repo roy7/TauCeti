@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Even
+import TauCeti.LinearAlgebra.IntegralLattice.Even
 public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.LinearAlgebra.IntegralLattice.Signature
 
 import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
 
 import Mathlib.Data.ZMod.QuotientGroup
 import Mathlib.RingTheory.Ideal.Operations
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Kneser neighbors from isotropic vectors

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Rel
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Relation
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 

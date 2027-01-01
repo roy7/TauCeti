@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
 public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
 import Mathlib.Topology.Connected.Clopen
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Geodesic convexity of Dirichlet domains

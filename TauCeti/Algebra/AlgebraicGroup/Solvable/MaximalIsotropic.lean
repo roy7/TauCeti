@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.InvariantForm
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+import TauCeti.Algebra.AlgebraicGroup.Representation.InvariantForm
+import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Subcomodule
 import TauCeti.Algebra.Bialgebra.GroupLike.Torsion
 import TauCeti.LinearAlgebra.BilinearForm.TotallyIsotropic
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.RepresentationTheory.InvariantForm
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Invariant maximal isotropic subspaces for connected solvable groups

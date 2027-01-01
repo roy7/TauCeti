@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.TriangularArray
+import TauCeti.Probability.LocalLimit.TriangularArray
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 
 /-!

@@ -11,6 +11,7 @@ import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.Flat.Ideal
 import TauCeti.RingTheory.Ideal.Quotient.Regular
+import Mathlib.AlgebraicGeometry.QuasiAffine
 
 /-!
 # Smooth atlases of schemes and formal spectra

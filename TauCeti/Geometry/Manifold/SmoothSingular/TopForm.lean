@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Euclidean
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Euclidean
 public import TauCeti.Geometry.Manifold.SmoothSingular.Integral
+public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integrals over oriented simplices and integrals of top forms

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.WeilPairing
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.WeilPairing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.BaseChange
 -- Proof-only: a morphism acts additively on points.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Basic
+import TauCeti.Algebra.Module.Torsion.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dual isogeny is additive

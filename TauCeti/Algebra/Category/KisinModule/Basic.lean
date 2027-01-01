@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Range
-public import TauCeti.RingTheory.Polynomial.Distinguished
-public import TauCeti.RingTheory.WittVector.Units
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Range
+import TauCeti.RingTheory.Polynomial.Distinguished
+import TauCeti.RingTheory.WittVector.Units
 import TauCeti.LinearAlgebra.Determinant.Injective
+public import Mathlib.RingTheory.WittVector.Basic
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Distinguished
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Kisin modules of finite `E`-height

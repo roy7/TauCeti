@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
+import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
 public import Mathlib.Analysis.Analytic.Basic
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.ODE.Propagator.ParameterContinuity
+public import TauCeti.Analysis.ODE.Propagator
 
 /-!
 # Analytic dependence of the propagator on several complex parameters

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Invariant
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NormEDS
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Invariant
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NormEDS
+import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
 public import TauCeti.NumberTheory.EllipticDivisibilitySequence.ReducedInvariant
+public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 
 /-!
 # The omega family of division polynomials

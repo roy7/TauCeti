@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Absolute
+import TauCeti.NumberTheory.Height.Absolute
 public import TauCeti.NumberTheory.Height.ProjectiveTuple
 import TauCeti.NumberTheory.Height.FiniteOrder
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # Kronecker's theorem for projective tuples and the height gap

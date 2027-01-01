@@ -8,15 +8,24 @@ module
 public import TauCeti.Analysis.Fredholm.Adjoint
 public import TauCeti.Analysis.Fredholm.CompactPerturbation
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split.HomFinrank
-public import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.RepresentationTheory.Continuous.Intertwining
 public import TauCeti.RepresentationTheory.Continuous.KernelCokernel
-public import TauCeti.RepresentationTheory.Continuous.Multiplicity
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.RepresentationRing.Compact
+import TauCeti.RepresentationTheory.Continuous.Multiplicity
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.RepresentationRing.Compact
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Finrank
 import TauCeti.LinearAlgebra.Trace.Exact
 import TauCeti.RepresentationTheory.Compact.OrbitEmbedding
 import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.Analysis.Fredholm.SmallPerturbation
+public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.RepresentationTheory.Compact.Semisimple
+import TauCeti.RepresentationTheory.Semisimple
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The equivariant index of an equivariant Fredholm operator

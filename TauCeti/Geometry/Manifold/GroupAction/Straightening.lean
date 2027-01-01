@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.GroupAction.Linearization
+import TauCeti.Geometry.Manifold.GroupAction.Linearization
 
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Analysis.Calculus.GroupAction.Submersion
 import TauCeti.Geometry.Manifold.MFDeriv.Submersion
+public import Mathlib.RepresentationTheory.Continuous.Basic
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Equivariant straightened charts

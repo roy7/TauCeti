@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capping
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.MovingEnds
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.AssociativityPath
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost complex structures on spheres with moving input ends in a manifold

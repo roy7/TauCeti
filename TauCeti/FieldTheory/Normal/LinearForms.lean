@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.RingTheory.MvPolynomial.AlgHom
+import TauCeti.RingTheory.MvPolynomial.AlgHom
 import Mathlib.FieldTheory.Galois.Infinite
 import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.RingTheory.Multiplicity

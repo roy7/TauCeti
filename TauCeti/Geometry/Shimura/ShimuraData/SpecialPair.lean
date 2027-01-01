@@ -12,6 +12,13 @@ import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Connected
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.FaithfullyFlat
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.ClosedSubgroup
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.Polynomial.Laurent.Smooth
+public import TauCeti.RingTheory.WeilRestriction.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Special pairs in pure Shimura data

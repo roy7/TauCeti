@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Unitization
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Unitization
 import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Matrix
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.Countable
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Approximate unitary equivalence preserves K₁

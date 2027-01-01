@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Dirac.ThreeOne
 public import TauCeti.LinearAlgebra.Matrix.Pauli
 
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Lorentz covariance of the Dirac matrices and changes of spinor frame

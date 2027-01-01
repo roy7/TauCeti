@@ -9,6 +9,8 @@ public import TauCeti.Topology.Category.TopCat.SubsetInclusion
 public import TauCeti.Topology.Sheaves.Constructible.Basic
 import TauCeti.Topology.Constructible.Partition
 import TauCeti.Topology.Sheaves.LocallyConstant.ConstantSheaf
+import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Topology.Constructible.Basic
 
 /-!
 # Finite constant morphisms of sheaves of modules

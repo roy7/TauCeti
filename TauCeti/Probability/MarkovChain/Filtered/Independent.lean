@@ -11,6 +11,7 @@ import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Independence.Sup
 import TauCeti.Probability.Process.Filtration.Measurable
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Markov chains after adjoining independent information

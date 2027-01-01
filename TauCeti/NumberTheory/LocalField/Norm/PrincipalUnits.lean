@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.PadicModule
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import Mathlib.RingTheory.Norm.Transitivity
-import TauCeti.NumberTheory.Padics.Module
+public import TauCeti.NumberTheory.Padics.Module
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Norms on principal units

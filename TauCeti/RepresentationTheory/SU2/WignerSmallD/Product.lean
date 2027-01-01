@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Addition
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Addition
 
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Orthogonality
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # The product formula for Legendre polynomials

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 public import TauCeti.Geometry.Toric.Algebraic.Fan.DenseTorus
-public import TauCeti.Geometry.Toric.Algebraic.Fan.Product.Isomorphism
+import TauCeti.Geometry.Toric.Algebraic.Fan.Product.Isomorphism
 public import TauCeti.Geometry.Toric.Algebraic.Fan.TorusAction.Naturality
+public import TauCeti.Geometry.Toric.Algebraic.Fan.Product.Scheme
 
 /-!
 # The dense torus and the torus action of a product fan scheme

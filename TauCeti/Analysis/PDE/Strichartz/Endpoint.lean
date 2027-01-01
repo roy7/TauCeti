@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Integral.Kernel.Pairing
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Integral.SchurTest
+import TauCeti.Analysis.PDE.Strichartz.TTStar
 
 /-!
 # The endpoint Strichartz estimate of Keel and Tao

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
 import TauCeti.Geometry.Manifold.SmoothSingular.Sphere.Finite
 import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Finitely many cap classes have bounded areas

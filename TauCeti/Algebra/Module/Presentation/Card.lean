@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Presentation.Quadratic
-public import TauCeti.LinearAlgebra.Matrix.CokernelIndex
+import TauCeti.LinearAlgebra.Matrix.CokernelIndex
 import TauCeti.SetTheory.Cardinal.Finite
 import Mathlib.Algebra.Field.ZMod
+import TauCeti.LinearAlgebra.FreeModule.CardQuotient
 
 /-!
 # The order of a quadratically presented module over a finite-index order

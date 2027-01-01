@@ -9,9 +9,11 @@ public import Mathlib.RingTheory.Regular.IsSMulRegular
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import Mathlib.RingTheory.WittVector.Domain
 public import TauCeti.RingTheory.PowerSeries.Evaluation
-public import TauCeti.RingTheory.PowerSeries.Flat
-public import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.PowerSeries.Flat
+import TauCeti.RingTheory.WittVector.Units
 import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.PowerSeries.Ideal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Flatness of Witt vectors over power series

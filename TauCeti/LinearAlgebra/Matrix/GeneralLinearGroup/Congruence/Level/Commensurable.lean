@@ -16,6 +16,9 @@ import TauCeti.GroupTheory.GroupAction.Orbit.Card
 import TauCeti.RingTheory.FractionalIdeal.Basic
 import TauCeti.RingTheory.FractionalIdeal.Inverse
 import TauCeti.RingTheory.Ideal.Quotient.Index
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Commensurability of the component groups `Γ₀(𝔫, 𝔞)`

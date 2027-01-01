@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Dual.Channels
+import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Dual.Channels
 public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Recoupling
+public import TauCeti.QuantumGroups.UqSl2.Dual.LadderModule
+import TauCeti.Algebra.HopfAlgebra.Module.Tensor.Dual
 
 /-!
 # Contragredient duality and recoupling

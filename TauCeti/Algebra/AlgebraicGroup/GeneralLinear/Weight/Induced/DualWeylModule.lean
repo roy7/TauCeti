@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Induced.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Induced.Equivariance
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LinearDual
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Translation
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Character
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.DominantWeight
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Transpose
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
 
 /-!
 # The polynomial model of the modules induced from the lower triangular Borel subgroup

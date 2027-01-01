@@ -9,11 +9,14 @@ public import Mathlib.Algebra.MvPolynomial.Basic
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.CategoryTheory.Limits.Shapes.KernelPair
 public import Mathlib.CategoryTheory.Limits.Shapes.RegularMono
-public import TauCeti.Algebra.Algebra.Epi
-public import TauCeti.Algebra.Category.Ring.Coequalizer
+import TauCeti.Algebra.Algebra.Epi
+import TauCeti.Algebra.Category.Ring.Coequalizer
 public import TauCeti.RingTheory.Congruence.Subsemiring
 
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
+public import Mathlib.RingTheory.Congruence.Hom
+public import Mathlib.Algebra.Algebra.Epi
+public import Mathlib.Algebra.Category.Ring.Basic
 
 /-!
 # Epimorphisms and regular epimorphisms of commutative semirings

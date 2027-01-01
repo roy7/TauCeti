@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.Exact
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.Exact
 public import TauCeti.RingTheory.Polynomial.FamilyLimit.Module.Pi
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module
 
 /-!
 # Products and direct sums in the cyclotomic completion of polynomial modules

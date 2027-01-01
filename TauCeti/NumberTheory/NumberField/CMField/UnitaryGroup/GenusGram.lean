@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.DoubleCoset
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 import TauCeti.NumberTheory.NumberField.CMField.Gram.Data
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.BoundedConjugates
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Gram data distinguish Hermitian genus classes

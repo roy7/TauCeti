@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Recurrences
+import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Recurrences
 public import Mathlib.Analysis.SpecialFunctions.Arcosh
+public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Basic
 
 /-!
 # The second-order differential equation of `𝔓^τ_{mn}(cosh t)`

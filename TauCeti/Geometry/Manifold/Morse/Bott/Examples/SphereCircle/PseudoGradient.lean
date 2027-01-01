@@ -6,21 +6,31 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.SphereCircle.Basic
-public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Descent
-public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Prod
-public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Smul
-public import TauCeti.Geometry.Manifold.Morse.Bott.Transversality
-public import TauCeti.Geometry.Manifold.IsManifold.Prod
+import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Descent
+import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Prod
+import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Smul
+import TauCeti.Geometry.Manifold.Morse.Bott.Transversality
+import TauCeti.Geometry.Manifold.IsManifold.Prod
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Gradient
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Riemannian
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Riemannian
 import TauCeti.Geometry.Manifold.Morse.Sphere.StandardMetric
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Scaling
-import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Basic
+public import TauCeti.Geometry.Manifold.TangentCone.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Analysis.InnerProductSpace.Reflection
+public import TauCeti.Geometry.Manifold.VectorField.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Adapted pseudo-gradients of `z + ε cos θ` on a mapping torus of `S² × S¹`

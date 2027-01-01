@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Class
+import TauCeti.AlgebraicGeometry.LineBundle.Ample
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Class
 public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.OverPoints.BaseChange

@@ -10,7 +10,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.Algebra.Group.Action.TotalSpace
 public import TauCeti.Geometry.Manifold.ContMDiff.Groupoid
-public import TauCeti.Topology.FiberBundle.Trivial
+import TauCeti.Topology.FiberBundle.Trivial
 import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
 import TauCeti.Topology.FiberBundle.Trivialization
 

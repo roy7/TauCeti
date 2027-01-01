@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.BoundedDenominators
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.LevelOne
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Trace
-public import TauCeti.NumberTheory.ModularForms.LevelOne.DeligneCongruence
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.BoundedDenominators
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.LevelOne
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.Trace
+import TauCeti.NumberTheory.ModularForms.LevelOne.DeligneCongruence
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 import TauCeti.RingTheory.PowerSeries.Dvd
 import TauCeti.RingTheory.PowerSeries.Expand
+public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
+public import Mathlib.RingTheory.PowerSeries.Expand
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Ribet's trace step: removing the last factor `Γ₀(ℓ)` from the level modulo `ℓ`

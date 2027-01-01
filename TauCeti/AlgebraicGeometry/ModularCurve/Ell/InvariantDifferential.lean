@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.InvariantDifferential.BaseChange
-public import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
+import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.ChangeOfBase
+import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pullback of invariant differentials along arrows of `Ell/R`

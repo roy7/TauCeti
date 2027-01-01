@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Basic
-public import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.LanguageMap
 public import TauCeti.ModelTheory.Term.Symbols
 
 /-!

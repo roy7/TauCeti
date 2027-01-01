@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.AffineSpace.Pointwise
 public import TauCeti.LinearAlgebra.FixedSubmodule.Intertwining
 public import TauCeti.RepresentationTheory.Cyclic.ZPowers
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The component coset of a Kottwitz homomorphism

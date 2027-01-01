@@ -16,6 +16,8 @@ import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Moments.CondVar
 import TauCeti.Statistics.Spatial.Kriging.Projection
+import TauCeti.MeasureTheory.Function.L2Space.RealQuadratic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Simple kriging as Gaussian conditioning

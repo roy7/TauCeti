@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
+import TauCeti.Geometry.Symplectic.Floer.Trajectory
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Analysis.SpecificLimits.ShiftDoubling
 import TauCeti.Geometry.Symplectic.Floer.Translation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Floer trajectories near a nondegenerate orbit are stationary

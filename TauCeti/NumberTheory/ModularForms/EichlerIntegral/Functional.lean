@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Integral
+import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Integral
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Period.Map
 import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Basic
 
 /-!
 # The vector-valued Eichler integral

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Henselian
 public import TauCeti.RingTheory.MilnorK.Residue
-public import TauCeti.RingTheory.Valuation.Discrete.AddVal
+import TauCeti.RingTheory.Valuation.Discrete.AddVal
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.FieldTheory.MilnorK.FiniteField
 import TauCeti.RingTheory.Henselian.Basic
@@ -18,6 +18,7 @@ import TauCeti.RingTheory.MilnorK.Transfer.Norm
 import TauCeti.RingTheory.Norm.Basic
 import TauCeti.RingTheory.RootsOfUnity.CyclotomicUnits
 import TauCeti.RingTheory.Valuation.Henselian
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Unique divisibility in the Milnor K-theory of a henselian discretely valued field

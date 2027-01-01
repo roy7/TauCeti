@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Comparison
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
 public import TauCeti.RepresentationTheory.Symmetric.Transpose
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Irreducible
+public import TauCeti.RepresentationTheory.Symmetric.Relabel
+public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Specht module of the conjugate partition

@@ -8,7 +8,10 @@ module
 public import TauCeti.Algebra.Homology.ModuleCat.Perfect.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
 public import TauCeti.AlgebraicGeometry.Modules.StrictlyPerfect.Basic
-public import TauCeti.AlgebraicGeometry.Modules.StrictlyPerfect.LocalLifting
+import TauCeti.AlgebraicGeometry.Modules.StrictlyPerfect.LocalLifting
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Functor
+import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
 
 /-!
 # Perfect complexes and perfect objects on a scheme

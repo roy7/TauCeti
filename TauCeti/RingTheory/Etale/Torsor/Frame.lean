@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.TotallySplit
 public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
-public import TauCeti.RingTheory.Etale.Torsor.Descent
+import TauCeti.RingTheory.Etale.Torsor.Descent
 public import TauCeti.RingTheory.Unramified.Frame
 import TauCeti.RingTheory.Etale.FiniteEtaleSplit.ConstantRank
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.RingTheory.Etale.Torsor.Basic
 
 /-!
 # The frame algebra of a finite étale algebra is a splitting torsor

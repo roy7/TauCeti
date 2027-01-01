@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DualNumber
-public import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
+import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
 public import TauCeti.Data.ZMod.LocalRing
 public import TauCeti.Data.ZMod.Nilpotent
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 
 /-!
 # Almost-split conflations of finitely generated modules over `ℤ/p²ℤ` and `k[ε]`

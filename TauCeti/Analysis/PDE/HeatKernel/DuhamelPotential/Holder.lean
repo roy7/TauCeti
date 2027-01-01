@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Basic
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
 import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Parabolic Hölder continuity of the Duhamel potential

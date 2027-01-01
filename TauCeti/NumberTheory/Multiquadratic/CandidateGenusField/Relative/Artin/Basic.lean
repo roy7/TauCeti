@@ -13,6 +13,9 @@ import TauCeti.Algebra.BigOperators.Finset.Erase
 import TauCeti.NumberTheory.NumberField.Frobenius.Tower
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.NarrowClassGroup
 import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Frobenius
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.CoprimeRepresentative
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # The genus-field isomorphism on Artin symbols

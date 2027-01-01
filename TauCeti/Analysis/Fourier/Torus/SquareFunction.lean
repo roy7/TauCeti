@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Torus.LittlewoodPaley
+import TauCeti.Analysis.Fourier.Torus.LittlewoodPaley
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus
 import TauCeti.Algebra.BigOperators.Finset.BoundedOverlap
 import TauCeti.Analysis.Distribution.SchwartzSpace.LittlewoodPaley

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Sides
 public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The crossing form of a compact hypersurface collar

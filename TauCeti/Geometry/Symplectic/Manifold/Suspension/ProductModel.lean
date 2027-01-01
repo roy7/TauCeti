@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.CanonicalClass
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.WallClass
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.WallClass
 import TauCeti.Geometry.Manifold.Degree.Homological
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.CircleProduct
+public import TauCeti.AlgebraicTopology.Cohomology.InsertionForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical class of a symplectic suspension on its topological product model

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The cyclic quotients of the `E₆`, `E₇` and `E₈` preprojective algebras

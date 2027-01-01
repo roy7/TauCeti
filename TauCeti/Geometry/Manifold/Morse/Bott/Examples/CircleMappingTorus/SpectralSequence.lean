@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.CircleMappingTorus.Basic
-public import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.Data.Int.Interval
 import TauCeti.Geometry.Manifold.Morse.Bott.HomologyFiltration
+public import TauCeti.Geometry.Manifold.Morse.Bott.Filtration
 
 /-!
 # The critical-value spectral sequence of the torus model of `cos θ`

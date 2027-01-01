@@ -10,6 +10,11 @@ public import TauCeti.Examples.Analysis.PDE.Neumann.TwoIntervals
 import TauCeti.Analysis.Sobolev.Poincare.W1p0
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.LocallyConstant.ConnectedComponents
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locally constant boundary liftings of the Dirichlet problem

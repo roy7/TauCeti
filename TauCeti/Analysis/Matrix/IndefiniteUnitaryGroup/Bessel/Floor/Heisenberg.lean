@@ -10,10 +10,10 @@ public import Mathlib.MeasureTheory.Group.Convolution
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Heisenberg
-public import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.MeasureTheory.Constructions.Polish.Units
 public import TauCeti.MeasureTheory.Group.Convolution.Ordered
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Complex
-public import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.MetricSpace.Polish.Matrix
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Data.Matrix.ExtendByZero
@@ -26,6 +26,10 @@ import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Topology.Algebra.Star.SkewAdjoint
 import TauCeti.Topology.Constructions.Pi
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Section.Point
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Floor Heisenberg measures and invariance at a place

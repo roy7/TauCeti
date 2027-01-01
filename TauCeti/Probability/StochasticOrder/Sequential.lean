@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.StochasticOrder.UpperSets
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Sequential construction in the usual stochastic order

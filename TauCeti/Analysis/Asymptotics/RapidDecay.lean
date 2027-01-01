@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Asymptotics.ModerateGrowth
 public import Mathlib.Topology.Algebra.Support
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Topology.Algebra.Order.Field
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rapid decay with respect to a height

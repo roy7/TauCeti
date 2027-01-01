@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Torus.StronglyRegular
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet
 import TauCeti.Algebra.Group.Conj
 import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Relative invariants of stably conjugate elements in Kottwitz's set

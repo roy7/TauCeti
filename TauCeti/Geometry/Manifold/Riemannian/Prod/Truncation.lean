@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Eigenbasis
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Eigenbasis
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.L2
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Truncation
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Truncation
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
 
 /-!
 # Spectral truncation of the Laplacian of a closed product

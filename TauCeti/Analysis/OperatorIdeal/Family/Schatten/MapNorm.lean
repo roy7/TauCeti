@@ -10,6 +10,8 @@ import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection
 import TauCeti.Analysis.RCLike.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `S_p` norm of a linear map on Hilbert–Schmidt operators

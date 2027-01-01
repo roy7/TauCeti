@@ -9,8 +9,12 @@ public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.Analysis.InnerProductSpace.StarOrder
 public import TauCeti.Analysis.InnerProductSpace.FullFockSpace.RealField
 public import TauCeti.Analysis.PositiveDefinite.Kernel.Kolmogorov
-public import TauCeti.Probability.FreeProbability.Fock.Basic
-public import TauCeti.Probability.FreeProbability.Semicircular.Law
+import TauCeti.Probability.FreeProbability.Fock.Basic
+import TauCeti.Probability.FreeProbability.Semicircular.Law
+public import TauCeti.Probability.FreeProbability.Semicircular.System
+public import TauCeti.Probability.FreeProbability.StarIndependence
+public import TauCeti.Probability.FreeProbability.Law.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 
 /-!
 # Fock-space realizations of semicircle laws and semicircular systems

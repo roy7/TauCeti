@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
 import TauCeti.AlgebraicGeometry.Modules.Clopen
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
+import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 
 /-!
 # Compactness in the derived category of quasi-coherent complexes

@@ -14,6 +14,10 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.LinearSurjection
 import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.Analysis.Sobolev.WeakDeriv.NormRpow
 import TauCeti.MeasureTheory.Integral.NormRpow.CompSurjective
+import TauCeti.MeasureTheory.Measure.Haar.Disintegration
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Meyers' example along a codimension-two subspace

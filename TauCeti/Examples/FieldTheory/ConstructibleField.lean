@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.ConstructibleField.SquareRootTower
-public import TauCeti.Geometry.Euclidean.RulerAndCompass.GaussWantzel
+import TauCeti.FieldTheory.ConstructibleField.SquareRootTower
+import TauCeti.Geometry.Euclidean.RulerAndCompass.GaussWantzel
 import TauCeti.FieldTheory.GaloisGroups.Cubic
+public import TauCeti.Geometry.Euclidean.RulerAndCompass
+import TauCeti.Data.Nat.Totient.TwoPow
+public import Mathlib.NumberTheory.Fermat
 
 /-!
 # Checks: degrees of constructible numbers and constructible regular polygons

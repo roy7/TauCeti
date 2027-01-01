@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Coherence
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Coherence
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
-public import TauCeti.RingTheory.Huber.Padic.Field
-public import TauCeti.RingTheory.Huber.Pair.PowerBounded
-public import TauCeti.RingTheory.Huber.Restricted.Noetherian
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
+import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Huber.Pair.PowerBounded
+import TauCeti.RingTheory.Huber.Restricted.Noetherian
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
+public import TauCeti.RingTheory.Huber.Normed
+import Mathlib.RingTheory.Henselian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for the symmetry and unit of fibre products of affinoid adic spaces

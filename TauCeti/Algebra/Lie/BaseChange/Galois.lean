@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Radical
-public import TauCeti.Algebra.TensorProduct.Galois
+import TauCeti.Algebra.Lie.BaseChange.Radical
+import TauCeti.Algebra.TensorProduct.Galois
+import TauCeti.Algebra.Lie.BaseChange.Range
+public import TauCeti.Algebra.Lie.Nilradical
+public import Mathlib.FieldTheory.Galois.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois descent of Lie submodules and the nilradical under extension of scalars

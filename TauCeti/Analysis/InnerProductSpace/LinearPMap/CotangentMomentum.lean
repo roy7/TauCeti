@@ -6,18 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HalfLineMomentum
-public import TauCeti.MeasureTheory.Function.Lp.Curry
+import TauCeti.MeasureTheory.Function.Lp.Curry
 import Mathlib.Algebra.Order.Interval.Set.Group
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
 import TauCeti.Analysis.Distribution.DuBoisReymond
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
-import TauCeti.Analysis.Distribution.TestFunction.Prod
+public import TauCeti.Analysis.Distribution.TestFunction.Prod
 import TauCeti.Analysis.InnerProductSpace.L2.Product
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
+public import TauCeti.MeasureTheory.Function.Lp.Product
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # The momentum operator on the cotangent bundle of the half-line

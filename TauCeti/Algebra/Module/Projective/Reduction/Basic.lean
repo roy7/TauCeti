@@ -19,6 +19,9 @@ import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Jacobson.Semiprimary
 import TauCeti.RingTheory.Semisimple.Multiplicity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import TauCeti.LinearAlgebra.End.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Projective modules are determined by a radical quotient

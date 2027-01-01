@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Restriction
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.PushforwardZeroMonoidal
 public import Mathlib.Algebra.Category.Grp.FilteredColimits
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
 
 /-!
 # Restriction of tensor products of sheaves of modules

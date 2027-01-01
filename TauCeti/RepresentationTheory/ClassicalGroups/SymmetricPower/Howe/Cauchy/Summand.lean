@@ -12,6 +12,13 @@ import TauCeti.LinearAlgebra.Matrix.MvPolynomial.LeadingMinor.HighestWeight
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.RepresentationTheory.ClassicalGroups.Weight.HighestWeight
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Basic
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.MvPolynomial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The summands of the Cauchy decomposition and their highest minor lines

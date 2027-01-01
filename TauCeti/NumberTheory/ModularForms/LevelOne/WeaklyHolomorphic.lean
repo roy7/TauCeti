@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
-public import TauCeti.NumberTheory.ModularForms.LevelOne.Invariant
+import TauCeti.NumberTheory.ModularForms.LevelOne.Invariant
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.RingTheory.HahnSeries.Map
 import TauCeti.RingTheory.LaurentSeries.PolynomialPart
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Weakly holomorphic level-one modular functions are polynomials in `j`

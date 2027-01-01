@@ -17,6 +17,8 @@ import TauCeti.RingTheory.Extension.Cotangent.Etale
 import TauCeti.RingTheory.Kaehler.Localization
 import TauCeti.RingTheory.Smooth.FreeDifferentials
 import TauCeti.RingTheory.TensorProduct.LiftEquiv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Sections of smooth algebras over a Henselian pair

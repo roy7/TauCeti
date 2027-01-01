@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Coalgebra.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Comodule.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 
 /-!

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Connected.HausdorffMeasure
-public import TauCeti.Analysis.ConstantSpeed
+import TauCeti.Analysis.ConstantSpeed
 import Mathlib.Order.Interval.Set.Union
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # Hausdorff measure and the length of curves

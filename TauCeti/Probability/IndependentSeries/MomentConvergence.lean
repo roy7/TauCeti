@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.Reflection
+import TauCeti.Probability.IndependentSeries.Reflection
 import TauCeti.Analysis.Normed.Module.Midpoint
+public import TauCeti.Probability.IndependentSeries.PartialSum
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.Probability.IdentDistrib
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moment convergence of independent symmetric series

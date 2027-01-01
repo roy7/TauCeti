@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.Smooth.Basic
 public import TauCeti.Topology.Algebra.PointTopology.TangentSpace
 import TauCeti.RingTheory.Kaehler.Section
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Chart
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # The tangent space of the points of a smooth algebra

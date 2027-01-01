@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.GeometryType
 public import TauCeti.Combinatorics.PermutationTriple.Passport.Basic
 public import TauCeti.Combinatorics.PermutationTriple.Primitivity.Defs
+import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Classes in a passport

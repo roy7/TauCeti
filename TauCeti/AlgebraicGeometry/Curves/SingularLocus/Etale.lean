@@ -7,6 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Basic
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 
 /-!
 # The singular locus along étale morphisms

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SimpleProcess.Martingale
+import TauCeti.Probability.Process.SimpleProcess.Martingale
+public import TauCeti.Probability.Process.SimpleProcess.Basic
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Quasimartingales

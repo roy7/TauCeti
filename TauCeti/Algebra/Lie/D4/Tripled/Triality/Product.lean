@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Generators
+import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Generators
 public import TauCeti.Algebra.Lie.D4.Tripled.GroupScheme
 public import TauCeti.Algebra.Lie.D4.Tripled.TrilinearForm
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantMultiplication
-public import TauCeti.LinearAlgebra.Matrix.PartialMap
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantMultiplication
+import TauCeti.LinearAlgebra.Matrix.PartialMap
+public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
 
 /-!
 # The triality product on the tripled type-D₄ module

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Image
+import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Image
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 
 import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Pullback
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pullback of image ideal sheaves

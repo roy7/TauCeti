@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.OpenMapping.Basic
+import TauCeti.Topology.Algebra.OpenMapping.Basic
+public import Mathlib.Topology.Algebra.Group.Defs
+import Mathlib.Tactic.Bound.Init
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # The approximating sequence of Henkel's open mapping theorem

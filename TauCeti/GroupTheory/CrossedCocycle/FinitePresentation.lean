@@ -16,6 +16,7 @@ import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Functor
 import TauCeti.GroupTheory.CrossedCocycle.Inflation
 import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.FiniteType.EqualizerIdeal
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finite presentation of the algebra of crossed cocycles

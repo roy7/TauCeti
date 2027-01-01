@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine
 import TauCeti.Analysis.Complex.RiemannSurface.OpenMapping
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The zero section of a flat line over a torus

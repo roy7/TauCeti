@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ContinuousLog.Circle
+import TauCeti.Analysis.Complex.ContinuousLog.Circle
 import TauCeti.Algebra.BigOperators.Field
 import TauCeti.Analysis.Normed.Field.AtInfinity
 import Mathlib.Analysis.Complex.BranchLogRoot
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
+import Mathlib.Analysis.Convex.Contractible
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Zero multiplicities and the winding degree at infinity

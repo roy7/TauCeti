@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Trace.ShortExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Trace.ShortExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cohomological dimension of an open subgroup

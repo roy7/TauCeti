@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.IntegralMatrix
-public import TauCeti.Algebra.Lie.Sl2.Gauss
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.IntegralMatrix
+import TauCeti.Algebra.Lie.Sl2.Gauss
 import Mathlib.LinearAlgebra.Matrix.Integer
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Opposite-root Gauss factorization in the type-B spin carrier

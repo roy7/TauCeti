@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Positive
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Staircase
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Positive
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Staircase
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Classification
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.TwoWeylCocharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The cocharacter `2ρ^∨` of the diagonal torus of the general linear group

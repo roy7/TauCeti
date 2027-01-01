@@ -5,9 +5,10 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.Plancherel
+import TauCeti.Analysis.Fourier.BooleanCube.Plancherel
 import TauCeti.Analysis.Fourier.BooleanCube.Convolution
-public import TauCeti.Algebra.BigOperators.Expect
+import TauCeti.Algebra.BigOperators.Expect
+public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
 
 /-!
 # The Blum–Luby–Rubinfeld linearity test on the Boolean cube

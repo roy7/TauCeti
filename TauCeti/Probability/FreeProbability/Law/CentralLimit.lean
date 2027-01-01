@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.CentralLimit
-public import TauCeti.Probability.FreeProbability.Law.Convergence
+import TauCeti.Probability.FreeProbability.CentralLimit
+import TauCeti.Probability.FreeProbability.Law.Convergence
+public import TauCeti.Probability.FreeProbability.Law.Basic
+public import TauCeti.Probability.FreeProbability.Variables
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak convergence in the free central limit theorem

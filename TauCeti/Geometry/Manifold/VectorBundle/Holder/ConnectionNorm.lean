@@ -7,7 +7,7 @@ module
 
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousMultilinearMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.IteratedCovariantDerivative
-public import TauCeti.Topology.VectorBundle.Riemannian.ContinuousMultilinearMap
+import TauCeti.Topology.VectorBundle.Riemannian.ContinuousMultilinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.FiberNorm
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.CovariantDerivative

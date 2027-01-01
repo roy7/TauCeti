@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Basic
 public import TauCeti.Geometry.Manifold.ExtChartAt.Image
 public import TauCeti.Geometry.Manifold.MFDeriv.Chart.TangentHom
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pullback of differential forms along a family of linear maps

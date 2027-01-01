@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Convex.Continuous
 public import Mathlib.Analysis.Convex.Strong.InnerProductSpace
-public import TauCeti.Analysis.Convex.EffectiveDomain.Basic
-public import TauCeti.Analysis.Convex.Intrinsic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.Convex.Intrinsic
 import Mathlib.Tactic.Linarith
 import TauCeti.Analysis.Convex.EffectiveDomain.Intrinsic
 import TauCeti.Analysis.Convex.Radial.Projection

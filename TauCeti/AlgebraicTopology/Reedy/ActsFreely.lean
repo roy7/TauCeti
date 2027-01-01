@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.Reedy.Basic
-public import TauCeti.CategoryTheory.MorphismProperty.Composition
+import TauCeti.CategoryTheory.MorphismProperty.Composition
 
 /-!
 # Free actions of automorphisms on the two classes of a Reedy category

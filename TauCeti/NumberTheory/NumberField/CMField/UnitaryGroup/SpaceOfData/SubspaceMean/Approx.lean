@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ArchimedeanC
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.SubspaceMean.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.MovedSpace
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FinImageApprox
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FundamentalDomain
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Approximation of an invariant form by its mean over a short isotropic subspace

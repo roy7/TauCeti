@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Sheaf
 public import Mathlib.Geometry.Manifold.Algebra.Monoid
 public import Mathlib.Geometry.Manifold.Sheaf.Smooth
 public import Mathlib.Topology.Sheaves.LocalPredicate
-public import TauCeti.Geometry.Manifold.Sheaf.ContMDiff
+import TauCeti.Geometry.Manifold.Sheaf.ContMDiff
 
 /-!
 # The sheaf of smooth vector-valued functions as a sheaf of modules

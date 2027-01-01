@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Charpoly.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.FieldOfValues
-public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.PowerTwist
+import TauCeti.RepresentationTheory.Character.Charpoly.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.FieldOfValues
+import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.PowerTwist
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Basic
+import TauCeti.GroupTheory.SemidirectProduct
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Galois conjugates and values of the canonical extension

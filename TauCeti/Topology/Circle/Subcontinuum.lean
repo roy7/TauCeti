@@ -10,6 +10,7 @@ import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Tactic.TypeStar
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Interiorless preconnected subsets of a set injecting into the circle

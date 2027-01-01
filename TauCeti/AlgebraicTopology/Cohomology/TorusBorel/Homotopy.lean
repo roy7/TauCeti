@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 public import TauCeti.Topology.FiberBundle.Associated.TrivialAction
-public import TauCeti.Topology.FiberBundle.Associated.Homotopy
+import TauCeti.Topology.FiberBundle.Associated.Homotopy
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finite Borel constructions of an equivariant deformation retract

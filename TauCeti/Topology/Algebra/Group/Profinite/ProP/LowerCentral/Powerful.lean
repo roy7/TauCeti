@@ -6,9 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Powerful
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Subgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Span
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.GroupTheory.Commutator.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The lower `p`-series of a powerful group

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.CoefficientChange
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.CoefficientChange
 public import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport.Involution
+public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Inversion, the star involution and convolution

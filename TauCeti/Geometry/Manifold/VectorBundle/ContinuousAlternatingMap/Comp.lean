@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
 import TauCeti.Topology.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Precomposing alternating maps with a family of linear maps between bundles

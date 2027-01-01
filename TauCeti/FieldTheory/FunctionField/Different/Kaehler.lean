@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Completion
+import TauCeti.FieldTheory.FunctionField.Different.Completion
 public import TauCeti.RingTheory.FittingIdeal.Basic
 import TauCeti.RingTheory.DedekindDomain.Different.Kaehler
 import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+public import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalDegree
+import TauCeti.FieldTheory.FunctionField.Place.Completion.ResidueExtension
+public import TauCeti.FieldTheory.FunctionField.Different.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Kähler different of a place with separable residue field

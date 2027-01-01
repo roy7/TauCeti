@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Yoneda extensions of the abelian exact structure

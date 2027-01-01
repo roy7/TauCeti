@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Sandwich
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Sandwich
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
+public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+public import TauCeti.GroupTheory.Perm.Parabolic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The distinguished coefficient of a row-column Hecke sandwich

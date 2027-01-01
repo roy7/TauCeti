@@ -8,7 +8,11 @@ module
 public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Dual
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.ExteriorPower
-public import TauCeti.RepresentationTheory.Continuous.Determinant.Operations
+import TauCeti.RepresentationTheory.Continuous.Determinant.Operations
+public import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
+import TauCeti.LinearAlgebra.Determinant.Projective.Operations
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.Determinant.ConstantRank
 
 /-!
 # The determinant line of a continuous representation

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.IntegralElements
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
-public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.IntegralElements
+import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.NumberTheory.Padics.Complex.Basic
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for rings of integral elements under tilting

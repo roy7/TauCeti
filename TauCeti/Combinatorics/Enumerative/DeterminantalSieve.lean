@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.PropertyCounts
-public import TauCeti.LinearAlgebra.Matrix.Hessenberg.Determinant
+import TauCeti.LinearAlgebra.Matrix.Hessenberg.Determinant
+public import TauCeti.Data.Finset.CutSeq
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # The determinantal sieve

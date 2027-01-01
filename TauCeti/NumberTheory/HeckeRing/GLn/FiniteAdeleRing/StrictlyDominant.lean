@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.Algebra.NonUnitalSubalgebra
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.DoubleCoset.StrictlyDominant
-public import TauCeti.NumberTheory.HeckeRing.Algebra
+import TauCeti.NumberTheory.HeckeRing.Algebra
 public import TauCeti.NumberTheory.HeckeRing.GLn.FiniteAdeleRing.Regular
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Hecke elements that are strictly dominant at a place

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
 import Mathlib.Algebra.Field.ZMod
@@ -14,6 +14,7 @@ import Mathlib.Algebra.Ring.Regular
 import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Exactness
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
 
 /-!
 # The twisted hat complex after adding a basepoint: the Koszul factor `1 + t`

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Immersion
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Compatible variations with prescribed values along an embedded submanifold

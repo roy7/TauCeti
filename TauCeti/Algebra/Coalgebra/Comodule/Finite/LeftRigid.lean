@@ -7,8 +7,16 @@ module
 
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftDual
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Rigid
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Rigid
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
+public import TauCeti.Algebra.HopfAlgebra.Antipode
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Left duals of finite projective comodules over a Hopf algebra with bijective antipode

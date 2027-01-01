@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Exact
-public import TauCeti.Dynamics.Ergodic.GaussMap.Distortion
+import TauCeti.Dynamics.Ergodic.GaussMap.Distortion
+public import TauCeti.Dynamics.Ergodic.GaussMap.Cylinder
 
 /-!
 # Exactness, mixing and ergodicity of the Gauss map

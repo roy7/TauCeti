@@ -8,10 +8,15 @@ module
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
-public import TauCeti.RepresentationTheory.Coinduced.Level
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.RepresentationTheory.Coinduced.Level
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Smooth.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.GroupTheory.DoubleCoset.Basic
+public import TauCeti.Topology.Algebra.Group.LocallyConstant
 
 /-!
 # Algebraic modular forms on a hermitian space with an adelic frame

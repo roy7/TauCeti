@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Basic
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
-public import TauCeti.RingTheory.MvPolynomial.Derivation
+import TauCeti.RingTheory.MvPolynomial.Derivation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+public import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-!
 # The polynomial Heisenberg Fock action in any chosen basis

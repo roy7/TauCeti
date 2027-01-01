@@ -8,6 +8,7 @@ module
 import Mathlib.Topology.Algebra.Module.PerfectSpace
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Topology.Algebra.MvPolynomial.Walls
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quadratic factorization on a wall

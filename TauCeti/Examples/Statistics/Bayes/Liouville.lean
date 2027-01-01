@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Statistics.Bayes.HamiltonianFlow
-public import TauCeti.Statistics.Bayes.Liouville
+import TauCeti.Examples.Statistics.Bayes.HamiltonianFlow
+import TauCeti.Statistics.Bayes.Liouville
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Examples: Liouville's theorem

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
-public import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Stabilizer
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CorootForm
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Weights reached from a wall of the level-`ℓ` affine Weyl group

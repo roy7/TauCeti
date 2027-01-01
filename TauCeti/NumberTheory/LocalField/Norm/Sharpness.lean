@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Trace
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Different.Trace
+import TauCeti.NumberTheory.LocalField.Norm.Basic
 import Mathlib.RingTheory.NormTrace
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm does not preserve the depth of units in a ramified extension

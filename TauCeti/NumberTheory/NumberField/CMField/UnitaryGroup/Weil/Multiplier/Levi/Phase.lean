@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.NegBlock
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef.InvAdd
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
+import TauCeti.Analysis.HeisenbergModel.Fock.NegBlock
+import TauCeti.LinearAlgebra.Matrix.PosSemidef.InvAdd
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Hyperbolic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Composition
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The phase of the multiplier of a hyperbolic Levi element

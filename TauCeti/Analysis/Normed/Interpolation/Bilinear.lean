@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
 import TauCeti.Analysis.Inequalities.HomogeneousKernel.Basic
 import TauCeti.Analysis.Normed.Interpolation.Exponent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Bilinear real interpolation

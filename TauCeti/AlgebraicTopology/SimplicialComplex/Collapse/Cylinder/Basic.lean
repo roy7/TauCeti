@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cone
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cone
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Product
 import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cylinder.Endpoint
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Basic
 
 /-!
 # Collapsing ordered simplicial cylinders

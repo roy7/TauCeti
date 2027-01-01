@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Basic
 public import TauCeti.LinearAlgebra.Determinant.Pi.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Shear
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The determinant line of an operator extended by finitely many directions

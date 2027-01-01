@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Branch
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PowerIndex
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Branch
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PowerIndex
 
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import Mathlib.NumberTheory.EulerProduct.ExpLog
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The zeros and the logarithm of an ideal Euler product

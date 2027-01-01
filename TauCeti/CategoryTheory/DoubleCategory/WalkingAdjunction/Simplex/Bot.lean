@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Kleisli
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Monad.Kleisli
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.BotOrdinal
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.Kleisli
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
 
 /-!
 # The mixed positive-to-negative hom-category as bottom-preserving simplex maps

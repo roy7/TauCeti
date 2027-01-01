@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Topology.Semicontinuity.Regularization
 import TauCeti.Order.Filter.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semicontinuous envelopes relative to a set

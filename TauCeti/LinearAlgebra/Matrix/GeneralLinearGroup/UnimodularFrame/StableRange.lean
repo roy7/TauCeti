@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ColumnRowFixing
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.Surjective
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.Surjective
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Basic
+public import TauCeti.RingTheory.StableRange
 
 /-!
 # Transitivity on unimodular frames in the stable range

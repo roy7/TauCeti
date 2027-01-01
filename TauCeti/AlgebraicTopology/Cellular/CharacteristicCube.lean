@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.Incidence
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
+import TauCeti.Topology.Homotopy.Cube.Radius
 
 /-!
 # Characteristic cubes and the cellular basis

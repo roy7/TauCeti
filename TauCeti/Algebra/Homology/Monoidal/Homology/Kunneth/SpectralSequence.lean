@@ -8,9 +8,12 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.CategoryTheory.Monoidal.Tor
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.CartanEilenberg
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
-public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.FirstDifferential
-public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
+import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.FirstDifferential
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Basic
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # The Künneth spectral sequence

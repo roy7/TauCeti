@@ -10,6 +10,8 @@ import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.RepresentationTheory.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral conjugates of finite matrix groups

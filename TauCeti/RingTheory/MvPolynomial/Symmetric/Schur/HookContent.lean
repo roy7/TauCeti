@@ -13,6 +13,7 @@ import Mathlib.RingTheory.Polynomial.Basic
 import TauCeti.Algebra.Ring.QPochhammer.Basic
 import TauCeti.Combinatorics.Young.HookLength.BetaNumbers
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The hook-content formula

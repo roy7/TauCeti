@@ -13,6 +13,7 @@ import Mathlib.Tactic.Set
 import TauCeti.Analysis.Calculus.FDeriv.Smul
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Data.Matrix.Mul
 
 /-!
 # First-order interpolation of projected transfer functions

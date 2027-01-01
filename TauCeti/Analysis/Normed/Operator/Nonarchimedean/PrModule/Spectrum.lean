@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FredholmDet
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FredholmDet
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fredholm invertibility on modules with property (Pr)

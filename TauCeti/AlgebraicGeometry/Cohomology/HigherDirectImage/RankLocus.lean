@@ -8,11 +8,16 @@ module
 public import Mathlib.AlgebraicGeometry.Fiber
 public import TauCeti.Algebra.Homology.ModuleCat.RankLocus
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FiniteProjectiveModel
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.Modules.Tilde.ComplexPullback
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Single-degree rank loci for higher direct images

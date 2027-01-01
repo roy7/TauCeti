@@ -14,7 +14,7 @@ public import Mathlib.RingTheory.Jacobson.Radical
 public import Mathlib.RingTheory.Valuation.Basic
 public import Mathlib.RingTheory.Valuation.Integers
 public import TauCeti.Algebra.BigOperators.Finset.PartialSum
-public import TauCeti.Algebra.Order.AddGroupWithTop
+import TauCeti.Algebra.Order.AddGroupWithTop
 
 import Mathlib.Algebra.BigOperators.WithTop
 import Mathlib.RingTheory.Jacobson.Ideal

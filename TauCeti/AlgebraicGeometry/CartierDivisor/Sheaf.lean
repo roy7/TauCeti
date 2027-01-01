@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
 public import TauCeti.AlgebraicGeometry.CartierDivisor.LocalEquations
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Submodule
 
 /-!
 # The line bundle of a Cartier divisor

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Analysis.Matrix.Resolvent.Companion
 public import TauCeti.Analysis.Matrix.SampleCovariance.SelfConsistency
 import TauCeti.Analysis.Complex.OneAddOfRealMul.Basic
 import TauCeti.Analysis.Matrix.SpectralMeasure.TraceMoments
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.MeasureTheory.Integral.OneAddOfRealMul.WeakConvergence
+import TauCeti.Analysis.Matrix.Resolvent.SampleCovariance
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 /-!
 # The resolvent of a sample covariance matrix with a population covariance

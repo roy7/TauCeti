@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
-public import TauCeti.Analysis.Complex.AppellHumbert.Translation
+import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
+import TauCeti.Analysis.Complex.AppellHumbert.Translation
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import TauCeti.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+public import TauCeti.Analysis.Complex.AppellHumbert.Positive
+public import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-!
 # Multiples without base points

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Completion
 public import TauCeti.Analysis.InnerProductSpace.HermitianDilation.ContinuousLinearMap
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The external product block is the even-to-odd part of the graded tensor sum

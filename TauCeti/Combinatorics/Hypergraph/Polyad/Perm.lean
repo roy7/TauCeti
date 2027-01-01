@@ -13,6 +13,7 @@ public import TauCeti.Combinatorics.Hypergraph.Polyad.Density
 import Mathlib.Algebra.Group.Action.Basic
 import Mathlib.Tactic.FinCases
 import TauCeti.Logic.Embedding.Basic
+import TauCeti.Data.Set.PowersetCard
 
 /-!
 # Permuting the roles of a triadic polyad

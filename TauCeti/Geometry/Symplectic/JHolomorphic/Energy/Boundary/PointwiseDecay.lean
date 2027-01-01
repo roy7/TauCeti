@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Decay
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.BoundaryPuncture
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Decay
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.BoundaryPuncture
 import TauCeti.Analysis.Calculus.FDeriv.Puncture
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Pointwise power bounds at a boundary puncture

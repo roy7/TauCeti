@@ -5,9 +5,12 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.DefiningFunction
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.DefiningFunction
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Defining functions for components of regular sublevels

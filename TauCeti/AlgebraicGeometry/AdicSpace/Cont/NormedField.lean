@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Composite
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import TauCeti.RingTheory.Valuation.Continuous.Valued
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 
 /-!
 # Continuous valuations of an ultrametric normed field

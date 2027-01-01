@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.Isomorphisms
-public import TauCeti.Analysis.InnerProductSpace.LinearCombination
+import TauCeti.Analysis.InnerProductSpace.LinearCombination
 import Mathlib.Analysis.Normed.Operator.Extend
 
 /-!

@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
-public import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.Topology.Algebra.QuadraticForm.RealSpecialOrthogonal
 import Mathlib.Analysis.Complex.Isometry
 import TauCeti.LinearAlgebra.CliffordAlgebra.LowRank.Two
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Topology.Algebra.QuadraticForm.SpecialOrthogonal
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The real Spin group in dimension two and the squaring map

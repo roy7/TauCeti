@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.RingTheory.DeltaRing.Distinguished
 public import TauCeti.RingTheory.Prismatic.Prism
 import TauCeti.Algebra.Category.ModuleCat.Invertible
 import TauCeti.Algebra.Module.Submodule.LocalGlobal
 import TauCeti.RingTheory.PicardGroup.Submodule
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # The Frobenius pullback of the ideal of a prism

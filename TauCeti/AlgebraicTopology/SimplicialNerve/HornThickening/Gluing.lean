@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialNerve.HornThickening.Basic
-public import TauCeti.Order.Hom.ULift
+import TauCeti.Order.Hom.ULift
 
 /-!
 # Gluing simplicial functors out of the simplicial thickening of a horn

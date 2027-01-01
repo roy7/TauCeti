@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Regular
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Regular
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Mixed
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Williamson normal forms span Cartan subalgebras

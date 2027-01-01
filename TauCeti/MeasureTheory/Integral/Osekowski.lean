@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Integrals.Osekowski
-public import TauCeti.MeasureTheory.Integral.Prod.Lp
+import TauCeti.Analysis.SpecialFunctions.Integrals.Osekowski
+import TauCeti.MeasureTheory.Integral.Prod.Lp
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Fubini for Osękowski's kernels at random radii

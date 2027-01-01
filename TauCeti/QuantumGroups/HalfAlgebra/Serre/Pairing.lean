@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Hopf
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Kernel
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.Kernel
 
 import TauCeti.Algebra.FreeAlgebra
 import TauCeti.LinearAlgebra.TensorProduct.Separation

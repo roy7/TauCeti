@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ConductorDichotomy
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Basic
+import TauCeti.NumberTheory.ModularForms.ConductorDichotomy
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.Newforms.QSupport
+import TauCeti.Algebra.GroupWithZero.Divisibility
 
 /-!
 # Descent of a supported form within a character space

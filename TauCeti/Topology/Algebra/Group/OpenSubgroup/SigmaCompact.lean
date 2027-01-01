@@ -10,6 +10,11 @@ public import Mathlib.Topology.Compactness.SigmaCompact
 import Mathlib.Algebra.Group.Subgroup.Lattice
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Group.SigmaCompact
+import TauCeti.Topology.Compactness.Compact
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # σ-compact open subgroups of locally compact groups

@@ -9,7 +9,7 @@ public import Mathlib.RepresentationTheory.FDRep
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.RepresentationTheory.AsModule
@@ -21,6 +21,8 @@ import TauCeti.RepresentationTheory.GroupAlgebra.Split
 import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
 
 /-!
 # Blocks and congruences of central characters

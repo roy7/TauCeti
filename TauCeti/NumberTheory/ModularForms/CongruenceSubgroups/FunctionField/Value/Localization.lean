@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Holomorphic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Holomorphic
 import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
 import TauCeti.RingTheory.DedekindDomain.Prufer
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
 
 /-!
 # Functions finite at a point are quotients of functions holomorphic on `ℍ`

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Vague
+import TauCeti.MeasureTheory.Measure.Vague
 public import Mathlib.Topology.MetricSpace.ProperSpace
 import TauCeti.MeasureTheory.Measure.LowerDensity
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lower density bounds in vague limits of locally finite measures

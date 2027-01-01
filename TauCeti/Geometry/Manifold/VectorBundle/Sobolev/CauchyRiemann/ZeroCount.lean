@@ -9,7 +9,16 @@ public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Perturbation.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.WeakCauchyRiemann
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.WeakCauchyRiemann
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.DifferentialInequality
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Lie.OfAssociative
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The zero count for the kernel of a real Cauchy–Riemann operator with an `Lᵖ` zeroth-order term

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.PathModel
-public import TauCeti.QuantumGroups.QuantumInteger.Order
+import TauCeti.QuantumGroups.QuantumInteger.Order
 public import Mathlib.Analysis.Complex.Order
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
 import Mathlib.Data.Matrix.Basis
@@ -15,6 +15,11 @@ import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Algebra.TemperleyLieb.Dimension
 import TauCeti.Algebra.TemperleyLieb.TypeA
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Counting
+public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-!
 # The image of the path model on a path graph

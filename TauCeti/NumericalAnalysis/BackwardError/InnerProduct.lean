@@ -9,6 +9,7 @@ public import TauCeti.NumericalAnalysis.FloatingPoint.SumTree
 public import Mathlib.Analysis.Matrix.Normed
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.Normed
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.RelativeError
 
 /-!
 # Rounding errors in inner products and matrix products

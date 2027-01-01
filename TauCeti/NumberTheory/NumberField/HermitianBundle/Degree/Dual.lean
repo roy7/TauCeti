@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Tensor
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Tensor
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Dual
 public import Mathlib.RingTheory.PicardGroup
 
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.Algebra.Module.Torsion.GenericRankOne
 
 /-!
 # The Arakelov degree of the dual of a hermitian line

@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusi
 import TauCeti.Analysis.Matrix.GramFactorization.Uniqueness
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The Cartan decomposition of the top floor of the split unitary group over `ℂ`

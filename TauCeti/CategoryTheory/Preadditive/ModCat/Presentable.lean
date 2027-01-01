@@ -12,6 +12,10 @@ public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
 import Mathlib.CategoryTheory.Presentable.StrongGenerator
 import TauCeti.CategoryTheory.Functor.LocallySmall
 import TauCeti.CategoryTheory.Preadditive.ModCat.Evaluation
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Finite presentability of modules over a preadditive category

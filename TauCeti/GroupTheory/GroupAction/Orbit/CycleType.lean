@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.Partition
-public import TauCeti.GroupTheory.GroupAction.Orbit.Card
+import TauCeti.GroupTheory.GroupAction.Orbit.Card
 public import TauCeti.Algebra.GroupAction.PermutationRepresentation
 import Mathlib.Data.ZMod.QuotientGroup
 import TauCeti.Data.Multiset.Replicate
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cycle lengths of a group element acting on a finite set

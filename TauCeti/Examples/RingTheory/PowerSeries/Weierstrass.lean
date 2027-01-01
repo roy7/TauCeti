@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
-public import TauCeti.Analysis.Normed.Ring.DualNumber
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.Analysis.Normed.Ring.DualNumber
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DivMod
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of Weierstrass theory over Banach rings

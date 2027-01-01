@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
+import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
 public import Mathlib.Algebra.GCDMonoid.Finset
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Primitive integral additive functions

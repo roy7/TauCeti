@@ -12,6 +12,7 @@ import Mathlib.Probability.Independence.Integration
 import TauCeti.Probability.Distributions.Gaussian.Hermite.Heat
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.RingTheory.Polynomial.Hermite.GeneratingFunction
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wick powers of an isonormal Gaussian process

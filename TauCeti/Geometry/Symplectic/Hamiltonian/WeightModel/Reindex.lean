@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reindexing the weight model

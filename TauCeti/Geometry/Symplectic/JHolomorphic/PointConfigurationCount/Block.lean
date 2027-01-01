@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Filter
+import TauCeti.Data.Finsupp.Filter
 public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
+import TauCeti.Algebra.Group.Torsion
 
 /-!
 # The count through points over a block of candidates carrying no points

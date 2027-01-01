@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
 
 /-!
 # The projective general linear group in rank one

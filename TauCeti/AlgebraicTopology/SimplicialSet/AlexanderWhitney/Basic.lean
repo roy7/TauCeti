@@ -8,8 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
-public import TauCeti.AlgebraicTopology.SimplicialObject.AlexanderWhitney
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.SimplicialObject
+import TauCeti.AlgebraicTopology.SimplicialObject.AlexanderWhitney
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.SimplicialObject
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.Algebra.Homology.Monoidal.Summand
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # The Alexander–Whitney map

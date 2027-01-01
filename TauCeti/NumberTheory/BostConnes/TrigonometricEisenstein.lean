@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Algebra.Polynomial.Derivative
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Cotangent
 public import Mathlib.Topology.Instances.AddCircle.Defs
-public import TauCeti.RingTheory.RootsOfUnity.Sawtooth
+import TauCeti.RingTheory.RootsOfUnity.Sawtooth
 import TauCeti.Algebra.AddCircle
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import TauCeti.RingTheory.Adjoin.Unit

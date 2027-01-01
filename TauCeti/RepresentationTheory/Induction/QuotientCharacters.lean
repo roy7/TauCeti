@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
-public import TauCeti.RepresentationTheory.CharacterTable.Gallagher
+import TauCeti.RepresentationTheory.CharacterTable.Gallagher
+import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+public import TauCeti.RepresentationTheory.CharacterTable.Table
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
 
 /-!
 # Inducing restrictions across a normal subgroup

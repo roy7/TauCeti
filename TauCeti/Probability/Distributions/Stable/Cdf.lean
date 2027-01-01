@@ -5,12 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Cdf
-public import TauCeti.Probability.Distributions.Stable.Smooth
+import TauCeti.Probability.Cdf
+import TauCeti.Probability.Distributions.Stable.Smooth
 import TauCeti.Probability.Cdf.Density
 import TauCeti.Probability.Distributions.Dirac
 import TauCeti.Probability.Distributions.Stable.Support
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import TauCeti.Probability.Distributions.Stable.PDF
 
 /-!
 # Cumulative distribution functions of scalar stable laws

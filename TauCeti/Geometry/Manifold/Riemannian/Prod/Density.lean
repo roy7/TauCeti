@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
 public import TauCeti.Geometry.Manifold.VectorBundle.Density.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 
 /-!
 # The Riemannian density of a product

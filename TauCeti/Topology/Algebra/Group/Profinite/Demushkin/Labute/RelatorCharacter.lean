@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
 import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Presentation
+public import TauCeti.Algebra.Group.CrossedHom
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The character of a Demushkin relator

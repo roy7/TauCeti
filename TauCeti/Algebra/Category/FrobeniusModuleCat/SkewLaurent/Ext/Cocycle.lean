@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Extension
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SkewLaurent.Ext.Basic
 public import TauCeti.Algebra.Homology.Ext.BaerSum
-public import TauCeti.Algebra.Homology.Ext.Realization
+import TauCeti.Algebra.Homology.Ext.Realization
 
 /-!
 # Extension classes of invertible difference modules via splitting cocycles

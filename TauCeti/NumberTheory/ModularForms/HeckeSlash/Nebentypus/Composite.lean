@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Power
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Power
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Scalar
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Data.Nat.Factorization.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Fourier coefficient of `T_n F` at an index coprime to `n`

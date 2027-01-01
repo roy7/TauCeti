@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Basic
 -- Proof-only: multiplication by `z` preserves the inner product of `L²(μ)`.
 import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Zeros of the orthogonal polynomials on the unit circle

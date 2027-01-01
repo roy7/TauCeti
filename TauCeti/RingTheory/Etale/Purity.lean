@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.Discriminant
-public import TauCeti.RingTheory.Ideal.Height
-public import TauCeti.RingTheory.Unramified.Fiber
+import TauCeti.RingTheory.Etale.Discriminant
+import TauCeti.RingTheory.Ideal.Height
+import TauCeti.RingTheory.Unramified.Fiber
 import Mathlib.RingTheory.LocalRing.Module
+public import Mathlib.RingTheory.Unramified.Locus
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Purity for finite flat algebras

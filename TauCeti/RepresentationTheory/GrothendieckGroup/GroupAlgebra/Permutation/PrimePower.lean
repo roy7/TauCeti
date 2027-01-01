@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PowerOrder
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.CoprimePart
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PowerOrder
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.CoprimePart
 public import Mathlib.GroupTheory.GroupAction.Quotient
+public import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Permutation classes of quotients of prime-power exponent

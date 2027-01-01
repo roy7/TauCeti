@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.DividedCommutator.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Functoriality
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Functoriality of the PBW Rees divided commutator

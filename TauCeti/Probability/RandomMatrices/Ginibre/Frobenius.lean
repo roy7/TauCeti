@@ -10,6 +10,10 @@ import Mathlib.Analysis.PSeries
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Probability.Moments.Variance
 import TauCeti.Probability.RandomMatrices.Ginibre.Radial
+import TauCeti.Probability.Distributions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Frobenius norms of complex Ginibre matrices

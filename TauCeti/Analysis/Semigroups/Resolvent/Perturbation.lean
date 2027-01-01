@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Perturbation
-public import TauCeti.Analysis.Semigroups.Resolvent.PowerBounds
+import TauCeti.Analysis.Normed.Operator.Resolvent.Perturbation
+import TauCeti.Analysis.Semigroups.Resolvent.PowerBounds
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+public import TauCeti.Analysis.Semigroups.GrowthBound
 
 /-!
 # The resolvent of a bounded perturbation of a generator

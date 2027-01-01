@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Geometry.Convex.ConvexSpace.Defs
 import Mathlib.LinearAlgebra.Finsupp.Pi
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 
 /-!
 # Lipschitz bounds in Euclidean barycentric coordinates

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Extension
-public import TauCeti.Topology.Algebra.GroupAction.TypeTags
-public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Extension
+import TauCeti.Topology.Algebra.GroupAction.TypeTags
+import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
 
 /-!
 # Continuous `1`-cocycles on a free pro-`p` group

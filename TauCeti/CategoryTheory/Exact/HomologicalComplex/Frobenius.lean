@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Opposite
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCofiber
 public import TauCeti.CategoryTheory.Exact.Frobenius
 public import TauCeti.CategoryTheory.Exact.HomologicalComplex
+import TauCeti.Algebra.Homology.Homotopy
+public import Mathlib.Algebra.Homology.HomotopyCofiber
 
 /-!
 # Complexes with the componentwise split exact structure are Frobenius

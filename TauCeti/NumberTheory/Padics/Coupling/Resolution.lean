@@ -10,6 +10,9 @@ import Mathlib.Algebra.CharP.Frobenius
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.Dvd
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Couplings from a resolution of the identity

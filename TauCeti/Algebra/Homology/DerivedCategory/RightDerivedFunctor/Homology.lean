@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
-public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Basic
 public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.Functor
-public import TauCeti.CategoryTheory.Abelian.Injective.Extend
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.CategoryTheory.Abelian.Injective.Extend
+public import Mathlib.CategoryTheory.Abelian.Injective.Extend
+public import TauCeti.Algebra.Homology.Functor.Extend
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 
 /-!
 # Cohomology of unbounded right derived functors of objects

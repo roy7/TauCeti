@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Group.Submonoid.Saturation
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
-public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
-public import TauCeti.Algebra.MonoidAlgebra.Ideal
+import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
+import TauCeti.Algebra.MonoidAlgebra.Ideal
 
 /-!
 # Monomial ideals of semigroup faces

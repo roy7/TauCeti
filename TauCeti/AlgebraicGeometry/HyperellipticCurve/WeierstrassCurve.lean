@@ -8,6 +8,8 @@ module
 public import Mathlib.AlgebraicGeometry.EllipticCurve.VariableChange
 public import TauCeti.AlgebraicGeometry.HyperellipticCurve.CoordChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Weierstrass curves as genus-one hyperelliptic models

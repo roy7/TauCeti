@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.TensorSections
-public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.TensorSections
+import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 import TauCeti.AlgebraicGeometry.WeilDivisor.Sigma
 import Mathlib.Data.Finsupp.Multiset
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Divisor
+public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Negative tensor twists with varying rank

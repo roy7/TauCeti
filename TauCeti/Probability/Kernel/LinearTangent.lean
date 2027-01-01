@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
-public import TauCeti.Probability.Kernel.Stabilizer
+import TauCeti.Probability.Kernel.Stabilizer
 import TauCeti.MeasureTheory.MeasurableSpace.Projection
+public import TauCeti.MeasureTheory.Group.TranslationStabilizer
+public import Mathlib.Probability.Kernel.Defs
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tangent spaces of stabilizers of a pointwise finite kernel

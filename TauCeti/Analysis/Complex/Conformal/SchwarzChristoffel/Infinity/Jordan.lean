@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Divergence
-public import TauCeti.Topology.JordanCurve.OnePoint
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Divergence
+import TauCeti.Topology.JordanCurve.OnePoint
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Simple Schwarz--Christoffel boundaries through infinity

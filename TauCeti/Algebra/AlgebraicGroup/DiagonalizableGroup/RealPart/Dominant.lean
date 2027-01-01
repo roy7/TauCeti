@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.RootDatum
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.RootDatum
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Conjugacy
-public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.RealPart
+import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.RealPart
 public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.FixedWeylGroup
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Functional
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.FixedWeylGroup
+public import TauCeti.NumberTheory.WeilNumber.GradedPure
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.GroupAction.TypeTags
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The dominant real part of a Satake class

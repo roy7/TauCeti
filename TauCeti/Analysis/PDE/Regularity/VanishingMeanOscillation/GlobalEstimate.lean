@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.ReifenbergSpreading
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.ReifenbergSpreading
 import TauCeti.Analysis.PDE.Ellipticity.Basic
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.PDE.Regularity.HarmonicReplacement
 import TauCeti.MeasureTheory.Covering.LevelSetDecay.MaximalFunction
 import TauCeti.MeasureTheory.Function.LpSeminorm.SMul
+public import TauCeti.Analysis.InnerProductSpace.ReifenbergFlat
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The global `W^{1,p}` estimate on Reifenberg-flat domains, `p > 2`

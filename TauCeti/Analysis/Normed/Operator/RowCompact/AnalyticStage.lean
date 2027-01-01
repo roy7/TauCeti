@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.RowCompact
 public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Raising the level of analytic stages is compact

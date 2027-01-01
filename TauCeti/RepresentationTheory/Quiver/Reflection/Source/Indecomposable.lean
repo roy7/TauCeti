@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
 
 /-!
 # Reflecting an indecomposable representation at a source

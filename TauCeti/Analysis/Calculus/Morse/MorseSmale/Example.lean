@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Manifold
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.Manifold
 import TauCeti.Analysis.Calculus.FDeriv.DiagonalQuadratic
 import TauCeti.Analysis.Calculus.Morse.MorseSmale.Fredholm
 import TauCeti.Analysis.Calculus.Morse.SumAddProd
+public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
+import TauCeti.Analysis.Calculus.Morse.Stable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A Morse–Smale function on the plane

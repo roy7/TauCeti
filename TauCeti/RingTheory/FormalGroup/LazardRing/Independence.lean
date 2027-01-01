@@ -11,6 +11,10 @@ public import TauCeti.RingTheory.FormalGroup.LazardRing.Hurewicz
 import Mathlib.Algebra.MvPolynomial.Coeff
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The generators of the Lazard ring are algebraically independent

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.ExitTime
-public import TauCeti.Geometry.Symplectic.Annulus.Exit
+import TauCeti.Geometry.Symplectic.Annulus.Exit
 import TauCeti.Dynamics.Flow.Deriv
 import TauCeti.Dynamics.Flow.ExitTime.Deriv
 import TauCeti.Geometry.Symplectic.Annulus.Block.Face
+public import TauCeti.Geometry.Symplectic.Annulus.CyclicAction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The exit time of the negative gradient flow from the block

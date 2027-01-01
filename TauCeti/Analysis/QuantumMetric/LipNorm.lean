@@ -11,6 +11,7 @@ import TauCeti.Analysis.Normed.Module.Quotient
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
 import TauCeti.Topology.MetricSpace.Equicontinuity
+import TauCeti.Analysis.Normed.Order.ScalarQuotient
 
 /-!
 # Lip-norms

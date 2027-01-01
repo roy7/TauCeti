@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.AdicComplete
-public import TauCeti.RepresentationTheory.Intertwining.Adic
+import TauCeti.Algebra.MonoidAlgebra.AdicComplete
+import TauCeti.RepresentationTheory.Intertwining.Adic
 public import TauCeti.RepresentationTheory.Smooth.Center.Level
-public import TauCeti.RingTheory.AdicCompletion.Subalgebra
+import TauCeti.RingTheory.AdicCompletion.Subalgebra
+public import TauCeti.RepresentationTheory.Intertwining.Center
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Adic separatedness of the smooth centre

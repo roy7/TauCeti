@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Exponential
-public import TauCeti.Topology.ContinuousMap.Bounded.Exponential
+import TauCeti.Topology.ContinuousMap.Bounded.Exponential
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 
 /-!
 # Exponential multipliers and positive inverses of real bounded continuous functions

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.CrossedCocycle.Splitting
-public import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Topology.Algebra.Group.LocallyConstant
 public import Mathlib.Algebra.Group.Subgroup.Basic
 public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
 public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import TauCeti.Topology.LocallyConstant.Basic
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # The wild cutoff of a crossed cocycle

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.TateAlgorithm
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.TateAlgorithm
 -- Proof-only: the point-group index at the symbols `Iₙ*` with `n ≥ 1`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Four
 -- Proof-only: the point-group index at the symbol `IV*`.
@@ -20,6 +20,15 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.StarredReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
 -- Proof-only: membership in the principal maximal ideal.
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.LocalIndex
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Two
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.SingularReduction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The index of `E₀` is finite and bounded

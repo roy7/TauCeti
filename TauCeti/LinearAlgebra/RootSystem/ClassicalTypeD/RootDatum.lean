@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.Base
-public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.RootPairing
+import TauCeti.LinearAlgebra.Matrix.NormTwoShell.RootPairing
 public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
 import TauCeti.Algebra.Group.Submonoid.Closure
 import TauCeti.LinearAlgebra.Matrix.Gram.Basic
 

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.Strong.Basic
 public import TauCeti.Analysis.Normed.Lp.Shift
-public import TauCeti.Analysis.Optimization.ChainQuadratic
+import TauCeti.Analysis.Optimization.ChainQuadratic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.BumpFunction.Translates
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Convex.Function.Uniform
 import TauCeti.Analysis.Convex.Strong
 import TauCeti.Analysis.Convex.StrictConvexSpace
 import TauCeti.Analysis.Optimization.LeastSquares
+public import TauCeti.Analysis.Optimization.SpanMethod.Basic
+import TauCeti.Analysis.Normed.Lp.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The lower complexity bound for strongly convex minimization on `ℓ²`

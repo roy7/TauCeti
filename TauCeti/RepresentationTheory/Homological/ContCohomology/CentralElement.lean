@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 
 import Mathlib.NumberTheory.Padics.ProperSpace
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # Central elements acting without fixed vectors kill continuous cohomology

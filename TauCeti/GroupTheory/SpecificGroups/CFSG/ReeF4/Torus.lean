@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.WeightTorus
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.WeightTorus
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The split torus in the Ree F₄ fixed-point group

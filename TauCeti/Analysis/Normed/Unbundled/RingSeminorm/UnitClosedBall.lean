@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import Mathlib.FieldTheory.Perfect
 
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The closed unit ball of a nonarchimedean ring seminorm

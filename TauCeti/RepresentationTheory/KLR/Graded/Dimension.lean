@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Basis
-public import TauCeti.RepresentationTheory.KLR.Graded.Finite
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Dimension
+import TauCeti.RepresentationTheory.KLR.Graded.Finite
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Dimension
 import TauCeti.Algebra.Module.GradedModule.Basis
 import TauCeti.Logic.Equiv.Prod
+public import TauCeti.RepresentationTheory.KLR.Grading
+public import TauCeti.LinearAlgebra.GradedDimension.Series
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded dimensions of quiver Hecke algebras

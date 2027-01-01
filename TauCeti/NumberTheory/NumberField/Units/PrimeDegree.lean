@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
-public import TauCeti.NumberTheory.NumberField.Units.Basic
+import TauCeti.NumberTheory.NumberField.Units.Basic
 import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 
 /-!

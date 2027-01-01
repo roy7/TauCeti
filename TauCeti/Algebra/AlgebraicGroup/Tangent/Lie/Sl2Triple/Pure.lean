@@ -11,6 +11,7 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.Equivariance
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 import TauCeti.NumberTheory.WeilNumber.Power
 import TauCeti.NumberTheory.WeilNumber.Twist
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Purity on the monodromy filtration of an `sl₂` triple

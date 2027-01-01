@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Localization
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Localization
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Cointegral
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.LinearlyReductive
+public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
 
 /-!
 # The invariant word algebra of the general linear group up to torsion

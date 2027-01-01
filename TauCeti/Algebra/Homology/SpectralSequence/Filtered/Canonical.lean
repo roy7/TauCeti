@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Embedding.CanonicalFiltration
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+public import Mathlib.Algebra.Homology.DerivedCategory.Basic
 
 /-!
 # The canonical truncations as a filtration of a cochain complex

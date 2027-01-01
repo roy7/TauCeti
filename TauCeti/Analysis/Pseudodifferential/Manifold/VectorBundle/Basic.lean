@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.TestFunction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.TestFunction
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame.Square
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Topology.LocallyFinite.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical pseudodifferential operators between vector bundles

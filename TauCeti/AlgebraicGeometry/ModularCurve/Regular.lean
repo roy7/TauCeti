@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Projections
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Projections
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Dimension
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Regularity of a moduli problem

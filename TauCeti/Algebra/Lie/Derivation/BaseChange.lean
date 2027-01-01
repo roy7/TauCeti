@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Lie.AdjointAction.Derivation
 public import Mathlib.Algebra.Lie.Derivation.BaseChange
 public import TauCeti.Algebra.Lie.Derivation.Basic
-public import TauCeti.LinearAlgebra.LinearMap.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.LinearMap.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Derivations after extension of scalars

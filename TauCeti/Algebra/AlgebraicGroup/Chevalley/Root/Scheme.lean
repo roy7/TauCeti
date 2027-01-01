@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coordinate
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # All-root morphisms into pinned Kostant toral group schemes

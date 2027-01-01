@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+public import Mathlib.Topology.VectorBundle.Riemannian
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Formal adjoints of operators between sections of Riemannian bundles

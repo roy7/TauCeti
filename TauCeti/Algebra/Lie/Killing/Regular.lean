@@ -11,6 +11,7 @@ import TauCeti.Algebra.Lie.Coadjoint.Parity
 import Mathlib.Algebra.Lie.Weights.Killing
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.Submodule.Finrank
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The minimal centralizer dimension of a Killing Lie algebra is its rank

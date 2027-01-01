@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
-public import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
+public import TauCeti.AlgebraicTopology.SimplicialSet.Comma
 
 /-!
 # The pointwise cones for right Kan extensions

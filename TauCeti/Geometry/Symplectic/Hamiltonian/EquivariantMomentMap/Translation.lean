@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Translation
+import TauCeti.Geometry.Lie.FundamentalVectorField.Translation
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
-public import TauCeti.Topology.Connected.TypeTags
+import TauCeti.Topology.Connected.TypeTags
 import TauCeti.Algebra.GroupAction.TypeTags
+public import TauCeti.Geometry.Manifold.Algebra.TypeTags
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The translation action of a symplectic vector space and the Heisenberg cocycle

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Probability.Martingale.Difference.Finite
 public import TauCeti.MeasureTheory.MeasurableSpace.Collapse
-public import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
+import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
 import TauCeti.MeasureTheory.Measure.Map.Atomless
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Collapse
 import Mathlib.MeasureTheory.MeasurableSpace.EventuallyMeasurable
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Localizing finite martingale differences

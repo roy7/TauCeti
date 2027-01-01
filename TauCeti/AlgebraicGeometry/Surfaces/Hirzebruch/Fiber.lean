@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Fiber
 public import TauCeti.AlgebraicGeometry.Surfaces.Hirzebruch.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+public import Mathlib.AlgebraicGeometry.Group.Affine
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fibres of Hirzebruch surfaces

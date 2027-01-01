@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Ring.Action.ConjAct
 public import TauCeti.NumberTheory.Quaternion.Fuchsian.Arithmetic
-public import TauCeti.NumberTheory.Quaternion.Fuchsian.Density
+import TauCeti.NumberTheory.Quaternion.Fuchsian.Density
 import TauCeti.Algebra.Quaternion.AlgEquiv
 import TauCeti.GroupTheory.Commensurable
 import TauCeti.GroupTheory.GroupAction.ConjAct
+public import TauCeti.NumberTheory.Quaternion.Fuchsian.PositiveUnits
 
 /-!
 # Density of the commensurator of an arithmetic Fuchsian group

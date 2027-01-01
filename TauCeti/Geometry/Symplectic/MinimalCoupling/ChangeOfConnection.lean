@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.MinimalCoupling
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Changing the connection in the minimal coupling form

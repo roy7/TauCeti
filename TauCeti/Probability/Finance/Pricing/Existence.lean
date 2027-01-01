@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.Pricing.Operator
-public import TauCeti.Probability.Finance.WeightedLogSpot
+import TauCeti.Probability.Finance.WeightedLogSpot
 import TauCeti.Analysis.PDE.Parabolic.Holder.Line
 import TauCeti.Probability.Finance.Comparison
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence of prices of linear growth with Hölder local volatility

@@ -7,12 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.ConfigurationComplex.Basic
-public import TauCeti.RingTheory.BlochGroup.CrossRatio
+import TauCeti.RingTheory.BlochGroup.CrossRatio
 import Mathlib.LinearAlgebra.TensorProduct.Lift
 import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
 import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.LinearAlgebra.Projectivization.Cardinality
-import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
+public import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
+public import TauCeti.LinearAlgebra.Projectivization.CrossRatio
+public import TauCeti.RingTheory.BlochGroup.PreBloch
 
 /-!
 # The pre-Bloch group as the homology of configurations of points of the projective line

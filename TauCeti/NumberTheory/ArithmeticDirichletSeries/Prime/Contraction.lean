@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree.NaturalDensity
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree.NaturalDensity
 import TauCeti.Analysis.SpecialFunctions.Log.OneDivSub
 import TauCeti.Data.Set.Restrict
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 
 /-!
 # Contracting prime sums, prime counts and densities along a fibre count

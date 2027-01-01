@@ -7,8 +7,11 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.SInteger.IntegralClosure
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
-public import TauCeti.RingTheory.Norm.IntegralRestrict
+import TauCeti.RingTheory.Norm.IntegralRestrict
 import TauCeti.RingTheory.Localization.FiniteDimensional
+public import TauCeti.RingTheory.Norm.Projective
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Norms of units of rings of S-integers

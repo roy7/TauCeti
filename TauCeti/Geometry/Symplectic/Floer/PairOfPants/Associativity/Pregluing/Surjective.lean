@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.ClosedRange
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Cokernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.ClosedRange
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Cokernel
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The linearized operator along the associativity family pre-glued at an end is onto

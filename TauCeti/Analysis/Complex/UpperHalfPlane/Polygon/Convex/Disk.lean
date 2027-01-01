@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Parabola
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.GaussBonnet
 import Mathlib.Analysis.Convex.GaugeRescale
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex
 
 /-!
 # Compact hyperbolic polygons are closed disks

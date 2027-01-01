@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.Integral
+import TauCeti.Analysis.SierpinskiGasket.Integral
 import TauCeti.Analysis.SierpinskiGasket.Neighbors
+import TauCeti.Analysis.SierpinskiGasket.Measure
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.SelfSimilarMeasure
+public import TauCeti.Analysis.SierpinskiGasket.PiecewiseHarmonic
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Tent functions on the Sierpiński gasket

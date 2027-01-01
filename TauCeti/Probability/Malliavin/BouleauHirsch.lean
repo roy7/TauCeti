@@ -11,6 +11,8 @@ import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence.Smul
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.Probability.Malliavin.ChainRule
+import TauCeti.MeasureTheory.Measure.Regular
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Bouleau–Hirsch criterion

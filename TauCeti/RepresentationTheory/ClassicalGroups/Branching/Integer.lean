@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 public import Mathlib.Data.Int.Interval
 public import Mathlib.Order.Interval.Finset.Fin
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basic
+public import TauCeti.Order.Fin.Interlacing
 
 /-!
 # The integral branching coefficient for general linear groups

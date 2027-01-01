@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Mobile
-public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Distance
-public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Vertex
+import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Distance
+import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Vertex
+public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Closure
+public import TauCeti.Combinatorics.CombinatorialMap.LabelledTree
 
 /-!
 # Chains of successors and upper bounds for distances in the closure

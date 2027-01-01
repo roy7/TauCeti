@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.MvPolynomial.StronglyDvd
 import TauCeti.RingTheory.MvPolynomial.SquareModFour
 import TauCeti.RingTheory.Polynomial.Resultant.FreeMonic
 import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Stickelberger's congruence for binary forms

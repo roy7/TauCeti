@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.WittExtension
+import TauCeti.Geometry.Symplectic.WittExtension
 public import TauCeti.LinearAlgebra.SesquilinearForm.SymplecticNormal
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.SesquilinearForm.Orthogonal
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Extending a prescribed tangent and symplectic normal map

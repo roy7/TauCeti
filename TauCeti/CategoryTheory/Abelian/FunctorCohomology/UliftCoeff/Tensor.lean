@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.ExternalProduct
+import TauCeti.Algebra.Homology.Ext.Map.NatTrans
 
 /-!
 # Raising coefficients and tensor products

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Polynomial.Factor
+import TauCeti.NumberTheory.Height.Polynomial.Factor
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
+public import TauCeti.NumberTheory.Height.Polynomial.Basic
+public import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Heights bound root multiplicities

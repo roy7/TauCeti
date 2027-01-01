@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 import TauCeti.Algebra.Group.ZMultiples
 import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+public import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The absolute Hurewicz theorem

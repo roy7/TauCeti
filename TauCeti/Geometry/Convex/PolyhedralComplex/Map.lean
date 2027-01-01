@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Map
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Map
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
+public import TauCeti.Geometry.Toric.Algebraic.IntegralAffine
+import TauCeti.Analysis.Convex.Exposed
 
 /-!
 # Integral affine transport of finite polyhedral complexes

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace
+import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
 
 /-!
 # The functor of points of the total space of a vector bundle

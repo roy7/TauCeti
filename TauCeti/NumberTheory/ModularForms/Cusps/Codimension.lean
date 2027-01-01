@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The cusp forms have codimension at most the number of cusps

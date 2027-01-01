@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.DedekindDomain.Different
 public import Mathlib.RingTheory.Finiteness.Projective
 public import TauCeti.LinearAlgebra.Dual.Transfer
-public import TauCeti.RingTheory.Localization.Finiteness
+import TauCeti.RingTheory.Localization.Finiteness
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
 
 /-!

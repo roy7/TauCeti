@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Normal
-public import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Basic
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.Basic
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Normal
+import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Basic
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Calculus.DerivativeTest
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Exponential
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FirstVariation
+public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Variation
+import TauCeti.Geometry.Manifold.Riemannian.VariationField
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Surface
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The second variation of length

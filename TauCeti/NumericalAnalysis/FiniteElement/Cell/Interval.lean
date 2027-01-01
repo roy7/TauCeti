@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
 import Mathlib.Analysis.Convex.Between
 import Mathlib.Geometry.Euclidean.Volume.Basic
 import Mathlib.Geometry.Euclidean.Volume.MeasureSimplex
 import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interval cells

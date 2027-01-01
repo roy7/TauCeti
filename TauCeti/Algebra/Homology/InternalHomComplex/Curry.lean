@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.Monoidal
 public import TauCeti.Algebra.Homology.InternalHomComplex.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 
 /-!
 # Currying into the internal Hom complex

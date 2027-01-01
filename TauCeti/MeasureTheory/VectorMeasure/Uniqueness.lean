@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
-public import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
-public import TauCeti.MeasureTheory.VectorMeasure.Variation.Regular
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Regular
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+import TauCeti.MeasureTheory.Measure.Regular
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Scalar measures are determined by their integrals of continuous functions

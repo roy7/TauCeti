@@ -8,14 +8,15 @@ module
 public import Mathlib.Analysis.Complex.CoveringMap
 public import Mathlib.Analysis.SpecialFunctions.Complex.Log
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PeripheralLoops
-public import TauCeti.Combinatorics.PermutationTriple.Examples
-public import TauCeti.Topology.Covering.Pullback
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PeripheralLoops
+import TauCeti.Combinatorics.PermutationTriple.Examples
+import TauCeti.Topology.Covering.Pullback
 
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.Data.Set.Prod
+import TauCeti.Topology.Constructions.Basic
 
 /-!
 # Cyclic covers of the thrice-punctured sphere

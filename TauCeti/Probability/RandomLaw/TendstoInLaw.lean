@@ -7,6 +7,10 @@ module
 
 public import TauCeti.MeasureTheory.Measure.BoundedLipschitzDist
 import Mathlib.MeasureTheory.Integral.Indicator
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Conditional convergence in law of random laws

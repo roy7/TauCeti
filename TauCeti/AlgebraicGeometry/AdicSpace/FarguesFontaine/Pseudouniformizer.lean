@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Adic
-public import TauCeti.RingTheory.WittVector.AdicTopology
-public import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.WittVector.AdicTopology
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.Geometry.RingedSpace.OpenImmersion
+import TauCeti.Topology.Homeomorph.Semiconj
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Independence of the pseudouniformiser

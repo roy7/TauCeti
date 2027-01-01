@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.Basic
-public import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.BigOperators.Finprod
+public import Mathlib.Algebra.BigOperators.Finprod
 
 /-!
 # Gluing on pairwise disjoint open sets

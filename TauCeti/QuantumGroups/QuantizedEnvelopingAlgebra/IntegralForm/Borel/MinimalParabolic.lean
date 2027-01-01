@@ -13,6 +13,7 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.DividedPowe
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Generators
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Specialization
 import TauCeti.RingTheory.IntegralOrder.RightOrder
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The minimal parabolic subalgebras of a specialized integral form

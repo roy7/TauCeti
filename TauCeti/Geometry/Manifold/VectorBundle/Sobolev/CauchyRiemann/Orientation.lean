@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Crossing
+import TauCeti.Analysis.Fredholm.DeterminantLine.Crossing
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Regularity
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Exponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Transport
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Transfer
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical orientation of a real Cauchy–Riemann operator on a closed surface

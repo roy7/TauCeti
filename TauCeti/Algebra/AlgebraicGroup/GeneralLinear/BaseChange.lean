@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
 
 /-!
 # Base change of the general linear group scheme

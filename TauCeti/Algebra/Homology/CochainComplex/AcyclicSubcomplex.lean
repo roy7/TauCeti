@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import Mathlib.CategoryTheory.Generator.Basic
 public import Mathlib.CategoryTheory.Subobject.WellPowered
-public import TauCeti.Algebra.Homology.HomologicalComplex.OfSubobjects
+import TauCeti.Algebra.Homology.HomologicalComplex.OfSubobjects
 
 import Mathlib.CategoryTheory.Abelian.Exact
 import TauCeti.CategoryTheory.Generator.Abelian
 import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.CategoryTheory.Abelian.ImageSubobject
 
 /-!
 # Small acyclic subcomplexes of acyclic complexes

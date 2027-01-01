@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.SpecialLinea
 import TauCeti.RingTheory.MennickeSymbol.RankThree
 import TauCeti.RingTheory.MennickeSymbol.SpecialLinear
 import TauCeti.RingTheory.StableRange.Commutative
+import TauCeti.RingTheory.MennickeSymbol.Dedekind
 
 /-!
 # The universal Mennicke group is `SK₁(A, I)`

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
-public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Manifold
+import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Manifold
 
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.NormalForm
+import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Boundary hypersurfaces in the algebraic–analytic comparison

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Basic
+import TauCeti.Probability.Exchangeability.Basic
 import Mathlib.Logic.Equiv.Fintype
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import Mathlib.Probability.ProductMeasure
 import Mathlib.Probability.Independence.InfinitePi
 import TauCeti.Probability.Kernel.Randomization
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # Exchangeable laws on path space

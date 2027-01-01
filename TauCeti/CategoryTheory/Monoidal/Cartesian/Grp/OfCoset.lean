@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Adjunction.Basic
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # A coset in a group object, with a point, is a group object

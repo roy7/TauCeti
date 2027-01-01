@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Fredholm
+import TauCeti.Analysis.Pseudodifferential.Manifold.Fredholm
 public import TauCeti.Geometry.Manifold.Sobolev.Pairing
 import TauCeti.Analysis.Fredholm.Compatibility
 import TauCeti.Analysis.Normed.Operator.ClosedRange
 import TauCeti.Analysis.Pseudodifferential.Manifold.Rellich
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
 
 /-!
 # The kernel projection of an elliptic operator on the Sobolev scale

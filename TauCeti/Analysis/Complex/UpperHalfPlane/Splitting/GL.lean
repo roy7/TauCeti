@@ -10,6 +10,7 @@ public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.Analysis.Complex.UpperHalfPlane.UpperLowerHalfPlane
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The decomposition of `GL(2, ℝ)^+` along the upper half-plane

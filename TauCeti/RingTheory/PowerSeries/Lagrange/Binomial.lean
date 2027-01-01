@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 public import TauCeti.RingTheory.PowerSeries.Lagrange.Solution
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The generalized binomial series

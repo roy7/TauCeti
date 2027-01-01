@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.D8Plus.Isometry
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.D8Plus.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.ZeroSum
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Roots
 public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.Basic
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.CosetMinimum
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Gram.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The coordinate root systems `Aₙ`, `Dₙ` and `E₈`

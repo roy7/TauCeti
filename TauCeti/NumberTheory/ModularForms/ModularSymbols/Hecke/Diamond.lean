@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.DiamondCosets
-public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hecke.Composition
+import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hecke.Composition
+public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hecke.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 
 /-!
 # Diamond operators on modular symbols

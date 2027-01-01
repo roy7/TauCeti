@@ -15,6 +15,8 @@ import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Analysis.Asymptotics.Expansion.PowerSeries
 import TauCeti.RingTheory.PowerSeries.Lagrange.Burmann
 import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lagrange's reversion formula (DLMF 2.2.7–2.2.8)

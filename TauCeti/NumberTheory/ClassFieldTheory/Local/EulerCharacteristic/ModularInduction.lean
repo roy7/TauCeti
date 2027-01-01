@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.GrothendieckGroup
-public import TauCeti.RepresentationTheory.Induction.Artin.Spanning
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.GrothendieckGroup
+import TauCeti.RepresentationTheory.Induction.Artin.Spanning
+public import TauCeti.NumberTheory.ClassFieldTheory.FiniteQuotient
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.Algebra.Order.Ring.Units
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Modular induction for the local Euler characteristic

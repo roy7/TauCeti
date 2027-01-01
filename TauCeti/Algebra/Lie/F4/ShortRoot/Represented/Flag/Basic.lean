@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Basis
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Quotient
-public import TauCeti.LinearAlgebra.ExtensionBasis
+import TauCeti.LinearAlgebra.ExtensionBasis
 public import Mathlib.Algebra.Field.ZMod
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The represented split flag for modular F4

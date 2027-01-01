@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Approximation.ParametricSolution
-public import TauCeti.Topology.Algebra.InfiniteSum.Finsupp
+import TauCeti.Topology.Algebra.InfiniteSum.Finsupp
 public import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Algebra.Order.Group.Indicator
 import Mathlib.Analysis.MeanInequalitiesPow
@@ -16,6 +16,8 @@ import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Analysis.Normed.Lp.Summable
 import TauCeti.Analysis.Normed.Module.InfiniteSum
 import TauCeti.Analysis.Normed.Ring.Finsupp
+import TauCeti.Data.Finsupp.Single
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Sparse Taylor approximation of affine parametric solutions

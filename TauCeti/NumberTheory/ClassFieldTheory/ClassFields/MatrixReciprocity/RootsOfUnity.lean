@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RootsOfUnity
 import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.NumberTheory.QuadraticOrder.Reduction
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multiplication matrices act on roots of unity through their determinant

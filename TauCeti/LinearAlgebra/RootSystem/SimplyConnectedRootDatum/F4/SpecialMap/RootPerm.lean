@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.SpecialMap
 public import TauCeti.LinearAlgebra.RootSystem.SpecialNodePermutations
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The special permutation and parameter exponents on the pinned F₄ roots

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.AdicRing.CompletedTensorProduct
 public import TauCeti.RingTheory.Huber.Restricted.Adic
-public import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
 
 /-!
 # Base change of restricted power series along a completed tensor product

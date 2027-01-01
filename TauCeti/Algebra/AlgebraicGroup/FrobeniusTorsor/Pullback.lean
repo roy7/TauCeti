@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import TauCeti.Algebra.AlgebraicGroup.FrobeniusTorsor.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 
-import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Pullback of torsors with a Frobenius

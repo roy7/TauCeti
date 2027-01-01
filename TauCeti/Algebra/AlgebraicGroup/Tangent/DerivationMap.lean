@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Evaluation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Evaluation
 import TauCeti.Algebra.Bialgebra.Hom.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
 
 /-!
 # The differential on derivations

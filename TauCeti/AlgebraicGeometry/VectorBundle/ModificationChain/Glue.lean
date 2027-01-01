@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Framed
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.IsoOver
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Opens
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gluing framed chains of modifications along two opens

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
 import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
 import TauCeti.Analysis.InnerProductSpace.Spectral.AEOrthogonal
 import TauCeti.Analysis.Normed.Group.Bounded
@@ -14,6 +14,12 @@ import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Cokernel
 import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transversality of the trajectory operator of a path of shifts, on a common domain

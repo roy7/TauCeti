@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.HomotopyGroup
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LieAlgebra
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.LieAlgebra
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Classification
 import TauCeti.Algebra.Lie.Orthogonal.CrossProduct
 import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
@@ -18,6 +18,14 @@ import TauCeti.Geometry.Lie.Integration
 import TauCeti.Geometry.Lie.ModelTransport
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SimplyConnected
 import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The third homotopy group of a compact Lie group

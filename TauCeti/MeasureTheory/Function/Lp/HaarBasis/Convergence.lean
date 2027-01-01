@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.UMD
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.UMD
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Projection
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Unconditional Banach-valued Haar expansions

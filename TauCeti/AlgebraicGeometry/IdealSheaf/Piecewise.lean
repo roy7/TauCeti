@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
+import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
 public import TauCeti.Topology.LocallyConstant.Fiber
 import TauCeti.AlgebraicGeometry.IdealSheaf.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
 import TauCeti.AlgebraicGeometry.Scheme.LocallyConstant
+import TauCeti.AlgebraicGeometry.IdealSheaf.Restriction
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 
 /-!
 # Piecewise ideal sheaves

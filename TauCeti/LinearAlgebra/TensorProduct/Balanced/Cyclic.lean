@@ -15,6 +15,7 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Ideal
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
 import TauCeti.RingTheory.Ideal.Quotient.RightIdealSMul
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Balanced tensor products with a cyclic right module

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Inductions
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
 
 import TauCeti.Algebra.Polynomial.DivX
 
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.RingTheory.Polynomial.Tower
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # The adjugate from the positive-degree characteristic coefficients

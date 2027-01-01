@@ -8,6 +8,8 @@ module
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import TauCeti.RepresentationTheory.Continuous.BanachRep.Exact
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The strict exact structure on Banach representations: a monomorphism that is not an inflation

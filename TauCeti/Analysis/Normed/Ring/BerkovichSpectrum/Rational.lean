@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Normalization
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Normalization
 public import Mathlib.RingTheory.Ideal.Operations
 
 import TauCeti.Algebra.Group.Units.Hom
 import TauCeti.Analysis.Normed.Algebra.Basic
+public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
+import TauCeti.Analysis.Normed.Ring.Completion
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
 
 /-!
 # Rational subspaces of the Berkovich spectrum

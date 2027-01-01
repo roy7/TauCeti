@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Bicategory.Functor.Cat.ObjectProperty
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+public import Mathlib.CategoryTheory.Bicategory.Modification.Pseudo
+import Mathlib.Tactic.SetLike
 
 /-!
 # Strong transformations and full subpseudofunctors

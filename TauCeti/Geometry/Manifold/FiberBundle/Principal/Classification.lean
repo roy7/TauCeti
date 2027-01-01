@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.GroupCocycle
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Equivariant
+import TauCeti.Geometry.Manifold.FiberBundle.GroupCocycle
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Equivariant
 public import TauCeti.Geometry.Manifold.NonabelianCechH1
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
+public import TauCeti.Topology.FiberBundle.GroupCocycle
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # The classification of principal bundles by nonabelian Čech `H¹`

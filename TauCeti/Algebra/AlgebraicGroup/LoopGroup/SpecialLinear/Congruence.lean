@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CongruenceSubgroup
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CongruenceSubgroup
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.LaurentSeries
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
 
 /-!
 # Congruence subgroups of the loop group of `SLₙ` as Laurent matrices

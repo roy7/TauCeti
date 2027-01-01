@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Product
 import TauCeti.CategoryTheory.Comma.Over.Pullback
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Inserting a single missing step in a flag

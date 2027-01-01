@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.Disk
+import TauCeti.AlgebraicTopology.Singular.Coefficients.Disk
 public import TauCeti.AlgebraicTopology.Singular.DiskSphere
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
 

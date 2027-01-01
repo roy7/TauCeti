@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Equivs
 public import TauCeti.Algebra.Quaternion.NormForm
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 
 /-!
 # Quaternion models of ternary even Clifford algebras

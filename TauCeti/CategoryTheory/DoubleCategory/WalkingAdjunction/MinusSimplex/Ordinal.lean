@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
 import TauCeti.Basic.Opposite
 import TauCeti.CategoryTheory.Bicategory.Basic
 import TauCeti.CategoryTheory.EqToHom

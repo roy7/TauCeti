@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
 public import TauCeti.Topology.EuclideanNeighborhoodRetract
 import TauCeti.Topology.Sets.Opens
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compact manifolds are Euclidean neighbourhood retracts

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Split.Determinant
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The special orthogonal group scheme of the split form of even rank

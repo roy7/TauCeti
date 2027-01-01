@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Regularity
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Regularity
 public import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.FiberDeriv
-public import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The differential of the normal exponential at zero

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.AdicDigit
+import TauCeti.Algebra.Polynomial.AdicDigit
 public import TauCeti.Algebra.Polynomial.Decomposition.Normal
 public import TauCeti.Algebra.Polynomial.XPow.PowRoot
 

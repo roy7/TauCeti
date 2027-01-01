@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
 public import Mathlib.Analysis.LocallyConvex.WeakSpace
-public import TauCeti.Analysis.LocallyConvex.PointwiseConvergence
-public import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+import TauCeti.Analysis.LocallyConvex.PointwiseConvergence
+import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
 import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
+public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Comparing the strong and weak operator topologies

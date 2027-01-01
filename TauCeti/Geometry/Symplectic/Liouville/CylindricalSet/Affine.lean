@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Liouville.CylindricalSet.Basic
 import TauCeti.Analysis.Normed.Affine.Bounded
 import TauCeti.LinearAlgebra.AffineSpace.Transverse
+import TauCeti.Geometry.Manifold.Flow.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cylindrical affine subspaces

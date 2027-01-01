@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 import TauCeti.Analysis.Calculus.SmoothSeries
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Borel's lemma

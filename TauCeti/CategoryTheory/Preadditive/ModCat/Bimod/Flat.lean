@@ -12,6 +12,9 @@ import TauCeti.Algebra.Category.Grp.Preadditive
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Colimits
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Tor
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Flat left slices of bimodules

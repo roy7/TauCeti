@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.Functor
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels

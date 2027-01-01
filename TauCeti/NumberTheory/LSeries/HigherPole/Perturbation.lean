@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.HigherPole.Dirichlet
+import TauCeti.NumberTheory.LSeries.HigherPole.Dirichlet
 import TauCeti.Order.Northcott.Perturbation
+public import TauCeti.NumberTheory.LSeries.HigherPole.PoleBoundary
+public import TauCeti.Order.Northcott.Basic
 
 /-!
 # Dirichlet series perturbations dominated by a lower-order pole

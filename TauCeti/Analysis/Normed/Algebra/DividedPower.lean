@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
-public import TauCeti.Analysis.Normed.Field.Factorial
-public import TauCeti.RingTheory.DividedPowers.Associative
-public import TauCeti.Topology.Order.SequenceMinimum
+import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
+import TauCeti.Analysis.Normed.Field.Factorial
+import TauCeti.RingTheory.DividedPowers.Associative
+import TauCeti.Topology.Order.SequenceMinimum
+public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
 
 /-!
 # Ultrametric bounds for nearly primitive elements

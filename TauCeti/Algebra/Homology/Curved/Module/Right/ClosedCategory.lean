@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.DGCategory
 public import TauCeti.CategoryTheory.DG.Preadditive
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Closed morphisms of curved differential graded right modules

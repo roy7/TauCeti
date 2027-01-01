@@ -16,6 +16,7 @@ import TauCeti.CategoryTheory.ObjectProperty.Coyoneda
 import TauCeti.CategoryTheory.ObjectProperty.Retract
 import TauCeti.CategoryTheory.Triangulated.HomExact
 import TauCeti.CategoryTheory.Triangulated.Karoubi.Coproducts
+import TauCeti.Algebra.Category.Grp.Products
 
 /-!
 # Compact objects in triangles

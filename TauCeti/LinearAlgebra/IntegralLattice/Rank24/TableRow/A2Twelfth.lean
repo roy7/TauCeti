@@ -9,6 +9,11 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.CodeAutomorphism
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.IdentifiedRows
 
 import TauCeti.LinearAlgebra.IntegralLattice.Rank24.TableRow.Symmetry.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Niemeier
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The table row `A₂¹²` is the ternary Golay gluing of `(A₂)¹²`

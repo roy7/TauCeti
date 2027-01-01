@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Analysis.Complex.Wirtinger.Weak
 public import TauCeti.Analysis.Sobolev.W1p.Zero
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Holder
@@ -19,6 +19,8 @@ import TauCeti.Analysis.Sobolev.W1p.RotatedGradient
 import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
 import TauCeti.Analysis.Sobolev.FiniteMeasure
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # The real-trace Sobolev Cauchy–Riemann operator on the disc

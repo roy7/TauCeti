@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.SpecialFunctions.GramSchmidt.Basic
+import TauCeti.MeasureTheory.Function.SpecialFunctions.GramSchmidt.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Measurable projections onto finite-dimensional ranges

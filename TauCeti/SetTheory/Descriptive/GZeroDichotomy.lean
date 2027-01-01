@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SetTheory.Descriptive.GSGraph
-public import TauCeti.SetTheory.Descriptive.SmallFamily.WitnessExtension
+import TauCeti.SetTheory.Descriptive.SmallFamily.WitnessExtension
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Data.Fintype.Vector
 import Mathlib.Topology.Metrizable.CompletelyMetrizable

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Opens
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Analysis.Normed.Module.Ball.Opens
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import Mathlib.Geometry.Manifold.Instances.Icc
-import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Geometry.Manifold.DeRham.Map
 
 /-!
 # The de Rham cohomology of a punctured space and of the complement of a ball

@@ -14,6 +14,7 @@ import Mathlib.Order.ConditionallyCompleteLattice.Finset
 import TauCeti.Geometry.Convex.Cone.Saturation
 import TauCeti.Geometry.Toric.Algebraic.Cone.Finiteness
 import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
 
 /-!
 # Order functions of monomial ideals of dual semigroups

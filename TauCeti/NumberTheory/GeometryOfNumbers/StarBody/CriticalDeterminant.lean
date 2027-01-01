@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.GeometryOfNumbers.StarBody.Basic
 import TauCeti.Algebra.Module.ZLattice.Covolume
 import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.NumberTheory.GeometryOfNumbers.MinkowskiSecond
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The critical determinant of a star body

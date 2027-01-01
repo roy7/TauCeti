@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent.Degree
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent.Duality
+import TauCeti.RingTheory.FittingIdeal.Prod
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Fargues's degree and Cartier duality

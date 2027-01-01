@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Complexification
+import TauCeti.Analysis.Fourier.Multiplier.Complexification
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
+import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.Fourier.Multiplier.Density
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+import TauCeti.Probability.Distributions.Gaussian.Complexification.Operator
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 
 /-!
 # Real Schwartz tests for scalar Fourier multipliers

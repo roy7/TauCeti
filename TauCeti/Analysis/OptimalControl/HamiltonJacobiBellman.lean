@@ -9,6 +9,7 @@ public import TauCeti.Analysis.OptimalControl.Hamiltonian
 public import TauCeti.Analysis.OptimalControl.ValueFunction
 public import TauCeti.Analysis.PDE.HamiltonJacobi.Viscosity
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.OptimalControl.Trajectory
 
 /-!
 # The value function solves the Hamilton–Jacobi–Bellman equation

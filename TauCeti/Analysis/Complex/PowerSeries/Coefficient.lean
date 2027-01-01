@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Torus.Basic
+import TauCeti.MeasureTheory.Integral.Torus.Basic
 import Mathlib.Analysis.Normed.Module.Multilinear.Basic
 import Mathlib.Data.Fintype.Pi
+public import Mathlib.MeasureTheory.Integral.TorusIntegral
 
 /-!
 # Cauchy coefficients of multilinear homogeneous terms

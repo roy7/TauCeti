@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Grp.Limits
+import TauCeti.Algebra.Category.Grp.Limits
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.ContractedProduct
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Connecting
 

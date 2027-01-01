@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Geometry.Lie.Subgroup.Torus.Stabilizer
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.IneffectiveKernel.LieAlgebra
-public import TauCeti.Topology.Algebra.OrthogonalGroup.IdentityComponent
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.IneffectiveKernel.LieAlgebra
+import TauCeti.Topology.Algebra.OrthogonalGroup.IdentityComponent
 import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Manifold.FiberBundle.LocallyConnected
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.IneffectiveKernel
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Component
+import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Ring.Invertible
 
 /-!
 # Checks: the ineffective kernel of the gauge action for the structure group `O(2)`

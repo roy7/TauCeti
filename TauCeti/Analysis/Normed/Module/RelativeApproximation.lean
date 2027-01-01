@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Analysis.Normed.Group.RelativeApproximation
+import TauCeti.Analysis.Normed.Group.RelativeApproximation
 
 /-!
 # Maps within relative error of a linear map on a finite-dimensional space

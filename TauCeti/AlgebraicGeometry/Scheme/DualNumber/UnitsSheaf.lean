@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Scheme.DualNumber.Sections
-public import TauCeti.AlgebraicGeometry.Scheme.RegularUnits
+import TauCeti.AlgebraicGeometry.Scheme.RegularUnits
 public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
 public import Mathlib.Topology.Sheaves.Abelian
 public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
@@ -18,6 +18,7 @@ import Mathlib.Algebra.Category.Grp.Biproducts
 import Mathlib.Algebra.Group.Equiv.TypeTags
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import TauCeti.Algebra.Group.Subgroup.Prod
+import TauCeti.Algebra.DualNumber.Units
 
 /-!
 # Pushforward of units on a trivial first-order thickening

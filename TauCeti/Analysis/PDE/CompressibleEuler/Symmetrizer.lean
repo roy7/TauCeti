@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.CompressibleEuler.Residual
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Symmetrizer
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Symmetrizer
 import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.InnerProductSpace.Euclidean.LinearMap
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Quasilinear
 
 /-!
 # The compressible Euler equations as a symmetric hyperbolic system

@@ -8,10 +8,14 @@ module
 public import Mathlib.Topology.WithTopology
 public import TauCeti.GroupTheory.ExtremelyAmenable.Basic
 public import TauCeti.ModelTheory.AutGroup
-public import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.Order
 public import TauCeti.ModelTheory.Ramsey.Basic
 import TauCeti.Combinatorics.Ramsey.OrderEmbedding
 import TauCeti.ModelTheory.Ramsey.ExtremelyAmenable
+public import Mathlib.ModelTheory.Order
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite linear orders form a Ramsey class, and Pestov's theorem

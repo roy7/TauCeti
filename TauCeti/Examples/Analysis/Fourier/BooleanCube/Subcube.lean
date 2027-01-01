@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.SymbolicDynamics.Basic
-public import TauCeti.Analysis.Fourier.BooleanCube.EdgeIsoperimetric
+import TauCeti.Analysis.Fourier.BooleanCube.EdgeIsoperimetric
 public import TauCeti.Analysis.Fourier.BooleanCube.Noise.Stability
 import TauCeti.Algebra.BigOperators.Finset.Powerset
 import TauCeti.Data.Nat.Choose.Ratio
 import TauCeti.Data.ZMod.Two
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Subcubes of the Boolean cube

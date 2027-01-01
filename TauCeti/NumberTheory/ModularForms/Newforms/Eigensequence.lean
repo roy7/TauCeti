@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticFunction.HeckeEigensequence
-public import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
-public import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Realization
+public import TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Normalized Hecke eigensequences of cusp forms

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Basic
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
-public import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Analysis.Normed.Module.Quotient
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Normed.Lp.PiLp.ModuleTopology
 import TauCeti.Topology.Algebra.Module.ModuleTopology

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Liouville.AlmostComplex
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Covector
+import TauCeti.Geometry.Symplectic.Liouville.AlmostComplex
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Covector
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
+public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interpolating almost complex structures of contact type

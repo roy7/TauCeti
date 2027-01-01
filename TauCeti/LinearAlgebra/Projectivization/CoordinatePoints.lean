@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Projectivization.Action
 import TauCeti.LinearAlgebra.Projectivization.Basic
+import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 
 /-!
 # The monomial matrices acting on the points `∞` and `0` of the projective line

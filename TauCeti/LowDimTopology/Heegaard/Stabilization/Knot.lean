@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Knot.Infinity
 public import TauCeti.LowDimTopology.Heegaard.Knot.Tau
-public import TauCeti.LowDimTopology.Heegaard.Stabilization.Flavor
+import TauCeti.LowDimTopology.Heegaard.Stabilization.Flavor
+public import TauCeti.LowDimTopology.Heegaard.Stabilization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stabilization of the knot Floer complexes

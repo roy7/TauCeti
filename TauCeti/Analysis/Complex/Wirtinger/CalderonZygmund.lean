@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Schwartz
-public import TauCeti.Analysis.Fourier.MihlinHormander
+import TauCeti.Analysis.Complex.Wirtinger.Schwartz
+import TauCeti.Analysis.Fourier.MihlinHormander
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Homogeneous
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Calderón–Zygmund inequality for the Cauchy–Riemann operator

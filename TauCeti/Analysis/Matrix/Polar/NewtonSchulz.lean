@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.Polar.NewtonSchulz
 public import TauCeti.Analysis.Matrix.Polar.Rectangular
 public import TauCeti.LinearAlgebra.Matrix.NewtonSchulz
 import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Odd polynomial iterations of Newton–Schulz type on matrices

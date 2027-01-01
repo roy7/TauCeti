@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Setoid.Partition
-public import TauCeti.Geometry.RealAlgebraic.Stack.Basic
+import TauCeti.Geometry.RealAlgebraic.Stack.Basic
 public import TauCeti.ModelTheory.OMinimal.Cell.Basic
 import Mathlib.Order.Fin.Tuple
 import TauCeti.Data.Fin.Tuple.Basic

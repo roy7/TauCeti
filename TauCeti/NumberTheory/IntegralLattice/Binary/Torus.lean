@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.BinaryQuadraticForm.QuadraticMap
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Stabilizer
 public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Stabilizer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The norm-one torus of a binary lattice and its local points

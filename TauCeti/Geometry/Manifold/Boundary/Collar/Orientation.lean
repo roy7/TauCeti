@@ -12,6 +12,11 @@ import TauCeti.Geometry.Manifold.Boundary.TangentSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.LinearAlgebra.Basis.Fin
 import TauCeti.LinearAlgebra.Orientation.MoveLast
+import TauCeti.Geometry.Manifold.Boundary.TransitionNormal
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Collars and orientations

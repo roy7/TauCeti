@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.Abelian
 public import Mathlib.Algebra.Lie.UniversalEnveloping
-public import TauCeti.Algebra.LieRinehartAlgebra.Hom
+import TauCeti.Algebra.LieRinehartAlgebra.Hom
+public import Mathlib.Algebra.LieRinehartAlgebra.Defs
 
 /-!
 # The enveloping algebra of a Lie–Rinehart algebra

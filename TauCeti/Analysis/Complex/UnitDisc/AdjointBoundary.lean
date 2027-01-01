@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Boundary
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # The adjoint problem on the disc with boundary values on a rotating line

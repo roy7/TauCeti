@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Two
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.GroupTheory.Index.Two
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
 public import TauCeti.RepresentationTheory.Induction.Restriction
 import Mathlib.GroupTheory.IndexNormal
 import TauCeti.RepresentationTheory.FDRep.Prod
 import TauCeti.RepresentationTheory.FiniteIndex
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Inducing from a subgroup of index two

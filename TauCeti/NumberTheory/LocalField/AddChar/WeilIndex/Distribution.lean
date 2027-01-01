@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.Fourier
+import TauCeti.NumberTheory.LocalField.AddChar.Fourier
 public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.Matrix.Dual.Basic
@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Group.OpenSubgroup.Basic
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.AddChar
 import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+import TauCeti.Analysis.Fourier.CharacterAnnihilator
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Weil index as the scalar in the Fourier transform of `ψ ∘ Q`

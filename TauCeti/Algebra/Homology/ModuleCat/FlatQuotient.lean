@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
 import TauCeti.Algebra.Homology.ModuleCat.Exact
 import TauCeti.Algebra.Homology.ModuleCat.FlatCycles
 import TauCeti.RingTheory.Flat.Extensions
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
 
 /-!
 # Homology of a complex of modules whose next cokernel is flat

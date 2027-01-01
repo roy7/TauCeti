@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.DifferentialEntropy.Basic
-public import TauCeti.Probability.Distributions.Triangular.Uniform
+import TauCeti.Probability.Distributions.Triangular.Uniform
 import TauCeti.Analysis.SpecialFunctions.Integrals.Log.Power
 import TauCeti.Probability.Distributions.Triangular.Moments
+public import TauCeti.Probability.Distributions.Triangular.Basic
+public import TauCeti.Probability.Distributions.Uniform.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential entropy of the triangular law

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Subduction
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Subduction
 public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.Data.Finsupp.Weight
+public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import Mathlib.Algebra.Group.Submonoid.Finsupp
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # The SAGBI criterion for monic families

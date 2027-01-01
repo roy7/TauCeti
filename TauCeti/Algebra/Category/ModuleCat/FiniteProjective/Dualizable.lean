@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 public import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.Coevaluation
+import TauCeti.LinearAlgebra.Contraction
 
 /-!
 # Dualizable modules and finite projectivity

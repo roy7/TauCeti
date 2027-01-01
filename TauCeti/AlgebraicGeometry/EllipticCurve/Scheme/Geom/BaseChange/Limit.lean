@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Points
 public import Mathlib.AlgebraicGeometry.AffineTransitionLimit
 import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Spreading out points of an elliptic curve

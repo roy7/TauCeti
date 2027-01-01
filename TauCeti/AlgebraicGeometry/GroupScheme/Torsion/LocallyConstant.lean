@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
 public import Mathlib.Analysis.Normed.Field.Lemmas
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.FiniteEtale.LocallyConstant
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Etale
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Finite
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Torsion of group schemes is locally constant in the analytic topology

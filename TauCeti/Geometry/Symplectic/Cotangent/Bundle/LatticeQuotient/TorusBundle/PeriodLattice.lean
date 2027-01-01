@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Localized
+import TauCeti.Geometry.Manifold.MFDeriv.Localized
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.TorusBundle.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.VerticalFlow
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Naturality
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.VerticalFlow
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Naturality
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The period lattice of the torus bundle `T*B/Λ` of a lattice family

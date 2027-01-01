@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Base
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.GraphAutomorphism
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Comodule
 
 /-!
 # The type-A graph involution on root-subgroup differentials

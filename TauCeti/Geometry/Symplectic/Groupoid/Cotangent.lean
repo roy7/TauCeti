@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Lie.Basic
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LeftTrivialization
 public import TauCeti.Geometry.Symplectic.Groupoid
 import TauCeti.Geometry.Lie.MaurerCartan
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cotangent groupoid of a Lie group

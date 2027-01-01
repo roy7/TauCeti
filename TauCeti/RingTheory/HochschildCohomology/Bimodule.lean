@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.TensorProduct.Module
 public import TauCeti.RingTheory.HochschildCohomology.Coboundary
 public import TauCeti.AlgebraicTopology.SimplexCategory.GeneratorsRelations
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Central.Defs
@@ -17,6 +17,7 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.Tactic.Abel
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Algebra.Subalgebra.Center.Basic
+public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 
 /-!
 # Hochschild cohomology with coefficients in a bimodule

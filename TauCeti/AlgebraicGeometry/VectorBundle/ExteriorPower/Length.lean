@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.FiniteSupport
+import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.FiniteSupport
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
@@ -14,6 +14,15 @@ import TauCeti.AlgebraicGeometry.Modules.Stalk.Iso
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.RingTheory.FittingIdeal.Length
 import Mathlib.AlgebraicGeometry.Noetherian
+public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Cokernel lengths and top exterior powers on curves

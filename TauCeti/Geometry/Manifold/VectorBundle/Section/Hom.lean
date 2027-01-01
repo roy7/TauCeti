@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Alternating
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # Pulling back alternating sections along smooth bundle maps

@@ -6,13 +6,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.Manifold.Riemannian.TotalCurvature
+import TauCeti.Geometry.Manifold.Riemannian.TotalCurvature
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
 import TauCeti.Geometry.RicciFlow.Volume.Density
 import TauCeti.Geometry.RicciFlow.Volume.FixedSet
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 
 /-!
 # The conformal form and area of surface Ricci flow

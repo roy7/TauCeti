@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Capped
 import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
 import TauCeti.Geometry.Symplectic.Floer.CylinderAction
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
 
 /-!
 # The energy identity of the pair of pants capped at `1` in a manifold

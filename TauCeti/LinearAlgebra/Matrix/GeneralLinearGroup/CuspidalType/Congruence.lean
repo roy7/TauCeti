@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Complex.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Trace
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Trace
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CuspidalType.Basic
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Cuspidal types of principal congruence subgroups

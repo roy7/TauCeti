@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.BlochGroup.CrossRatio
 public import TauCeti.RingTheory.BlochGroup.Exterior
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The generic configuration presentation of the pre-Bloch group

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation
 public import TauCeti.Analysis.Sobolev.BesselPotential.ImaginaryOrder
-public import TauCeti.Analysis.Sobolev.BesselPotential.LineDeriv
+import TauCeti.Analysis.Sobolev.BesselPotential.LineDeriv
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier

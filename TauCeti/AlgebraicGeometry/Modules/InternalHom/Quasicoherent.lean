@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Quasicoherent
-public import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Quasicoherent
+import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasicoherence of internal Hom from a finitely presented sheaf

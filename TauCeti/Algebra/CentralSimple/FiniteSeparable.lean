@@ -7,7 +7,8 @@ module
 
 -- Public: the finite descent theorem and the separable-closure and intermediate-field API occur in
 -- the exported theorem.
-public import TauCeti.Algebra.CentralSimple.SplittingDescent
+import TauCeti.Algebra.CentralSimple.SplittingDescent
+public import TauCeti.Algebra.CentralSimple.Splitting
 
 /-!
 # Finite separable splitting fields

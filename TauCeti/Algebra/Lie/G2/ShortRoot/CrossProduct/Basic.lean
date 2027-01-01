@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.Basic
-public import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.Algebra.Lie.G2.ShortRoot.Basic
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.ShortRootWeight
 
 /-!
 # The type-G2 cross product

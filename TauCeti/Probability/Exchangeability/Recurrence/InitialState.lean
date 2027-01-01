@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Recurrence.RowExchangeable
-public import TauCeti.Probability.Exchangeability.MarkovExchangeable.Conditioning
+import TauCeti.Probability.Exchangeability.Recurrence.RowExchangeable
+import TauCeti.Probability.Exchangeability.MarkovExchangeable.Conditioning
+import TauCeti.Probability.Exchangeability.MixedMarkovChain
+public import TauCeti.Probability.Exchangeability.MarkovExchangeable
+public import TauCeti.Probability.Process.MixedMarkovChain
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Diaconis--Freedman representation with a random initial state

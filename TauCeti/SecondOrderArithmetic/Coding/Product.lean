@@ -8,6 +8,7 @@ module
 public import TauCeti.SecondOrderArithmetic.Coding.Pairing
 import Mathlib.Tactic.FinCases
 import TauCeti.ModelTheory.Semantics
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Coded Cartesian products and finite tuples in models of `RCA₀`

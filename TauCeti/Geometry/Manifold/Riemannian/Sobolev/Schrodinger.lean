@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.Holder
-public import TauCeti.Geometry.Manifold.Riemannian.Poisson
+import TauCeti.Geometry.Manifold.Riemannian.Poisson
 import TauCeti.MeasureTheory.Function.L2Space.Pairing
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
+import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 
 /-!
 # Schrödinger operators with a nonnegative potential on a closed manifold

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.ODE.DiracSystem.Basic
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.ODE.DiracSystem.Constant
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The norm of the Dirac fundamental matrix

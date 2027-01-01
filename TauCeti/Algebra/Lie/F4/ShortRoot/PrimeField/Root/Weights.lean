@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.AllDifferentials
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Adjoint weights at every root of the short-root F₄ carrier

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Galois.Torsor.Stalk
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Torsors on finite continuous `G`-sets are classified by continuous nonabelian `H¹`

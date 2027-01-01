@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
+import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 public import TauCeti.Probability.RandomSums.FiniteSpace
 import TauCeti.Analysis.Normed.Operator.Dense.Range
+public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Finite diagonal operators and family bounds

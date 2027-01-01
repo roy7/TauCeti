@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.Refl
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.Refl
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.TorusClassCover
-public import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup
+import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Cover
 public import TauCeti.Topology.PathSpace.Seamed.Component
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The period group of the constant-loop sector of the identity

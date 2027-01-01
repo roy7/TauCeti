@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Perfectoid.ACris.Ideal
 import TauCeti.Algebra.Ring.Action.End
 import TauCeti.NumberTheory.Padics.Module
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
 
 /-!
 # The integral Tate logarithm without a kernel generator

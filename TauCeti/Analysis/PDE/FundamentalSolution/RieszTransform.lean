@@ -12,6 +12,9 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Distribution
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.FourierMultiplier
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.FourierMultiplier
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # A potential whose Hessian is given by Riesz transforms, in every dimension

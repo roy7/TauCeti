@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Affine.AddTorsor
-public import TauCeti.Analysis.InnerProductSpace.HalfSpace
+import TauCeti.Analysis.InnerProductSpace.HalfSpace
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Strict Voronoi cells

@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Order.SuccPred
 public import Mathlib.Algebra.Polynomial.Degree.Lemmas
 public import Mathlib.Data.Finsupp.Lex
 public import TauCeti.Algebra.Order.Ring.Synonym
-public import TauCeti.Algebra.Polynomial.Coeff.Basic
+import TauCeti.Algebra.Polynomial.Coeff.Basic
 import Mathlib.Algebra.Polynomial.BigOperators
 
 /-!

@@ -8,7 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Pullback
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.GraphClosure
 public import TauCeti.AlgebraicGeometry.NashModification.Basic
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # The Nash modification as the closure of a graph

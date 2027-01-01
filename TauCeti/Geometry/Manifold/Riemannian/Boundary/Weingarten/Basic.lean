@@ -10,6 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Geometry.Manifold.MFDeriv.Slice
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weingarten map, principal curvatures and mean curvature of the boundary

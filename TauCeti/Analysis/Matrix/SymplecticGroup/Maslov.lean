@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 public import TauCeti.Topology.Algebra.Matrix.Realify
 public import TauCeti.Topology.Algebra.SymplecticGroup
 public import TauCeti.Topology.Circle.Degree
+import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Maslov index of a loop of symplectic matrices

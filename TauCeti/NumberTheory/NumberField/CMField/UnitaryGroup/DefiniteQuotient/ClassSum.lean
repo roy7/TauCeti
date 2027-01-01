@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
 import TauCeti.MeasureTheory.Group.Action
 import TauCeti.MeasureTheory.Measure.Map.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Integrals over a definite quotient as class sums

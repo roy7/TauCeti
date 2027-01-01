@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.BrownianMotion.Bridge.Standard
 public import TauCeti.Probability.GaltonWatson.OffspringSum.PathLimit
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: conditioned offspring numbers and the Brownian bridge

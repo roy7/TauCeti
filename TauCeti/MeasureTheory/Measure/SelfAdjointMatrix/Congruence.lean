@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
 import TauCeti.RingTheory.Norm.RCLike
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The congruence change of variables on self-adjoint matrices

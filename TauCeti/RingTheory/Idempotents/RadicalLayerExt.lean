@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Projective.RadicalExt
+import TauCeti.Algebra.Category.ModuleCat.Projective.RadicalExt
 public import TauCeti.RingTheory.Idempotents.Corner.RadicalLayer
-public import TauCeti.RingTheory.Idempotents.Projective
-public import TauCeti.RingTheory.Idempotents.Simple.Top
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Simple.Top
 import TauCeti.RingTheory.Idempotents.Jacobson
 import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.RingTheory.Idempotents
+public import Mathlib.RingTheory.Jacobson.Radical
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Extensions between simple tops and corners of the first radical layer

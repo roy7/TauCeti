@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Legendrian.Neighborhood
+import TauCeti.Geometry.Contact.Legendrian.Neighborhood
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator
 import TauCeti.Geometry.Contact.Coorientation
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+public import TauCeti.Geometry.Contact.Contactization
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Legendrian neighbourhoods of a contact structure with trivial contact line

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Basic
-public import TauCeti.Algebra.Cluster.Seed.Denominator
-public import TauCeti.Algebra.Cluster.Seed.Normalized
+import TauCeti.Algebra.Cluster.Seed.Denominator
+import TauCeti.Algebra.Cluster.Seed.Normalized
 
 import Mathlib.Algebra.Ring.Hom.InjSurj
 import Mathlib.Data.Fin.Tuple.Embedding
@@ -18,6 +18,10 @@ import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.Basic
 import TauCeti.Algebra.MvPolynomial.Laurent.RankTwoRecurrence
 import TauCeti.GroupTheory.Coxeter.Basic
 import TauCeti.Logic.Equiv.Set
+public import TauCeti.Algebra.Cluster.ExchangeData.Normalized
+public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
+import TauCeti.Algebra.MonoidAlgebra.Units
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 
 /-!
 # Finite-type cluster seeds have 2-finite exchange matrices

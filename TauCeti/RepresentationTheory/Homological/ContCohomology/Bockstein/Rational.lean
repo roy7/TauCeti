@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.Algebra.AddCircle
-public import TauCeti.Algebra.Category.ModuleCat.RatAddCircle
+import TauCeti.Algebra.Category.ModuleCat.RatAddCircle
 public import Mathlib.Algebra.Module.ULift
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Rational dimension shifting for integral continuous cohomology

@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Analysis.Analytic.Hadamard
 import TauCeti.Geometry.Manifold.ContMDiff.Analytic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Division by a regular analytic equation on a manifold

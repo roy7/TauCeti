@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.CoreDuality
+import TauCeti.Analysis.Fourier.CoreDuality
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.L1Inversion
@@ -14,6 +14,9 @@ import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Probability.RandomSums.Duality
+public import Mathlib.Analysis.Fourier.FourierTransform
+import Mathlib.Analysis.Normed.Module.DoubleDual
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weighted Littlewood–Paley synthesis by duality

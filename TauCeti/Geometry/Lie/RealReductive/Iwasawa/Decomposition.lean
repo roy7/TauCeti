@@ -18,6 +18,8 @@ import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Model
 import TauCeti.Geometry.Lie.RealReductive.Polar
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Iwasawa decomposition of a real reductive group

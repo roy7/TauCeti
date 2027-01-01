@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Normed.Module.Bases.Perturbation.Ambient
 public import Mathlib.Analysis.Normed.Ring.Units
 public import Mathlib.Topology.Algebra.InfiniteSum.ContinuousEval
+import TauCeti.Analysis.Normed.Module.Bases.Map
+import TauCeti.Analysis.Normed.Module.Bases.Basic
 
 /-!
 # Small perturbations of Schauder bases

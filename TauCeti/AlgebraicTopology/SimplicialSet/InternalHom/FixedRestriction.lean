@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Composition
-public import TauCeti.CategoryTheory.Monoidal.Mono
-public import TauCeti.CategoryTheory.Subfunctor.Image
+import TauCeti.CategoryTheory.Monoidal.Mono
+import TauCeti.CategoryTheory.Subfunctor.Image
 import TauCeti.CategoryTheory.Monoidal.Epi
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Mapping spaces and relative functors with a fixed restriction

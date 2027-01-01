@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Analysis.Matrix.Ultra.Mul
+import TauCeti.Analysis.Matrix.Ultra.Mul
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Normed.Ring.TwistedCoboundary
 import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.Topology.MetricSpace.Ultra.Prod
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Factorization of matrices near the identity

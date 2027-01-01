@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Reduction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Reduction
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.LinearAlgebra.Matrix.LDU
 import TauCeti.NumberTheory.NumberField.Global.Adeles.DyadicCount
 import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # The rational bases of a given dyadic profile

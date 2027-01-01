@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Dual
+import TauCeti.RingTheory.Ideal.Dual
 public import TauCeti.RingTheory.Node.IdealPresentation
+import TauCeti.RingTheory.Node.MatrixFactorization
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The dual of the section ideal of a pointed node

@@ -9,6 +9,11 @@ public import TauCeti.Algebra.Category.CommAlgCat.PeriodAlgebra
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Partitions
 import TauCeti.Algebra.Category.CommAlgCat.AdicCompletion.Module
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Quotient
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Partitions
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Period algebras of tilts and their partitions

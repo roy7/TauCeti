@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Covering.LocalSection
-public import TauCeti.Topology.Homotopy.Covering
+import TauCeti.Topology.Covering.LocalSection
+import TauCeti.Topology.Homotopy.Covering
 public import Mathlib.Topology.MetricSpace.IsometricSMul
 public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 public import Mathlib.Algebra.Group.Subgroup.Lattice
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Global tessellations from local tessellations

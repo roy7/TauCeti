@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.KacMoody.CategoryO
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.CharacterRing
-public import TauCeti.LinearAlgebra.Dimension.RankNullity
+import TauCeti.LinearAlgebra.Dimension.RankNullity
 
 import Mathlib.Algebra.Exact.Basic
 

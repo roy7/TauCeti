@@ -7,14 +7,15 @@ module
 
 public import Mathlib.GroupTheory.Perm.List
 public import Mathlib.Order.Partition.Finpartition
-public import TauCeti.GroupTheory.Perm.Fin
+import TauCeti.GroupTheory.Perm.Fin
 public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
-public import TauCeti.GroupTheory.Perm.Partition
+import TauCeti.GroupTheory.Perm.Partition
 import TauCeti.GroupTheory.Perm.Cycle.Sorted
 import TauCeti.GroupTheory.Perm.SwapFactors
 import TauCeti.Order.Partition.Finpartition
 import TauCeti.Order.Partition.SameCycle
 import TauCeti.Order.Partition.Setoid
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # The permutation of a finite partition in a linear order

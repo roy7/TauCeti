@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Choose.Monotone
+import TauCeti.Data.Nat.Choose.Monotone
 import Mathlib.Data.Nat.Find
+public import Mathlib.Data.Nat.Choose.Basic
 
 /-!
 # Monomial degrees in increasing order

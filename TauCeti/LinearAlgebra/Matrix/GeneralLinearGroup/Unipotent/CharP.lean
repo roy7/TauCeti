@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
 public import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.LinearAlgebra.Matrix.CharP
 import TauCeti.LinearAlgebra.Charpoly.Nilpotent
 import TauCeti.RingTheory.Polynomial.Nilpotent
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Powers of unipotent matrices in prime characteristic

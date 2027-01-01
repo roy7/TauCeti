@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.NotSimplyConnected
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Deck
+import TauCeti.AlgebraicTopology.NotSimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Deck
 public import TauCeti.Topology.Homotopy.Monodromy.SignCharacter
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The fundamental group of real projective space

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
 public import TauCeti.LinearAlgebra.End.GroupInverse
-public import TauCeti.LinearAlgebra.LinearMap.GreenOperator
+import TauCeti.LinearAlgebra.LinearMap.GreenOperator
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Projection
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Green operator and the coexact primitive of an exact form

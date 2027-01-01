@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Basic
-public import TauCeti.RingTheory.PowerSeries.Coordinate.Lifting
+import TauCeti.RingTheory.PowerSeries.Coordinate.Lifting
 
 /-!
 # Lifting changes of special-fibre coordinates

@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.AffineSpan
 import TauCeti.Topology.Algebra.GroupAction.Effective
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian torus actions on the effective quotient

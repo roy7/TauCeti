@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses
+import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses
 import TauCeti.Algebra.Group.Conj
 import TauCeti.Algebra.MonoidAlgebra.ConjClasses
 import TauCeti.Algebra.MonoidAlgebra.NotReduced
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+public import TauCeti.GroupTheory.OrderOfElement.PPart.Section
+public import TauCeti.Algebra.Algebra.PPowerCommutator.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-regular classes of `S₃` and the `p`-power commutator subspace of `k[S₃]`

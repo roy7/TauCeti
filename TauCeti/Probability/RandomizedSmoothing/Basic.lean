@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.NullSets
-public import TauCeti.Probability.Distributions.Gaussian.ShiftInequality
+import TauCeti.Probability.Distributions.Gaussian.NullSets
+import TauCeti.Probability.Distributions.Gaussian.ShiftInequality
 public import Mathlib.MeasureTheory.Integral.Prod
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.CDF
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian smoothing of bounded functions

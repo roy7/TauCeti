@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.BaseChange
 public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Basic
-public import TauCeti.RepresentationTheory.KLR.Restrict.BaseChange
+import TauCeti.RepresentationTheory.KLR.Restrict.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Scalar extension on the support of a quiver Hecke block

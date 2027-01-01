@@ -7,6 +7,8 @@ module
 
 public import TauCeti.QuantumGroups.TwoSidedBoson.StringFamily
 public import TauCeti.QuantumGroups.TwoSidedBoson.System.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Stable lattices of a two-sided boson system along one index

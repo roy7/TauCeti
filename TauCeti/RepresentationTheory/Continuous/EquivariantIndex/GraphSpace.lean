@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
-public import TauCeti.RepresentationTheory.Continuous.GraphSpace
-public import TauCeti.RepresentationTheory.Continuous.GraphSpace.Cokernel
+import TauCeti.RepresentationTheory.Continuous.GraphSpace
+import TauCeti.RepresentationTheory.Continuous.GraphSpace.Cokernel
 public import TauCeti.RepresentationTheory.Continuous.HermitianDilation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The equivariant index of closed operators on a common domain

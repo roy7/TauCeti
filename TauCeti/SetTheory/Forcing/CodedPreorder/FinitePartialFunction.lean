@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Finite
+import TauCeti.ModelTheory.SetTheory.Finite
 public import TauCeti.SetTheory.Forcing.CodedPreorder
 public import TauCeti.SetTheory.Forcing.FinitePartialFunction
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Finite partial functions as a preorder coded in a ground model

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Symbol
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A smooth real Cauchy–Riemann operator as a first-order differential operator

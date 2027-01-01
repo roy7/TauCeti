@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 public import TauCeti.Analysis.Normed.Lp.Finsupp
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass
 public import TauCeti.LinearAlgebra.Finsupp.ProductDensity
 import TauCeti.Analysis.Normed.Ring.InfiniteSum
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Diagonal
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The product density of summable weights on `ℓ²`

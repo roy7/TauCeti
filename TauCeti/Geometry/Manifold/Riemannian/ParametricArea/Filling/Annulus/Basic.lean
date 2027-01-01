@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
 public import TauCeti.Geometry.Sphere.Circle
+public import TauCeti.Geometry.Sphere.LinearIsometry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Annular competitors for filling area

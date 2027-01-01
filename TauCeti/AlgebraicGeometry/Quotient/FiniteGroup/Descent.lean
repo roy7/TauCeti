@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Pullbacks
-public import TauCeti.RingTheory.Invariant.AlgebraDescent
+import TauCeti.RingTheory.Invariant.AlgebraDescent
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Galois descent of affine schemes along a free finite-group quotient

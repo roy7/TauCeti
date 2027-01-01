@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Basic
 public import Mathlib.LinearAlgebra.RootSystem.Finite.G2
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NotG2
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.RootString
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Commutators of root generators in Steinberg's presented group

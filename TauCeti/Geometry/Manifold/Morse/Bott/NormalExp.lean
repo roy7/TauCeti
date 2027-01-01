@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Slice
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Fiber
+import TauCeti.Geometry.Manifold.Morse.Bott.Slice
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Fiber
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
+public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # A function along the normal fibres of a critical submanifold

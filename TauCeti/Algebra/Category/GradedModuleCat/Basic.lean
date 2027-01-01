@@ -11,7 +11,8 @@ public import Mathlib.Algebra.GradedMulAction
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import TauCeti.Algebra.Module.GradedModule.Shift
 import Mathlib.Order.Int.LeastGreatest
-public import TauCeti.RingTheory.GradedAlgebra.Trivial
+import TauCeti.RingTheory.GradedAlgebra.Trivial
+public import TauCeti.Algebra.Module.GradedModule.Trivial
 
 /-!
 # The category of graded modules

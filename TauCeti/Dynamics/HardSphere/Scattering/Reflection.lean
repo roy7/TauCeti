@@ -12,6 +12,7 @@ public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.LinearAlgebra.Reflection
 import TauCeti.Analysis.InnerProductSpace.Reflection
+public import Mathlib.LinearAlgebra.Reflection
 
 /-!
 # Scattering as an orthogonal reflection

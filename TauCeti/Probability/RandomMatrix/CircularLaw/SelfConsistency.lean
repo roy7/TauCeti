@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Inverse
@@ -16,6 +16,9 @@ import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # The shifted singular-value resolvent on the imaginary axis

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Boundary.Basic
+import TauCeti.Analysis.Green.Comparison.Boundary.Basic
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Actual tangent coefficients along a path

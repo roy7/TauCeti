@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.AdjoinVariable
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Symmetrizer
-public import TauCeti.Algebra.Algebra.Frobenius.IsAdjoinRoot
+import TauCeti.Algebra.Algebra.Frobenius.IsAdjoinRoot
+public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.Basic
 
 /-!
 # The relative trace for adjoining a variable to symmetric polynomials

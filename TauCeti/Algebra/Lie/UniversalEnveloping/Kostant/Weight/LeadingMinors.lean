@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Block.Permutation
+import TauCeti.LinearAlgebra.Matrix.Determinant.Block.Permutation
 import Mathlib.LinearAlgebra.Determinant
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Leading weight-block minors detect the weight action

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.BCH.Commutator.Basic
+import TauCeti.Geometry.Lie.Exponential.BCH.Commutator.Basic
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import TauCeti.Geometry.Lie.Interior
 
 /-!
 # The commutator product formula

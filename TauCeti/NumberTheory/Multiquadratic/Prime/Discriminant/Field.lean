@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.NumberField.IntegralSqrt
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Quadratic fields attached to prime discriminants

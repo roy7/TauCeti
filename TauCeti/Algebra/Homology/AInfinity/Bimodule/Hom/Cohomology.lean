@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Cohomology
-public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Components
+import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Components
+public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology maps and quasi-isomorphisms of A-infinity bimodules

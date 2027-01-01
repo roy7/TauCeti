@@ -8,6 +8,10 @@ module
 import Mathlib.Algebra.Group.Shrink
 public import TauCeti.Topology.Algebra.Group.Generation.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.PGroupKernel
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Lifting and finiteness for finite embedding problems

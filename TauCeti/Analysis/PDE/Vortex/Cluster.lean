@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Existence
-public import TauCeti.Analysis.PDE.Vortex.Flux.Basic
-public import TauCeti.Analysis.PDE.Vortex.ModulusBound
+import TauCeti.Analysis.PDE.Vortex.Existence
+import TauCeti.Analysis.PDE.Vortex.Flux.Basic
+import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.MeasureTheory.Integral.Asymptotics
@@ -21,6 +21,14 @@ import TauCeti.Analysis.SpecialFunctions.Log.NormSq
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+public import TauCeti.Analysis.PDE.Vortex.Deformation
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Plane vortices with split divisors

@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.DirichletCharacter.CoprimeLevel
 public import TauCeti.NumberTheory.DirichletCharacter.LocalFactor
 public import TauCeti.NumberTheory.KloostermanSum.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+import TauCeti.Data.ZMod.ChineseRemainder
 
 /-!
 # Twisted multiplicativity of Kloosterman sums

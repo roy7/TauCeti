@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegralLattice
 -- Re-exports `TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction`, which supplies the
 -- spin action itself.
 public import TauCeti.RepresentationTheory.Spin.Weight
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The integral lattice in the spinor module

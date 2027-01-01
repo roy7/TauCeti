@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
+import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 public import TauCeti.Topology.Homotopy.HurewiczFibration.PathPullback
 public import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
-public import TauCeti.Topology.Homotopy.OpenBoxLifting
+import TauCeti.Topology.Homotopy.OpenBoxLifting
 
 /-!
 # Transport in the fibers of a Hurewicz fibration

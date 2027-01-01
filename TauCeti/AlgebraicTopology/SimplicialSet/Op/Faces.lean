@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
+public import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # Reversal of the faces of a standard simplex

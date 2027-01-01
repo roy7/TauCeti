@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Grading
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Pure.Orthogonal
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Grading
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Pure.Orthogonal
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Basic
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.DualGenerators
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.External
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.GradedMaps
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Dual.Basic
+public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 
 /-!
 # Right quadratic duals of tensor products

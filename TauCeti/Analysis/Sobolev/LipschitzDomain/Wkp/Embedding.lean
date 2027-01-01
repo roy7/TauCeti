@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.SobolevEmbedding
-public import TauCeti.Analysis.Sobolev.Wkp.Embedding
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SobolevEmbedding
+import TauCeti.Analysis.Sobolev.Wkp.Embedding
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Lp.Exponent
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
+public import TauCeti.Analysis.Sobolev.Embedding
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # Higher-order Sobolev embeddings on bounded Lipschitz domains

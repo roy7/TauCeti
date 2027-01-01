@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
-public import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+public import Mathlib.Analysis.Meromorphic.Divisor
 
 /-!
 # Period parallelograms

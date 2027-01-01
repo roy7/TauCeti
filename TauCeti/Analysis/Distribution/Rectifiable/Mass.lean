@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Rectifiable.Basic
-public import TauCeti.Analysis.Distribution.Mass.Support
+import TauCeti.Analysis.Distribution.Mass.Support
 import TauCeti.Analysis.Distribution.TestFunction.NormDuality
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 -- Supplies the extended norm on the operator space `(V [⋀^Fin k]→L[ℝ] ℝ) →L[ℝ] ℝ`.
 import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Distribution.Support
+public import Mathlib.Analysis.Distribution.Support
 
 /-!
 # The mass of the current of an oriented set with multiplicity

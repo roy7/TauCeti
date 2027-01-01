@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiff.FaceJets
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Basic
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Coordinate
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Hamiltonian perturbations on the pair of pants with prescribed corner jets

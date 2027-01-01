@@ -8,10 +8,14 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
 public import TauCeti.Topology.Grassmannian.Realification.Basic
 public import TauCeti.Topology.Grassmannian.Tautological
-public import TauCeti.Topology.VectorBundle.Pullback
-import Mathlib.Topology.Algebra.Module.Equiv.Submodule
+import TauCeti.Topology.VectorBundle.Pullback
+public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.VectorBundle.Constructions
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Realification of the finite tautological bundle

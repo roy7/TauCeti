@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.Algebra.Category.Ring.Pullback
+import TauCeti.Algebra.Category.Ring.Pullback
+public import TauCeti.RingTheory.Pullback
+public import Mathlib.Algebra.Category.Ring.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # When is the quotient square of a ring map cartesian?

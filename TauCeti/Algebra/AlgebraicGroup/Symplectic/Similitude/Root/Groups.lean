@@ -8,10 +8,13 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.RootVector
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Root.Subgroup
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Tangent
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 import TauCeti.Logic.Equiv.Set
+public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.Tangent
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The root groups of `GSp₂ₘ`

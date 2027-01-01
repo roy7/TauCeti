@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Basis.QuotientSpan
+import TauCeti.LinearAlgebra.Basis.QuotientSpan
 import TauCeti.LinearAlgebra.Basis.Basic
-import TauCeti.LinearAlgebra.Submodule.Quotient
+public import TauCeti.LinearAlgebra.Submodule.Quotient
 
 /-!
 # Submodules over a larger ring that are spanned by part of a basis

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
-public import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 public import Mathlib.Data.ZMod.QuotientGroup
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral cyclic sums of coordinate permutations

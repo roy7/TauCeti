@@ -13,6 +13,12 @@ import TauCeti.Probability.DeFinetti.ViaL2.ConditionallyIID
 -- Non-public: `exchangeable_iff_exchangeableLaw_pathLaw` derives the process-level exchangeability
 -- that the identification theorems no longer take as a hypothesis.
 import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+import TauCeti.Probability.DeFinetti.Barycenter
+import TauCeti.Probability.DeFinetti.Representation
+public import TauCeti.Probability.DeFinetti.Mixture
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The de Finetti measure is the mixing law

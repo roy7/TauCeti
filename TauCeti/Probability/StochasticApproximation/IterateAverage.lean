@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 public import Mathlib.MeasureTheory.Group.Arithmetic
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The averaged iterate of stochastic approximation

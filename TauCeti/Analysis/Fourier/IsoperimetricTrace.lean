@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AreaEnergy
-public import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Analysis.Fourier.AreaEnergy
+import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Analysis.Contour.Argument.Lift
 import TauCeti.Analysis.Contour.Curve.Circle.Basic
 import TauCeti.MeasureTheory.Function.AreaFormula.Circle
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.Analysis.Green.Examples.CurveArea.RectifiableSignedArea
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circular traces in the rectifiable isoperimetric equality case

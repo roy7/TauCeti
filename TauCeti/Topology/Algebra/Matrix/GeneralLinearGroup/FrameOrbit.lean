@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import Mathlib.GroupTheory.Coset.Defs
 import Mathlib.Topology.Algebra.Group.Quotient
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Compact subsets of the orbit of a split frame

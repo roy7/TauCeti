@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Quadrangulation
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.Dual
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The quadrangulations of the maps with one edge

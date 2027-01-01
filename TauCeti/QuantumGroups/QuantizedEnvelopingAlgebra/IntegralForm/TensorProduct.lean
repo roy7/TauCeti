@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
+import TauCeti.Algebra.Bialgebra.Module.TensorProduct
 public import TauCeti.Algebra.HopfAlgebra.Module.Dual.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Hopf
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tensor products of modules over the specialized integral form

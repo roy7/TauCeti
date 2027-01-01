@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Fiber
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Fiber
+public import Mathlib.CategoryTheory.Action
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The gauge groupoid of connections on the trivial torsor

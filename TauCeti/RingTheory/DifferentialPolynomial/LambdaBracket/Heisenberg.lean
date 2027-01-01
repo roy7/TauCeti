@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
-public import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Jacobi
+import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Jacobi
+public import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Evaluation
 
 /-!
 # The classical Heisenberg λ-bracket

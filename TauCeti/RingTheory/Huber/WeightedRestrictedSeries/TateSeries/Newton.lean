@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Eval
-public import TauCeti.RingTheory.Huber.WeightedEval.Newton
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Eval
+import TauCeti.RingTheory.Huber.WeightedEval.Newton
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.RingTheory.Subsemiring.SpanSingleton
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Basic
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multivariable Newton–Hensel lifting for `tateSeries`

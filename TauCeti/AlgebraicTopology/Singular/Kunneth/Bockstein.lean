@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Singular.Coefficients.Bockstein
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Sequence
 public import TauCeti.RingTheory.Regular.Tor
 import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Bockstein
+import TauCeti.AlgebraicTopology.Singular.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bocksteins of cross products and the Künneth sequence

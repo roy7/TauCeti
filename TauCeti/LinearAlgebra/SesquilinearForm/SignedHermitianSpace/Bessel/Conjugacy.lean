@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Transport
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Transport
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.RelevantPair.LineNorm
 import TauCeti.LinearAlgebra.Span.UnitsSMul
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Conjugacy of Bessel characters under changes of auxiliary data

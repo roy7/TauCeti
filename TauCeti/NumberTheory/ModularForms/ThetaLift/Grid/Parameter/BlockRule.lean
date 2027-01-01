@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Parameter.Sign
+import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Parameter.Sign
+public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Parameter.Basic
+import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Gap
 
 /-!
 # The block rule along the steps of the theta-lift grids

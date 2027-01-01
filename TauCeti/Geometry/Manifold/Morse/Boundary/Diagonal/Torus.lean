@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Circle
+import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Circle
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Prod
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.OneDimensional
+import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+public import TauCeti.Geometry.Manifold.Morse.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The integral Morse cup product of the two-torus

@@ -8,6 +8,29 @@ module
 public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
 public import TauCeti.NumberTheory.Padics.Measure.InverseWeight
 public import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.NumberTheory.Padics.Measure.Moments
+public import TauCeti.RingTheory.PowerSeries.MahlerDerivation
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.NumberTheory.Padics.Measure.Clopen.Topology
+import TauCeti.NumberTheory.Padics.Measure.Pushforward
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.ContinuousMap.Bounded.FiniteSupport
+import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.PathComponent
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Unit-supported Mahler primitives

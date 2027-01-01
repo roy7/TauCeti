@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.WeaklySingular.Basic
+import TauCeti.Analysis.ODE.WeaklySingular.Basic
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Topology.Order.ProjIcc
 import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.BilinearFixedPoint
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Quadratic Duhamel equations with a scale-invariant time weight

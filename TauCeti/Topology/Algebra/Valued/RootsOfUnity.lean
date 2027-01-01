@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RingTheory.Valuation.Integral
 public import Mathlib.Topology.Algebra.Valued.ValuedField
-public import TauCeti.RingTheory.RootsOfUnity.Henselian
+import TauCeti.RingTheory.RootsOfUnity.Henselian
 public import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.FieldTheory.PurelyInseparable.Basic
 
 /-!
 # Roots of unity of a valued field with henselian valuation ring

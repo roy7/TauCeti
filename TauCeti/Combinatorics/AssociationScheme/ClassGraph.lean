@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.AssociationScheme.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 /-!
 # Class graphs of association schemes

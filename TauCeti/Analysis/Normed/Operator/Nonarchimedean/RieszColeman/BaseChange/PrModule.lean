@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.BaseChange
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
 import TauCeti.RingTheory.PowerSeries.Dvd
 import TauCeti.RingTheory.PowerSeries.Entire.Coprime
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Polynomial.Reverse
 
 /-!
 # Completed-tensor base change of Riesz–Coleman projections on `(Pr)` modules

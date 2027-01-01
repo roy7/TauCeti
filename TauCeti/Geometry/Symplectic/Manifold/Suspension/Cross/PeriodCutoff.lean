@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.EmbeddedCount
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.EmbeddedCount
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Count
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Taubes's count on a symplectic suspension below a period cutoff

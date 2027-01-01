@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Dedekind.Basic
+public import TauCeti.RingTheory.DedekindDomain.Factorization
 
 
 /-!

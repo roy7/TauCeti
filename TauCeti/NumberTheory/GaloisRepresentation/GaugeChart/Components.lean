@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import TauCeti.NumberTheory.GaloisRepresentation.GaugeChart.PowerSeries
-public import TauCeti.RingTheory.MvPowerSeries.BaseChange
+import TauCeti.RingTheory.MvPowerSeries.BaseChange
 import TauCeti.RingTheory.KrullDimension.PowerSeries
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors

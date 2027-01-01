@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Algebra.Algebra.Bilinear
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Torus-mean formulas for adjoints and products of Green's cuspidal functions

@@ -11,6 +11,8 @@ public import TauCeti.RepresentationTheory.Irreducible.Absolute
 public import TauCeti.RepresentationTheory.Isotypic
 import TauCeti.Algebra.DirectSum.Module
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Multiplicity spaces and the isotypic decomposition by evaluation

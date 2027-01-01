@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.DifferentialOperator
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Powers of continuous families of elliptic differential operators

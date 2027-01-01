@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.IndexOne
+import TauCeti.Geometry.Manifold.Morse.Boundary.IndexOne
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Saddle
+import TauCeti.Geometry.Manifold.Morse.Sphere.Saddle
 import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
 import TauCeti.Analysis.Calculus.Deriv.SignChange
 import TauCeti.Geometry.Manifold.Morse.Stable.OneDimensional
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse complex of the sphere with two maxima

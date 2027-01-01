@@ -18,6 +18,9 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.SincSq
 import TauCeti.Basic.Complex.OfRealSub
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.MeasureTheory.Integral.SymmetricAnnulus
+import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Elementary Hilbert transform pairs

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.Holomorphic
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.Holomorphic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.SpectralMeasure
+public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The spectral measures of a Dirac system

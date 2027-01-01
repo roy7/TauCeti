@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Topology
-public import TauCeti.Topology.Algebra.Group.Profinite.Completion
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Topology
+import TauCeti.Topology.Algebra.Group.Profinite.Completion
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Multiplicative p-adic completion as a maximal pro-p quotient

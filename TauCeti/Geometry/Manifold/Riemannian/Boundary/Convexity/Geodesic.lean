@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Hessian
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Hessian
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ExitTime.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Geodesic
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Geodesics at a strictly convex boundary

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
-public import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Limits.Descent
 import TauCeti.AlgebraicGeometry.Limits.Finite.Descent
 import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
 import TauCeti.AlgebraicGeometry.Limits.MorphismProperty
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
 
 /-!
 # Finite étale covers of a cofiltered limit descend to a finite stage

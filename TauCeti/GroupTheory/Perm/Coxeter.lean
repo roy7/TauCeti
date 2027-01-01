@@ -8,11 +8,15 @@ module
 public import Mathlib.GroupTheory.Perm.Cycle.Concrete
 public import Mathlib.GroupTheory.Perm.Fin
 public import Mathlib.Logic.Equiv.Fin.Rotate
-public import TauCeti.GroupTheory.Coxeter.ExchangeCondition
-public import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Perm.Inversion
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 import TauCeti.Data.Fin.Basic
 import TauCeti.Data.List.Rotate
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+public import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Matrix
+public import TauCeti.Data.Finset.Inversions
 
 /-!
 # The symmetric group as the Coxeter group of type `A`

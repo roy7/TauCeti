@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.HungerbuhlerWasem
-public import TauCeti.Analysis.Contour.Residue.LogDeriv
+import TauCeti.Analysis.Contour.HungerbuhlerWasem
+import TauCeti.Analysis.Contour.Residue.LogDeriv
+public import TauCeti.Analysis.Contour.PwC1ImmersionOn
+import TauCeti.Analysis.Contour.Argument.Principle
+public import Mathlib.Analysis.Meromorphic.Order
+import TauCeti.Analysis.Calculus.LogDeriv
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.On
 
 /-!
 # The argument principle for a cycle running through the zeros

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The coordinate `x` of a CM lattice is an integral series in `y`

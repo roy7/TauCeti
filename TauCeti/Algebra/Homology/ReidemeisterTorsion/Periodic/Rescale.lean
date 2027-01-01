@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.SignRefined
 import TauCeti.LinearAlgebra.Alternating.Append
 import TauCeti.LinearAlgebra.Basis.Basic

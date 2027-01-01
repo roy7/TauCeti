@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.JohnNirenberg
+import TauCeti.MeasureTheory.Integral.JohnNirenberg
 -- Proof-only: exponential averages from exponential tails.
 import TauCeti.MeasureTheory.Integral.LayerCake.ExponentialTail
 -- Proof-only: closed and open balls agree up to a null set for an additive Haar measure.
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 
 /-!
 # Exponential averages of functions of bounded mean oscillation on cubes

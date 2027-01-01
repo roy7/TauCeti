@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.FiniteCyclic
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Prod
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.AlgebraicTopology.ClassifyingSpace.FiniteCyclic
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Prod
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The mod `p` cohomology of the classifying space of a product of two finite cyclic groups

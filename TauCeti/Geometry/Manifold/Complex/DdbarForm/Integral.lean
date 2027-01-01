@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.DdbarForm.Twisted
+import TauCeti.Geometry.Manifold.Complex.DdbarForm.Twisted
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Real
+public import TauCeti.Geometry.Manifold.Complex.DdbarForm.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ByParts
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integration by parts for `i∂∂bar`

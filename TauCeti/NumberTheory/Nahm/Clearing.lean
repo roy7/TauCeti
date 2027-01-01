@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-public import TauCeti.RingTheory.Etale.JacobianOpen
+import TauCeti.RingTheory.Etale.JacobianOpen
 import TauCeti.Algebra.MvPolynomial.PDeriv
+public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Clearing the powers in the Nahm equations

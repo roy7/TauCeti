@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.Residue
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Count
+import TauCeti.NumberTheory.ModularForms.Cusps.Residue
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Count
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 
 /-!
 # Constant terms at squarefree level

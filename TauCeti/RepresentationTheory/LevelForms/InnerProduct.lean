@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LevelForms.ClassSum
+import TauCeti.RepresentationTheory.LevelForms.ClassSum
 public import TauCeti.RepresentationTheory.LevelForms.L2
 import TauCeti.Analysis.InnerProductSpace.CoreTransport
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
 
 /-!
 # The unweighted inner product of level forms

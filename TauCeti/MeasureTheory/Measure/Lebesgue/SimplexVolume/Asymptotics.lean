@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.SimplexVolume.LatticePoints
+import TauCeti.MeasureTheory.Measure.Lebesgue.SimplexVolume.LatticePoints
 import Mathlib.Analysis.SpecificLimits.Basic
+public import TauCeti.MeasureTheory.Measure.Lebesgue.SimplexVolume.Basic
 
 /-!
 # Uniform counting bounds for weighted-index conditions

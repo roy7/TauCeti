@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Gluing
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Gluing
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.TopOrdinal
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
 
 /-!
 # Mixed right whiskering into the negative hom-category

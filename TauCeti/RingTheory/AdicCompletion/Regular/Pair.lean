@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.RingTheory.AdicCompletion.Iterated
+import TauCeti.RingTheory.AdicCompletion.Iterated
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.Regular.Pair
 import TauCeti.RingTheory.Regular.RegularSequence
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Weakly regular pairs in adic completions

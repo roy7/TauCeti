@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Signature
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Signature
 public import TauCeti.NumberTheory.Multiquadratic.Three.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The units of `ℚ(√3)` miss a sign pattern

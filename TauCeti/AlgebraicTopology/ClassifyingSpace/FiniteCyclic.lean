@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Cohomology
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.FiniteCyclic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The homology and cohomology of the classifying space of a finite cyclic group

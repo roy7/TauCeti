@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Coding
+import TauCeti.Probability.Exchangeability.Arrays.Coding
 public import TauCeti.Probability.Process.Array.RowCoding
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # The canonical row-coding law of a separately exchangeable array

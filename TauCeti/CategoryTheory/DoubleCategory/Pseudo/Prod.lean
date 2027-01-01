@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Iso
 public import Mathlib.CategoryTheory.Bicategory.Product
 public import Mathlib.CategoryTheory.IsoCat
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Cartesian products of pseudo double categories

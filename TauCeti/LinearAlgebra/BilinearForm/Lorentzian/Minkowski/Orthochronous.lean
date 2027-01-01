@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Orthochronous
 import TauCeti.LinearAlgebra.BilinearForm.Trace.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isometries of the Minkowski form in coordinates

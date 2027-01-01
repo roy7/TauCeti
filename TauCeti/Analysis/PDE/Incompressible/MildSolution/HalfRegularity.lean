@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.LinearStokes.HalfEnergy
+import TauCeti.Analysis.PDE.Incompressible.LinearStokes.HalfEnergy
 public import TauCeti.Analysis.PDE.Incompressible.MildSolution.FujitaKato
-public import TauCeti.Analysis.PDE.Incompressible.MildSolution.LerayHopf
-public import TauCeti.Analysis.Sobolev.BesselPotential.HomogeneousEmbedding
+import TauCeti.Analysis.PDE.Incompressible.MildSolution.LerayHopf
+import TauCeti.Analysis.Sobolev.BesselPotential.HomogeneousEmbedding
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.PDE.Incompressible.WeakSolution
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fujita–Kato solutions with data in `H^{1/2}` stay in `H^{1/2}`

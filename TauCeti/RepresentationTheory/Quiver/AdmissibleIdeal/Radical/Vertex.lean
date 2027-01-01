@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.VertexIdeal
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.VertexIdeal
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.RingTheory.Jacobson.MulOpposite
+public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
 
 /-!
 # Vertex radicals in a bound quiver algebra

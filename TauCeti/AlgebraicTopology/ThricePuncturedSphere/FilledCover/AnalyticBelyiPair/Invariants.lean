@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.AnalyticBelyiPair.Basic
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Invariants
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Invariants
+public import TauCeti.Combinatorics.PermutationTriple.ClassInvariants
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Invariant comparisons for analytic Belyi pairs

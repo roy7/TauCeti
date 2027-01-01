@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.BaseChange
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Stabilizer.Basic
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.BaseChange
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Stabilizer.Basic
 import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Stabilizer.Points
 import TauCeti.AlgebraicGeometry.Fibers.TotalDimension
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.Topology.KrullDimension.Local
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+import TauCeti.AlgebraicGeometry.GroupAction.Stabilizer
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.KernelPair
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+public import Mathlib.AlgebraicGeometry.Fiber
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Dimension of a geometric orbit closure

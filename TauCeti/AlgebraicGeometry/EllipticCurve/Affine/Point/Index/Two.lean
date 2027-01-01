@@ -20,6 +20,10 @@ import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 -- Proof-only: a double root of the tangent quadratic over a perfect residue field.
 import TauCeti.RingTheory.LocalRing.QuadraticDoubleRoot
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Points with singular reduction: the index two cases

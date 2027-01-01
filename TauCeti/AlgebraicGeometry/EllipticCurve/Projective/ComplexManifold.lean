@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.LocalParameter
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Topology
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Projectivization.ZeroLocus
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Projectivization.ZeroLocus
+import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.CoordinateRing
 import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.Geometry.Manifold.Immersion.ModelChange
@@ -18,6 +18,13 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import TauCeti.Analysis.MvPolynomial.Jacobian
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Complex elliptic curves are Riemann surfaces

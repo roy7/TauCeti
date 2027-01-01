@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeTwo
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.HilbertSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Pointwise inner products of sections of bundles of vector-valued forms

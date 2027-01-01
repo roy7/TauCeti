@@ -18,6 +18,8 @@ import TauCeti.Algebra.Regular.SMul
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Effective Cartier divisors on locally noetherian schemes are detected on stalks

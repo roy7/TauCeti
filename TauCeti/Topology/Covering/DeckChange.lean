@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Covering.Quotient
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # Deck transformations between local sections of a quotient covering

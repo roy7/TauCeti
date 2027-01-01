@@ -8,8 +8,9 @@ module
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
 public import TauCeti.Algebra.Module.GradedModule.Resolution
 public import TauCeti.RingTheory.KoszulComplex.GradedFree
-public import TauCeti.RingTheory.KoszulComplex.Regular
-import TauCeti.Algebra.DirectSum.FiniteSupport
+import TauCeti.RingTheory.KoszulComplex.Regular
+public import TauCeti.Algebra.DirectSum.FiniteSupport
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # Linear Koszul resolutions of graded augmentation modules

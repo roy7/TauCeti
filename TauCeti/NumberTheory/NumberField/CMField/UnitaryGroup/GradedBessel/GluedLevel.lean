@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.GluedLevel
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.GluedLevel
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.SplitSquarefree
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.GluedLattice
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Levi
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # Congruence levels inside the stabiliser of a glued lattice

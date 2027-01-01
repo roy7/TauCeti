@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Constructions.SimpleGraph
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 public import Mathlib.MeasureTheory.Order.Lattice
 public import TauCeti.Combinatorics.SimpleGraph.Maps
-public import TauCeti.MeasureTheory.PiSystem
+import TauCeti.MeasureTheory.PiSystem
 
 /-!
 # Measurability of individual simple graphs and of relabelling

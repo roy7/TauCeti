@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Basis
 import TauCeti.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The canonical symmetrizing trace of the type-A Hecke algebra

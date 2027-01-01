@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
-public import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.Analysis.Normed.Group.Quotient
 
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 

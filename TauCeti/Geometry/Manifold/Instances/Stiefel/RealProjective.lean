@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.Stiefel.UnitTangent
 public import TauCeti.Topology.Algebra.Quaternion.SpecialOrthogonal
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The unit tangent bundle of the round two-sphere is `ℝP³`

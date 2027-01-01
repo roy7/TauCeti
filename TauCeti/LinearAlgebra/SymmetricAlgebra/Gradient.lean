@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
 
 /-!
 # The gradient of a symmetric tensor as a polynomial on the dual module

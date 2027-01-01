@@ -7,7 +7,7 @@ module
 
 import TauCeti.LinearAlgebra.Monomial
 
-public import TauCeti.RingTheory.HahnSeries.Twist
+import TauCeti.RingTheory.HahnSeries.Twist
 public import TauCeti.RingTheory.LaurentSeries.Ramified
 import TauCeti.RingTheory.HahnSeries.Map
 import TauCeti.RingTheory.PowerSeries.CyclotomicSeries

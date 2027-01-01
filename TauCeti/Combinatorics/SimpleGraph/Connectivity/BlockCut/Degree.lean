@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Basic
 
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 import Mathlib.Combinatorics.SimpleGraph.Ends.Defs
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Degrees of cut vertices in the block--cut forest

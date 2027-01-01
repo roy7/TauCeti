@@ -11,10 +11,10 @@ public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 public import Mathlib.RingTheory.FractionalIdeal.Operations
 public import Mathlib.RingTheory.IsTensorProduct
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 public import TauCeti.NumberTheory.NumberField.ComplexEmbedding.Codomain
 public import TauCeti.RingTheory.FractionalIdeal.BaseChange
-public import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
+import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
 
 import Mathlib.LinearAlgebra.Dimension.Localization
 import TauCeti.LinearAlgebra.TensorProduct.Separation

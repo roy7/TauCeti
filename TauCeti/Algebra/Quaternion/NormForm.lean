@@ -25,6 +25,8 @@ import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Complex
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The norm form of a quaternion algebra

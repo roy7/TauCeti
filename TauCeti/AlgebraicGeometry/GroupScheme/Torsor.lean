@@ -8,12 +8,12 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
-public import TauCeti.AlgebraicGeometry.Descent.Proper
-public import TauCeti.AlgebraicGeometry.Descent.Representable
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
-public import TauCeti.CategoryTheory.Monoidal.Mod.Faithful
+import TauCeti.AlgebraicGeometry.Descent.Proper
+import TauCeti.AlgebraicGeometry.Descent.Representable
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+import TauCeti.CategoryTheory.Monoidal.Mod.Faithful
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
-public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.Over.Basic
 import Mathlib.CategoryTheory.Sites.EffectiveEpimorphic
 import TauCeti.AlgebraicGeometry.Descent.QuasiCompact
 import TauCeti.AlgebraicGeometry.GroupScheme.Surjective.Basic
@@ -22,6 +22,12 @@ import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.CategoryTheory.Sites.Grothendieck
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Torsors under a group scheme

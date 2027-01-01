@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RestrictedRoot
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Normalizer
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Normalizer
+import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Algebra.Group.Action.MulDistribMulAction
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.SpecialFunctions.Exponential
@@ -17,6 +17,7 @@ import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Positive
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # Conjugacy of maximal abelian subspaces of the symmetric part

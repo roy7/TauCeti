@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Chain
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Iterated.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.LastVertex.Approximation
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.LastVertex.Approximation
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
 
 /-!
 # Iterated barycentric subdivisions with ordered vertices

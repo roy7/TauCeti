@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.WeaklyExact
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Bubble
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness.Global
+import TauCeti.Geometry.Symplectic.Floer.Compactness.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Bubble
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness.Global
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Plumbed four-punctured spheres as the neck stretches, in a closed weakly exact manifold

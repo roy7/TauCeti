@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Ideal.Height
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Order.KrullDimension
 import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Krull dimension of a localization

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
-public import TauCeti.Analysis.Normed.Operator.Surjective
+import TauCeti.Analysis.Normed.Operator.Surjective
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Compactness of the critical points

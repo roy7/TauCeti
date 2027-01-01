@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal
 public import TauCeti.Analysis.Sobolev.Cylinder
-public import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.Sobolev.JetOperator
 import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Transfer between the cylinder and a planar domain along a conformal band chart

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
-public import TauCeti.AlgebraicGeometry.Gluing.Separated
+import TauCeti.AlgebraicGeometry.Gluing.Separated
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.IsPushout
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-chart model of a function field is separated

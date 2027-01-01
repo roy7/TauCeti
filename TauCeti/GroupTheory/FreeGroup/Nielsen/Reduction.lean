@@ -10,13 +10,14 @@ public import Mathlib.Data.DFinsupp.WellFounded
 public import Mathlib.Data.List.Shortlex
 public import Mathlib.Order.GameAdd
 public import Mathlib.SetTheory.Cardinal.Order
-public import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
 public import TauCeti.GroupTheory.FreeGroup.Nielsen.Step
 import Mathlib.Algebra.Group.Pointwise.Set.SelfInv
 import TauCeti.Algebra.Group.Bool
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.Data.List.Lex
 import TauCeti.GroupTheory.FreeGroup.StartsWith
+public import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Nielsen reduction of tuples in free groups

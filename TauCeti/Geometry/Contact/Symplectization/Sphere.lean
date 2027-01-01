@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Contact.Sphere
 public import TauCeti.Geometry.Contact.Symplectization.Basic
-public import TauCeti.Geometry.Manifold.Instances.Cylinder
+import TauCeti.Geometry.Manifold.Instances.Cylinder
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
 import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The symplectization of the contact sphere is the punctured symplectic vector space

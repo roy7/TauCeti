@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pullbacks along open immersions in `AdicSpace`

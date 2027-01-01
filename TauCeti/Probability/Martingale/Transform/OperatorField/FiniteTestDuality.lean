@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Adjoint
+import TauCeti.Probability.Martingale.Transform.OperatorField.Adjoint
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Apply
 import TauCeti.Probability.Martingale.Convergence.Generated
@@ -13,6 +13,9 @@ import TauCeti.Probability.Martingale.OnCover.Stopping
 import TauCeti.Probability.Martingale.Transform.OperatorField.DualBound
 import TauCeti.Probability.Martingale.Transform.OperatorField.Duality
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 
 /-!
 # Duality of operator-valued martingale transforms on finite tests

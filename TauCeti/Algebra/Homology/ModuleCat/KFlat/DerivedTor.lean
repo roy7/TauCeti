@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.BalancedTor.Commutative
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.Basic
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Projective
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # `Tor` of modules and the derived tensor product

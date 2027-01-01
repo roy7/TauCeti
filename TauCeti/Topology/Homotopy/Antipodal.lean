@@ -8,8 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Group.BallSphere
 public import Mathlib.Topology.ContinuousMap.Algebra
 public import Mathlib.Topology.Homotopy.Basic
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Trigonometric
-public import TauCeti.Analysis.Normed.Module.Normalize
+import TauCeti.Analysis.InnerProductSpace.Sphere.Trigonometric
+import TauCeti.Analysis.Normed.Module.Normalize
+public import Mathlib.Analysis.Normed.Module.Normalize
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Maps into a sphere that are homotopic to their antipodes

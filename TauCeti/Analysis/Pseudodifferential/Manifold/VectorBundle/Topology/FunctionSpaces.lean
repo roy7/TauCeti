@@ -22,6 +22,8 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Wkp.BundleDistr
 import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Continuous
 import TauCeti.Topology.Algebra.Module.RealAdditive
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operator-norm continuity on the Bessel-potential, Besov, Hölder and `W^{k,p}` spaces

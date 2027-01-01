@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.FixedField
-public import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
 
 /-!
 # Point stabilizers of the Galois action on the roots

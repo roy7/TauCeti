@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.NumberTheory.ComplexMultiplication.PartnerExponents
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
 public import TauCeti.NumberTheory.NumberField.Quadratic.EmbeddingBound
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
 import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.Data.Nat.GCD
 import TauCeti.NumberTheory.LegendreSymbol.NegOne
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # The numbers attached to a prime in `ℚ(√-d)`

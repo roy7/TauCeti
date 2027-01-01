@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
 public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
-public import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.LinearAlgebra.FixedSubmodule
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.GroupTheory.Perm.Cycle.Factors
@@ -16,6 +16,9 @@ import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.GroupTheory.GroupAction.Closure
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+public import Mathlib.LinearAlgebra.FixedSubmodule
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Fixed vectors of coordinate permutations

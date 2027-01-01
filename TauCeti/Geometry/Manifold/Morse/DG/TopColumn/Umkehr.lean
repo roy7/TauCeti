@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.TopColumn.ShiftMap
-public import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.TopColumn.ShiftMap
+import TauCeti.Algebra.Ring.Int.Units
 public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The component at the maximum under the Umkehr map

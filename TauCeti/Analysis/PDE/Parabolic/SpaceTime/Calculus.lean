@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Basic
-public import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+public import Mathlib.Topology.ContinuousMap.Bounded.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Spatial derivative graphs on a parabolic slab

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.ScalarQuotient
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
-public import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
-public import TauCeti.RingTheory.DiscreteValuationRing.QuotientSelfDual
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
+import TauCeti.RingTheory.DiscreteValuationRing.QuotientSelfDual
+public import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+public import TauCeti.RingTheory.MatlisDuality.Basic
 
 /-!
 # Coherent homology with finite coefficients

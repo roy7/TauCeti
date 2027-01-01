@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.AlgebraicGeometry.Descent.Fpqc
-public import TauCeti.AlgebraicGeometry.Descent.QuasiAffine
-public import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
-public import TauCeti.AlgebraicGeometry.Sites.Big.Representability
-public import TauCeti.CategoryTheory.Adjunction.Representable
-public import TauCeti.CategoryTheory.EffectiveEpi.Representable
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.QuasiAffine
+import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.Sites.Big.Representability
+import TauCeti.CategoryTheory.Adjunction.Representable
+import TauCeti.CategoryTheory.EffectiveEpi.Representable
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.CategoryTheory.Sites.Over.Basic
+public import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Representability of fppf sheaves and of torsors under affine groups

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.RingTheory.Henselization.Quotient
+import TauCeti.RingTheory.Henselization.Quotient
 import TauCeti.RingTheory.AdicCompletion.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Etale.Weakly.Basic
 import TauCeti.RingTheory.Flat.Noetherian
 import TauCeti.RingTheory.Henselization.Henselian
 import TauCeti.RingTheory.Henselization.IndEtale
+public import TauCeti.RingTheory.Henselization.Algebra
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Noetherianity of the henselization of a pair

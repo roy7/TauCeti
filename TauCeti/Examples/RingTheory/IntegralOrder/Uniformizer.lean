@@ -9,6 +9,22 @@ public import TauCeti.RingTheory.IntegralOrder.LocalMaximality
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.IntegralClosure.Pi
 import Mathlib.Algebra.QuadraticAlgebra.Basic
+import TauCeti.RingTheory.IntegralOrder.Overorder
+import TauCeti.RepresentationTheory.GroupAlgebra.Average
+import TauCeti.Algebra.MonoidAlgebra.Trace
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
+public import TauCeti.RingTheory.IntegralOrder.Overorder
+public import TauCeti.RepresentationTheory.GroupAlgebra.Average
+public import TauCeti.Algebra.MonoidAlgebra.Trace
+public import TauCeti.Algebra.MonoidAlgebra.Basis
+public import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+public import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+public import TauCeti.Algebra.Module.Lattice
+public import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
 
 /-!
 # Split and nonreduced orders over a discrete valuation ring

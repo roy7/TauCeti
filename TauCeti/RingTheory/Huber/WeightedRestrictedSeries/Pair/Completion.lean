@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Basic
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Completed weighted Huber pairs

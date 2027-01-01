@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Stack.Immersion
 import Mathlib.RingTheory.Jacobson.Ring
 import Mathlib.RingTheory.Polynomial.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # The generic point of the affine line is a monomorphism and not an immersion

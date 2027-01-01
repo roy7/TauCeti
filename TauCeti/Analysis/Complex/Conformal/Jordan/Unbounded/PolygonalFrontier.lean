@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
+import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
 
 import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.Analysis.Normed.Field.Inversion
 import TauCeti.Topology.LocallyConnected
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Normed.Group.AddTorsor
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Inverted polygonal frontiers are locally connected

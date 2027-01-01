@@ -11,6 +11,7 @@ public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 
 /-!
 # The Friedrichs extension by form completion

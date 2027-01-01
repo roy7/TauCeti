@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.RankOne
+import TauCeti.Algebra.Lie.InvariantForm.RankOne
 public import TauCeti.RepresentationTheory.SU2.LieGroup
 import TauCeti.Geometry.Lie.Integration
+public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The rank-one homomorphisms `SU(2) → G` of the roots of a compact Lie group

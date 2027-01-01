@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedAtPrime.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
-public import TauCeti.RingTheory.CohenMacaulay.Basic
+import TauCeti.RingTheory.CohenMacaulay.Basic
 
 import TauCeti.RingTheory.CohenMacaulay.Flat
 import TauCeti.RingTheory.KrullDimension.Fiber
 import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.AdicCompletion.Noetherian
 
 /-!
 # The stalks of a formal spectrum and the completed localisations of its ring

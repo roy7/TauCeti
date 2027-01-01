@@ -10,9 +10,9 @@ public import Mathlib.Algebra.Homology.Single
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Noetherian
+import TauCeti.CategoryTheory.Preadditive.ModCat.Noetherian
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
+import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Basic
 
@@ -28,6 +28,7 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Colimits
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.DimensionShift
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.LongExact
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Swap
+public import Mathlib.CategoryTheory.Subobject.NoetherianObject
 
 /-!
 # Flat dimension of modules over a preadditive category

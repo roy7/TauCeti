@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Lifting.FiniteModel.Normalization
+import TauCeti.Analysis.Convex.Lifting.FiniteModel.Normalization
 public import TauCeti.Analysis.Convex.Lifting.FiniteModel.Separable
 public import Mathlib.Data.Fin.VecNotation
 import Mathlib.Algebra.BigOperators.Fin

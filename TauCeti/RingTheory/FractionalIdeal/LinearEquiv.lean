@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FractionalIdeal.Operations
-public import TauCeti.RingTheory.Ideal.Quotient.Semilocal
+import TauCeti.RingTheory.Ideal.Quotient.Semilocal
 import TauCeti.RingTheory.FractionalIdeal.CoprimeRepresentative
 import TauCeti.RingTheory.Ideal.LinearEquiv
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Linear isomorphisms between fractional ideals and the product identity

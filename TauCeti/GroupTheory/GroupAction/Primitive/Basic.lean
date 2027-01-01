@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Primitive
-public import TauCeti.GroupTheory.GroupAction.FixingSubgroup
+import TauCeti.GroupTheory.GroupAction.FixingSubgroup
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
 import TauCeti.Algebra.Group.Action.Faithful
 import TauCeti.Algebra.Group.Subgroup.Map

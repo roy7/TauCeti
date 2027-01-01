@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.ModularForms.DedekindEta.Scaled.Kronecker
 import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.EtaQuotient
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.OneVariable
+import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
 
 /-!
 # The theta multiplier on `Γ₀(4)`

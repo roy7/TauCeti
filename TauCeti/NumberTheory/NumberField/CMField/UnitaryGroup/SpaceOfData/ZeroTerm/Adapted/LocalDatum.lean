@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.NamedVacuum
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.NamedVacuum
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
-public import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.Topology.LocallyConstant.CompactSupport
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.Probability.HasLaw
 import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.Analysis.Complex.Circle.BigOperators
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.MixedModel
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.NamedData
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Slices of local data at an adapted point

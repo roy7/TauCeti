@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Group.Convolution.Translation
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
 import TauCeti.Statistics.Bayes.LinearGaussian.Posterior
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The evidence of a linear Gaussian inverse problem

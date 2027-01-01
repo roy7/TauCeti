@@ -14,7 +14,7 @@ public import Mathlib.Data.Set.Card
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.RingTheory.KrullDimension.Basic
 import Mathlib.Algebra.Field.ZMod
-import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Roots
 import TauCeti.Algebra.MvPolynomial.Polynomial
 import TauCeti.Data.ZMod.IntCast
 import TauCeti.RingTheory.Jacobson.DimensionLEOne
@@ -22,6 +22,9 @@ import TauCeti.RingTheory.KrullDimension.GenericFiber
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.Localization.Integral
 import TauCeti.RingTheory.NoetherNormalization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity
 
 /-!
 # Points of an affine scheme over `ℤ` modulo large primes

@@ -11,6 +11,7 @@ import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.Lp.Translation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Strong continuity of the Schrödinger representation on `Lᵖ`

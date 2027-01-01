@@ -16,6 +16,7 @@ import TauCeti.Topology.Homeomorph.CompactQuotient
 import TauCeti.Topology.Homeomorph.Extend
 import TauCeti.Topology.Homeomorph.Shrink
 import TauCeti.Topology.MetricSpace.NestedCollapse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cellular sets and their collapse

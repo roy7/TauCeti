@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Sublevel
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Cell
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Examples: the homology of the sphere from the cells of the height function

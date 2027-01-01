@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Order.Group.Defs
 public import Mathlib.Algebra.Order.Monoid.Unbundled.Basic
 public import Mathlib.Algebra.Order.Monoid.Unbundled.Units
-public import TauCeti.Data.Finsupp.Prod
+import TauCeti.Data.Finsupp.Prod
+public import Mathlib.Data.Finsupp.Basic
 
 /-!
 # Margins of arrays with rows symmetric about the diagonal

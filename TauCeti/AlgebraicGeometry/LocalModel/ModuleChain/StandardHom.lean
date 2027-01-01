@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.IntegralOrder.Uniformizer
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Generators
 import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Periodicity
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphisms out of the standard chain and extension of scalars

@@ -13,6 +13,7 @@ import TauCeti.Data.Finsupp.Multiset
 import TauCeti.Data.Sym.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Projective
 import TauCeti.Logic.Function.Basic
+import TauCeti.RingTheory.DividedPowerAlgebra.Representability
 
 /-!
 # Homogeneous divided powers and symmetric tensors

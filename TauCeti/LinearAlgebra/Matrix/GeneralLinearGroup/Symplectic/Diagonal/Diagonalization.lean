@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Diagonal.Basic
-public import TauCeti.LinearAlgebra.Matrix.RationalEigenspace
+import TauCeti.LinearAlgebra.Matrix.RationalEigenspace
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.RepresentationTheory.ClassicalGroups.Symplectic
 

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Torsor
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Torsor
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Pi
 import TauCeti.RingTheory.Etale.Torsor.Splitting
 import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.FiniteAlgebra
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.LyingOver
+public import TauCeti.RingTheory.Huber.ModuleTopology.Pair
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Finite étale morphisms of Huber pairs are open on adic spectra

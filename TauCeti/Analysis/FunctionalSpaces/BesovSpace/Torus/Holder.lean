@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus
-public import TauCeti.Analysis.Holder.Zygmund.Basic
+import TauCeti.Analysis.Holder.Zygmund.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Fourier.Torus.Transference
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Continuous
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # The periodic Hölder–Zygmund spaces of non-integer order are the Hölder spaces

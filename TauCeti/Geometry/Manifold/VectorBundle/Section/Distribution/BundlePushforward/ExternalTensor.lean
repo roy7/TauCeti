@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ExternalTensor
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.BruhatTits.LatticeClass.Degree
 public import Mathlib.Combinatorics.SimpleGraph.Clique
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # The link of a lattice class

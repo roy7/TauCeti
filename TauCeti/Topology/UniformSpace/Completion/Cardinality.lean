@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Separation.Cardinality
-public import TauCeti.Topology.Sequences.Small
-public import TauCeti.Topology.UniformSpace.Completion.Basic
+import TauCeti.Topology.Separation.Cardinality
+import TauCeti.Topology.Sequences.Small
+import TauCeti.Topology.UniformSpace.Completion.Basic
+public import Mathlib.Topology.UniformSpace.Completion
+public import Mathlib.SetTheory.Cardinal.Order
 
 /-!
 # The cardinality of a completion

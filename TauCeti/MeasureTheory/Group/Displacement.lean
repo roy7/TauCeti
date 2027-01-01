@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Prod.Pairs
-public import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.MeasureTheory.Measure.Prod.Pairs
+import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-!
 # Pairs of orbit parameters with bounded relative displacement

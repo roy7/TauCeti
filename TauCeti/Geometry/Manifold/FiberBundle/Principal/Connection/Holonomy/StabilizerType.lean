@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.OrbitType
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge
 import TauCeti.GroupTheory.GroupAction.ConjAct.HomCentralizer
+public import TauCeti.Algebra.Group.Subgroup.Conjugates
 
 /-!
 # Stabilizer types on the moduli space of flat connections

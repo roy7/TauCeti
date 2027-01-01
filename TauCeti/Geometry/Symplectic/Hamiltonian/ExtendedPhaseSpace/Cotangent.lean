@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ModelSpace
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Prod
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ModelSpace
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Prod
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ExtendedPhaseSpace.Manifold
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The extended phase space as the cotangent bundle of `Q × ℝ`

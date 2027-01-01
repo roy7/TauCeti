@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
 
 import TauCeti.RingTheory.Huber.LocalizationTopology.BaseChange
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PresentationIndependence
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
 
 /-!
 # Base change of completed rational localisations along a ring homomorphism

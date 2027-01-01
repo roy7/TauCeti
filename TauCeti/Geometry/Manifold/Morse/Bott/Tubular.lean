@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.NormalExp
-public import TauCeti.Geometry.Manifold.Morse.Bott.VectorBundle
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalExp
+import TauCeti.Geometry.Manifold.Morse.Bott.VectorBundle
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Riemannian
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 
 /-!
 # The Morse–Bott lemma on the normal bundle

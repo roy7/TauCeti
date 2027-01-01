@@ -8,10 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.Morphisms.PAlteration
 public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Support
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.Topology.Sober
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Universal resolvability

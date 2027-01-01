@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.Huber.WeightedEval.UniversalProperty
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
-public import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
 
 /-!
 # The universal property of the completed algebra of `A⟨X⟩_T`

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.InvariantVectorField.RightTranslationDeriv
 public import TauCeti.RepresentationTheory.Coinduced.ContMDiff
-public import TauCeti.RepresentationTheory.GFinite
+import TauCeti.RepresentationTheory.GFinite
 public import TauCeti.RepresentationTheory.Character.Twist
 import TauCeti.RepresentationTheory.FunLeft
 

@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Fredholm.LevelSet.GlobalParametric
 public import TauCeti.Analysis.Fredholm.LevelSet.Parametric
 
 import Mathlib.Topology.Baire.CompleteMetrizable
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.LocallyConvex.HahnBanach
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Checks for universal zero sets and the parameter projection

@@ -21,6 +21,7 @@ import TauCeti.NumberTheory.Padics.BilinearForm.Unimodular
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.Order.Interval.Finset.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Compartment normalization for dyadic Jordan splittings

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.CellSeminorm
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.CellSeminorm
 public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.NumericalAnalysis.FiniteElement.CellwiseEnergy
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Seminorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothing cell averages by piecewise affine functions

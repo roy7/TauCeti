@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.PowerSubSelf
-public import TauCeti.FieldTheory.RatFunc.Valuation
+import TauCeti.RingTheory.LaurentSeries.PowerSubSelf
+import TauCeti.FieldTheory.RatFunc.Valuation
 public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # An Artin–Schreier class over an imperfect residue field

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.Configurations.Velocity
-public import TauCeti.Dynamics.HardSphere.Scattering
+import TauCeti.Dynamics.HardSphere.Scattering
 public import TauCeti.Examples.Dynamics.HardSphere.Contact.Scatter
 public import TauCeti.Examples.Dynamics.HardSphere.Contact.Basic
 

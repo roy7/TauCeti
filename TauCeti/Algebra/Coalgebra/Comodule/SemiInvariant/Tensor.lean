@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
 public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Functional
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # Semi-invariants of a tensor product of comodules

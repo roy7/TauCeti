@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Quasiregular.Dilatation.Basic
-public import TauCeti.Geometry.Manifold.Quasiregular.Euclidean
+import TauCeti.Geometry.Manifold.Quasiregular.Euclidean
 public import TauCeti.Geometry.Manifold.Quasiregular.InnerDistortion
 import TauCeti.Geometry.Manifold.Measure.EuclideanOpens
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.MinimalStretch
 import TauCeti.Geometry.Manifold.Sobolev.Map.Euclidean
+public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 
 /-!
 # The distortions of a map of a Euclidean domain are its dilatations

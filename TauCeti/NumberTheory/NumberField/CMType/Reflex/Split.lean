@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Order
 public import TauCeti.NumberTheory.NumberField.Global.Orders.IntAddMulOrder
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Split selected factors and nonmaximal reflex orders

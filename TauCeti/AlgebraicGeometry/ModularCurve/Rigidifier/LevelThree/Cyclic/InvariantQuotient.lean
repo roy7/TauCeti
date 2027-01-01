@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Action
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Geometry
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Geometry
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The quotient of the marked level-three parameter scheme

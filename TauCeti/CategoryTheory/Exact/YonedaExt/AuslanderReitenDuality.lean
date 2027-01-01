@@ -8,6 +8,16 @@ module
 public import TauCeti.CategoryTheory.Exact.YonedaExt.DualizingForm
 import TauCeti.CategoryTheory.Functor.LocalEnd
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Uniqueness
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.CategoryTheory.Endomorphism
+import Mathlib.RingTheory.LocalRing.RingHom.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Auslander–Reiten duality for exact categories

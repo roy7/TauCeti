@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.GroupTheory.IndexNSmul
 public import TauCeti.Geometry.Symplectic.JHolomorphic.SignCharacter.Basic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
-public import TauCeti.GroupTheory.Index.DomRestrict
+import TauCeti.GroupTheory.Index.DomRestrict
 public import TauCeti.LinearAlgebra.FreeModule.Int
 public import TauCeti.LinearAlgebra.FreeModule.PID
 import TauCeti.Algebra.CharP.Two

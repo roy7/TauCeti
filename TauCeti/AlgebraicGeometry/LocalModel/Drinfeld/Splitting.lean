@@ -11,7 +11,12 @@ public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Basic
 import Mathlib.LinearAlgebra.Matrix.Unique
 import TauCeti.AlgebraicGeometry.LocalModel.Naive.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.LiftEquiv
-import TauCeti.RingTheory.Grassmannian.Isotypic
+public import TauCeti.RingTheory.Grassmannian.Isotypic
+import TauCeti.LinearAlgebra.Determinant.Projective.MatrixAlgebra
+import TauCeti.RingTheory.Etale.Torsor.GaloisMap
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Drinfeld local model splits into the Iwahori local model of `GL_n`

@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.TangentCone.Basic
 import TauCeti.Dynamics.Flow.Diffeomorph
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.TangentCone.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transversality of the unstable and stable sets of a flow

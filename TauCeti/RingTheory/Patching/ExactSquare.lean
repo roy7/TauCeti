@@ -7,9 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import Mathlib.RingTheory.Flat.Equalizer
-public import TauCeti.Algebra.Module.LocalizedModule.Kernel
-public import TauCeti.RingTheory.Localization.Away.MayerVietoris
+import TauCeti.Algebra.Module.LocalizedModule.Kernel
+import TauCeti.RingTheory.Localization.Away.MayerVietoris
 import Mathlib.RingTheory.Localization.BaseChange
+public import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Exact squares of commutative rings

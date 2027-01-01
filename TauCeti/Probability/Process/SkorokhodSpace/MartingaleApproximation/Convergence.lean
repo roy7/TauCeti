@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Topology.Compactification.OnePoint.Basic
 public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
-public import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation
+import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation
 public import TauCeti.Topology.ContinuousMap.CompactConvergence.Dense
 import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Map.Law
@@ -16,6 +16,8 @@ import TauCeti.Probability.Process.SkorokhodSpace.Map.OnePoint
 import TauCeti.Probability.Process.SkorokhodSpace.Map.Tight
 import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import TauCeti.Topology.ContinuousMap.CompactConvergence.StoneWeierstrass
+public import TauCeti.Probability.Process.MartingaleApproximation
+public import TauCeti.Probability.Process.SkorokhodSpace.Map.Basic
 
 /-!
 # Tightness and convergence of paths through martingale approximations

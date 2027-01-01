@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
 import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Decimal checks for the standard Gaussian density and tails

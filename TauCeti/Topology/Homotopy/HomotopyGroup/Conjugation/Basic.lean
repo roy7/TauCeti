@@ -18,6 +18,8 @@ import TauCeti.Topology.Path.Map
 import TauCeti.Topology.Path.Segment
 import TauCeti.Topology.PathSpace.Loop
 import TauCeti.Topology.PathSpace.Prepend
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Conjugating loops by a path

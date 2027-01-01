@@ -11,6 +11,8 @@ public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Symmetrizer
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The quantum Weyl dimension

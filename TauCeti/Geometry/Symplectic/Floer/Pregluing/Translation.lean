@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
 import TauCeti.Analysis.Fredholm.Parametric
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.Sobolev.Strip.Glued.GluingMap
 
 /-!
 # The kernel along a pre-glued index-one Floer trajectory

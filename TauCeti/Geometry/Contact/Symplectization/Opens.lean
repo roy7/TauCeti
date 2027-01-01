@@ -11,6 +11,7 @@ import TauCeti.Geometry.Contact.Symplectization.Contactomorphism
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Opens
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Symplectizations over open subsets and lifts of local contactomorphisms

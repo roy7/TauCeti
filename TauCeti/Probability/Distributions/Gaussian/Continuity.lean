@@ -11,6 +11,7 @@ public import Mathlib.MeasureTheory.Group.Convolution
 import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak continuity of Gaussian laws

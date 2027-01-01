@@ -20,6 +20,8 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Chevalley
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Specialization
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Triangular
 import TauCeti.RingTheory.IntegralOrder.LeftOrder
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # The divided powers of a simple generator are independent in every specialization

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.NormForm
-public import TauCeti.Algebra.Quaternion.ComplexMatrix
+import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.ComplexMatrix
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Quaternion
 public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 public import Mathlib.Analysis.Quaternion
@@ -15,6 +15,10 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Unit Hamilton quaternions, spheres and SU(2)

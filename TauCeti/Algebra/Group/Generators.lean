@@ -5,11 +5,12 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.Module.SpanRank
 public import Mathlib.LinearAlgebra.Pi
 import Mathlib.Data.Nat.ChineseRemainder
 import Mathlib.GroupTheory.OrderOfElement
 import TauCeti.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Module.SpanRank
 
 /-!
 # Generators of products of groups of coprime orders

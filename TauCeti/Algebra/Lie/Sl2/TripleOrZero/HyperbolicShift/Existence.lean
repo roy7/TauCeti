@@ -13,6 +13,8 @@ import TauCeti.Algebra.Lie.Sl2.TripleOrZero.PrimitivePair
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Flip
 import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Existence of hyperbolic shifts in orthogonal and symplectic Lie algebras

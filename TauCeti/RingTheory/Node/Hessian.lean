@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Kaehler.Hypersurface
+import TauCeti.RingTheory.Kaehler.Hypersurface
 public import TauCeti.RingTheory.LocalRing.Hessian
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.Unramified.Basic
+import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # The quadratic part of a hypersurface at a node

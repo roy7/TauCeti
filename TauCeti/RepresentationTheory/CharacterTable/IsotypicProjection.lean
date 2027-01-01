@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
-public import TauCeti.RepresentationTheory.CharacterTable.Values
-public import TauCeti.RepresentationTheory.Unitary
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.Unitary
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.RingTheory.SimpleModule.Isotypic
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Irreducible
 import Mathlib.RepresentationTheory.Maschke
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The primitive central idempotents act as the isotypic projections

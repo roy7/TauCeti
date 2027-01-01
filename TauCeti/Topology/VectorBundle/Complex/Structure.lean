@@ -8,15 +8,17 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Ring.Units
 public import Mathlib.Topology.VectorBundle.Hom
-public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
-public import TauCeti.Geometry.Symplectic.Finrank
+import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
+import TauCeti.Geometry.Symplectic.Finrank
 public import TauCeti.Geometry.Symplectic.Transport
-public import TauCeti.LinearAlgebra.Complex.Module
-public import TauCeti.Topology.VectorBundle.Hom
-public import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.RestrictScalars
 
-import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
-import TauCeti.Topology.VectorBundle.Section.Basic
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Section.Basic
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex vector bundles from fibrewise complex structures

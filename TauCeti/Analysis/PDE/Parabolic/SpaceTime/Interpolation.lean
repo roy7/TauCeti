@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
+import TauCeti.Analysis.Holder.Interpolation
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Absorption of lower-order parabolic Hölder seminorms

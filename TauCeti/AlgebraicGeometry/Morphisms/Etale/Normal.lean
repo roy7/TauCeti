@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
-public import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
-public import TauCeti.RingTheory.Etale.Normal
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import TauCeti.RingTheory.Etale.Normal
+import TauCeti.RingTheory.Flat.IntegrallyClosed
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Normal local rings under étale morphisms

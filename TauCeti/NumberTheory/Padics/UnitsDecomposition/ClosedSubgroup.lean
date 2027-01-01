@@ -11,6 +11,9 @@ public import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Closed subgroups of the p-adic units

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Morrey
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Morrey
 import TauCeti.Analysis.Sobolev.Wkp.HolderRepresentative
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hölder derivatives up to the boundary

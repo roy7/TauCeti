@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
-public import TauCeti.RingTheory.PowerSeries.Restricted.Taylor
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Restricted.Taylor
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import Mathlib.RingTheory.PowerSeries.Inverse
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Multiplicities of zeros of restricted power series

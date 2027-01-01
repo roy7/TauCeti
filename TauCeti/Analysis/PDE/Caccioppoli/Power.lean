@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Caccioppoli.Basic
-public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import TauCeti.Analysis.PDE.Caccioppoli.Basic
+import TauCeti.Analysis.Sobolev.W1p.ChainRule
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Caccioppoli inequality for powers of a positive supersolution

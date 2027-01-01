@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
+import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.RepresentationRing.Restriction
 import TauCeti.CategoryTheory.Action.Subsingleton

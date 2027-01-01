@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Tangent.Differential
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Coefficient maps along differentials of Lie group homomorphisms

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Uniqueness
+import TauCeti.Dynamics.HyperbolicSet.Uniqueness
+public import TauCeti.Dynamics.HyperbolicSet.Basic
 
 /-!
 # Finite unions of hyperbolic sets

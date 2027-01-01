@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.SelfDualHaar
 
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.MeasureTheory.Group.FundamentalDomain
 import TauCeti.MeasureTheory.Measure.Haar.Unique
 import TauCeti.NumberTheory.NumberField.Countable
+public import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The self-dual measure on an adelic vector space

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Elementary.WeightEnumerator
+import TauCeti.InformationTheory.Coding.Elementary.WeightEnumerator
+public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+public import TauCeti.InformationTheory.Coding.Elementary.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # MacWilliams checks for the repetition and single-parity-check codes

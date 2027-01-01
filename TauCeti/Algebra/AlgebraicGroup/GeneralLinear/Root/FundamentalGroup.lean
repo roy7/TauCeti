@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
 public import TauCeti.LinearAlgebra.RootSystem.HodgeInvariants
+import TauCeti.RepresentationTheory.Coinvariants
 
 /-!
 # The fundamental group of split `GL_n`

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.StageCovers
+import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.StageCovers
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.Presentation
-public import TauCeti.AlgebraicGeometry.Sites.Etale.LimitCover
+import TauCeti.AlgebraicGeometry.Sites.Etale.LimitCover
 
 import TauCeti.CategoryTheory.Sites.Grothendieck
 import TauCeti.CategoryTheory.Sites.Sieves.Basic
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.SourceTopology
+import Mathlib.AlgebraicGeometry.QuasiAffine
 
 /-!
 # Refinements of limit covers by affine étale stage covers

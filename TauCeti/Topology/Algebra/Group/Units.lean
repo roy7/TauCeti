@@ -9,7 +9,7 @@ public import Mathlib.Topology.Algebra.GroupWithZero
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Connected.PathConnected
 public import Mathlib.Topology.MetricSpace.Polish
-public import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.Algebra.Group.Submonoid.Units
 
 /-!
 # Separation, neighbourhoods, σ-compactness, countability and connectedness in a group of units

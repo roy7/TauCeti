@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
-public import TauCeti.RingTheory.LocalProperties.Fiber.Homology
+import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
+import TauCeti.RingTheory.LocalProperties.Fiber.Homology
 
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.Algebra.Module.Projective.Schanuel
 import TauCeti.Algebra.Module.Submodule.Finite
+public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # Homology of a complex of modules vanishing on every fibre

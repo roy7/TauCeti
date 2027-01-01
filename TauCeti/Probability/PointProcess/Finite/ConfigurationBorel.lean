@@ -6,10 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.PointProcess.Finite.Poisson.ConfigLaw
-public import TauCeti.MeasureTheory.Constructions.Polish.Basic
+import TauCeti.MeasureTheory.Constructions.Polish.Basic
 public import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
 public import Mathlib.Data.Finset.Sort
 import TauCeti.MeasureTheory.MeasurableSpace.StrictMono
+import TauCeti.MeasureTheory.MeasurableSpace.Sigma
 
 /-!
 # Standard Borel structure on finite configurations

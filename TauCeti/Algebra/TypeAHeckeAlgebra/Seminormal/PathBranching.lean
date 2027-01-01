@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 public import TauCeti.Combinatorics.Young.StandardTableau.Order
 import TauCeti.Combinatorics.Young.StandardTableau.Separation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Branching of the joint Jucys–Murphy projectors

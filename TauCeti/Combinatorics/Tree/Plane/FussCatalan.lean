@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Enumerative.Catalan.FussCatalan
 public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 
 import TauCeti.Combinatorics.Tree.Plane.Enumeration
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Fuss–Catalan numbers count `s`-ary plane trees

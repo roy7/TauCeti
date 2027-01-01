@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.OnePoint
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.OnePoint
 public import TauCeti.MeasureTheory.VectorMeasure.ZeroAtInfty
 import TauCeti.Analysis.Normed.Operator.Extend
 import TauCeti.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.VectorMeasure.SetIntegral
+import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 
 /-!
 # Riesz representation for functions vanishing at infinity

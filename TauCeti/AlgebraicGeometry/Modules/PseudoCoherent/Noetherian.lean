@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
+public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Basic
 
 /-!
 # Pseudo-coherent sheaves on locally Noetherian schemes

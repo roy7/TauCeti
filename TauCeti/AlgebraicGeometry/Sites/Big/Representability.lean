@@ -8,11 +8,12 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Basic
 public import Mathlib.AlgebraicGeometry.RelativeGluing
 public import Mathlib.AlgebraicGeometry.Sites.BigZariski
-public import TauCeti.AlgebraicGeometry.Cover.Directed
-public import TauCeti.CategoryTheory.Adjunction.Representable
+import TauCeti.AlgebraicGeometry.Cover.Directed
+import TauCeti.CategoryTheory.Adjunction.Representable
 public import TauCeti.CategoryTheory.Comma.Over
-public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.Over.Basic
 import TauCeti.AlgebraicGeometry.Gluing.Relative
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Representability on the big Zariski site is local on the base

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FixedSubgroup.MatrixCoordinates
+import TauCeti.GroupTheory.FixedSubgroup.MatrixCoordinates
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Finiteness of the Lie-type groups on the classification list

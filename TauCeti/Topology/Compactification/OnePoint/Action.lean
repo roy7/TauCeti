@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Group.Action.Option
 public import Mathlib.GroupTheory.GroupAction.SubMulAction.OfStabilizer
 public import Mathlib.Topology.Algebra.ConstMulAction
-public import TauCeti.Topology.Compactification.OnePoint.ComplSingleton
+import TauCeti.Topology.Compactification.OnePoint.ComplSingleton
 import TauCeti.Topology.Compactification.OnePoint.Map
+public import Mathlib.Topology.Compactification.OnePoint.Basic
 
 /-!
 # Actions on one-point compactifications

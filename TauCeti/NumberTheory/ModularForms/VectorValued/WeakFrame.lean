@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.VectorValued.Slash
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.QExpansion
 import TauCeti.Geometry.Manifold.MFDeriv.Det
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Weak frames at a prescribed weight

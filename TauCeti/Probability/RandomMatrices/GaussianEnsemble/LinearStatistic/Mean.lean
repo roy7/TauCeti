@@ -15,6 +15,7 @@ import TauCeti.Probability.Distributions.Gaussian.Pi
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.Basic
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.WignerCoupling
 import TauCeti.Probability.RandomMatrix.SpectralMoment.Expected
+import Mathlib.Combinatorics.Enumerative.DyckWord
 
 /-!
 # The mean of a polynomial linear statistic of a Gaussian ensemble

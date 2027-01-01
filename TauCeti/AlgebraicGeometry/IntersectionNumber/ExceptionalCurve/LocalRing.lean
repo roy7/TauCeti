@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Thickening
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Thickening
 
 import TauCeti.RingTheory.LocalRing.HilbertSamuel
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+import TauCeti.RingTheory.Length
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local ring regularity from exceptional thickenings

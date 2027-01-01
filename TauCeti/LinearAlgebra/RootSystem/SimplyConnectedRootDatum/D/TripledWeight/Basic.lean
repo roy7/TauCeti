@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.SpinWeight
 import TauCeti.Data.List.Involutive
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The tripled minuscule weight table of type D4

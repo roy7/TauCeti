@@ -24,6 +24,7 @@ import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.Algebra.MvPolynomial.Units
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Scaling the variables of a homogeneous polynomial

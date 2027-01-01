@@ -11,6 +11,7 @@ import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.Algebra.Colimit.Ring.Basic
 import TauCeti.RingTheory.IntegralClosure.DirectLimit
 import TauCeti.RingTheory.Localization.Normal
+import TauCeti.Algebra.Colimit.CommonStage
 
 /-!
 # Directed colimits of normal rings

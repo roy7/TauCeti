@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Instances.Cylinder
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 
 /-!
 # Reconstructing a separating neck by connected sum

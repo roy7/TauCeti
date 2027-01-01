@@ -5,13 +5,15 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
 public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 public import Mathlib.NumberTheory.LSeries.RiemannZeta
 
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.Analysis.Calculus.LogDeriv.Symmetry
 import TauCeti.NumberTheory.LSeries.RiemannZeta.EvenValues
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 
 /-!
 # Uncompleted forms of the zeta functional equation

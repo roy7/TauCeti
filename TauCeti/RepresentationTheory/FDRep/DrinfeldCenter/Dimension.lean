@@ -9,11 +9,18 @@ public import TauCeti.CategoryTheory.Monoidal.Center.Abelian
 public import TauCeti.CategoryTheory.Monoidal.Center.Pivotal
 public import TauCeti.CategoryTheory.Monoidal.Center.Simple
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
-public import TauCeti.RepresentationTheory.FDRep.FrobeniusPerron
-public import TauCeti.RepresentationTheory.FDRep.Pivotal
+import TauCeti.RepresentationTheory.FDRep.FrobeniusPerron
+import TauCeti.RepresentationTheory.FDRep.Pivotal
 import TauCeti.CategoryTheory.Monoidal.Center.FrobeniusPerron
 import TauCeti.RepresentationTheory.FDRep.GlobalDimension
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RepresentationTheory.FDRep.Unit
+import TauCeti.CategoryTheory.Monoidal.Center.Semisimple
+public import TauCeti.CategoryTheory.Semisimple.FrobeniusPerron
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Drinfeld centre of the representations of a finite group is finite semisimple

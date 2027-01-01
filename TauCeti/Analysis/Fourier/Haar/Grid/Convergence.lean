@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Dilation
+import TauCeti.Analysis.Fourier.Haar.Grid.Dilation
 import TauCeti.Analysis.Fourier.Haar.Grid.Maximal
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
@@ -13,6 +13,14 @@ import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.Lp.AverageProduct
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.Analysis.Fourier.Haar.Grid.Pointwise
+public import TauCeti.Analysis.Fourier.Haar.Grid.Average
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Convergence of dilation-grid averages of Haar shifts

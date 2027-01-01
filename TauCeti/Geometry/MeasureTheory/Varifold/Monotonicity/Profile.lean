@@ -9,6 +9,8 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
 import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Measure
 import TauCeti.Geometry.MeasureTheory.Varifold.Monotonicity.Basic
 import TauCeti.MeasureTheory.Integral.Radial.Comparison
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Monotonicity of the mass ratio of a varifold for a smooth profile

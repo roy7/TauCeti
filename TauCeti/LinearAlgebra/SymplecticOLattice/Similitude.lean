@@ -14,6 +14,7 @@ import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.Group.Subgroup.Prod
 import TauCeti.Algebra.Group.Submonoid.Units
 import TauCeti.LinearAlgebra.BilinearForm.Similitude.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Order-linear symplectic similitudes

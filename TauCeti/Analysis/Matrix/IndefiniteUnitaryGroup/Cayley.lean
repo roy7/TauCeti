@@ -7,14 +7,19 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
-public import TauCeti.Analysis.Normed.Algebra.CayleyChart
-public import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Cayley
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Normed.Algebra.CayleyChart
+import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Cayley
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.RingTheory.Complex
 import TauCeti.LinearAlgebra.Complex.Module
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+public import TauCeti.Algebra.Ring.CayleyChart
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-!
 # Cayley coordinates on a complex unitary group and their logarithmic Jacobian

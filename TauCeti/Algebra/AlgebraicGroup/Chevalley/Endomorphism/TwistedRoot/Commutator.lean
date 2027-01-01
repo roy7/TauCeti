@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.TwistedRoot.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coroot
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
 import TauCeti.Algebra.Group.Hom.TwistedNorm.Commute
 import TauCeti.GroupTheory.Perm.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Subsystem
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Twisted root groups consist of commutators with fixed torus elements

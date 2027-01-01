@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Code
+import TauCeti.Computability.SingleOracle.Code
 public import TauCeti.SecondOrderArithmetic.OmegaModels.Tree
 import Mathlib.Data.Set.BoolIndicator
 import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # 2-valued diagonally non-computable functions

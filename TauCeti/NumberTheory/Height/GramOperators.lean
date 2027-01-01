@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Gram.ChainRatio
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Compression
+import TauCeti.Analysis.InnerProductSpace.Gram.ChainRatio
+import TauCeti.Analysis.InnerProductSpace.NormDet.Compression
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
+public import TauCeti.Analysis.InnerProductSpace.Compression
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Heights of Gram determinant ratios

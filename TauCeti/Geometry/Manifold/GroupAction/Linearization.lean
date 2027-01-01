@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.GermKernel
+import TauCeti.Geometry.Manifold.GroupAction.GermKernel
 public import Mathlib.Geometry.Manifold.Algebra.SMul
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 import TauCeti.Geometry.Manifold.ContMDiff.InverseFunctionTheorem
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Analysis.Calculus.BochnerLinearization
+public import TauCeti.RepresentationTheory.InvariantForm.InnerProduct
+public import TauCeti.Topology.Algebra.GroupAction.GermKernel
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import Mathlib.RepresentationTheory.Continuous.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth finite-group linearization

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SampleSecondMoment
+import TauCeti.Analysis.Matrix.SampleSecondMoment
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum

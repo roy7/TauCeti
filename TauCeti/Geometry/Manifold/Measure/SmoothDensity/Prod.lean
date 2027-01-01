@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
 import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Products of measures with smooth positive densities

@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Lifting
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Lifting
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.CoefficientMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.InflationRestriction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Invariants descended along lifts to refinements

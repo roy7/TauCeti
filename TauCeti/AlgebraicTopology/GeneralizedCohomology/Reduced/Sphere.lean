@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.GeneralizedCohomology.Reduced.CohomologyTheory
 public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat.Sphere
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The reduced cohomology of spheres

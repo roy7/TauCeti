@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ArchimedeanCoordinates
 import TauCeti.LinearAlgebra.Matrix.Vec
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Maps between two hermitian spaces with an adelic frame acting on vectors

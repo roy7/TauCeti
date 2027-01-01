@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Shriek.Lefschetz
 public import TauCeti.Geometry.Manifold.Morse.Deformation.Collar
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.ContinuousMap.CodRestrict
 
 /-!
 # Shriek maps of regular sublevels

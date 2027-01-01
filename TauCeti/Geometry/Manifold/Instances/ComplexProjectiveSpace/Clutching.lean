@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of complex projective space on a line

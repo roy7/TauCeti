@@ -19,6 +19,7 @@ import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.Order.FiniteFamily
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Spectral integration on self-adjoint matrices

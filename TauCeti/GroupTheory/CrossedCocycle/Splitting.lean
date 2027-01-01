@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Group.Action.TransferInstance
 public import Mathlib.Algebra.Group.Subgroup.Ker
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
-public import TauCeti.GroupTheory.GroupExtension.Splitting
+import TauCeti.GroupTheory.GroupExtension.Splitting
 public import Mathlib.GroupTheory.GroupExtension.Basic
 public import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.GroupTheory.GroupExtension.Basic
 
 /-!
 # Crossed cocycles and sections of semidirect products

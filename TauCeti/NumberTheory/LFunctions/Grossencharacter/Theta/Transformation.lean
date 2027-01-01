@@ -8,8 +8,9 @@ module
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.GaussSum
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Theta
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.TraceDual
-public import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The theta transformation of Hecke's twisted theta series

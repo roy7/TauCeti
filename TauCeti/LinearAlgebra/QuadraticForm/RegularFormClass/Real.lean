@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsRealClosed.Real
-public import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.FieldTheory.SquareClassGroup.Real
 public import TauCeti.LinearAlgebra.QuadraticForm.Real
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Signature
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
 
 /-!
 # The discriminant of a regular real quadratic form

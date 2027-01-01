@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Pompeiu.Holder.Beurling
-public import TauCeti.Analysis.Holder.Localization
+import TauCeti.Analysis.Holder.Localization
 public import TauCeti.Analysis.Holder.Product
 public import Mathlib.Topology.MetricSpace.Lipschitz
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Complex.Pompeiu.Pointwise
 import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Gain
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Beltrami equation with small `C^{k,α}` coefficient

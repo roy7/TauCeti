@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HopfAlgebra
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HopfAlgebra
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PsumScale.Basic
 import TauCeti.Algebra.HopfAlgebra.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Scaling the power sums is a morphism of Hopf algebras

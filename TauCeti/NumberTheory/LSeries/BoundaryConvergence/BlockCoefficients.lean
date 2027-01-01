@@ -11,6 +11,8 @@ import TauCeti.Analysis.LaplaceTransform.UniformStep
 import TauCeti.Analysis.SpecialFunctions.Log.Base
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.FloorStep
 import TauCeti.NumberTheory.LSeries.BoundaryConvergence.LaplaceBridge
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Block-constant Dirichlet series and uniform step transforms

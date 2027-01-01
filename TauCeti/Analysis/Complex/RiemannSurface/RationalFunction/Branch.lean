@@ -7,10 +7,15 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Wronskian
 public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Place
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Place
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.FieldTheory.RatFunc.NumDenom
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
+public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
+public import Mathlib.FieldTheory.RatFunc.Degree
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Ramification of a rational map of the Riemann sphere

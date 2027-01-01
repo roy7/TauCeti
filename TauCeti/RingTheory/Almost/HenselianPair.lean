@@ -9,6 +9,11 @@ public import Mathlib.RingTheory.Henselian
 public import TauCeti.RingTheory.Almost.Ideal
 import TauCeti.RingTheory.Almost.Finiteness.Nakayama
 import TauCeti.RingTheory.Henselian.Newton
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.LinearCombination
+import Mathlib.RingTheory.Finiteness.Ideal
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Tight henselian pairs of almost algebras

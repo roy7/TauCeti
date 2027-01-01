@@ -12,8 +12,8 @@ public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 public import Mathlib.Topology.Instances.AddCircle.Real
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Algebra.Module.ZLattice.Basic
-public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
-public import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Topology.Algebra.Module.Quotient
 public import TauCeti.Topology.Algebra.Module.Submodule
 import TauCeti.LinearAlgebra.FreeModule.ModN
 

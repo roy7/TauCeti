@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Cohomology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Cohomology
+public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Projective
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
 
 /-!
 # Cohomological dimension at most one is projectivity

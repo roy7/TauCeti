@@ -7,8 +7,11 @@ module
 
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import Mathlib.RingTheory.Localization.BaseChange
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
+import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
 import TauCeti.RingTheory.Localization.TensorProduct
+public import TauCeti.AlgebraicGeometry.CartierDivisor.ClassGroup
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # `K`-Cartier divisors and `ℚ`-Cartier Weil divisors

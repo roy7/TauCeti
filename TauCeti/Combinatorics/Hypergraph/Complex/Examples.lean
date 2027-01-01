@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Hypergraph.Complex.Counting
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
+public import Mathlib.Data.Finset.Powerset
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Finite-complex bridge examples

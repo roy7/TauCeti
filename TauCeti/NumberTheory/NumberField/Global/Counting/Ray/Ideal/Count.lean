@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Counting.Ray.Ideal.Set
-public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Orbit
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Orbit
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
 
 /-!
 # Counting ideals of trivial ray class by points of the ray fundamental domain

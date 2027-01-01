@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.PowerSeries.EvalAt
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Evaluating quotients by a geometric denominator `1 - B`

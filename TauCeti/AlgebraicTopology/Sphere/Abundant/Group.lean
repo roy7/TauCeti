@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Aspherical
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Aspherical
 public import TauCeti.AlgebraicTopology.Sphere.Abundant.Basic
-public import TauCeti.Topology.MappingSpace.Group
-public import TauCeti.Topology.MappingSpace.Sphere.Basic
+import TauCeti.Topology.MappingSpace.Group
+import TauCeti.Topology.MappingSpace.Sphere.Basic
 public import Mathlib.Analysis.Quaternion
 import Mathlib.Geometry.Manifold.Instances.Sphere
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
@@ -17,6 +17,8 @@ import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.Topology.MappingSpace.Sphere.PathComponent
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import Mathlib.Topology.ContinuousMap.Algebra
 
 /-!
 # Topological groups abundant with two-spheres

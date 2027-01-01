@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.PointReflection
+import TauCeti.Analysis.Convex.PointReflection
 public import TauCeti.Analysis.PDE.Perron.Barrier
 import Mathlib.Analysis.InnerProductSpace.Convex
+import TauCeti.Analysis.InnerProductSpace.Harmonic.LogNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Exterior sphere barriers on the unit disk and the unit ball of `ℝ³`

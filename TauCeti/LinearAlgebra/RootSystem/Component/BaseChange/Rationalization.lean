@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Component.BaseChange.Basic
+import TauCeti.LinearAlgebra.RootSystem.Component.BaseChange.Basic
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Finite
 public import TauCeti.LinearAlgebra.RootSystem.Component.Pairing
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Basic
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
 
 /-!
 # Irreducible components under rationalization

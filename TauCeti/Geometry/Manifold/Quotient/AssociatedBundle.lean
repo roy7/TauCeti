@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Complex
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
-public import TauCeti.Geometry.Manifold.VectorBundle.Core.Trivial
-public import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.VectorBundle.Core.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 public import TauCeti.Topology.Covering.AssociatedBundle
 import TauCeti.Algebra.Group.Hom.Defs
 import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Smooth and holomorphic bundles associated with representations of a deck group

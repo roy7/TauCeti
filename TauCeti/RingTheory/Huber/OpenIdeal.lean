@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import TauCeti.RingTheory.Huber.Basic
-public import TauCeti.Topology.Algebra.Group.DenseRange
+import TauCeti.Topology.Algebra.Group.DenseRange
 
 import Mathlib.RingTheory.Nakayama
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic

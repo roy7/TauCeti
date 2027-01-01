@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Discriminant
-public import TauCeti.Analysis.Polynomial.Puiseux.SectionOrder
-public import TauCeti.Topology.Algebra.MvPolynomial.FiniteOrder
+import TauCeti.Analysis.Polynomial.Puiseux.Discriminant
+import TauCeti.Analysis.Polynomial.Puiseux.SectionOrder
+import TauCeti.Topology.Algebra.MvPolynomial.FiniteOrder
 import Mathlib.Topology.Algebra.MvPolynomial
 import TauCeti.Analysis.Polynomial.Reverse.Order
 import TauCeti.RingTheory.MvPolynomial.TransverseOrder
 import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.MvPolynomial.Monad
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Constant ambient order on root sections from discriminant order

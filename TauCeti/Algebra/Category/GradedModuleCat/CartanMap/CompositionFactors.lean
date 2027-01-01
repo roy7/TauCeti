@@ -11,6 +11,8 @@ public import TauCeti.CategoryTheory.Abelian.Subobject.JordanHolder
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Class
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Subobject
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded Cartan entries count graded composition factors

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
 import TauCeti.Analysis.Normed.Operator.Constraint
 import TauCeti.Analysis.Sobolev.Cylinder.Holder
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Analysis.Sobolev.Strip.Increment
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 
 /-!
 # Continuity of glued Floer cylinders in the gluing parameter

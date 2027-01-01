@@ -16,6 +16,7 @@ import TauCeti.RingTheory.RootsOfUnity.Henselian
 import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Reduction of roots of unity and of Kummer cocycles along a place

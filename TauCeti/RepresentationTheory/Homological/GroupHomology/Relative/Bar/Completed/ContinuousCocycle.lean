@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Bar.Completed.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 /-!
 # Continuous cocycles and the completed relative homology `H₁(Γ, H; M)`

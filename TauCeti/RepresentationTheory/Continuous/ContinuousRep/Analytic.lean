@@ -9,7 +9,10 @@ public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage.PolydiscA
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.NumberTheory.Padics.FractionField
-import TauCeti.NumberTheory.Padics.Module
+public import TauCeti.NumberTheory.Padics.Module
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Analytic continuous representations in a chart

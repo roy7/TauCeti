@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.SecondCountable
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.SecondCountable
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Second countability of spaces of `C^n` bundle sections

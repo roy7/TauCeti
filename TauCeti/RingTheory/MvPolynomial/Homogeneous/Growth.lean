@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Dimension
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Dimension
 import TauCeti.Analysis.Polynomial.Basic
 import TauCeti.Data.Finsupp.LowerSet
 import TauCeti.RingTheory.MvPolynomial.Ideal.Monomial
 import TauCeti.RingTheory.Polynomial.HilbertPoly
+import TauCeti.RingTheory.KrullDimension.IndependentVariables
+public import TauCeti.RingTheory.MvPolynomial.Homogeneous.HilbertFunction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
+import Mathlib.RingTheory.FinitePresentation
 
 /-!
 # Krull dimension and growth of the Hilbert function

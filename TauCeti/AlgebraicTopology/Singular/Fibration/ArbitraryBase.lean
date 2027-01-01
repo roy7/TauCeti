@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
+import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
-public import TauCeti.Topology.Category.TopCat.Pullback
-public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.TopCat
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.Topology.Category.TopCat.Pullback
+import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.TopCat
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
 
 /-!
 # The Serre spectral sequence over an arbitrary base

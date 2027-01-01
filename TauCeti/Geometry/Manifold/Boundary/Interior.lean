@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Invariance
-public import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
-public import TauCeti.Geometry.Manifold.IsManifold.Interior.Connected
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
+import TauCeti.Geometry.Manifold.IsManifold.Interior.Connected
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The interior of a manifold with corners is a manifold without boundary

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Field
+import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Field
 public import Mathlib.NumberTheory.NumberField.Discriminant.Different
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
 import Mathlib.Algebra.BigOperators.Option
 import TauCeti.Algebra.BigOperators.ZPow
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
 
 /-!
 # Discriminants of prime-discriminant composita

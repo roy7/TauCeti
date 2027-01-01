@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
-public import TauCeti.RingTheory.DedekindDomain.KummerDedekind
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+import TauCeti.RingTheory.DedekindDomain.KummerDedekind
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+public import Mathlib.RingTheory.Conductor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Kummer's theorem at an affine model: the places over a place, exactly

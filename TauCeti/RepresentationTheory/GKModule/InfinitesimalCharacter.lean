@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.CenterFinite
-public import TauCeti.RepresentationTheory.GKModule.Schur
+import TauCeti.RepresentationTheory.GKModule.Schur
 import TauCeti.Algebra.Lie.UniversalEnveloping.InnerAutomorphism
 import TauCeti.RingTheory.Finiteness.Cofinite
+public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
 
 /-!
 # Adjoint covariance of the enveloping-algebra action on `(𝔤, K)`-modules

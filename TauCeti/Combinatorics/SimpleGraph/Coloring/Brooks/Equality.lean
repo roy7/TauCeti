@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.NonseparatingPair
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Cycle
 import TauCeti.Combinatorics.SimpleGraph.Sum
+import TauCeti.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Brooks' theorem and equality in the greedy colouring bound

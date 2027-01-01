@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.Enumerative.Partition.MergeCount
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Regression examples: merge counts of the partitions of `2`

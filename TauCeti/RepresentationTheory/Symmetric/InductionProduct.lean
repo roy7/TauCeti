@@ -11,6 +11,8 @@ public import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
 public import TauCeti.RepresentationTheory.Tensor.External
 import TauCeti.RepresentationTheory.Induction.Character
 import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The induction product of class functions of symmetric groups

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedNormal.Gamma
-public import TauCeti.Probability.Distributions.GeneralizedNormal.Relations
-public import TauCeti.Probability.Distributions.GeneralizedGamma.Transforms
+import TauCeti.Probability.Distributions.GeneralizedNormal.Gamma
+import TauCeti.Probability.Distributions.GeneralizedNormal.Relations
+import TauCeti.Probability.Distributions.GeneralizedGamma.Transforms
+import TauCeti.Probability.Distributions.GeneralizedNormal.Affine
+public import TauCeti.Probability.Distributions.GeneralizedNormal.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Exponential integrability of generalized normal laws

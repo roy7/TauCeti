@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExchangeRelations
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.UpperTriangular.Sum
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.UpperTriangular.Sum
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.NoncommRing
@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.End.OrderTwoThree
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Antitranspose
 import TauCeti.NumberTheory.Modular.Relations
 import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Acyclicity
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PermutationModule
+import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.OfMulAction
 
 /-!
 # The coset-sum criterion for the period relation

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Congruence.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.BaseChange
 public import TauCeti.Algebra.Ring.Hom
 import TauCeti.Algebra.Ring.Invertible
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of `O(SO_l^J) ≅ O(SO_l)` in the base ring

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.Module.CoefficientWindow
-public import TauCeti.Algebra.Exact.Pi
+import TauCeti.Algebra.Exact.Pi
 import TauCeti.RingTheory.HahnSeries.Map
 
 /-!

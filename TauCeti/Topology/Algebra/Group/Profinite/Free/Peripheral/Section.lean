@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Topology
-public import TauCeti.Topology.Algebra.Group.Profinite.Procyclic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Topology
+import TauCeti.Topology.Algebra.Group.Profinite.Procyclic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Group
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A section of the peripheral exponent over the principal units

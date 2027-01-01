@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Basic
-public import TauCeti.ModelTheory.LanguageMap
-public import TauCeti.ModelTheory.ModelExistence.CountableModel
+import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.ModelExistence.CountableModel
+public import TauCeti.ModelTheory.Infinitary.Satisfiability
+import TauCeti.ModelTheory.Infinitary.Equiv
 
 /-!
 # Projective classes of `L_{ω₁ω}` sentences

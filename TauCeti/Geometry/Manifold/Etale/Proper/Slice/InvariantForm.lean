@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Manifold.Category.InvariantForm
-public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice
 public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.PrincipalBundle
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
 
 /-!
 # Invariant forms on the slice presentation of a locally free action

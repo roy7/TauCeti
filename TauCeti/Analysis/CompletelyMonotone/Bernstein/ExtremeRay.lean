@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Bernstein.HausdorffBernsteinWidder
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.Analysis.CompletelyMonotone.Bernstein.HausdorffBernsteinWidder
+import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.Analysis.CompletelyMonotone.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Exponential rays of the completely monotone cone

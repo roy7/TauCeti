@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.Current.Sugawara.LevelDeformation
 
 import TauCeti.Algebra.Lie.Current.Sugawara.Degree
 import TauCeti.LinearAlgebra.TensorProduct.Map
+public import TauCeti.Algebra.Lie.Current.CompletedDerivation
 
 /-!
 # The outer derivations attached to the critical Segal--Sugawara modes

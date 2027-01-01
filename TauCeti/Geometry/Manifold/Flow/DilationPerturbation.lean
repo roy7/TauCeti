@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.AxisChart
-public import TauCeti.Geometry.Manifold.Flow.Monodromy
-public import TauCeti.Geometry.Manifold.Flow.Transverse.Dilation
-public import TauCeti.LinearAlgebra.Eigenspace.Smul
+import TauCeti.Geometry.Manifold.Flow.AxisChart
+import TauCeti.Geometry.Manifold.Flow.Monodromy
+import TauCeti.Geometry.Manifold.Flow.Transverse.Dilation
+import TauCeti.LinearAlgebra.Eigenspace.Smul
 import TauCeti.Geometry.Manifold.Flow.RestPoint
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.VectorField.Chart.PartialDiffeomorph
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.RankOneUpdate
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Making every cover of a closed orbit nondegenerate by a flow-box dilation

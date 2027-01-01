@@ -7,11 +7,14 @@ module
 
 -- The untwisted Steinberg values and the four class representatives occur in the statements below,
 -- and this module re-exports `Representation.ofLinearCharacter`, which the definitions below use.
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.CharacterValues
+import TauCeti.RepresentationTheory.CharacterTable.GL2.CharacterValues
 -- `TauCeti.irreducibleCharacters`, the set the linear characters are shown to belong to.
 public import TauCeti.RepresentationTheory.CharacterTable.Table
 -- Non-public: a one-dimensional representation is irreducible, inside a proof only.
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.Steinberg
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
 
 /-!
 # Linear characters and Steinberg twists of `GL₂(𝔽_q)`

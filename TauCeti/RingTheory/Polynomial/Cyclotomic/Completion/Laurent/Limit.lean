@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Cofinal
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Cofinal
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Laurent
 public import TauCeti.RingTheory.Polynomial.FamilyLimit.Laurent
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Laurent presentation of a cyclotomic completion

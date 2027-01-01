@@ -13,6 +13,7 @@ import Mathlib.Topology.Algebra.Order.Floor
 import TauCeti.Analysis.Analytic.IteratedFDeriv
 import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
 import TauCeti.Analysis.Calculus.Taylor.Integral
+import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 /-!
 # Kovalevskaya's example

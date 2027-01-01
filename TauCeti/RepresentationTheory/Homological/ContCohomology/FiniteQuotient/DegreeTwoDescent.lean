@@ -8,6 +8,10 @@ module
 import TauCeti.Topology.Algebra.GroupAction.Discrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant.Prod
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of continuous two-cocycles to finite quotients

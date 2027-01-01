@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.String.Periodic
+import TauCeti.RepresentationTheory.Quiver.String.Periodic
+public import TauCeti.RepresentationTheory.Quiver.String.Basic
+public import TauCeti.Combinatorics.Quiver.Path.Rotation
 
 /-!
 # Band words

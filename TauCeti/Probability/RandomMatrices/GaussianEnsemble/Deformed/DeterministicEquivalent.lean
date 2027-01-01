@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Deformed.SpectralLimit
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Deformed.SpectralLimit
 import TauCeti.Analysis.Complex.HalfPlane.Separable
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
@@ -15,6 +15,14 @@ import TauCeti.MeasureTheory.Integral.Bochner.Matrix
 import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.AlmostSure
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Deformed.MeanResolvent
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.IsotropicResolvent
+public import TauCeti.Probability.Distributions.Semicircle.Pastur
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Integrable
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.Spectrum
+import Mathlib.Algebra.Order.Floor.Extended
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The deterministic equivalent of the resolvent of a deformed Gaussian ensemble

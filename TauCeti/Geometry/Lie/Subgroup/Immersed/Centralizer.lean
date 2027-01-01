@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Ideal
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Normal
+import TauCeti.Algebra.Lie.Ideal
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Normal
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+public import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # Centralizers of connected immersed subgroups, and closed ideal subgroups

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Laplace.Datum
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.NoncompactPart
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.NoncompactPart
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.SubmatrixGram
 import TauCeti.Analysis.Matrix.Polar.Frobenius
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Localization of a Laplace datum near the identity

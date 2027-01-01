@@ -10,6 +10,7 @@ public import TauCeti.KnotTheory.PDCode.Kauffman
 import TauCeti.KnotTheory.PDCode.Reidemeister.Three.Local
 import TauCeti.Algebra.BigOperators.Fin
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Invariance of the Kauffman bracket under the third Reidemeister move

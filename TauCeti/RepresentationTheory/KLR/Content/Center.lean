@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Center
+import TauCeti.RepresentationTheory.KLR.Content.Restrict.Center
+public import TauCeti.RepresentationTheory.KLR.Content.Scalars
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Central.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The centre of the fixed-content quiver Hecke algebra

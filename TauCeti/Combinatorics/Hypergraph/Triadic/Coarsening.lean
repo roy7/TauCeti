@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
 import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening.TopRegular
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coarse top-regularity from good fine children

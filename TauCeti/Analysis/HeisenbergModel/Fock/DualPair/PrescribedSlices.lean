@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.PrescribedSlices
+import TauCeti.Analysis.HeisenbergModel.Fock.PrescribedSlices
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel
 
 /-!
 # Fock vectors with values in the orbits of the unitary pair action

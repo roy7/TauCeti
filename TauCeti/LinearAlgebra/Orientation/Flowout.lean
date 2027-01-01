@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Orientation.FiberProduct.Basic
-public import TauCeti.LinearAlgebra.Prod.FiberProduct
+import TauCeti.LinearAlgebra.Prod.FiberProduct
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Orientations of the unstable flowout of a chain at a trajectory face

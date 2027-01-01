@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothSingular.Sphere
+import TauCeti.Geometry.Manifold.SmoothSingular.Sphere
 import TauCeti.Algebra.Module.ZLattice.LiftBaseChange
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
 import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Square
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Spherical classes with bounded integrals

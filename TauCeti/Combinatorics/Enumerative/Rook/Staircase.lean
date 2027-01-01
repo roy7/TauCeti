@@ -8,8 +8,10 @@ module
 public import Mathlib.Combinatorics.Enumerative.Stirling
 public import Mathlib.Combinatorics.Young.YoungDiagram
 public import TauCeti.Combinatorics.Enumerative.Rook.Basic
-public import TauCeti.Order.Partition.Arcs
+import TauCeti.Order.Partition.Arcs
 import TauCeti.Combinatorics.Enumerative.Stirling.OrderMatching
+public import TauCeti.Order.Dilworth.Matching
+public import TauCeti.Order.Partition.Setoid
 
 /-!
 # Rook numbers of a staircase board and set partitions

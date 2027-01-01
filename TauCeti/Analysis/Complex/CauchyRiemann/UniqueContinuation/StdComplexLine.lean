@@ -9,6 +9,8 @@ public import Mathlib.Topology.DiscreteSubset
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.DifferentialInequality
 import TauCeti.Topology.Codiscrete
+import Mathlib.Analysis.Calculus.ContDiff.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cauchy–Riemann differential inequalities on the standard complex line `ℝ × ℝ`

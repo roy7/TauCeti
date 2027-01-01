@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.Ray.Completion
-public import TauCeti.Algebra.PositiveDegrees.Completion
+import TauCeti.Algebra.PositiveDegrees.Completion
 public import Mathlib.Data.Finset.NoncommProd
 
 /-!

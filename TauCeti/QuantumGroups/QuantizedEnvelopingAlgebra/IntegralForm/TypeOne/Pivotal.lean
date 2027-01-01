@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Trace
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Trace
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Subcategory
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.PivotalElement
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Rigid
 import TauCeti.CategoryTheory.Linear.FullSubcategory
+public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Pivotal
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The pivotal category of type-1 modules

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DeltaNaturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DeltaNaturality
 
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Comm
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+import TauCeti.Topology.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The connecting maps and the explicit low-degree cup products

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Incompressible
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On
-public import TauCeti.Topology.PathComponent
+import TauCeti.AlgebraicTopology.FundamentalGroup.Incompressible
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On
+import TauCeti.Topology.PathComponent
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # Semilocal simple connectivity on subspaces

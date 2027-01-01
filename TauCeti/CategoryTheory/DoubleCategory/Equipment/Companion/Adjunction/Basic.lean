@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Opposite
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Comp
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Adjunction
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Comp
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Adjunction
 import Mathlib.Tactic.CategoryTheory.Bicategory.Basic
+public import TauCeti.CategoryTheory.Bicategory.Adjunction.Co
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # The adjunction between companion and conjoint

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Equiv.Pi
-public import TauCeti.GroupTheory.FixedSubgroup.Lang
-public import TauCeti.FieldTheory.IsAlgClosed.Units
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.GroupTheory.FixedSubgroup.Lang
+import TauCeti.FieldTheory.IsAlgClosed.Units
+public import Mathlib.GroupTheory.FixedPointFree
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Lang maps on Frobenius-twisted tori

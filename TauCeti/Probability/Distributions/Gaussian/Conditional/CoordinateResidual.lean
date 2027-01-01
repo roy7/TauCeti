@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.Probability.Distributions.Gaussian.Independence
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Independence.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The residual of a Gaussian vector on one coordinate

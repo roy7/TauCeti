@@ -7,11 +7,14 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.PowerBasis
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
-public import TauCeti.RingTheory.LocalRing.Monogenic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import TauCeti.RingTheory.LocalRing.Monogenic
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 -- for `UniqueFactorizationMonoid.instIsIntegrallyClosed`, which `PowerBasis.ofAdjoinEqTop'` needs
 import Mathlib.RingTheory.Polynomial.RationalRoot
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Monogenicity of a finite extension of discrete valuation rings

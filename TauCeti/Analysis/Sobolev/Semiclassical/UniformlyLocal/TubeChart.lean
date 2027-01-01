@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Semiclassical.TubeChart
+import TauCeti.Analysis.Sobolev.Semiclassical.TubeChart
 public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Mixed
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Changes of tube chart in the uniformly local mixed semiclassical Sobolev norms

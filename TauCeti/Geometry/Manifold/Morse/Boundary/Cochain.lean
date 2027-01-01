@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ChainComplex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Opposite
+import TauCeti.Geometry.Manifold.Morse.Boundary.Opposite
 public import TauCeti.Algebra.Homology.Kronecker
 import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
 import TauCeti.Algebra.Homology.CochainComplex.Antidiagonal
 import TauCeti.Geometry.Manifold.Morse.Boundary.Duality
 import TauCeti.Data.Finsupp.MapDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # The mod-two Morse cochain complex and duality for the opposite function

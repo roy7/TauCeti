@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
 import Mathlib.CategoryTheory.Sites.EpiMono
 import TauCeti.Algebra.Homology.Ext.Efface
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 
 /-!
 # Cohomology classes of positive degree vanish locally

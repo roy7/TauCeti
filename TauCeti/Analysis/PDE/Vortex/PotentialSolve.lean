@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.PDE.Schrodinger.Stationary
 import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schrödinger equation with the potential of a plane vortex field

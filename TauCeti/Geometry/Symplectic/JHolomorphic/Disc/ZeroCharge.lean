@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
 import TauCeti.Analysis.Calculus.FDeriv.Comp
+import TauCeti.LinearAlgebra.Complex.Determinant
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Zero charges of pseudoholomorphic discs through a regular zero

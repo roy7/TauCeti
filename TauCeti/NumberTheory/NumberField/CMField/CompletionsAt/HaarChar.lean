@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.NormedField
 import TauCeti.NumberTheory.LocalField.Haar.AdicCompletion
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 
 /-!
 # The Haar character of the completions at finitely many places

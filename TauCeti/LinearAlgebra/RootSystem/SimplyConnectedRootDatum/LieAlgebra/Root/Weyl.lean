@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
-public import TauCeti.Algebra.Lie.Weights.Chevalley.Weyl
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
+import TauCeti.Algebra.Lie.Weights.Chevalley.Weyl
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Vector
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Weyl automorphisms of the pinned Chevalley system

@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 public import TauCeti.MeasureTheory.Group.LocalFieldScaling
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
+import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 public import TauCeti.NumberTheory.LocalField.CoordinateBox
 public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
 import TauCeti.LinearAlgebra.Matrix.Dual.Basic
@@ -16,6 +16,12 @@ import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Order.Filter.Pi
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.AddChar
+import TauCeti.Analysis.Fourier.CharacterAnnihilator
+public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # Self-dual product measures for the dot product and the trace form

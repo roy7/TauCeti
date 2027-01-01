@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Free
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.EssImage
+public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Left resolutions by free comodules over a finite subcoalgebra

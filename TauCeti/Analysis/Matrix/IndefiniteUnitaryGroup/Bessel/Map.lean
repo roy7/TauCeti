@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Average
 public import TauCeti.RepresentationTheory.Automorphic.Bessel.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Bessel average of a unitary representation of the indefinite unitary group

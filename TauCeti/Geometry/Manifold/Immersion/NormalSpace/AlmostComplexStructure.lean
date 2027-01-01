@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Symplectic.Finrank
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Complex.Module
 
 /-!
 # Almost-complex obstructions for real-codimension-one immersions

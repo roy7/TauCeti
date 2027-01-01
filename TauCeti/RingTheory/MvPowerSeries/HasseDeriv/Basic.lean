@@ -7,8 +7,12 @@ module
 
 public import Mathlib.RingTheory.MvPowerSeries.Derivative
 public import Mathlib.RingTheory.MvPowerSeries.Trunc
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
 public import TauCeti.RingTheory.PowerSeries.HasseDeriv.Basic
+public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
+import TauCeti.Data.Finsupp.Choose
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hasse derivatives of multivariate power series

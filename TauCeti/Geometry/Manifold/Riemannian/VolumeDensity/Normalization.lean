@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Family
 import TauCeti.Geometry.Manifold.Riemannian.Scaling
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
 
 /-!
 # Volume normalization of Riemannian metrics

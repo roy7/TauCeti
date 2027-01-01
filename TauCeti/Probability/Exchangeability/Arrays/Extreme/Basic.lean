@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Ergodic
+import TauCeti.Probability.Exchangeability.Arrays.Ergodic
 public import TauCeti.MeasureTheory.Group.ErgodicExtreme
-public import TauCeti.MeasureTheory.Measure.Face
+import TauCeti.MeasureTheory.Measure.Face
+public import TauCeti.Probability.Exchangeability.Arrays.Dissociated
+public import TauCeti.Probability.Process.Array.FinitaryAction
 
 /-!
 # Extreme jointly exchangeable array laws

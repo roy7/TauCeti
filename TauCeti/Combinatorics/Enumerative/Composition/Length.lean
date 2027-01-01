@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Powerset
-public import TauCeti.Combinatorics.Enumerative.Composition
+import TauCeti.Combinatorics.Enumerative.Composition
+public import Mathlib.Combinatorics.Enumerative.Composition
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Compositions with a given number of parts

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.Comparison
+import TauCeti.Dynamics.Billiard.ConvexTable.Comparison
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The billiard ball map of the circle in the coordinates `(s, δ)` and `(s, cos δ)`: checks

@@ -9,6 +9,12 @@ public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.NormResidueSymbol
 public import TauCeti.NumberTheory.NumberField.NormResidueSymbol.Basic
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Norm-residue symbols at all places of a number field

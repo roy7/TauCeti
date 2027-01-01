@@ -14,6 +14,9 @@ import Mathlib.Topology.Order.LiminfLimsup
 import TauCeti.Algebra.Order.Module.Field
 import TauCeti.Analysis.Distribution.TestFunction.SmoothDensity
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Stationary varifolds and the total first variation in a Euclidean space

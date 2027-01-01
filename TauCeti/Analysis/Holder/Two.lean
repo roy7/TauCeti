@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.One
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
 
 /-!
 # Bounded `C^{2,α}` maps

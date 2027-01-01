@@ -10,6 +10,9 @@ public import TauCeti.Probability.Distributions.MultivariateT.Basic
 import TauCeti.Probability.Distributions.Mixture.Basic
 import TauCeti.Probability.Distributions.MultivariateT.GaussianLimit
 import TauCeti.Probability.Distributions.MultivariateT.PDF
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The spectral measure of the Matérn correlation

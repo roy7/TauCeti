@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.NormForm
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Quaternion
 
 /-!
 # Rotations of `R³` by quaternion conjugation

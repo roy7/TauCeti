@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Primitive
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.Primitive
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Closed simple-root subgroups of a Chevalley group scheme

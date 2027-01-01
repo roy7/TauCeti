@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.MarkovChain.AsymptoticVariance
-public import TauCeti.Probability.MarkovChain.Examples.TwoState
-public import TauCeti.Probability.MarkovChain.VarianceGrowth
+import TauCeti.Probability.MarkovChain.Examples.TwoState
+import TauCeti.Probability.MarkovChain.VarianceGrowth
 import TauCeti.Probability.MarkovChain.Examples.TwoState.AsymptoticVariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: the growth of the variance of sums along a finite Markov chain

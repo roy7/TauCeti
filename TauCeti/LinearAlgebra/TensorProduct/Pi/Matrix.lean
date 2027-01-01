@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-!
 # Tensor products of matrix maps in finite product coordinates

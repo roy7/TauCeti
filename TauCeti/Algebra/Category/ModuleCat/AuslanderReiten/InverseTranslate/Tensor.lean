@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ExtTransposeTensor
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.InverseTranslate.Ext
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.RegularExtTensor
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ExtTransposeTensor
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.InverseTranslate.Ext
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.RegularExtTensor
 import TauCeti.LinearAlgebra.FreeModule.RegularRightModule
 import TauCeti.RingTheory.GlobalDimension.MulOpposite
+import TauCeti.Algebra.Category.ModuleCat.Projective.Presentation.Dimension
+public import TauCeti.Algebra.Category.ModuleCat.Ext.LeftRegular
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.BimodAdjunction
+public import TauCeti.Algebra.Category.ModuleCat.Ext.MatlisDualRegular
+public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Translate
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The inverse Auslander–Reiten translate as a tensor product

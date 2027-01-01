@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Field.Rat
-public import TauCeti.Data.Rat.Lemmas
+import TauCeti.Data.Rat.Lemmas
 
 /-!
 # The abc triple of a rational number

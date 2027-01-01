@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.Smooth.Dual.Basic
 import TauCeti.RepresentationTheory.FinitelyGenerated
 import TauCeti.RepresentationTheory.Smooth.Dual.Biduality
 import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Smooth representations with compactly supported matrix coefficients

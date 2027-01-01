@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CoefficientFormula
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
-public import TauCeti.NumberTheory.MulChar.Lemmas
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CoefficientFormula
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.MulChar.Lemmas
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+public import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The conjugate form `f_ρ(τ) = conj (f (-conj τ))`

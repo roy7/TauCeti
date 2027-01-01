@@ -7,9 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.Disk.Annulus
 public import TauCeti.Geometry.Manifold.Morse.Cell.Map
-public import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Geometry.Manifold.Morse.Deformation
 public import TauCeti.Topology.Homotopy.RetractionTrack
 import TauCeti.Topology.UnitInterval.Basic
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Annulus deformations of Morse characteristic discs

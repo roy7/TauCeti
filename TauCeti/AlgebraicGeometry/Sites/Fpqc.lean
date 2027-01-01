@@ -8,10 +8,10 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.AlgebraicGeometry.Sites.Proetale
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
-public import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
-public import TauCeti.CategoryTheory.Sites.ComparableTopologies
-public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import TauCeti.CategoryTheory.Sites.ComparableTopologies
+import TauCeti.CategoryTheory.Sites.Over.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import Mathlib.AlgebraicGeometry.Sites.QuasiCompact
 import Mathlib.AlgebraicGeometry.Sites.SheafQuasiCompact

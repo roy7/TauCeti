@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra
-public import TauCeti.RingTheory.Dagger.GaussNorm
-public import TauCeti.RingTheory.Dagger.Weierstrass
+import TauCeti.RingTheory.Dagger.GaussNorm
+import TauCeti.RingTheory.Dagger.Weierstrass
 public import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.RingTheory.Finiteness.Ideal
 import Mathlib.RingTheory.Polynomial.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Finite
+import TauCeti.RingTheory.Dagger.Distinguished
+public import TauCeti.RingTheory.Dagger.OptionSeries
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Monsky–Washnitzer algebras are noetherian

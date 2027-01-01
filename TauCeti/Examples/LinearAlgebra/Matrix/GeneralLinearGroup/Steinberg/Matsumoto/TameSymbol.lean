@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumoto.TameSymbol
-public import TauCeti.NumberTheory.KTheory.Rat.SymbolGroup
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumoto.TameSymbol
+import TauCeti.NumberTheory.KTheory.Rat.SymbolGroup
 
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Checks for the tame symbol on `K₂`

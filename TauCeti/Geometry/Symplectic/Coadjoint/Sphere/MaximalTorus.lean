@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
-public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.DoubleCover
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.DoubleCover
 public import TauCeti.RepresentationTheory.SU2.Weyl.Basic
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.RepresentationTheory.SU2.Adjoint
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The flag manifold `SU(2) ⧸ T` is the two-sphere

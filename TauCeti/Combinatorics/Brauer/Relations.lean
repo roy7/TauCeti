@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Brauer.Associativity
-public import TauCeti.Combinatorics.Brauer.Generator
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Combinatorics.Brauer.Associativity
+import TauCeti.Combinatorics.Brauer.Generator
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Combinatorics.Brauer.Flip
+public import TauCeti.Combinatorics.Brauer.LoopCount
 
 /-!
 # The Brauer relations between two cap-cup diagrams

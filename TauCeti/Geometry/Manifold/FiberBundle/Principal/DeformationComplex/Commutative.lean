@@ -8,10 +8,14 @@ module
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.Geometry.Manifold.DeRham.Components
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Betti
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Betti
 import TauCeti.Geometry.Lie.Subgroup.Commutative
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
+public import TauCeti.Geometry.Manifold.Morse.CWModel
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The deformation complex of a connection with commutative structure group

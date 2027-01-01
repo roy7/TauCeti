@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Discriminant
-public import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Discriminants of finite products

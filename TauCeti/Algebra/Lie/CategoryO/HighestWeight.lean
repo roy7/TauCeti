@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Lie.HighestWeight.Verma
 import TauCeti.Algebra.Lie.HighestWeight.Weight.Verma
 import TauCeti.Algebra.Lie.Weights.Diagonalizable
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Highest weight modules in the category `O`

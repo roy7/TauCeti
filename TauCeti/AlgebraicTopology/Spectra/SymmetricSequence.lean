@@ -10,10 +10,14 @@ public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 public import Mathlib.CategoryTheory.WithTerminal.Cone
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Closed
-public import TauCeti.CategoryTheory.FiniteBijection.Shuffle
-public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Braided
-public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Closed
-public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Colimits
+import TauCeti.CategoryTheory.FiniteBijection.Shuffle
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Braided
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Closed
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Colimits
+public import Mathlib.CategoryTheory.Monoidal.DayConvolution.DayFunctor
+public import TauCeti.CategoryTheory.FiniteBijection
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Symmetric sequences of pointed simplicial sets

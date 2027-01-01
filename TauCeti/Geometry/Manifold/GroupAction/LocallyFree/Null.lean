@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Null
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Null
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Torsion.Basic
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.Measure
+import TauCeti.Geometry.Manifold.GroupAction.GermKernel
 
 /-!
 # Generic isotropy algebras of compact commutative Lie group actions

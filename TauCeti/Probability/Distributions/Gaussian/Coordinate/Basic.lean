@@ -9,6 +9,9 @@ public import TauCeti.Probability.Distributions.Gaussian.Density
 public import Mathlib.Probability.HasLaw
 
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian laws on coordinate space

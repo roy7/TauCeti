@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Group.Action.Pointwise.Finset
 public import Mathlib.Combinatorics.SimpleGraph.Matching
 public import Mathlib.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Combinatorics.SimpleGraph.Maps
-public import TauCeti.Data.Finset.Update
+import TauCeti.Combinatorics.SimpleGraph.Maps
+import TauCeti.Data.Finset.Update
 public import TauCeti.Dynamics.SymbolicDynamics.Subshift
 
 /-!

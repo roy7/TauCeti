@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+public import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cut-off frame coefficients of pulled-back sections

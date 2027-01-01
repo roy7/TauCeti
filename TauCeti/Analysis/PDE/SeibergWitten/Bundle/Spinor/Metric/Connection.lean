@@ -12,6 +12,11 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDual
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Translate
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The `Spinᶜ` connection and the Dirac operator on the spinor bundle with its metric

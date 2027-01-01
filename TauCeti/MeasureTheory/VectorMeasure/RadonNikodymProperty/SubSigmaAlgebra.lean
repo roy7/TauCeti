@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.MeasurableSpace.CountablyGenerated
 public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.CountablyGenerated
 import TauCeti.Probability.Martingale.Convergence
+import Mathlib.MeasureTheory.VectorMeasure.Variation.Basic
 
 /-!
 # The Radon–Nikodým property from countably generated sub-σ-algebras

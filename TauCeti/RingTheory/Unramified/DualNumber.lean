@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DualNumber
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.TotallySplit
 import Mathlib.Algebra.TrivSqZeroExt.Ideal
-import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # The dual-number criterion for unramified algebras over an algebraically closed field

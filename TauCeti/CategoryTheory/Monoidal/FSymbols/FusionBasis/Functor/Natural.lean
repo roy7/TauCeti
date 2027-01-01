@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.NatIsoSplitSimple
+import TauCeti.CategoryTheory.Linear.NatIsoSplitSimple
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Basic
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Extraction
-public import TauCeti.CategoryTheory.Monoidal.NatIsoSplitSimple
+import TauCeti.CategoryTheory.Monoidal.NatIsoSplitSimple
+public import Mathlib.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Fusion bases and monoidal natural isomorphisms

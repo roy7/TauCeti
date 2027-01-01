@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Sigma0.Basic
 public import TauCeti.NumberTheory.AlgebraicWeight.CoefficientModule
 public import TauCeti.RingTheory.DiscreteValuationRing.NormalizedChar
 import Mathlib.GroupTheory.NoncommCoprod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral action of `Σ₀(I)` on the algebraic coefficient modules

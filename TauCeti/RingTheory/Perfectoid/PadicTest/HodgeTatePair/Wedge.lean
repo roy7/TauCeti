@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Grp.FunctorTensor.MulPairing
+import TauCeti.Algebra.Category.Grp.FunctorTensor.MulPairing
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Cocycle.Basic
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ContractionPow
+import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ContractionPow
 import TauCeti.LinearAlgebra.ExteriorAlgebra.DegreeScaling
+public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The wedge product and the Leibniz rule for contraction on Hodge–Tate pairs

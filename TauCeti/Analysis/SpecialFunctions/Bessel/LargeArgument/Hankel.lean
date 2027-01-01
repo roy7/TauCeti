@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Bessel.Hankel
-public import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.K
+import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.K
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Complex.Sector.Bounds
 import TauCeti.Analysis.SpecialFunctions.Bessel.K.Hankel
@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Pow.TwoDivPi
+public import TauCeti.Analysis.SpecialFunctions.SchlafliIntegral.Amplitude
 
 /-!
 # Hankel's expansions of `H⁽¹⁾_ν` and `H⁽²⁾_ν` for large argument

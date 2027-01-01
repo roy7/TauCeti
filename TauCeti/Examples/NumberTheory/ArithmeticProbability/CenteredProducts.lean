@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticProbability.Moments
+import TauCeti.NumberTheory.ArithmeticProbability.CenteredProducts
+import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
 
 /-!
 # Examples of mixed moments of centered divisibility indicators

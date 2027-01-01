@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Exposure
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Exposure
 import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Expectation
 import TauCeti.Probability.Concentration.SubgaussianTail
 import TauCeti.Probability.McDiarmid.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
 
 /-!
 # Concentration of sampled homomorphism densities

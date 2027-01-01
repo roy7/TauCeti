@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Trace
 public import TauCeti.CategoryTheory.Monoidal.Braided.Trace
 public import TauCeti.CategoryTheory.Tannaka.FiberFunctor.Basic
 import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import TauCeti.LinearAlgebra.Trace.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 
 /-!
 # The rank of a fiber functor is the categorical dimension

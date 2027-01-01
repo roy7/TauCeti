@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+import TauCeti.LinearAlgebra.RootSystem.DynkinType
+public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 
 /-!
 # The Bourbaki coordinate model of type `E₈`

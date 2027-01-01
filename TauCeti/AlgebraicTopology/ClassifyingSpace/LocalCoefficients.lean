@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.ClassifyingSpace.Contractible
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Functoriality
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.EquivariantMap
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.GroupCohomology
+import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The (co)homology of a classifying space with local coefficients is group (co)homology

@@ -15,6 +15,7 @@ import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.RingTheory.Flat.BaseChangeSubmodule
 import TauCeti.RingTheory.Flat.Tower
 import TauCeti.RingTheory.Support.BaseChange
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Completions of a Dedekind domain jointly detect exactness

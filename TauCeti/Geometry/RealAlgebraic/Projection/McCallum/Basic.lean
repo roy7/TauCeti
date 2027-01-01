@@ -7,8 +7,12 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 public import TauCeti.RingTheory.Polynomial.IrreducibleBasis.Basic
-public import TauCeti.RingTheory.MvPolynomial.Discriminant.Basic
+import TauCeti.RingTheory.MvPolynomial.Discriminant.Basic
 import TauCeti.Algebra.Polynomial.Degree.Map
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The McCallum projection set

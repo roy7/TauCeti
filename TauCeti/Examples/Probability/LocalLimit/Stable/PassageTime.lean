@@ -9,6 +9,8 @@ public import TauCeti.Probability.LocalLimit.Stable.PassageTime
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
 import TauCeti.Probability.Distributions.Gaussian.DecimalBounds
 import TauCeti.Probability.RandomWalk.PassageTime
+public import Mathlib.Data.Int.Notation
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Passage times of the simple random walk: numerical values and the role of the span

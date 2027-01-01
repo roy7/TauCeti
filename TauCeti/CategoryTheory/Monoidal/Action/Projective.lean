@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.Finite.Adjunction
-public import TauCeti.CategoryTheory.Monoidal.Action.Basic
-public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
-public import TauCeti.CategoryTheory.Monoidal.Action.Pairing
-public import TauCeti.CategoryTheory.Monoidal.Action.RigidAdjunction
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Projective
+import TauCeti.CategoryTheory.Linear.Finite.Adjunction
+import TauCeti.CategoryTheory.Monoidal.Action.Basic
+import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import TauCeti.CategoryTheory.Monoidal.Action.Pairing
+import TauCeti.CategoryTheory.Monoidal.Action.RigidAdjunction
+import TauCeti.CategoryTheory.Monoidal.Rigid.Projective
 public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.CategoryTheory.Abelian.Basic
 import TauCeti.CategoryTheory.Adjunction.Injective
 import Mathlib.CategoryTheory.Abelian.ShortExact
+public import TauCeti.CategoryTheory.Linear.Finite.Basic
+public import Mathlib.CategoryTheory.Monoidal.Action.LinearFunctor
+public import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Exact module categories

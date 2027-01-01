@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.LevelForms.Hecke
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hecke certificates and the block matrices of Hecke operators

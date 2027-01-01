@@ -8,6 +8,8 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial
 import TauCeti.LinearAlgebra.BilinearForm.Restrict
 import TauCeti.NumericalAnalysis.FiniteElement.BrokenEnergy
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The symmetric interior penalty method: coercivity and well-posedness

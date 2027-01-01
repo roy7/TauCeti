@@ -13,6 +13,8 @@ import TauCeti.RingTheory.DedekindDomain.SelmerGroup
 import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 import TauCeti.RingTheory.DedekindDomain.SInteger.FiniteSupport
 import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Selmer classes from the values of a polynomial

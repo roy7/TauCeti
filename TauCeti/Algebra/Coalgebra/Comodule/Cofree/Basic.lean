@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Bialgebra.Basic
 public import Mathlib.RingTheory.Coalgebra.Hom
-public import TauCeti.Algebra.Coalgebra.Comodule.Cat
+import TauCeti.Algebra.Coalgebra.Comodule.Cat
 public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono

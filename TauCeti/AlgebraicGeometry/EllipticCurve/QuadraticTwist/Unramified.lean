@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.SplitMultiplicative
-public import TauCeti.NumberTheory.LocalField.Unramified.Quadratic
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.SplitMultiplicative
+import TauCeti.NumberTheory.LocalField.Unramified.Quadratic
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.NumberTheory.LocalField.Unramified.Rigidity
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 
 /-!
 # The unramified quadratic twist at multiplicative reduction

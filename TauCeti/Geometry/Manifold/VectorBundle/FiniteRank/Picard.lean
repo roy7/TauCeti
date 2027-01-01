@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.Skeleton
+import TauCeti.CategoryTheory.Monoidal.TensorPow.Skeleton
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Monoidal
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Dual
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.ExteriorPower
-public import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
+import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 import Mathlib.CategoryTheory.Monoidal.Transport
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Prod
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
+public import TauCeti.CategoryTheory.Monoidal.Skeleton
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The symmetric monoidal category of `C^n` finite-rank cores and its Picard group

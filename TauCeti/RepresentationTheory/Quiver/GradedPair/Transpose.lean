@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Centralizer
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Standard
-public import TauCeti.Analysis.Normed.Operator.PiTranspose
+import TauCeti.Analysis.Normed.Operator.PiTranspose
 public import Mathlib.Analysis.Complex.Basic
 import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transposition of graded pairs

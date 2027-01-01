@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Quotient
 public import TauCeti.Geometry.Manifold.VectorBundle.Hom.RestrictScalars
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.CauchyRiemann
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.BundleMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann operator commutes with holomorphic bundle maps

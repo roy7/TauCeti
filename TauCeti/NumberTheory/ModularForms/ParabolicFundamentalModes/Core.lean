@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.Bochner.Matrix
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Analysis.Calculus.Deriv.Matrix
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Fundamental modes for an arbitrary complex matrix

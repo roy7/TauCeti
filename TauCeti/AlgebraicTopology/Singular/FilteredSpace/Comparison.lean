@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.ChainFunctor
 
 /-!
 # Comparison of the spectral objects of a filtered space for two chain functors

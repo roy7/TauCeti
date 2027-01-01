@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Homogeneous
+import TauCeti.Geometry.Manifold.Riemannian.Homogeneous
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Completeness of the upper-half-space metric

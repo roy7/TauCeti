@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Injective
-public import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.Algebra.Module.Submodule.Essential
+public import TauCeti.Order.Essential
 
 /-!
 # Injective envelopes

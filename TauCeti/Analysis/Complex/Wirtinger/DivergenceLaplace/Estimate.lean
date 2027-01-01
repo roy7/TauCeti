@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.DivergenceLaplace.Basic
+import TauCeti.Analysis.Complex.Wirtinger.DivergenceLaplace.Basic
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Complex.Pompeiu.DivergenceForm
 import TauCeti.Analysis.Complex.Wirtinger.Beurling.Lp
@@ -14,6 +14,9 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The interior estimate for the divergence-form Laplace equation in the plane

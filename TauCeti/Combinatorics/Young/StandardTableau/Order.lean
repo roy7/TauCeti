@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Combinatorics.Young.Addable
 public import TauCeti.Combinatorics.Young.StandardTableau.Basic
-public import TauCeti.Combinatorics.Young.Tableau
+import TauCeti.Combinatorics.Young.Tableau
 import Mathlib.Order.Interval.Finset.Fin
 import Mathlib.Order.Preorder.Finite
 import TauCeti.Combinatorics.Young.Sublevel
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The labels of a standard Young tableau, ordered by their cells

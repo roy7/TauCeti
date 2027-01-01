@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
-public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
-public import TauCeti.Topology.Algebra.PointTopology.Group
-public import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Discreteness of rational points in the adelic points

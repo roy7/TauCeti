@@ -19,6 +19,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.Sobolev.Strip.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
 import TauCeti.Topology.UniformSpace.UniformConvergence.Shift
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Pre-gluing Floer cylinders broken at an orbit

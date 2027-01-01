@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Topology.VectorBundle.Determinant.Dual
 public import TauCeti.Topology.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # Determinant lines of `C^n` vector bundles

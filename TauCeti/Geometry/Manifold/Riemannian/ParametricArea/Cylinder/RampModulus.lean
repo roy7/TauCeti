@@ -5,10 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.Ramp.Winding
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Cylinder
+import TauCeti.Geometry.Manifold.Riemannian.Curve.Ramp.Winding
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Cylinder
 
 import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.Ramp.Graph
+public import TauCeti.Topology.Circle.FreeLoop
+public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Modulus bounds for annuli with nonzero winding

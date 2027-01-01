@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Prod
+import TauCeti.Algebra.Group.Subgroup.Prod
 public import TauCeti.GroupTheory.Complement.Local
-import Mathlib.GroupTheory.NoncommCoprod
+public import Mathlib.GroupTheory.NoncommCoprod
 
 /-!
 # Global, local, and product decompositions for complementary subgroups

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Stinespring.Basic
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.EuclideanCLM
+import TauCeti.Analysis.CStarAlgebra.Stinespring.Basic
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.EuclideanCLM
 public import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
 import TauCeti.Analysis.CStarAlgebra.Matrix.HilbertSchmidt
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.InnerProductSpace.Positive
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
 
 /-!
 # Multiplicativity defects of completely positive contractions into matrices

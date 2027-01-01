@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
-public import TauCeti.Analysis.Analytic.Order
-public import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Complex.Periodic.Basic
 public import Mathlib.RingTheory.PowerSeries.Expand
 
 import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
 
 /-!
 # The `q`-expansion and its order under period rescaling

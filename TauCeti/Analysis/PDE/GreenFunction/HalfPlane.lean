@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Gradient
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Gradient
 public import TauCeti.Analysis.PDE.GreenFunction.HalfSpace.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Green kernel of a half-plane

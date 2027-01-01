@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
-public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Sphere
+import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Sphere
+public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Basic
+import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Fourier transform of a radial function

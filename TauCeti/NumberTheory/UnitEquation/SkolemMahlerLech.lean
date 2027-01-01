@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.LocalField.DeepUnits.ExponentialSumZeros
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.IntermediateField
 import TauCeti.NumberTheory.Padics.FinitelyGeneratedField
+import TauCeti.Algebra.LinearRecurrence.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Zero sets of nondegenerate linear recurrences

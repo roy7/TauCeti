@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.CommAlgCat.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finite-type commutative Hopf algebras

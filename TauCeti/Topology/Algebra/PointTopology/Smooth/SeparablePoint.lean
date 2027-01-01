@@ -11,6 +11,8 @@ public import TauCeti.Topology.Algebra.PointTopology.Basic
 import TauCeti.FieldTheory.Separable.AlgHom
 import TauCeti.RingTheory.Etale.Field
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Basic
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Separable points are dense near a smooth point

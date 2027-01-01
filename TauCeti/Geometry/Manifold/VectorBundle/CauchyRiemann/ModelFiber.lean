@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.ModelFiber
+import TauCeti.Geometry.Manifold.VectorBundle.ModelFiber
+public import TauCeti.Topology.FiberBundle.ModelFiber
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Changing the coefficient model of a real Cauchy–Riemann operator

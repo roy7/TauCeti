@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Perfect.StarCutset
+import TauCeti.Combinatorics.SimpleGraph.Perfect.StarCutset
 
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
 import TauCeti.Combinatorics.SimpleGraph.Perfect.CliqueBlowup
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.StarCutset
+public import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
 
 /-!
 # Balanced skew partitions

@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Complex.Conformal.Jordan.Domain
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.Analysis.Normed.Module.Convex
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import TauCeti.Topology.LocallyConnected
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Local connectedness of the boundary of a conformally mapped domain

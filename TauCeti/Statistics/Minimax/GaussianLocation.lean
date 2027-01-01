@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.KullbackLeibler.Gaussian
-public import TauCeti.Statistics.Minimax.Fano
+import TauCeti.InformationTheory.KullbackLeibler.Gaussian
+import TauCeti.Statistics.Minimax.Fano
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.InformationTheory.Hamming
 import TauCeti.InformationTheory.Hamming
 import TauCeti.Statistics.Minimax.Assouad
 import TauCeti.Statistics.Minimax.LeCam
+public import Mathlib.Probability.Decision.Risk.Defs
+public import TauCeti.Probability.Distributions.Gaussian.Location
 
 /-!
 # Minimax lower bounds in Gaussian location models

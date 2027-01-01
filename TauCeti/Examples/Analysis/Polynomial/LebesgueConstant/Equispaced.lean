@@ -11,6 +11,8 @@ import Mathlib.Algebra.Polynomial.CoeffList
 import TauCeti.Algebra.Polynomial.Eval.Sign
 import TauCeti.Analysis.Polynomial.EquispacedNode.Lebesgue
 import TauCeti.Analysis.Polynomial.LebesgueConstant.Equispaced
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Small Lebesgue constants of equally spaced points

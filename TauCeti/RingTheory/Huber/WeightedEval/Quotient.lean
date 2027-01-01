@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedEval.UniversalProperty
-public import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.RingTheory.Huber.WeightedEval.UniversalProperty
+import TauCeti.Topology.Algebra.Ring.Ideal
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Polynomial
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+public import TauCeti.RingTheory.Huber.WeightedEval.Hom
 
 /-!
 # The map induced on a quotient of `A⟨X⟩_T`

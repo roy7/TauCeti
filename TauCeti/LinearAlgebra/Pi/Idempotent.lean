@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Pi.Map
+public import Mathlib.LinearAlgebra.Pi
 
 /-!
 # The coordinate idempotents of a finite product of modules

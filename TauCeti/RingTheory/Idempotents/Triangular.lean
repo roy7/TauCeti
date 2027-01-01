@@ -8,7 +8,7 @@ module
 public import Mathlib.Order.Interval.Finset.Defs
 public import Mathlib.RingTheory.Idempotents
 public import Mathlib.RingTheory.Nilpotent.Defs
-public import TauCeti.Order.Preorder.Finite
+import TauCeti.Order.Preorder.Finite
 import Mathlib.RingTheory.Nilpotent.Basic
 
 /-!

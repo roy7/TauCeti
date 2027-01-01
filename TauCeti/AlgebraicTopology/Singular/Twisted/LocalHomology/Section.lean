@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Detection
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Detection
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.System
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
 import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Sections of the local homology system with local coefficients

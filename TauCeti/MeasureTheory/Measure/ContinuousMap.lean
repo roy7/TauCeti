@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
-public import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.CompactOpen
 import TauCeti.MeasureTheory.Constructions.Projective
 import TauCeti.MeasureTheory.Measure.Comap
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import TauCeti.Topology.MappingSpace.Based
 
 /-!
 # Laws on spaces of continuous maps

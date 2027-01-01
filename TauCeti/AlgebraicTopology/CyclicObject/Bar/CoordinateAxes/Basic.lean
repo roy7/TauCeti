@@ -9,6 +9,7 @@ public import Mathlib.Data.List.Cycle
 public import TauCeti.Algebra.GroupWithZero.CoordinateAxes
 public import TauCeti.AlgebraicTopology.CyclicObject.Bar.Weight
 import TauCeti.Data.List.Chain
+public import TauCeti.Algebra.FreeMonoid.Basic
 
 /-!
 # The cyclic bar construction of the coordinate axes

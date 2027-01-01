@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.PoincareMap
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.OrbitCutoff
+import TauCeti.NumberTheory.ModularForms.ThetaLift.PoincareMap
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.OrbitCutoff
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.FormOfType
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVolume
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.IntegrableMul
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.IntegrableMul
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Level.Trace
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Equivariant
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Bessel period and the Poincaré map at an archimedean point

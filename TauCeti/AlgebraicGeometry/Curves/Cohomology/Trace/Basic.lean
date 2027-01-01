@@ -11,6 +11,12 @@ public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Restrict
 public import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.Disconnected.Basic
 import TauCeti.LinearAlgebra.Dual.Pi
+public import TauCeti.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ground-field residue trace of a smooth proper curve

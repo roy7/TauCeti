@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
-public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoid tilts of uniform algebras

@@ -13,7 +13,7 @@ public import Mathlib.Topology.Algebra.FilterBasis
 public import Mathlib.Topology.Algebra.LinearTopology
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 public import TauCeti.RingTheory.HahnSeries.CoeffIdeal
-public import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.LaurentSeries.Convergence
 import Mathlib.Data.Fintype.Order
 import TauCeti.RingTheory.LaurentSeries.Multiplication
 import TauCeti.Topology.Algebra.Group.LocallyConstant

@@ -12,6 +12,9 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.Cir
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Analysis.PDE.PoissonIntegral.Superharmonic
 import TauCeti.Data.EReal.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Poisson integral of a subharmonic function minus the function

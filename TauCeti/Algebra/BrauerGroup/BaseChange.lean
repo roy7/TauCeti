@@ -16,12 +16,13 @@ public import TauCeti.Algebra.BrauerGroup.Group
 -- visible to instance search as a central simple `L`-algebra, so that `TauCeti.CSA.baseChange`
 -- below typechecks, and it re-exports the two compatibilities of scalar extension used in the
 -- proofs, `TauCeti.Algebra.TensorProduct.baseChangeTensorAlgEquiv` and `baseChangeTowerAlgEquiv`.
-public import TauCeti.Algebra.CentralSimple.BaseChange
+import TauCeti.Algebra.CentralSimple.BaseChange
 -- Non-public: `TauCeti.isBrauerTrivial_iff_isSplittingField` is used only to identify the kernel,
 -- and `TauCeti.Algebra.matrixCoeffBaseChangeAlgEquiv` only in the proof that base change respects
 -- Brauer equivalence; neither occurs in the type of an exported declaration.
 import TauCeti.Algebra.BrauerGroup.Splitting
 import TauCeti.Algebra.Matrix.BaseChange
+public import TauCeti.Algebra.Central.BaseChange
 
 /-!
 # Base change is a homomorphism of Brauer groups

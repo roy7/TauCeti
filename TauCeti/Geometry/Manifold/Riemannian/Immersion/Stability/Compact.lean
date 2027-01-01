@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Ambient
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ambient stability of maps with image in a compact set

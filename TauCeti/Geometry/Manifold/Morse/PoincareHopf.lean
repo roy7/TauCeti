@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Inequalities
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChartDerivative
+import TauCeti.Geometry.Manifold.Morse.Inequalities
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChartDerivative
 public import TauCeti.Geometry.Manifold.VectorField.Zero.Index
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Morse.Index
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The Poincaré–Hopf theorem for gradients of Morse functions

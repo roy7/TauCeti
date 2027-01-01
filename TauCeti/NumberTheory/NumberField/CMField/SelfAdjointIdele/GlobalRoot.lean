@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.MatchingPair
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.AdjoinRoot
-public import TauCeti.NumberTheory.NumberField.CMField.SelfAdjointIdele.Hasse
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.AdjoinRoot
+import TauCeti.NumberTheory.NumberField.CMField.SelfAdjointIdele.Hasse
 public import TauCeti.NumberTheory.NumberField.CMField.Step.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdjoinRoot
-public import TauCeti.RingTheory.Polynomial.Factors
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Factors
 
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.Algebra.Star.RootQuotient.Gluing
@@ -22,6 +22,9 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Eigenvalue
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.BaseChange
 import TauCeti.RingTheory.AdjoinRoot.Automorphism
 import TauCeti.RingTheory.AdjoinRoot.Factors
+public import TauCeti.NumberTheory.NumberField.AdjoinRoot
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Global norm roots over a step

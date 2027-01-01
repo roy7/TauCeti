@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Edge.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.OrthogonalSum.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.OrthogonalSum.Pairing
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Seesaw
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.OrthogonalSum.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.OrthogonalSum.Pairing
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Seesaw
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.RankOne
 import TauCeti.Analysis.HeisenbergModel.Fock.Moment.Line
 import TauCeti.Algebra.MvPolynomial.Supported
 import TauCeti.Algebra.GroupWithZero.Pi
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Decay.Modulus
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Integral
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+public import TauCeti.Analysis.HeisenbergModel.Fock.Moment
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Pairing along the two sides of a square of theta lifts

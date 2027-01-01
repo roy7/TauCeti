@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
 public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Affine maps of the upper half-plane: dilations and moving `I` to a given point

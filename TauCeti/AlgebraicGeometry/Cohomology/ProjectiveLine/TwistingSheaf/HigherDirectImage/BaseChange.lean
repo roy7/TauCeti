@@ -5,9 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.TwistingSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.TwistingSheaf.BaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Quasicoherent
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Basic
 
 /-!
 # Base change of higher direct images of twists on the projective line

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 public import TauCeti.Topology.Circle.FreeLoop
+public import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 
 /-!
 # Path components of the free loop space of the circle

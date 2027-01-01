@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PiTensorProduct.TwoStrand
+import TauCeti.LinearAlgebra.PiTensorProduct.TwoStrand
 public import TauCeti.RepresentationTheory.ClassicalGroups.Symplectic
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 public import TauCeti.RepresentationTheory.Tensor.Power
 -- Non-public: the entrywise identities `Matrix.J_apply_swap` and `Matrix.sum_sum_J_mul_J` the
 -- relations below contract with; no statement mentions them.
 import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # The cap, the cup, and the Brauer relations on the symplectic tensor square

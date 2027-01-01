@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
-public import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Order.Floor.Semifield
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
-public import TauCeti.Topology.PathSpace.BrokenPath
+import TauCeti.Topology.PathSpace.BrokenPath
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Quantitative geodesic replacement of a path

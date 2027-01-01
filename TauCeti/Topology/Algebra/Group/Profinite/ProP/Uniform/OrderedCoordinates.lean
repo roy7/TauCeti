@@ -5,9 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentral.Powerful
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Span
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.NumberTheory.Padics.ProperSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.FieldTheory.Finiteness
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Ordered coordinates of a uniform group

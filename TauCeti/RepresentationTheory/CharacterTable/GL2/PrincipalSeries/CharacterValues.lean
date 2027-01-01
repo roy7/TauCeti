@@ -15,10 +15,13 @@ import TauCeti.RepresentationTheory.Induction.Character
 -- The fixed-coset counts of the four families, and the representatives
 -- `Matrix.GeneralLinearGroup.diagonal`,
 -- `TauCeti.jordanGL` and `TauCeti.GL2NonSplitTorusHom` at which they are stated.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
 -- Non-public: that the Weyl element is the permutation matrix of the transposition is what
 -- computes the second fixed coset of a split semisimple element, inside a proof only.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Bruhat
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # The character of the principal series of `GL₂(𝔽_q)` on the four families of conjugacy classes

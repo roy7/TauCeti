@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
 
 /-!
 # The normal-form presentations define Demushkin groups

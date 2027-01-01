@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Substitution.LagrangeBurmann
+import TauCeti.RingTheory.LaurentSeries.Substitution.LagrangeBurmann
 public import TauCeti.RingTheory.PowerSeries.Lagrange.Solution
+public import TauCeti.RingTheory.LaurentSeries.Substitution.OfIsUnit
 
 /-!
 # Lagrange inversion for Laurent series over a commutative ring

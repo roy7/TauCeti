@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Composition
+import TauCeti.Geometry.Diffeomorphism.Composition
 public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Kernel
-public import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.WeakWhitney
+import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.WeakWhitney
 import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional.Continuous
+import TauCeti.Geometry.Symplectic.Flux.OrderedFlow
+import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The endpoint flux is continuous and open

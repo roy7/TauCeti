@@ -8,6 +8,9 @@ module
 public import TauCeti.Combinatorics.Enumerative.HypergeometricTerm.FactorialRatio
 public import TauCeti.FieldTheory.RatFunc.BivariateShift
 import TauCeti.Algebra.MvPolynomial.Degrees
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Proper hypergeometric terms and their shift ratios

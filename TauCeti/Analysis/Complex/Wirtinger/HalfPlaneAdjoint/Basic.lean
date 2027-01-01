@@ -9,11 +9,13 @@ public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.Analysis.Green.HalfPlane
+import TauCeti.Analysis.Green.HalfPlane
 public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.InnerProductSpace.ReInner
 import TauCeti.Analysis.Normed.Group.CompactSupport
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The formal adjoint of `∂_s + i ∂_t` on the half-plane

@@ -14,7 +14,7 @@ public import Mathlib.RingTheory.Noetherian.Defs
 -- here standing in for them, and the dimension bound only inside proofs.
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.LinearAlgebra.Dimension.Constructions
-import TauCeti.CategoryTheory.Linear.FullyFaithful
+public import TauCeti.CategoryTheory.Linear.FullyFaithful
 
 /-!
 # The space of irreducible morphisms of a linear category

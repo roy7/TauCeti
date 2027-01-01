@@ -5,8 +5,11 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Polynomial
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Polynomial
 public import Mathlib.LinearAlgebra.Matrix.Rank
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Sample
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
 
 /-! # Adapted sign matrices
 

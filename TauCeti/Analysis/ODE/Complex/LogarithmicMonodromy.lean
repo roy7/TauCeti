@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Continuation.Log
-public import TauCeti.Analysis.Normed.Operator.Exponential
+import TauCeti.Analysis.Complex.Conformal.Continuation.Log
+import TauCeti.Analysis.Normed.Operator.Exponential
 import Mathlib.Analysis.Complex.CauchyIntegral
+public import TauCeti.Analysis.Complex.Conformal.Continuation.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # Monodromy in a constant-residue logarithmic frame

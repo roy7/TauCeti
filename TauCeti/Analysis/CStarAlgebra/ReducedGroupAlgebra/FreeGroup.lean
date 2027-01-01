@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ReducedGroupAlgebra.Powers
-public import TauCeti.GroupTheory.FreeGroup.PowersPartition
+import TauCeti.Analysis.CStarAlgebra.ReducedGroupAlgebra.Powers
+import TauCeti.GroupTheory.FreeGroup.PowersPartition
+public import TauCeti.Analysis.CStarAlgebra.Generated
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.GroupTheory.FreeGroup.Reduce
 
 /-!
 # The trace on the reduced C⋆-algebra of a free group

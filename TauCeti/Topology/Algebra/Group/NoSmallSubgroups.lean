@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
+import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
 public import Mathlib.GroupTheory.OrderOfElement
 
 import Mathlib.Topology.Algebra.ClopenNhdofOne
 import Mathlib.Topology.Algebra.Group.Basic
 import Mathlib.Topology.Algebra.Group.Units
 import Mathlib.Topology.Separation.Connected
+public import Mathlib.Analysis.Normed.MulAction
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Topological groups with no small subgroups

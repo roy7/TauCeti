@@ -19,6 +19,8 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.DimensionShift
 import TauCeti.CategoryTheory.Subobject.Equivalence
 import TauCeti.RingTheory.Flat.Balanced.SingleObj
 import TauCeti.RingTheory.Flat.Balanced.Tor
+import TauCeti.CategoryTheory.Preadditive.ModCat.Noetherian
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Flat dimension of modules over a ring

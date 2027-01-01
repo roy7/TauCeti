@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Abelian.StabilityFunction.Basic
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.DimensionVector
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Stability functions on finite-dimensional quiver representations

@@ -6,9 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.MarkovChain.Examples.Absorbing
-public import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
 
 import TauCeti.Probability.MarkovChain.Returns
+public import TauCeti.Probability.Process.PathLaw.ProcessShift
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The last visit in an absorbing two-state chain

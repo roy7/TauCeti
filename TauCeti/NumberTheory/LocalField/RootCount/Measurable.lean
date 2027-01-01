@@ -8,8 +8,8 @@ module
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import TauCeti.FieldTheory.IntermediateField.RootCount
 public import TauCeti.MeasureTheory.Group.LocalFieldScaling
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 import TauCeti.RingTheory.Polynomial.Monic.Roots
 import TauCeti.Topology.Algebra.Polynomial.Basic

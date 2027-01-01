@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Fiber
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Measure
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Fiber
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Measure
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.System
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Isometry
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The mean value inequality over the Gram matrix of two frames

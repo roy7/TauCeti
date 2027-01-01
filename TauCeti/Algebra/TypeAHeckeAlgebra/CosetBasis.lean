@@ -8,8 +8,13 @@ module
 public import Mathlib.Data.List.Intervals
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
+import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # The coset basis of a stage over the previous one

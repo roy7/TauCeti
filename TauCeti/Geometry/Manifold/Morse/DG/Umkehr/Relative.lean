@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Lefschetz
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Pullback
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+import TauCeti.Algebra.Homology.DG.Twisted.ShiftedConjugate
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The relative Umkehr maps of sublevel pairs in DG Morse homology

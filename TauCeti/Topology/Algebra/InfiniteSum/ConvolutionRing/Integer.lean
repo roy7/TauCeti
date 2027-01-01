@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.InfiniteSum.ConvolutionRing
-public import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.Topology.Algebra.Valued.Integer
+public import Mathlib.Topology.Algebra.Valued.NormedValued
+public import Mathlib.Topology.Algebra.Valued.ValuedField
 
 /-!
 # Convolution rings over the valuation ring of a nonarchimedean field

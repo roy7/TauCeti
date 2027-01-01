@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Shift.ShiftedHom
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Shift
 import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Monoidal
+public import Mathlib.Algebra.Homology.DerivedCategory.Linear
 
 /-!
 # Cup products for derived tensor products

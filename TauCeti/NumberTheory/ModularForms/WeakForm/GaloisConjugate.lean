@@ -16,6 +16,10 @@ import TauCeti.NumberTheory.ModularForms.QExpansion.Affine
 import TauCeti.NumberTheory.ModularForms.QExpansion.PolynomialRelation
 import TauCeti.NumberTheory.ModularForms.UnboundedDenominators.WeightReduction
 import TauCeti.NumberTheory.ModularForms.WeakForm.IntegralOverJ
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # Galois conjugates of weak forms on finite-index subgroups

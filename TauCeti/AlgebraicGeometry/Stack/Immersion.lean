@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 public import TauCeti.AlgebraicGeometry.Stack.Monomorphism
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
-public import TauCeti.AlgebraicGeometry.Stack.Representable.SchemeProperty
+import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
+import TauCeti.AlgebraicGeometry.Stack.Representable.SchemeProperty
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
 
 /-!
 # Immersions of stacks in groupoids

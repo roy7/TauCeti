@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Tower.ProInverse
-public import TauCeti.Examples.CategoryTheory.Preadditive.Tower.Lim
+import TauCeti.CategoryTheory.Preadditive.Tower.ProInverse
+import TauCeti.Examples.CategoryTheory.Preadditive.Tower.Lim
+public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
+public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Limits
 
 /-!
 # Cofinal subsequences of towers of abelian groups

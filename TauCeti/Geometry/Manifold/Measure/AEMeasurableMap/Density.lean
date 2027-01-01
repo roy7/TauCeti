@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Measure.AEMeasurableMap
-public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
+import TauCeti.Geometry.Manifold.Measure.PositiveDensity
 import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Chart almost-everywhere measurability and density measures

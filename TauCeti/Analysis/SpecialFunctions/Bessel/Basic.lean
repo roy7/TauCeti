@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Analytic
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 /-!
 # Derivatives of the Bessel function of the first kind and Bessel's equation

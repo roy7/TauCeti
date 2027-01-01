@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.BaseChange
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
-public import TauCeti.RepresentationTheory.Character.Pow
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+import TauCeti.RepresentationTheory.Character.Pow
 import TauCeti.LinearAlgebra.Charpoly.Trace
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Characters determine characteristic polynomials

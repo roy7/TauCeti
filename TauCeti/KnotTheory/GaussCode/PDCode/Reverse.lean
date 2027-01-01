@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.GaussCode.PDCode.Basepoint
-public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Orientation
+import TauCeti.KnotTheory.GaussCode.PDCode.Basepoint
+import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Orientation
+public import TauCeti.KnotTheory.GaussCode.PDCode.Basic
+public import TauCeti.KnotTheory.GaussCode.Unbased
+public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import TauCeti.Logic.Equiv.Fin.Rotate
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reversing the orientation of a Gauss code and of its PD-code

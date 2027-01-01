@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lipschitz boundary values of `W^{1,∞}` functions

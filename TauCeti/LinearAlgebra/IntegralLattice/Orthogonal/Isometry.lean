@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.PID
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
-public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
 public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Isometric orthogonal splitting of integral lattices

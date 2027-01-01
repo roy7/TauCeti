@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WordSeries.Schutzenberger
+import TauCeti.RingTheory.WordSeries.Schutzenberger
 import Mathlib.Computability.MyhillNerode
+import TauCeti.RingTheory.WordSeries.Rational.Algebraic
+public import TauCeti.RingTheory.WordSeries.Rational.Basic
+import TauCeti.RingTheory.WordSeries.Automaton
+public import TauCeti.RingTheory.WordSeries.Algebraic
+public import Mathlib.Computability.DFA
 
 /-!
 # Supports of rational series

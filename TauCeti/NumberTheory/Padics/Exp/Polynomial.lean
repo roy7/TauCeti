@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Logarithm
-public import TauCeti.NumberTheory.Padics.IntegerGrid
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Interpolation
+import TauCeti.NumberTheory.Padics.IntegerGrid
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Interpolation
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.NumberTheory.Padics.Exp.Disc
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.RingTheory.Henselian
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Interpolation of p-adic exponential polynomials on integer grids

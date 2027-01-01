@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Image
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
+import TauCeti.Geometry.Lie.Subgroup.Image
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
+public import TauCeti.Geometry.Lie.Functor
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Naturality of integral leaf subgroups

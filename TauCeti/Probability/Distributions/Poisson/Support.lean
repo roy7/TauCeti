@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Support
 public import TauCeti.Probability.Distributions.Poisson.Basic
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of the Poisson distribution

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
 public import TauCeti.Algebra.TensorProduct.BaseChange
-public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.RamificationInertia.Galois
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Galois action on the semi-local algebra

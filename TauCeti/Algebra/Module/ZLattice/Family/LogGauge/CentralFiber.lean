@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.FiniteQuotient
+import TauCeti.Algebra.Module.ZLattice.FiniteQuotient
 public import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.ContMDiff
 public import TauCeti.Algebra.Module.ZLattice.Family.MultipleFiber
-public import TauCeti.Geometry.Manifold.Algebra.Quotient.OrbitRel
+import TauCeti.Geometry.Manifold.Algebra.Quotient.OrbitRel
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+public import TauCeti.Topology.Algebra.Module.DiscreteSubgroup
 
 /-!
 # The central fibre of a logarithmic transform is a torus

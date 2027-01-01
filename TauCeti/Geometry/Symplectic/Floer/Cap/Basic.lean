@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Torsor.Quotient
-public import TauCeti.Algebra.Torsor.Sigma
+import TauCeti.Algebra.Torsor.Quotient
+import TauCeti.Algebra.Torsor.Sigma
 public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
 public import Mathlib.Tactic.Abel
 public import Mathlib.Tactic.Linarith
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+public import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Caps of contractible orbits as torsors over the period group

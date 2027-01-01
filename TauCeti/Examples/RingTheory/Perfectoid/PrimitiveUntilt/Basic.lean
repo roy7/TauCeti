@@ -7,12 +7,23 @@ module
 
 public import Mathlib.Algebra.CharP.Subring
 public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Basic
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
-public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.NumberTheory.Padics.Complex.Basic
 
 import TauCeti.RingTheory.Huber.Pair.Complete
 import TauCeti.RingTheory.Huber.Perfect
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Huber.Pair.Uniform
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+import TauCeti.RingTheory.WittVector.Units
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Huber.Normed
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Field.Instances
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the untilt along an ideal of `𝕎 R⁺`

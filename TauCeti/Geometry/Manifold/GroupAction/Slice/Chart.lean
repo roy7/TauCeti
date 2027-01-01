@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 public import Mathlib.GroupTheory.GroupAction.Defs
 import TauCeti.Topology.Algebra.GroupAction.SliceChart
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # Smooth transitions of orbit-space slice charts

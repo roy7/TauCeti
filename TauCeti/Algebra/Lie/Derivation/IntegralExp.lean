@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Algebra.BigOperators.Finset.Range
 public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
 public import Mathlib.Algebra.Lie.Derivation.BaseChange
 import Mathlib.Tactic.FieldSimp

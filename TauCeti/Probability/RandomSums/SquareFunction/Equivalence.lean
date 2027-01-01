@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.SequenceValued
-public import TauCeti.Probability.RandomSums.Expansion
+import TauCeti.MeasureTheory.Function.Lp.SequenceValued
+import TauCeti.Probability.RandomSums.Expansion
 public import TauCeti.Probability.RandomSums.FirstChaos.Basic
-public import TauCeti.Probability.RandomSums.Realization
-public import TauCeti.Probability.RandomSums.SquareFunction.MomentBound
+import TauCeti.Probability.RandomSums.Realization
+import TauCeti.Probability.RandomSums.SquareFunction.MomentBound
 import TauCeti.Probability.RandomSums.SquareFunction.Lp
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.Probability.HasLaw
 
 /-!
 # The square-function isomorphism for random sums

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Category.Basic
+import TauCeti.CategoryTheory.Category.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient
 
 /-!

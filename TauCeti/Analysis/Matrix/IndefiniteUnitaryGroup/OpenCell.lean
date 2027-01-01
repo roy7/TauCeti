@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.LDU
 import TauCeti.Analysis.Matrix.DeterminantBound.L2OpNorm
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Analysis.Matrix.L2OpNorm
 
 /-!
 # Matrices bounded in the open cell

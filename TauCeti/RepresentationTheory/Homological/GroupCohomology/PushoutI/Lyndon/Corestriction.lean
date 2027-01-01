@@ -12,6 +12,8 @@ import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.Coset.Transport
 import TauCeti.GroupTheory.PushoutI.Basic
 import TauCeti.GroupTheory.PushoutI.Map
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Corestriction and the Lyndon sequence of an amalgam

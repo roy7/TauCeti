@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Shelling.Join
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Shelling.Link
-public import TauCeti.Examples.AlgebraicTopology.SimplicialComplex.BowTie
+import TauCeti.AlgebraicTopology.SimplicialComplex.Shelling.Join
+import TauCeti.AlgebraicTopology.SimplicialComplex.Shelling.Link
+import TauCeti.Examples.AlgebraicTopology.SimplicialComplex.BowTie
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Worked examples: shellable and nonshellable complexes

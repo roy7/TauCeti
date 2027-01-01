@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.LocallyConvex.SeparatingDual
 public import Mathlib.MeasureTheory.Group.ModularCharacter
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.MeasureTheory.Group.Integral
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Group.Integral
+import TauCeti.MeasureTheory.Measure.WithDensity
 public import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.Count.Topology

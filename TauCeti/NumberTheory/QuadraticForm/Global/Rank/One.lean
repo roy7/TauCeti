@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Classification
-public import TauCeti.NumberTheory.QuadraticForm.Global.ComplexPlaces
-public import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.NumberTheory.QuadraticForm.Global.ComplexPlaces
+import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
 import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.LowRank
+public import TauCeti.NumberTheory.QuadraticForm.Global.LocalRealization
+public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
+import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
 
 /-!
 # Prescribed local behavior in rank one

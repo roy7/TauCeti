@@ -13,6 +13,11 @@ import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Lattice
 import TauCeti.Analysis.Normed.Order.Lattice.Power.Synthesis
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+import TauCeti.Probability.RandomSums.MomentBound.Double
+import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+public import TauCeti.Analysis.Normed.Module.RademacherSum.OptimalConstant.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The contraction property of Banach lattices of finite cotype

@@ -9,8 +9,9 @@ public import Mathlib.RingTheory.HopfAlgebra.GroupLike
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 public import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
-public import TauCeti.Algebra.Coalgebra.GroupLike.BaseChange
-public import TauCeti.Algebra.TensorProduct.Galois
+import TauCeti.Algebra.Coalgebra.GroupLike.BaseChange
+import TauCeti.Algebra.TensorProduct.Galois
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # Galois-fixed characters are defined over the ground field

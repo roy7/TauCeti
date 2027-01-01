@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Analysis.Complex.Radial.Uniqueness
-public import TauCeti.Analysis.Fourier.Hardy.DiskFunction
-public import TauCeti.MeasureTheory.Measure.AddCircle
+import TauCeti.Analysis.Complex.Radial.Uniqueness
+import TauCeti.Analysis.Fourier.Hardy.DiskFunction
+import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import TauCeti.Analysis.Fourier.Hardy.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary uniqueness for the Hardy space

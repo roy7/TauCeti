@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.RepresentationTheory.CharacterTable.Gallagher
 import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Orthogonality of characters on a coset of a subgroup

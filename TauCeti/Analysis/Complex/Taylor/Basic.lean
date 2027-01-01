@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.TaylorSeries
-public import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.Analysis.Analytic.OfScalars
 public import TauCeti.Analysis.Analytic.TaylorSeries
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Normed.Module.Completion
@@ -14,6 +14,7 @@ import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Analysis.Analytic.Basic
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.Complex.IteratedDeriv
+public import TauCeti.Analysis.Calculus.FormalMultilinearSeries
 
 /-!
 # Formal power series on open extended discs for holomorphic functions

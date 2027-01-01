@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.FiniteAbelian.Duality
 public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weights with values in a normed field over `ℚ_p`

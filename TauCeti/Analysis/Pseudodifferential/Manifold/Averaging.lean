@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
 public import TauCeti.Geometry.Diffeomorphism.PushforwardOperator
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
 import TauCeti.Analysis.Pseudodifferential.Manifold.Diffeomorph
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 
 /-!
 # Averaging pseudodifferential operators over a finite group of diffeomorphisms

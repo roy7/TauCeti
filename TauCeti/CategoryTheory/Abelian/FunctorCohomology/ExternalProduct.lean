@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Grp.FunctorTensor
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.Algebra.Homology.Ext.Map.NatTrans
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Map.NatTrans
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 import TauCeti.Algebra.Ring.NegOnePow
 

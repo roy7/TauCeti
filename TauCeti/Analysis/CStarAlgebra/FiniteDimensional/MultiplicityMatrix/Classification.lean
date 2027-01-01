@@ -15,6 +15,7 @@ import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
 import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Algebra.Star.StarAlgHom
 
 /-!
 # Classification of `⋆`-homomorphisms of matrix direct sums up to unitary conjugacy

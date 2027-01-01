@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Hadamard.Basic
+import TauCeti.Analysis.Calculus.Hadamard.Basic
 public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!

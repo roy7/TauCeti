@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 public import TauCeti.Analysis.ODE.LyapunovPerron.Local
-public import TauCeti.Analysis.ODE.LyapunovPerron.DerivativePerturbation
+import TauCeti.Analysis.ODE.LyapunovPerron.DerivativePerturbation
 
 /-!
 # C¹ convergence of local invariant graphs

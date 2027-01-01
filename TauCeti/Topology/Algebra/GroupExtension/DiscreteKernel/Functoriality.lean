@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Algebra.GroupExtension.DiscreteKernel
 import TauCeti.GroupTheory.GroupExtension.Gauge
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Pushout and pullback of extensions of topological groups with discrete kernel

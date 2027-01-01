@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.PrimeDegree
-public import TauCeti.NumberTheory.LocalField.Norm.Surjectivity
-public import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.PrimeDegree
+import TauCeti.NumberTheory.LocalField.Norm.Surjectivity
+import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Index
+public import TauCeti.NumberTheory.LocalField.Herbrand.Jump
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # Unit norm indices and the conductor in prime degree

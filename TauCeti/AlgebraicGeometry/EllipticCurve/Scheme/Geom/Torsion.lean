@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.GroupLaw
 import TauCeti.AlgebraicGeometry.GroupScheme.KilledByRank
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
 import TauCeti.Algebra.Module.ZMod.Exponent
-import TauCeti.Data.ZMod.MonoidHomEquiv
+public import TauCeti.Data.ZMod.MonoidHomEquiv
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The `n`-torsion of an elliptic curve over a scheme

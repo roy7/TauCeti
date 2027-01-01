@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Approximation.SInteger
-public import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
+import TauCeti.NumberTheory.NumberField.Global.Approximation.SInteger
+import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
 public import TauCeti.NumberTheory.NumberField.Global.Places.Completion
-public import TauCeti.Topology.Algebra.Module.DenseBaseChange
+import TauCeti.Topology.Algebra.Module.DenseBaseChange
 public import Mathlib.RingTheory.DedekindDomain.SInteger
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SmallInteger

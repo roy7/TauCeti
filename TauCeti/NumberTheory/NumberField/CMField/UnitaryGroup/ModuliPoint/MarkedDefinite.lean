@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ModuliPoint.CountTerm
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ChangeOfSigns.Orbits
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.MarkedReflection
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ChangeOfSigns.Orbits
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType
+import TauCeti.LinearAlgebra.Matrix.Charpoly.MarkedReflection
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor.PosDef
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.EllipticSimilitude
 import TauCeti.LinearAlgebra.Matrix.Charpoly.SignPolynomial

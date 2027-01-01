@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.Pairing
+import TauCeti.LinearAlgebra.Eigenspace.Pairing
 public import TauCeti.NumberTheory.WeilNumber.Mixed
 
 import TauCeti.LinearAlgebra.BilinearMap.Splitting
 import TauCeti.LinearAlgebra.Charpoly.Inverse
 import TauCeti.LinearAlgebra.PerfectPairing.Prod
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Weights under a perfect pairing with a multiplier

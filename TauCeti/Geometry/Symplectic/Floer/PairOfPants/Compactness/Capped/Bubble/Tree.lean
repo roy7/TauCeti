@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity.Tree
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped.Regularity
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity.Tree
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped.Regularity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bubble trees of the capped comparison family

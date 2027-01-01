@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Smooth.Admissible
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import TauCeti.RepresentationTheory.FinitelyGenerated
 import TauCeti.RepresentationTheory.Smooth.Admissible.Quotient
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Locally admissible representations

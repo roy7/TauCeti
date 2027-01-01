@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbsoluteArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbsoluteArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Level
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Norm
 import TauCeti.NumberTheory.ClassFieldTheory.ClassField
-import TauCeti.NumberTheory.ClassFieldTheory.Formation.GroundNorm
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GroundNorm
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.FieldTheory.Galois.GaloisClosure
 
 /-!
 # The norm of the idele-class formation

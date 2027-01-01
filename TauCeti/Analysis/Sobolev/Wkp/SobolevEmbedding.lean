@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Embedding
-public import TauCeti.Analysis.Sobolev.Wkp.Extension
+import TauCeti.Analysis.Sobolev.Wkp.Embedding
+import TauCeti.Analysis.Sobolev.Wkp.Extension
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.Analysis.FunctionalSpaces.SobolevInequality
 import TauCeti.Analysis.Sobolev.Wkp.Density
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
+import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
+public import TauCeti.Analysis.Sobolev.Embedding
+public import TauCeti.Analysis.Sobolev.Wkp.Zero
 
 /-!
 # Higher-order Sobolev embeddings on the whole space and with zero boundary values

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Different
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
-public import TauCeti.RingTheory.FractionalIdeal.Norm
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
+import TauCeti.RingTheory.FractionalIdeal.Norm
 
 /-!
 # Trace lower bounds for fractional ideals

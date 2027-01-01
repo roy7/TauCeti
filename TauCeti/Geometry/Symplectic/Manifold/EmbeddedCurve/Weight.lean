@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CanonicalClass
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Exceptional
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Ray
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Exceptional
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Ray
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TorusLabel
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The weights of embedded images in Taubes's count

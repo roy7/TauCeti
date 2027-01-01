@@ -7,14 +7,18 @@ module
 
 public import Mathlib.RingTheory.Finiteness.Basic
 public import Mathlib.RingTheory.Ideal.Colon
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.Localization.BaseChange
-public import TauCeti.RingTheory.Localization.Annihilator
-public import TauCeti.RingTheory.Flat.Annihilator
+import TauCeti.RingTheory.Localization.Annihilator
+import TauCeti.RingTheory.Flat.Annihilator
 public import Mathlib.RingTheory.IsTensorProduct
 public import Mathlib.RingTheory.Conductor
-public import TauCeti.RingTheory.Localization.Away.CommonIdeal
+import TauCeti.RingTheory.Localization.Away.CommonIdeal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The conductor of an algebra

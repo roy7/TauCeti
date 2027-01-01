@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.Holder
-public import TauCeti.Analysis.Fourier.Torus.FourierCoeff
+import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
 import TauCeti.Analysis.Fourier.Torus.TrigonometricSeries
 import TauCeti.Analysis.Fourier.Torus.Uniqueness
+public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 
 /-!
 # The Fourier coefficients of a product of Lebesgue functions on the torus

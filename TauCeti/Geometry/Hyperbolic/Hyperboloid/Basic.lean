@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Normed.Module.Convex
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
 public import TauCeti.AlgebraicTopology.Singular.Straightening
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The hyperboloid model and straight simplices

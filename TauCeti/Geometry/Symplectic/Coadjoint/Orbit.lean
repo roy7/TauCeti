@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
 public import TauCeti.Geometry.Symplectic.Coadjoint.LieGroup
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Manifold.Descent
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 
 import TauCeti.Algebra.Lie.Coadjoint.Parity
 import TauCeti.Geometry.Lie.RightInvariantVectorField
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kirillov–Kostant–Souriau form on a homogeneous coadjoint orbit

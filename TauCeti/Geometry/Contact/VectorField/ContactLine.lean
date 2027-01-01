@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.VectorField
+import TauCeti.Geometry.Contact.VectorField
 public import Mathlib.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.Distribution.Preserving.Opens
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+public import TauCeti.Geometry.Manifold.Distribution.Preserving
+public import TauCeti.Geometry.Contact.Jacobi
+public import TauCeti.Geometry.Contact.Distribution
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Contact vector fields of sections of the contact line

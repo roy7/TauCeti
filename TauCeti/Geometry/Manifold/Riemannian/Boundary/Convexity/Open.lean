@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
 import TauCeti.Topology.VectorBundle.Bilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strict convexity and strict concavity of the boundary are open conditions

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Polynomial.Monic.UniversalSection
 public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 import TauCeti.Analysis.Polynomial.ZeroCharge
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Zero charges of the universal section

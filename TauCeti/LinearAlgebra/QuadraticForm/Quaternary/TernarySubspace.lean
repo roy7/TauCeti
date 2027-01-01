@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
 
 /-!
 # Ternary subspaces of quaternary quadratic spaces

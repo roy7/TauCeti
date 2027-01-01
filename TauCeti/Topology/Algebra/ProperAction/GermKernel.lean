@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.GroupAction.GermKernel
-public import TauCeti.Topology.Algebra.ProperAction.Slice
+import TauCeti.Topology.Algebra.ProperAction.Slice
 
 import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The principal part of a proper action of a discrete group

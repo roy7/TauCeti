@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.CompactSubobjects
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
+import TauCeti.CategoryTheory.Preadditive.ModCat.CompactSubobjects
+import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
 public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Reduction
-public import TauCeti.CategoryTheory.Semisimple.Coproduct
+import TauCeti.CategoryTheory.Semisimple.Coproduct
 
 import Mathlib.Order.Bounds.OrderIso
+import TauCeti.CategoryTheory.Functor.LocallySmall
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Semisimple modules over a preadditive category

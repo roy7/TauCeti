@@ -7,11 +7,17 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Calculus.Bilinear
-public import TauCeti.Analysis.Calculus.Morse.NormSq
+import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Analysis.Calculus.Morse.NormSq
 public import TauCeti.Analysis.Complex.LeviForm.Basic
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
-public import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Levi forms and inertia of the quadratic models

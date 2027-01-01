@@ -10,6 +10,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AlmostEverywhere
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Zeros of the projected Cauchy–Riemann section

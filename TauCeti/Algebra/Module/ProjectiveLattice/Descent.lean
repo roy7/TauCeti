@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Flat.BaseChangeSubmodule
 import TauCeti.RingTheory.Flat.SubmoduleDescent
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 
 /-!
 # Descent of lattices in `A[1/n]^ι`

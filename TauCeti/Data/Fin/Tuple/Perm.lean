@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.Data.Fin.Tuple.Basic
 import Mathlib.Algebra.Group.Submonoid.Membership
 import Mathlib.GroupTheory.Perm.Sign
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-!
 # Permutation invariance on finite tuples

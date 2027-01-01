@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.NonabelianCohomology.H1
 public import TauCeti.CategoryTheory.Sites.Descent.AutomorphismGroup
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # Twisting an object of a pseudofunctor by a cocycle

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.LocalEquations
+import TauCeti.AlgebraicGeometry.CartierDivisor.LocalEquations
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Basic
 
 /-!
 # Transition units for Cartier divisors

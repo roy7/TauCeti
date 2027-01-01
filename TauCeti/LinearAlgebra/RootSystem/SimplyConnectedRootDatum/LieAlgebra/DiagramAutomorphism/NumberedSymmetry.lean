@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.NumberedSymmetry
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Symmetry
-public import TauCeti.LinearAlgebra.RootSystem.GeckConstruction.PinnedSymmetry
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.NumberedSymmetry
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Symmetry
+import TauCeti.LinearAlgebra.RootSystem.GeckConstruction.PinnedSymmetry
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.DiagramAutomorphism.Module
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.InvariantRestrict
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Diagram symmetries as numbered symmetries of the full-weight Kostant data

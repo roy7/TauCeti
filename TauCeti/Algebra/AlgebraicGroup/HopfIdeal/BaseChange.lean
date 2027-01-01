@@ -8,9 +8,10 @@ module
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of Hopf ideals

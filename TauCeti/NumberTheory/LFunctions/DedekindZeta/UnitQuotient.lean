@@ -7,13 +7,14 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.PartialZeta.Basic
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FundamentalCone
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FundamentalCone
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
 import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 import TauCeti.RingTheory.FractionalIdeal.Norm
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # The partial zeta function of an ideal class as a sum over the fundamental cone

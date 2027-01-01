@@ -13,6 +13,8 @@ public import TauCeti.RingTheory.Huber.QuotientMapping
 
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Sheaf
 import TauCeti.Topology.Category.TopCat.Opens
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Closed immersions of pre-adic spaces

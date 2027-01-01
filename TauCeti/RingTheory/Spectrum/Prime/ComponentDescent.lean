@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Descent
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Ideal.MinimalPrime.Descent
+import TauCeti.RingTheory.Spectrum.Prime.Topology
 public import Mathlib.RingTheory.FiniteType
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 import Mathlib.RingTheory.FiniteStability
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.FieldTheory.IntermediateField.Basic
 
 /-!
 # Finite fields of definition for affine irreducible components

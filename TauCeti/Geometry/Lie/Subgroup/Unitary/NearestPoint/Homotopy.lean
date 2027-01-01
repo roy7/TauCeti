@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint
+import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint
 public import TauCeti.Topology.Algebra.Group.Basic
 public import TauCeti.Topology.Homotopy.HomotopyClassGroup.Basic
 import TauCeti.Topology.Homotopy.Affine
+public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Topology.Algebra.Star.Unitary
+public import Mathlib.Topology.UniformSpace.Matrix
 
 /-!
 # Uniformly close maps into a closed subgroup of the unitary group are homotopic

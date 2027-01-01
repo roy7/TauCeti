@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 import TauCeti.Algebra.Module.GradedModule.Internal
 

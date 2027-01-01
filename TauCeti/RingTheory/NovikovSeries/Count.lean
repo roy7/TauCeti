@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovSeries.Count.Basic
-public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.RingTheory.NovikovSeries.Functoriality
+public import TauCeti.RingTheory.NovikovSeries.Topology
+public import TauCeti.RingTheory.NovikovSeries.Map
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
+import TauCeti.Data.Set.Finite
 
 /-!
 # The algebra of generating series of weighted counts

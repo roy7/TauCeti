@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
 
 /-!
 # Cylinders, cones and joins

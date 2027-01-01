@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Variation
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Variation
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HilbertSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HilbertSchmidt
 public import TauCeti.Topology.VectorBundle.Complex.Hermitian
-public import TauCeti.Topology.VectorBundle.Riemannian.Pullback
-public import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
-public import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Topology.VectorBundle.Riemannian.Pullback
+import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
+import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.VectorBundle.Trivialization
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Variations of the almost complex structure and the cokernel of `D_f`

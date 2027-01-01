@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import TauCeti.Analysis.ExteriorPower.WedgeForms
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Span
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Volume
 
 import TauCeti.Analysis.SpecialFunctions.Log.Base
@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Balance
 import TauCeti.NumberTheory.NumberField.Global.Approximation.Evertse
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SuccessiveMinima
+import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 
 /-!
 # Wedge domains of an approximation domain

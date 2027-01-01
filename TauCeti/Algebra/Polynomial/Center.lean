@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Center
+import TauCeti.RingTheory.PowerSeries.Center
+public import Mathlib.Algebra.MonoidAlgebra.Basic
+public import Mathlib.Algebra.Polynomial.Basic
+public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 
 /-!
 # Central polynomials

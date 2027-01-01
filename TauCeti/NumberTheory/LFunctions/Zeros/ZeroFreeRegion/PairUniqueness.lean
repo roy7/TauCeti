@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.Modulus.Refinement
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.ExceptionalSplit
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.LandauPage
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # Uniqueness of exceptional Dirichlet pairs

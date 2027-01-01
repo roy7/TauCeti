@@ -13,6 +13,8 @@ import Mathlib.RingTheory.IntegralDomain
 import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.RingTheory.LocalRing.FixedPoints.ResidueField
 import TauCeti.RingTheory.LocalRing.Monogenic
+import TauCeti.RingTheory.LocalRing.Pointwise
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The successive quotients of the ramification filtration of a local ring

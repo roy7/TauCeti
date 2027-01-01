@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Kwapien
+import TauCeti.Analysis.Normed.Module.TypeCotype.Kwapien
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
 import TauCeti.Analysis.Normed.Module.TypeCotype.Bochner
 import TauCeti.Analysis.Normed.Operator.RBounded.TypeCotype
@@ -14,6 +14,13 @@ import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Group.DisjointTranslates
 import TauCeti.Probability.RandomSums.Norm.Indicator
 import TauCeti.Probability.RandomSums.Norm.PiLp
+import TauCeti.Analysis.Normed.Module.TypeCotype.Exponent.Two
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import TauCeti.MeasureTheory.Function.Lp.Indicator
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # R-bounded translations characterize Hilbert spaces

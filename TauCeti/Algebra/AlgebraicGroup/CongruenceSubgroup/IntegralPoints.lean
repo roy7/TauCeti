@@ -13,6 +13,7 @@ import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Topology
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.Topology.Algebra.PointTopology.IntegralPoints
 import TauCeti.Topology.Algebra.ValuativeRel.AdicTopology
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Congruence subgroups in the points over the fraction field

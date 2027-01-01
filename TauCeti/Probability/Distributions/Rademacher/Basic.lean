@@ -8,14 +8,16 @@ module
 public import Mathlib.MeasureTheory.Group.Convolution
 public import Mathlib.MeasureTheory.Measure.Support
 public import Mathlib.Probability.Moments.IntegrableExpMul
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Moments.Basic
 public import TauCeti.Probability.Quantile
 import Mathlib.Probability.Independence.Integration
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 import TauCeti.Probability.Distributions.Bernoulli.Cdf
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # The Rademacher distribution

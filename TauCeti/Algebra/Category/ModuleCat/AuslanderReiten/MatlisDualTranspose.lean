@@ -7,8 +7,15 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Basic
-public import TauCeti.Algebra.Module.AuslanderReiten.PresentationNaturality
+import TauCeti.Algebra.Module.AuslanderReiten.PresentationNaturality
 public import TauCeti.Algebra.Module.Projective.FinitePresentation
+public import TauCeti.Algebra.Module.AuslanderReiten.Morphism
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bundled translate `D Tr X` of a presented module

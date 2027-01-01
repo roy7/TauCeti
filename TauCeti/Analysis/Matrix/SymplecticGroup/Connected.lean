@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar.Symplectic
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
-public import TauCeti.Topology.Algebra.Matrix.Realify
+import TauCeti.Analysis.Matrix.Polar.Symplectic
+import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
+import TauCeti.Topology.Algebra.Matrix.Realify
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
 
 /-!
 # Path connectedness of the real symplectic group

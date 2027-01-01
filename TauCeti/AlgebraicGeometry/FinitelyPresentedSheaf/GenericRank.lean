@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
 public import TauCeti.AlgebraicGeometry.Modules.GenericRank
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The rank on the Grothendieck group of coherent sheaves

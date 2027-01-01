@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 public import TauCeti.RingTheory.Affinoid.SupSeminorm
 public import TauCeti.RingTheory.Valuation.Spectral
@@ -17,6 +17,8 @@ import TauCeti.RingTheory.Huber.Continuous.PowerBounded
 import TauCeti.RingTheory.Huber.Restricted.Noetherian
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.ResidueField
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # The classical points of an adic spectrum over a complete field

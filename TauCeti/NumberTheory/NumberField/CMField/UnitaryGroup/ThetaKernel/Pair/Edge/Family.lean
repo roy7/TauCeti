@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Edge.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Edge families of theta lifts

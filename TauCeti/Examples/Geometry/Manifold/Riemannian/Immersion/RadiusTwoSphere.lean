@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Homothety
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Homothety
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Example: the mean curvature vector of the sphere of radius two

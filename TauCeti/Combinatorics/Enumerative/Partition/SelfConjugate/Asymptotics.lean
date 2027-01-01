@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Combinatorics.Enumerative.Partition.SelfConjugate.GenFun
+import TauCeti.Combinatorics.Enumerative.Partition.SelfConjugate.GenFun
 import TauCeti.Analysis.Asymptotics.CircleMethod
 import TauCeti.Combinatorics.Enumerative.Partition.ModularTransformation
+public import TauCeti.Combinatorics.Enumerative.Partition.SelfConjugate.Basic
+public import TauCeti.Combinatorics.Enumerative.Partition.AnalyticGenFun
+import TauCeti.Analysis.Complex.Sqrt
 
 /-!
 # The asymptotic number of self-conjugate partitions

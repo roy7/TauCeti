@@ -6,8 +6,9 @@ Authors: Claude, Codex
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Pullback
-public import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Pullback
+import TauCeti.MeasureTheory.Integral.Pi
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
 
 /-!
 # The counting lemma

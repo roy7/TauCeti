@@ -12,6 +12,8 @@ public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Model
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Icc
 public import TauCeti.Geometry.Manifold.Morse.Triad.Basic
 public import TauCeti.Topology.UnitInterval.Contractible
+public import TauCeti.AlgebraicTopology.Disk
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Checks: the homology of the interval cobordism

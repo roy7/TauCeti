@@ -7,9 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
 public import TauCeti.NumberTheory.ProgressionPowers.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Semistable
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Semistable
 import TauCeti.Data.Nat.Prime.Basic
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
+public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # The Frey curve of an equal-sum quadruple

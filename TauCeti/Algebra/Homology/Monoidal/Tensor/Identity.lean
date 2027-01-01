@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Monoidal
-public import TauCeti.CategoryTheory.Functor.Currying
+import TauCeti.CategoryTheory.Functor.Currying
 public import Mathlib.Algebra.Homology.Additive
 
 /-!

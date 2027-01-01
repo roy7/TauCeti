@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Primary Gaussian integers

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Basic
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+public import TauCeti.NumberTheory.NumberField.Global.Orders.ProperIdeal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Proper ideals of primitive binary quadratic forms

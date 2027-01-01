@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # Examples: the Hermitian form of `dx ∧ dy` on `ℂ`

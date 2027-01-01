@@ -12,6 +12,10 @@ import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm.Gamma1Four
 import TauCeti.NumberTheory.ModularForms.HalfIntegral.Product
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The cusps `1/2` and `0` of forms of half-integral weight on `Γ ⊇ Γ₁(4)`

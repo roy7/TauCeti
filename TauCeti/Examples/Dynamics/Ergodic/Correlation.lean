@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Fourier.AddCircle
 public import TauCeti.Dynamics.Ergodic.Correlation.Decay
 import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import Mathlib.MeasureTheory.Group.Integral
 
 /-!
 # Correlations of the rotation flow of the circle

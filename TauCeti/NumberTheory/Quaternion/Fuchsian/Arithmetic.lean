@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Quaternion.Fuchsian.Discrete
+import TauCeti.NumberTheory.Quaternion.Fuchsian.Discrete
 import TauCeti.Algebra.Quaternion.CentralSimple
+public import TauCeti.NumberTheory.Quaternion.Fuchsian.NormOneImage
+public import Mathlib.Topology.Algebra.Group.Matrix
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # Arithmetic Fuchsian groups

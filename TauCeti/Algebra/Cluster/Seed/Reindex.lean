@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.ChartAlgebra
-public import TauCeti.Algebra.Cluster.Seed.Exchange
+import TauCeti.Algebra.Cluster.Seed.Exchange
 public import TauCeti.Algebra.Cluster.Seed.Word
-public import TauCeti.LinearAlgebra.Finsupp.LSum
+import TauCeti.LinearAlgebra.Finsupp.LSum
 
 /-!
 # Relabelling realized cluster seeds

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Lower semicontinuity of Carathéodory integral functionals on Lp

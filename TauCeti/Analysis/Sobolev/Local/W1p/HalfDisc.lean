@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Complex
-public import TauCeti.Analysis.Sobolev.Local.W1p
-public import TauCeti.Analysis.Sobolev.Local.Wkp.HalfDisc
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Sobolev.Local.W1p
+import TauCeti.Analysis.Sobolev.Local.Wkp.HalfDisc
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+public import TauCeti.Analysis.Sobolev.Local.Norm
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Transport of local Sobolev functions to the model half-disc

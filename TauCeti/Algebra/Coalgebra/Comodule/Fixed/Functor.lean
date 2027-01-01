@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
 
 /-!
 # The functor of comodule invariants

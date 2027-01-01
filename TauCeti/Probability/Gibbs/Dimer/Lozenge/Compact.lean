@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import TauCeti.Probability.Gibbs.Dimer.Invariant
+import TauCeti.Probability.Gibbs.Dimer.Specification
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Weak compactness of lozenge Gibbs measures

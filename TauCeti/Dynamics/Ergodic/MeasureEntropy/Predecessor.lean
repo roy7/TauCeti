@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 public import Mathlib.Probability.Kernel.CondDistrib
 public import Mathlib.Probability.UniformOn
 import TauCeti.InformationTheory.CondExpPartitionEntropy.Kernel
 import TauCeti.InformationTheory.PartitionEntropy.Finite
 import TauCeti.InformationTheory.PartitionEntropy.Kernel
 import TauCeti.MeasureTheory.MeasurableSpace.FiniteLabels
+public import TauCeti.InformationTheory.CondExpPartitionEntropy.Countable
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # Entropy given the predecessor σ-algebra

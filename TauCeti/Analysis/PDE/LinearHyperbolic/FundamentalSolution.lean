@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Distribution.FourierMultiplier
 public import TauCeti.Analysis.Distribution.ComplexPairing
-public import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
+import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
 public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Complex
 public import TauCeti.Analysis.PDE.ConstantCoefficient
 import Mathlib.Analysis.Calculus.ContDiff.WithLp

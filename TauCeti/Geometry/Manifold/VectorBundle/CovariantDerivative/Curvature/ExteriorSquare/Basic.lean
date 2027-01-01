@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
 public import Mathlib.Analysis.InnerProductSpace.Positive
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
 import Mathlib.Analysis.InnerProductSpace.Symmetric
-import TauCeti.LinearAlgebra.ExteriorPower.Bilinear
+public import TauCeti.LinearAlgebra.ExteriorPower.Bilinear
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 import TauCeti.Analysis.RCLike.SesquilinearForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Riemann
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 
 /-!
 # Curvature as an endomorphism of the exterior square

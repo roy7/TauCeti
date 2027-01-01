@@ -15,6 +15,8 @@ import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import TauCeti.Algebra.MvPolynomial.SumsOfSquares.Basic
 import TauCeti.Algebra.Ring.Semireal
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Nonnegative polynomials of degree at most two are sums of squares

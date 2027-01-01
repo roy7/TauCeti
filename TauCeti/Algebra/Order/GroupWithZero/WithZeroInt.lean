@@ -8,11 +8,13 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Algebra.Order.GroupWithZero.Canonical
 public import Mathlib.Order.Filter.AtTopBot.Defs
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Lemmas
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.NormNum.Basic
+public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
+public import Mathlib.Algebra.Ring.Int.Defs
 
 /-!
 # Discrete arithmetic in `ℤᵐ⁰`

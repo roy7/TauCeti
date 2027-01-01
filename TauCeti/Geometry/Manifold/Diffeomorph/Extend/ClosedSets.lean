@@ -5,11 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 public import Mathlib.Topology.LocallyFinite
 
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Logic.Equiv.PartialEquiv
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Extending a diffeomorphism across disjoint closed sets

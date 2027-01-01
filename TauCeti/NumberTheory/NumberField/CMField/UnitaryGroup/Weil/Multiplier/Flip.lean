@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Neg
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Neg
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.OrthogonalSum
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic multiplier under the flip of a dual pair

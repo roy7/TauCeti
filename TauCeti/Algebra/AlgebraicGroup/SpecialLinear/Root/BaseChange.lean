@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Comodule
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Differential
 
 /-!
 # Scalar extension of special-linear adjoint root vectors

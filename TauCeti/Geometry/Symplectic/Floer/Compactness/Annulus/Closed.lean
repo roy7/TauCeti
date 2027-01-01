@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Energy
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Energy
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Manifold.ExtChartAt.Image
@@ -14,6 +14,13 @@ import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Chart
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Topology.MetricSpace.Annulus
 import TauCeti.Topology.MetricSpace.Lebesgue
+import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundedDensity
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Annuli of small energy for Floer solutions in a closed manifold

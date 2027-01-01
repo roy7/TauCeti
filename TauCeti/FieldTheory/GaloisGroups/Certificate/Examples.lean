@@ -9,6 +9,10 @@ public import TauCeti.FieldTheory.GaloisGroups.Certificate.Check
 
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.FieldTheory.GaloisGroups.FactorDegrees
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples of quintic Galois-group certificate evidence

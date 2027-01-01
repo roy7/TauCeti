@@ -7,11 +7,18 @@ module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Quadratic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Quadratic
 import Mathlib.Analysis.Normed.Module.Complemented
 import TauCeti.Analysis.Calculus.NormalForm.LyapunovSchmidt
 import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Operators
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealCokernel
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import TauCeti.Analysis.Calculus.Bilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kuranishi's method for elliptic equations with a quadratic term

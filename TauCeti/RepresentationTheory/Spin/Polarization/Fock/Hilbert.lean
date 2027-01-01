@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Polarization.Fock.Metric
+import TauCeti.RepresentationTheory.Spin.Polarization.Fock.Metric
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.LinearAlgebra.BilinearForm.Complexification
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Geometric
 import TauCeti.Geometry.Symplectic.Finrank
+public import TauCeti.RepresentationTheory.Spin.Polarization.Fock.Basic
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.HermitianMetric
+import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The native Hermitian Fock module

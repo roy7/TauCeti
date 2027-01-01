@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Lattice
 public import TauCeti.Algebra.Module.ZLattice.Quotient.Haar
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Topology.Algebra.Module.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Haar measure of the flat lattice quotient

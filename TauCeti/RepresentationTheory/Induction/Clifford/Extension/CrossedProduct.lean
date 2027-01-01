@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.Noncommutative.Gauge
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Gauge
+import TauCeti.Algebra.CrossedProduct.Noncommutative.Gauge
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Gauge
+public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Commutant
+public import TauCeti.Algebra.CrossedProduct.Noncommutative.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The crossed system of a Clifford section

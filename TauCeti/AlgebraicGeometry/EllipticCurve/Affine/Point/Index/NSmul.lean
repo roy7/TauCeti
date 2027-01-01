@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Index
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Index
 import TauCeti.Algebra.Module.Torsion.Int
 -- Proof-only: multiplication by `n` on the filtration of the formal group.
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Depth
@@ -15,6 +15,10 @@ import TauCeti.GroupTheory.Index.NSmul
 import TauCeti.Algebra.Group.Equiv.Pow
 -- Proof-only: the `n`-primary component is finite over a uniquely `n`-divisible subgroup.
 import TauCeti.GroupTheory.Index.PrimaryComponent
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # The index of `n E(F_u)`

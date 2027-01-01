@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Coxeter.Basic
-public import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.GroupTheory.Coxeter.Matrix
 
 /-!
 # Elementary facts about Coxeter words and systems

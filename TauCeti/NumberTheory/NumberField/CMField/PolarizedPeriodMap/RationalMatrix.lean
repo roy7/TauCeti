@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap
 import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.SignedFrame
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor.PosDef
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Denominator
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Rational matrices between polarized period maps

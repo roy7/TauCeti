@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Quadratic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Quadratic
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Change
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Root
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
+import TauCeti.Algebra.Order.Ring.Square
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex submodules and lattices attached to binary quadratic forms

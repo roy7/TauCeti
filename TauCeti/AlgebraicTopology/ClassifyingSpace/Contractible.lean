@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.WeakContractibility
-public import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
+import TauCeti.AlgebraicTopology.ClassifyingSpace.WeakContractibility
+import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
 
 /-!
 # Milnor's countable join and classifying space of a trivial group are contractible

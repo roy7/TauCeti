@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.Tactic.Module
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Finite generation of the p-adic completion of units

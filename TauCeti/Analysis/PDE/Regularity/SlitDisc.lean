@@ -18,6 +18,9 @@ import TauCeti.Analysis.Complex.Euclidean.Prod
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The harmonic function `r^{1/2} sin(θ/2)` on the slit disc

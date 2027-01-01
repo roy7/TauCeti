@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Cone
 public import Mathlib.Topology.Homotopy.Contractible
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Contraction of realized cones

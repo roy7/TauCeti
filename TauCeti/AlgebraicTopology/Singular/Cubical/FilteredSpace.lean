@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Comparison
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Comparison
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The spectral sequence of a filtered space on cubical chains

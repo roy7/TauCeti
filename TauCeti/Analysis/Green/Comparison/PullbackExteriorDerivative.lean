@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.ExteriorDerivative
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
+import TauCeti.Analysis.Green.Comparison.ExteriorDerivative
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
 import TauCeti.Analysis.Green.FlatDifferentialForm
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Analysis.Green.Comparison.Area.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coordinate area for pulled-back planar circulation forms

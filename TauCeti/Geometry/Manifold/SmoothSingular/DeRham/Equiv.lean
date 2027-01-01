@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.MayerVietoris
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.MayerVietoris
 import TauCeti.Geometry.Manifold.MayerVietoris
 import TauCeti.Geometry.Manifold.Metrizable
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Theorem
+public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The de Rham theorem

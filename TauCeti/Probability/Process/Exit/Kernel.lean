@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.Process.HittingTime
+import TauCeti.Probability.Process.HittingTime
 
 import TauCeti.Probability.Independence.Stopping
 import TauCeti.Probability.Process.Filtration.Natural
 import TauCeti.Probability.Process.HittingTime.Shift
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.Version
+public import Mathlib.Dynamics.HittingTime
+public import Mathlib.Probability.Process.Stopping
+public import Mathlib.Probability.Process.Indistinguishable
 
 /-!
 # Exit kernels of processes with continuous paths

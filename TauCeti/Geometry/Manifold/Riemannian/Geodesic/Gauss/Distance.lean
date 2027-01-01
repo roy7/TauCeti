@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Escape
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Minimization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Escape
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Minimization
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import Mathlib.Analysis.InnerProductSpace.Calculus
@@ -15,6 +15,17 @@ import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Gauss
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLength
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Riemannian distance on a normal ball

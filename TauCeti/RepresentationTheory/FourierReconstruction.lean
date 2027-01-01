@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.AddChar.Pairing
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.Algebra.Group.AddChar.Pairing
+import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Finite Fourier reconstruction by translates of invariants

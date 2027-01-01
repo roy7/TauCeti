@@ -7,8 +7,9 @@ module
 
 public import TauCeti.GroupTheory.CrossedCocycle.Restriction.Basic
 public import TauCeti.GroupTheory.CrossedCocycle.Splitting
-public import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import TauCeti.GroupTheory.CrossedCocycle.Continuous
 public import TauCeti.GroupTheory.CrossedCocycle.GaugeClass
+public import Mathlib.Topology.Defs.Basic
 
 /-!
 # Restriction along conjugate homomorphisms

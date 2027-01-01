@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Darboux
+import TauCeti.Geometry.Symplectic.Manifold.Darboux
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 import TauCeti.Geometry.Symplectic.Hamiltonian.RadialTwist
 import TauCeti.Geometry.Symplectic.WittExtension
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Nondegenerate
 import Mathlib.Topology.Algebra.Module.Cardinality
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Making a periodic orbit of an area-preserving surface map nondegenerate

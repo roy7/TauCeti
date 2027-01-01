@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Basic
-public import TauCeti.Algebra.Bialgebra.Module.Pi
+import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Basic
+import TauCeti.Algebra.Bialgebra.Module.Pi
 public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Projection
 
 /-!

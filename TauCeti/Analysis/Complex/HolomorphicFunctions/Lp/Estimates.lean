@@ -13,6 +13,7 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Local integral and L² bounds for holomorphic functions

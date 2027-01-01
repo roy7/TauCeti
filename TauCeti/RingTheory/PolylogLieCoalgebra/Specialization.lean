@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.CoefficientMap
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.CoefficientMap
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 public import TauCeti.RingTheory.LaurentSeries.RatFunc
 public import TauCeti.RingTheory.PolylogLieCoalgebra.RawSymbol
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 /-!
 # One-parameter specialization of raw polylogarithm symbols

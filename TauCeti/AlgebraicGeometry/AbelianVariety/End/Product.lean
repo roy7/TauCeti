@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Biproduct
-public import TauCeti.CategoryTheory.Preadditive.BiproductEnd
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Biproduct
+import TauCeti.CategoryTheory.Preadditive.BiproductEnd
 import Mathlib.RingTheory.TensorProduct.Pi
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Product
 
 /-!
 # Endomorphism rings and algebras of products

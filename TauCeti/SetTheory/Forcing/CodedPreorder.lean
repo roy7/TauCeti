@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Pair
-public import TauCeti.Order.PFilter
+import TauCeti.ModelTheory.SetTheory.Pair
+import TauCeti.Order.PFilter
 import TauCeti.Data.Fin.VecNotation
+public import TauCeti.ModelTheory.SetTheory.ZFSet
+import TauCeti.ModelTheory.Semantics
+public import Mathlib.Order.PFilter
 
 /-!
 # Preorders of forcing conditions coded in a set

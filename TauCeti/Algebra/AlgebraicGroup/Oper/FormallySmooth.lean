@@ -14,6 +14,15 @@ import TauCeti.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Submodule
 import TauCeti.RingTheory.HahnSeries.Ker
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
+import TauCeti.Algebra.Lie.Filtration.Operations
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+public import TauCeti.Algebra.Lie.Filtration.Eigenvalue
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Formal smoothness of opers and of their isomonodromy groupoid

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The route to the Sylow defect groups on `𝔽₂[S₃]`

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Topology.Homotopy.Lifting
 public import TauCeti.AlgebraicTopology.FundamentalGroup.OfCurve
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Flat
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Flat
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.Path.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Map
 
 /-!
 # The holonomy representation of a flat connection

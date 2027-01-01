@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Decomposition
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
 
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Topology
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Frobenius and inertia compatibility for `p`-adic decomposition groups

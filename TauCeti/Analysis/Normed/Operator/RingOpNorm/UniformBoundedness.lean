@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.RingOpNorm
 import Mathlib.Topology.Baire.CompleteMetrizable
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform boundedness over Tate rings

@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Function.CurveAction.Basic
 public import TauCeti.Topology.MetricSpace.GeodesicPath
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The action of a geodesic segment

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Representation
-public import TauCeti.CategoryTheory.DoubleCategory.Globular.Functor
+import TauCeti.CategoryTheory.DoubleCategory.Globular.Functor
 
 /-!
 # Evaluation of expanded double categories

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.LinearAlgebra.Submodule.CardFinrank
+import TauCeti.LinearAlgebra.Submodule.CardFinrank
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Polynomial.CoeffList
 import Mathlib.LinearAlgebra.Dimension.Constructions

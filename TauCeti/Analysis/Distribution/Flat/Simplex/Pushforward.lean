@@ -11,7 +11,11 @@ public import TauCeti.Analysis.Distribution.TestFunction.SimplexCurrent
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.NormDet
 import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.FDeriv
 import TauCeti.Analysis.Calculus.FDeriv.ConvexMeasure
-public import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Evaluation and Jacobian mass bound for Lipschitz simplex currents

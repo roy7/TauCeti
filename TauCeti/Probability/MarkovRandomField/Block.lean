@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Marginal
-public import TauCeti.Probability.MarkovRandomField.HammersleyClifford
+import TauCeti.Probability.MarkovRandomField.HammersleyClifford
+public import TauCeti.Probability.MarkovRandomField.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 /-!
 # Block conditionals of a Markov random field

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
 
 /-!
 # Graded corners of the signless preprojective algebra

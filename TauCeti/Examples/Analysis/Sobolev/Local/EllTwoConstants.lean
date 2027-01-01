@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Const
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Check: bounded sequences of `ℓ²`-valued Sobolev functions need not have convergent subsequences

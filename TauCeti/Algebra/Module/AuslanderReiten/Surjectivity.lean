@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Minimal
-public import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
+import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Minimal
+import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
 public import TauCeti.Algebra.Category.ModuleCat.Algebra
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.Algebra.Category.ModuleCat.Projective.Stable
 import TauCeti.Algebra.Category.ModuleCat.ProjectiveStable.Reflection
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import Mathlib.RingTheory.HopkinsLevitzki
+public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
+import TauCeti.Algebra.Module.AuslanderReiten.FinitePresentation
+public import TauCeti.Algebra.Module.AuslanderReiten.Translate
+import TauCeti.RingTheory.MatlisDuality.Indecomposable
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.RingTheory.Length
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Surjectivity of the Auslander–Reiten translate

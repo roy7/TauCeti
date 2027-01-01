@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Contiguous
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Contiguous
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Basic
 
 /-!
 # Reduction of integer shifts of the Gauss function

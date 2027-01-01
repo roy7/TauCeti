@@ -12,6 +12,7 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Height
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Disk
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Truncation
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Adjoining ideal vertices to a convex hyperbolic polygon gives a closed disk

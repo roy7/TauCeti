@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.Analysis.Sobolev.Local.ChainRule.Supercritical
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.Supercritical
 import TauCeti.Data.ENNReal.Mul
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Local bounds for composition for `kp > 2`, including `p ≤ 2`

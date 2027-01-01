@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Abstract.TwoCellAttachment
+import TauCeti.Topology.CWComplex.Abstract.TwoCellAttachment
 public import TauCeti.Topology.CWComplex.Classical.CWType
 import TauCeti.Topology.CWComplex.Classical.AdjunctionModel
 import TauCeti.Topology.CWComplex.Comparison
+public import TauCeti.AlgebraicTopology.FundamentalGroup.TwoCellAttachment
+public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
 
 /-!
 # Attaching cells preserves CW type

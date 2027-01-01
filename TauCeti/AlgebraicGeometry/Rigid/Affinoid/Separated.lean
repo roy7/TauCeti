@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Presheaf
-public import TauCeti.RingTheory.Affinoid.Subdomain.Flat
+import TauCeti.RingTheory.Affinoid.Subdomain.Flat
 public import Mathlib.CategoryTheory.Sites.IsSheafFor
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unique gluing on finite affinoid covers

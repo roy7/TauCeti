@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.LeastSingularValue.Basic
+import TauCeti.Probability.RandomMatrix.LeastSingularValue.Basic
 import TauCeti.Algebra.Order.Field.Power
 import TauCeti.Analysis.SpecialFunctions.Log.ScaledExp
 import TauCeti.Probability.RandomMatrix.ColumnDistance.LCD
 import TauCeti.Probability.RandomMatrix.LeastSingularValue.SmallDimensions
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The least singular value of a square sub-Gaussian matrix

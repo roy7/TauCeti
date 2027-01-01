@@ -12,6 +12,7 @@ import Mathlib.Algebra.Order.Star.Rat
 import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
 
 /-!
 # The Gram matrix of a Weyl module

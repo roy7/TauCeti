@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.OfModule
 public import Mathlib.RepresentationTheory.Induced
-public import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Induction of a module is its balanced extension along a group homomorphism

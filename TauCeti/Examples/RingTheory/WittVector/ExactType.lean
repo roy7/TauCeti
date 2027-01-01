@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.ExactType
+import TauCeti.RingTheory.WittVector.ExactType
 import Mathlib.FieldTheory.PerfectClosure
 import Mathlib.LinearAlgebra.TensorProduct.Pi
+public import TauCeti.RingTheory.Filtration.Demazure
+public import Mathlib.RingTheory.WittVector.Basic
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Checks for Witt modules of constant type

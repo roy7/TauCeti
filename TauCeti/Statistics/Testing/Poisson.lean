@@ -5,16 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Statistics.Testing.Threshold
-public import TauCeti.Statistics.Testing.Conditional
-public import TauCeti.Probability.Distributions.Multinomial.Marginal
-public import TauCeti.Probability.Distributions.Multinomial.Poisson
+import TauCeti.Statistics.Testing.Threshold
+import TauCeti.Statistics.Testing.Conditional
+import TauCeti.Probability.Distributions.Multinomial.Marginal
+import TauCeti.Probability.Distributions.Multinomial.Poisson
 import TauCeti.Probability.Distributions.Poisson.Transforms
 import TauCeti.Probability.Distributions.Tilted
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.Geometry.Convex.ConvexSpace.NNReal
 import Mathlib.MeasureTheory.Function.Floor
+public import TauCeti.Statistics.Experiments.Tests
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # The conditional binomial test for two Poisson rates

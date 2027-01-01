@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.DiophantineApproximation.Basic
 public import Mathlib.NumberTheory.Transcendental.Liouville.Measure
-public import TauCeti.Data.Rat.BoundedDen
+import TauCeti.Data.Rat.BoundedDen
 import TauCeti.MeasureTheory.Measure.Irrational
 
 /-!

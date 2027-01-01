@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Root.NegativeCollection
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Root.NegativeCollection
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Negative-root Chevalley collection over the prime field of characteristic three

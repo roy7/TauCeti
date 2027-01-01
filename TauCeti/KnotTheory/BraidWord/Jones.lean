@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.CrossingInsertion
+import TauCeti.KnotTheory.BraidWord.CrossingInsertion
 import TauCeti.KnotTheory.BraidWord.StrandIncl
 import TauCeti.KnotTheory.Markov.Closure
 import TauCeti.KnotTheory.Markov.Skein
 public import TauCeti.KnotTheory.TemperleyLieb
 import Mathlib.Tactic.LinearCombination
 import TauCeti.KnotTheory.BraidWord.FreeCancellation.Closure
+public import TauCeti.KnotTheory.BraidWord.PDCode
+public import TauCeti.KnotTheory.PDCode.Jones.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The two routes to the Jones polynomial of a closed braid agree

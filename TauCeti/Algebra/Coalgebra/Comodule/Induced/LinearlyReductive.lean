@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Injective
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.Injective
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Trivial
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Splitting
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Splitting
 public import TauCeti.RingTheory.Flat.Semisimple
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.TensorIdentity
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Induction from a linearly reductive group is exact

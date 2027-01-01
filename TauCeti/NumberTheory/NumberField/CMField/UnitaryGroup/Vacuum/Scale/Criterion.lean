@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.EntireTheta
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.EntireTheta
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Scale.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FinitePointIntegrality
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FourierInversion
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.AlgebraicInteger
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RealTheta
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaDictionary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Vacuum scales from a datum with integral, bounded values

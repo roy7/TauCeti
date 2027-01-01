@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Regular.Category
-public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.RightExact
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pullback.RightExact
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.AlgebraicGeometry.Sites.Big.Module
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Example: `F ↦ F^a` is not left exact; right exactness of `t·` at the origin

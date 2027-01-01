@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Weighted
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Adjoint.Classical
 
 /-!
 # Formal adjoints of chart quantizations

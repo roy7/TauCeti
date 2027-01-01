@@ -11,6 +11,8 @@ public import TauCeti.Analysis.SpecialFunctions.Laguerre.Measure
 public import TauCeti.RingTheory.Polynomial.Laguerre.Basic
 import TauCeti.Analysis.InnerProductSpace.PolynomialCompleteness
 import TauCeti.Analysis.SpecialFunctions.Laguerre.Orthogonality
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hilbert bases from the Laguerre polynomials

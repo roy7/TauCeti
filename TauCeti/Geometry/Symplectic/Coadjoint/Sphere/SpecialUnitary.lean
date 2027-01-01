@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.Hessian
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.Hessian
 public import TauCeti.RepresentationTheory.SU2.CoadjointOrbit
+public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The two-sphere as a coadjoint orbit of `SU(2)`

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isomorphism
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Center
 import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.ChangeBase
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Harish-Chandra isomorphism for a product with an abelian factor

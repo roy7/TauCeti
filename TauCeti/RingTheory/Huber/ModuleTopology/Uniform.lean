@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
 public import TauCeti.RingTheory.Huber.Uniform
-public import TauCeti.RingTheory.Norm.Projective
+import TauCeti.RingTheory.Norm.Projective
 public import TauCeti.RingTheory.Trace.Projective
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Flat.EquationalCriterion
@@ -17,6 +17,9 @@ import TauCeti.LinearAlgebra.Charpoly.Projective
 import TauCeti.LinearAlgebra.PolynomialFamily
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Finite étale algebras over uniform Tate rings are uniform

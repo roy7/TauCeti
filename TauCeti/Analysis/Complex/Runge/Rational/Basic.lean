@@ -13,6 +13,9 @@ import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.Analysis.Complex.Pompeiu.Discretization
 import TauCeti.Analysis.Complex.Runge.Rational.SimpleFraction
 import TauCeti.Analysis.Normed.Module.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Basic
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Rational Runge approximation with prescribed finite poles

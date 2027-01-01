@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Basic
-public import TauCeti.AlgebraicGeometry.RationalPoint.Galois
+import TauCeti.AlgebraicGeometry.RationalPoint.Galois
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Galois action on the Tate module of an abelian variety

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Hamiltonian.TimeDependent
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.PrescribedHessian
+import TauCeti.Geometry.Contact.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Manifold.TubularNeighborhood.PrescribedHessian
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.LinearEquation
 import TauCeti.Geometry.Symplectic.Manifold.Flat.Apply
 import TauCeti.Topology.VectorBundle.Coordinates.Apply
+public import TauCeti.Geometry.Contact.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contact flows with a prescribed linearization along a submanifold

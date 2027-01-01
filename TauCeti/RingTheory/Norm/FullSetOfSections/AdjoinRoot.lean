@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Norm.FullSetOfSections.Basic
 public import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Full sets of sections of `A[X]/(g)`

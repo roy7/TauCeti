@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.Algebra.Group.Action.End
+import TauCeti.Algebra.Group.Action.End
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.FactorPermutation
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Power
 import TauCeti.LinearAlgebra.Matrix.ToLin

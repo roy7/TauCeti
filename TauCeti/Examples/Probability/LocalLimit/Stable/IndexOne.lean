@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Stable.TailAttraction
+import TauCeti.Probability.LocalLimit.Stable.TailAttraction
 import Mathlib.Algebra.Order.Floor.Semifield
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Analysis.SpecificLimits.Basic
 import TauCeti.Examples.Probability.LocalLimit.Stable.PowerTail
 import TauCeti.Probability.Distributions.Stable.Support
+public import TauCeti.Probability.Distributions.Stable.PDF
+import TauCeti.Probability.Distributions.Pareto.Basic
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 
 /-!
 # Examples: local limits for laws of index one

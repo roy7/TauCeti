@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Positive
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Positive
 import Mathlib.Tactic.ReduceModChar
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Nonsimple positive short-root spaces of the characteristic-three G₂ carrier

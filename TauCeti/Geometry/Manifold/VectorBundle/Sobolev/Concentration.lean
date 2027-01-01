@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Concentration
 import TauCeti.Analysis.Sobolev.Wkp.Extension
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AEZeroOff
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Concentrating bumps in Sobolev sections and the critical embedding

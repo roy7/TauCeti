@@ -7,6 +7,15 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.TriangleBase
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Sqrt
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gluing chart of the interval of source-to-sink orbits of the ordered-triangle base

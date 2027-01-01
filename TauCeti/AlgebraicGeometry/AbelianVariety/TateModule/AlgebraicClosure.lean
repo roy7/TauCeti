@@ -8,6 +8,9 @@ module
 import TauCeti.Algebra.Module.Torsion.TateModule.Equiv
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Points.AlgebraicClosure
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Galois
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+public import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Tate modules computed over the algebraic closure

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
 import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 import Mathlib.RingTheory.Polynomial.GaussLemma
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The cubic field of discriminant −23 as the field of `X³ - X + 1`

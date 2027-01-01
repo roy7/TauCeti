@@ -5,7 +5,9 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.MaximalVector
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.MaximalVector
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Finite control measures for projection-valued measures

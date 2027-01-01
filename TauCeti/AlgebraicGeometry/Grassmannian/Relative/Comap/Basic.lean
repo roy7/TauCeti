@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Grassmannian.Comap
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
 public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Relative Grassmannians along a surjection

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.CauchyIntegral
-public import TauCeti.Analysis.Complex.NormSq
-public import TauCeti.Analysis.LaplaceTransform.Truncated
+import TauCeti.Analysis.Complex.NormSq
+import TauCeti.Analysis.LaplaceTransform.Truncated
 
 /-!
 # Truncated Laplace transforms and the estimates of Newman's contour argument

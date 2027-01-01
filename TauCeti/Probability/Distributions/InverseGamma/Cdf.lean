@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.InverseGamma.Basic
-public import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Gamma.Cdf
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
 
 /-!
 # Cumulative distribution function of the inverse-gamma distribution

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fourier.AddCircle
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 public import TauCeti.NumericalAnalysis.ConservationLaws.LinearScheme
 public import TauCeti.NumericalAnalysis.FiniteDifference.Stencil
@@ -15,6 +15,7 @@ import Mathlib.Analysis.CStarAlgebra.Spectrum
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Topology.ContinuousMap.Units
 import TauCeti.Analysis.Normed.Lp.Basic
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # Von Neumann's criterion on `ℓ²(ℤ)`

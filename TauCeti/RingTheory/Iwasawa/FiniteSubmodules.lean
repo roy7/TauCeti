@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RegularLocalRing.PowerSeries
-public import TauCeti.RingTheory.Iwasawa.Char.Divisorial
+import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.Iwasawa.Char.Divisorial
 import TauCeti.RingTheory.RegularLocalRing.AuslanderBuchsbaum.Basic
+public import TauCeti.RingTheory.Iwasawa.Char.Ideal
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Projective dimension, finite Iwasawa submodules and Fitting ideals

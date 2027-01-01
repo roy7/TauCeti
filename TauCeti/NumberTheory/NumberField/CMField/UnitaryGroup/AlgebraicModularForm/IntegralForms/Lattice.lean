@@ -11,6 +11,8 @@ import TauCeti.Algebra.Module.Lattice.ValuationRing
 import TauCeti.Analysis.Normed.Ring.IntegralScalars
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.WeakApproximation.IntegralOn
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The lattice of integral algebraic modular forms

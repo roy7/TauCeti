@@ -8,14 +8,16 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.Analysis.Analytic.Polynomial
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.AlgebraicGeometry.TangentSpace.FirstOrderBound
+import TauCeti.AlgebraicGeometry.TangentSpace.FirstOrderBound
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Immersion
-public import TauCeti.Analysis.Analytic.Polynomial.EventuallyZero
-public import TauCeti.RingTheory.Smooth.AwayOfUnramified
+import TauCeti.Analysis.Analytic.Polynomial.EventuallyZero
+import TauCeti.RingTheory.Smooth.AwayOfUnramified
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.RingTheory.Unramified.DualNumber
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Smoothness near an arc, from an immersive analytic family and a tangent bound

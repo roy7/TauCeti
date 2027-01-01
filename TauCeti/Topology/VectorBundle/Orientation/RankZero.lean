@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Thom.RankZero
+import TauCeti.Topology.VectorBundle.Thom.RankZero
+public import TauCeti.Topology.VectorBundle.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Thom and Euler classes in rank zero

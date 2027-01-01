@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Birkhoff
-public import TauCeti.LinearAlgebra.Matrix.Permutation
+import TauCeti.LinearAlgebra.Matrix.Permutation
 
 import TauCeti.Analysis.Convex.DoublyStochasticMatrix
 

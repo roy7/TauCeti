@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Transformation
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coderivation.Along
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transformations and homotopies of A-infinity morphisms from their Taylor components

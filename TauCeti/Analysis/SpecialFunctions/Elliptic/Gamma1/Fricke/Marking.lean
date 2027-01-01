@@ -7,9 +7,18 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Kernel.Generator
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Fricke
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny.Velu
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.WeilPairing
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny.Velu
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.WeilPairing
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Kernel
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.RootsOfUnity.Complex
 
 /-!
 # The multiplicative marking of the quotient by the point of `1/N`

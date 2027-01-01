@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Lagrange
-public import TauCeti.Algebra.Polynomial.Sequence
+import TauCeti.Algebra.Polynomial.Sequence
 public import TauCeti.RingTheory.Polynomial.ThreeTermRecurrence
 import Mathlib.Algebra.Polynomial.RingDivision
 import TauCeti.Algebra.Polynomial.Div

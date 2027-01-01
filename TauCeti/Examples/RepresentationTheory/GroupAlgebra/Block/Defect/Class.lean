@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Splitting
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Splitting
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Class
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Sylow
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Sylow
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Defect classes of small blocks

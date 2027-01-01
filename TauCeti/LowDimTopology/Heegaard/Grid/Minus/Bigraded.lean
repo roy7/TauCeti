@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Finite
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.Finite
 public import TauCeti.KnotTheory.Grid.Move.Bigraded
 public import TauCeti.LowDimTopology.Heegaard.Grid.Minus.Grading
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Grading
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.Invariance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The bigraded homology with `X = 0` of the Heegaard diagram of a knot grid

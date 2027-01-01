@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Splitting
-public import TauCeti.RingTheory.WittVector.DifferenceEquation
+import TauCeti.Algebra.Category.FiniteIsocrystal.Splitting
+import TauCeti.RingTheory.WittVector.DifferenceEquation
+public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
+public import Mathlib.RingTheory.WittVector.Isocrystal
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Splitting extensions of isocrystals over the Witt vector fraction field

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Atoms
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
 import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # Moment expansion of the resolvent transform at infinity

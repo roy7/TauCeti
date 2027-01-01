@@ -9,7 +9,7 @@ public import Mathlib.NumberTheory.Padics.RingHoms
 public import Mathlib.RingTheory.AdicCompletion.Algebra
 public import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 public import TauCeti.Data.ZMod.Quotient.Ring
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.AlgHom
 
 /-!
 # The `p`-adic integers are the `p`-adic completion of `ℤ`

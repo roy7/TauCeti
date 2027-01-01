@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Exhaustive
-public import TauCeti.AlgebraicTopology.Cellular.Homology
+import TauCeti.AlgebraicTopology.Cellular.Homology
 public import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The filtration by preimages of skeleta

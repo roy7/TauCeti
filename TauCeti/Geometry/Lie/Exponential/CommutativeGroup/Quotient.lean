@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
 public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Geometry.Lie.Exponential.Classification
 import TauCeti.Geometry.Lie.Subgroup.Kernel
 import TauCeti.Topology.Algebra.Group.Connected
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+public import TauCeti.Geometry.Lie.Subgroup.Differential
+import TauCeti.Geometry.Lie.Exponential.Smoothness
 
 /-!
 # Period lattices of kernels and quotients of commutative Lie groups

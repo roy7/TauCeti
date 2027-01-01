@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Dobrushin.Basic
-public import TauCeti.Probability.Gibbs.Existence
+import TauCeti.Probability.Gibbs.Existence
+public import TauCeti.Probability.Gibbs.Closed
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Dobrushin's uniqueness theorem over a general spin space

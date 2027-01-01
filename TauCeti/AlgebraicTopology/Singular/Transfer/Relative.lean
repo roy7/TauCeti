@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.AlgebraicTopology.Singular.Transfer.Degree
+import TauCeti.AlgebraicTopology.Singular.Transfer.Degree
+public import TauCeti.AlgebraicTopology.Singular.Transfer.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!
 # The transfer of a finite covering on relative singular chains

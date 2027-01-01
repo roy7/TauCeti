@@ -12,6 +12,8 @@ import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.Frobenius
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Transport
 import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Conjugation of the Hilbert class field

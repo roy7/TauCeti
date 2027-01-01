@@ -15,6 +15,7 @@ import TauCeti.Probability.Process.CadlagModulus
 import TauCeti.Probability.Process.Filtration.Progressive
 import TauCeti.Probability.Process.Filtration.RightCont
 import TauCeti.Probability.Process.OscillationExit
+import TauCeti.Probability.Process.Progressive
 
 /-!
 # Aldous's condition and the càdlàg modulus

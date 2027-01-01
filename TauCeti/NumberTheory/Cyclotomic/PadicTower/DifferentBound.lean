@@ -5,12 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.CompositumBound
-public import TauCeti.RingTheory.Valuation.Discrete.Trace
+import TauCeti.NumberTheory.LocalField.Different.CompositumBound
+import TauCeti.RingTheory.Valuation.Discrete.Trace
 public import TauCeti.NumberTheory.Cyclotomic.Tower
 public import TauCeti.NumberTheory.Padics.PrincipalUnits
 
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.Ramification
+public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.Different.Basic
+import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # Uniform relative differents in the p-adic cyclotomic tower

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Derivative
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Chart
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Derivative
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Chart
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Local
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Local
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
 public import TauCeti.Geometry.Manifold.Orientation.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Data.SignType.Basic
 import TauCeti.Topology.ContinuousMap.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Smooth orientations are homological orientations

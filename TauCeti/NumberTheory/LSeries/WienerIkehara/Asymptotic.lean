@@ -8,8 +8,10 @@ module
 public import Mathlib.Analysis.Fourier.Inversion
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-public import TauCeti.Analysis.Fourier.RiemannLebesgue
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.Limit
+import TauCeti.Analysis.Fourier.RiemannLebesgue
+import TauCeti.NumberTheory.LSeries.WienerIkehara.Limit
+import TauCeti.Analysis.Fourier.Integrable
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # The smoothed asymptotic behind Wiener--Ikehara

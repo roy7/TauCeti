@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
 public import TauCeti.Analysis.Green.Affine.Basic
-public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.StarConvex
+import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.LocallyConstant
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signed ellipse area

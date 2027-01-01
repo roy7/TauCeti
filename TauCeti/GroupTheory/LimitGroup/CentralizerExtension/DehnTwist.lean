@@ -8,6 +8,11 @@ module
 public import TauCeti.GroupTheory.HNNExtension.DehnTwist
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
 public import Mathlib.GroupTheory.GroupAction.FixingSubgroup
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Dehn twist of an extension of a centralizer

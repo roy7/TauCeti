@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.AdicCompletion.Principal
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.AdicCompletion.Pow
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Completeness along a sum of ideals

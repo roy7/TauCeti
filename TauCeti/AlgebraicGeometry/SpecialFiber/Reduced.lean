@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Divisor
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Reduced
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Reduced
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Reduced special fibres and component multiplicities

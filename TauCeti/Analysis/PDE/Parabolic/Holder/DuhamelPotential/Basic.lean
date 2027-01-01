@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Bilinear
-public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Gradient
-public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.HeatEquation
-public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Holder
+import TauCeti.Analysis.Holder.Bilinear
+import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Gradient
+import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Holder
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Basic
+public import TauCeti.Analysis.PDE.HeatKernel.Derivatives
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Duhamel heat potential as a bounded map on a slab

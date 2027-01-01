@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 import TauCeti.Geometry.Manifold.ExtChartAt.SelfModel
+import TauCeti.Geometry.Manifold.ExtChartAt
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-!
 # Differentiability in preferred charts for self models

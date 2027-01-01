@@ -5,10 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.LocallyNilpotent
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.LocallyNilpotent
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local nilpotence of invariant vector fields on unipotent groups

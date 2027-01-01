@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RangeClosure
-public import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
 public import Mathlib.MeasureTheory.Function.LpSpace.Complete
 public import Mathlib.LinearAlgebra.Finsupp.LSum
 import TauCeti.Analysis.Normed.Group.Submodule

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.TorsionPoints
-public import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
-public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Translation
-public import TauCeti.RingTheory.Valuation.Basic
+import TauCeti.Algebra.Module.ZLattice.TorsionPoints
+import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
+import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Translation
+import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.Algebra.Order.GroupWithZero.Pow
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
+public import TauCeti.Analysis.Complex.AppellHumbert.Positive
+public import TauCeti.Analysis.Complex.AppellHumbert.Translation
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import TauCeti.Algebra.Module.Torsion.Int
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # Valuation sizes of theta functions at torsion points

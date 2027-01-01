@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Quotients of henselian pairs

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.TrivialF2
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The coefficient pairing of trivial `𝔽₂` coefficients

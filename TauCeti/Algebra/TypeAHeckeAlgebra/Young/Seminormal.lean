@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Presentation
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.SubmoduleTheorem
+import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Presentation
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.SubmoduleTheorem
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Polytabloid
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hecke Specht module in the semisimple case

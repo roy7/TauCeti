@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Ext.FunctorCocycle
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.ExternalProduct
 import TauCeti.Algebra.Homology.Ext.SignComm
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Tensor product of functor 1-cocycles and projections on external products

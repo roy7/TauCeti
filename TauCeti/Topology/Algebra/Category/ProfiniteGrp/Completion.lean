@@ -9,6 +9,11 @@ public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion
 public import TauCeti.CategoryTheory.Pro.Hom
 public import TauCeti.Topology.Algebra.Category.ProfiniteGrp.Pro
 public import TauCeti.Topology.Algebra.Group.Profinite.Completion
+import TauCeti.Topology.Algebra.Category.ProfiniteGrp.CofilteredLimit
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The profinite completion of a pro-group

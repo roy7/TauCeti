@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Roots
-public import TauCeti.RingTheory.Polynomial.Subresultant.GCD
+import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.RingTheory.Polynomial.Subresultant.GCD
+public import TauCeti.RingTheory.Polynomial.Subresultant.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Counting roots with principal subresultant coefficients

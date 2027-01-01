@@ -9,6 +9,7 @@ public import TauCeti.Analysis.BoundedVariation.Perimeter
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.BoundedVariation.MinkowskiContent
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The perimeter of balls, annuli and separated balls

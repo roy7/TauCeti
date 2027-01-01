@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Cylinder
-public import TauCeti.Probability.MarkovChain.Examples.Cycle
+import TauCeti.Probability.MarkovChain.Cylinder
+import TauCeti.Probability.MarkovChain.Examples.Cycle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: cylinder probabilities of the three-cycle

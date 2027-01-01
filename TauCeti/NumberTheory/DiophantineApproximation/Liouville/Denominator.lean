@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Liouville.Basic
-public import TauCeti.NumberTheory.Height.Absolute
+import TauCeti.NumberTheory.DiophantineApproximation.Liouville.Basic
+import TauCeti.NumberTheory.Height.Absolute
 import TauCeti.NumberTheory.Height.Rat
+public import TauCeti.NumberTheory.Height.MahlerMeasure
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # Liouville's inequality in terms of the denominator

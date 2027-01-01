@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Clipping
+import TauCeti.MeasureTheory.Function.LpSeminorm.Clipping
 
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Probability.Distributions.Gaussian.MixedMoments
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Order.Group.MinMax
 
 /-!
 # The Gaussian embedding into `L²` and its clipping error

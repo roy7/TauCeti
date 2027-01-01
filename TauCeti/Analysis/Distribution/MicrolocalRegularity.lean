@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.Distribution.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Analysis.Distribution.SmulLeft
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 
 /-!

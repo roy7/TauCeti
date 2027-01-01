@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Operator.ExteriorPowerCoords
 import TauCeti.Geometry.Manifold.ContMDiff.Kronecker
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 
 /-!
 # Regularity of changes of frame and cyclic automorphy factors

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.MultiIndex.HomogeneousRelations
+import TauCeti.Analysis.Analytic.MultiIndex.HomogeneousRelations
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.ZeroLocus
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
+import TauCeti.RingTheory.MvPowerSeries.HomogeneousRelations
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
 
 /-!
 # Projective closure of a power-series image

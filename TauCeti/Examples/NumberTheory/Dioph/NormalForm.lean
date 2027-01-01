@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Dioph.NormalForm
+import TauCeti.NumberTheory.Dioph.NormalForm
+public import TauCeti.NumberTheory.Dioph.MvPolynomial
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Checks for integer polynomials as Diophantine polynomials

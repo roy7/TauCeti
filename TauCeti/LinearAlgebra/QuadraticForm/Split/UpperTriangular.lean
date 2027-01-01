@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import TauCeti.LinearAlgebra.QuadraticForm.Split
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Upper triangular isometries of the split quadratic form

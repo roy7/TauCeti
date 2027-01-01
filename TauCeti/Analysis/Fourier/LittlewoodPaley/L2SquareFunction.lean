@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.SumSqBounds
+import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.SumSqBounds
 public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.SquareSum
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Inhomogeneous
 
 /-!
 # The optimal constants of the `L²` Littlewood–Paley inequality

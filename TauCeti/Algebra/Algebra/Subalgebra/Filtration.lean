@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Adjoin.FG
-public import TauCeti.Order.WellFounded.Basic
+import TauCeti.RingTheory.Adjoin.FG
+import TauCeti.Order.WellFounded.Basic
+public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 
 /-!
 # Natural-number filtrations from well-founded adjoin conditions

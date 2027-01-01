@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The linearly oriented quiver of type A

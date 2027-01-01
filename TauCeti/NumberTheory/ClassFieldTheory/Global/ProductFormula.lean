@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.InfiniteLocal
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.InfiniteLocal
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalArtinMap
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The product formula for a character of the Galois group of a number field

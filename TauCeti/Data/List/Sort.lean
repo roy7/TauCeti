@@ -10,7 +10,7 @@ public import Mathlib.Data.List.Perm.Subperm
 public import Mathlib.Data.List.Sort
 public import Mathlib.Order.Bounds.Defs
 public import Mathlib.Order.Interval.Set.Defs
-public import TauCeti.Data.List.GetD
+import TauCeti.Data.List.GetD
 import Mathlib.Data.List.Chain
 
 /-!

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Cocycle
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Cocycle
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Relations from cocycles on a free pro-`p` group

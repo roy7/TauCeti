@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.TorusChar
-public import TauCeti.RepresentationTheory.Smooth.Exponent.Jacquet
-public import TauCeti.RepresentationTheory.Smooth.Iwahori.Jacquet
-public import TauCeti.RepresentationTheory.Smooth.Jacquet
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal.UnitProOrder
+import TauCeti.RepresentationTheory.Smooth.Exponent.Jacquet
+import TauCeti.RepresentationTheory.Smooth.Iwahori.Jacquet
+import TauCeti.RepresentationTheory.Smooth.Jacquet
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal.UnitProOrder
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.DominantTorus.Step
 import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
@@ -18,6 +18,13 @@ import TauCeti.Topology.Algebra.Valued.Nonarchimedean
 import TauCeti.Topology.Instances.Matrix
 import Mathlib.Topology.Algebra.Nonarchimedean.TotallyDisconnected
 import Mathlib.Topology.Algebra.Valued.ValuedField
+public import TauCeti.RepresentationTheory.Jacquet
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Pro-`p` Iwahori exponents and equivariant forms on the Jacquet module

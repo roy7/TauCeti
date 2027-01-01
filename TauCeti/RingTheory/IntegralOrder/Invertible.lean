@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Algebra.Opposite
 public import Mathlib.Algebra.Algebra.Subalgebra.Pointwise
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.RingTheory.IntegralOrder.RightOrder
 import TauCeti.Algebra.Algebra.Operations
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Products of lattices, and principal and invertible lattices

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Geometry.Manifold.Boundary.LocalModels
@@ -19,6 +19,9 @@ import TauCeti.Geometry.Manifold.TangentCone.Graph
 import TauCeti.Geometry.Manifold.TangentCone.Prod
 import TauCeti.LinearAlgebra.Prod.Graph
 import TauCeti.Topology.Neighborhoods
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gluing the broken configurations of a Morse–Smale map

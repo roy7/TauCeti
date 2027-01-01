@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Adaptive.AsymptoticExactness
+import TauCeti.Analysis.ODE.Adaptive.AsymptoticExactness
 import TauCeti.Examples.Analysis.ODE.Adaptive.Convergence
+public import TauCeti.Analysis.ODE.Adaptive.Reliability
+public import TauCeti.Analysis.ODE.RungeKutta.Embedded
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Examples: when the embedded error indicator fails

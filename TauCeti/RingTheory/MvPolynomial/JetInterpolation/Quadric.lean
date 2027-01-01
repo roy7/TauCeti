@@ -10,6 +10,9 @@ import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.JetInterpolation.MaximalRank
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Double points in degree two

@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.DeltaRing.WittVector
 public import TauCeti.RingTheory.WittVector.AdicLift
 import TauCeti.RingTheory.WittVector.MapEquiv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical section `W(k) → W(R)`

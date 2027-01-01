@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AlternatingConst
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
-public import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.AlternatingConst
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import Mathlib.AlgebraicTopology.SingularSet
+public import Mathlib.Algebra.Homology.AlternatingConst
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The singular chains of a point

@@ -8,13 +8,14 @@ module
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 public import TauCeti.Geometry.Contact.Distribution
 public import TauCeti.Geometry.Contact.Flat
-public import TauCeti.Geometry.Contact.Reeb
-public import TauCeti.Geometry.Manifold.Distribution
+import TauCeti.Geometry.Contact.Reeb
+import TauCeti.Geometry.Manifold.Distribution
 public import TauCeti.Geometry.Symplectic.Standard.Compatible
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The standard contact forms

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.RepresentationTheory.Quotient
+import TauCeti.RepresentationTheory.Quotient
 import TauCeti.GroupTheory.GroupAction.ConjAct
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Inverse pullback on additive characters

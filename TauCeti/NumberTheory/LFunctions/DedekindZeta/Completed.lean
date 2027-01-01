@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Contour.Residue.Basic
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.CompletedPartialZeta
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Analysis.Meromorphic.RCLike
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Meromorphic.Conj
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
+import TauCeti.Analysis.Meromorphic.Order
 
 /-!
 # The completed Dedekind zeta function

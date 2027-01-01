@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.Combinatorics.TraceWord.Counting
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Data.Fintype.Pi
 import Mathlib.Algebra.BigOperators.Fin
@@ -15,6 +15,9 @@ import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Data.Fin.Tuple.Finset
 import TauCeti.Data.Fin.Basic
 import TauCeti.Logic.Equiv.Fin.Rotate
+public import Mathlib.Data.Sym.Sym2
+public import Mathlib.Logic.Equiv.Fin.Rotate
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Füredi–Komlós coding of trace words

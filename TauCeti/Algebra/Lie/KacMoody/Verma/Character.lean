@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.KacMoody.Character
 public import TauCeti.Algebra.Lie.KacMoody.EulerProduct
-public import TauCeti.Algebra.Lie.KacMoody.Verma.Basis
+import TauCeti.Algebra.Lie.KacMoody.Verma.Basis
 
 /-!
 # The character of a Kac–Moody Verma module

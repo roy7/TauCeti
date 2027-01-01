@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Corner
 public import TauCeti.Geometry.Manifold.Corners.Boundary
-public import TauCeti.Topology.Compactness.InjOnChart
-public import TauCeti.Topology.Instances.Real.NonnegBall
+import TauCeti.Topology.Compactness.InjOnChart
+import TauCeti.Topology.Instances.Real.NonnegBall
 import TauCeti.Topology.Homeomorph.SetCongr
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Corner-ball charts, local collars and boundary charts at corners

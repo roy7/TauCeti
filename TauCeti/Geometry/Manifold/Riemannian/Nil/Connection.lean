@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.GroupLieAlgebra
 public import TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.ModelSpace
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.ModelSpace
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
 import all TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Levi-Civita connection of Nil

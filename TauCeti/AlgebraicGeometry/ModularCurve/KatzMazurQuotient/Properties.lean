@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.Free
-public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.UniversalProperty
+import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.UniversalProperty
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sheaf
 import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Existence
 import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 import TauCeti.AlgebraicGeometry.Morphisms.Integral.FieldPoints
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Properties of Katz–Mazur quotients by finite groups

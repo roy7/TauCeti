@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.JacobiSum.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.GaussSum
+import TauCeti.NumberTheory.DirichletCharacter.GaussSum
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.JacobiSum.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # Jacobi sums of Dirichlet characters

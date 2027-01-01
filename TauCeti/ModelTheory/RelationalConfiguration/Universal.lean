@@ -8,9 +8,14 @@ module
 public import Mathlib.Data.Nat.Pairing
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.Perm
 public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
-public import TauCeti.SetTheory.Descriptive.BorelAction
+import TauCeti.SetTheory.Descriptive.BorelAction
 import Mathlib.Topology.Baire.CompleteMetrizable
 import TauCeti.SetTheory.Descriptive.VaughtTransform
+public import TauCeti.SetTheory.Descriptive.BorelReducibility
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The universal language and the coding of `S∞`-spaces

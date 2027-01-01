@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hecke.Diamond
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.AtkinLehner
+import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hecke.Composition
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 
 /-!
 # The Hecke operators on modular symbols commute

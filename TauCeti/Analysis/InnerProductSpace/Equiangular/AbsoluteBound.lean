@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Equiangular.Basic
-public import TauCeti.Analysis.InnerProductSpace.Gram.NormInnerSq
+import TauCeti.Analysis.InnerProductSpace.Gram.NormInnerSq
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!

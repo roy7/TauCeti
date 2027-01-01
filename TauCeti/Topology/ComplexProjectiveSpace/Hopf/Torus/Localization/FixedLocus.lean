@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.TorusBorel.Homotopy
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Localization
+import TauCeti.AlgebraicTopology.Cohomology.TorusBorel.Homotopy
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Localization
+public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
+public import TauCeti.Topology.FiberBundle.Associated.TrivialAction
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The localization theorem for the fixed locus at the finite stages

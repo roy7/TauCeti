@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Example: no Poincaré–Friedrichs inequality on `W^{1,p}_∅(0, 1)`

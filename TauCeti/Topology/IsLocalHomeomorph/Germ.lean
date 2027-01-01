@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 public import Mathlib.Order.Filter.Germ.Basic
+public import Mathlib.Topology.IsLocalHomeomorph
 
 /-!
 # Chart representatives and germs of local homeomorphisms

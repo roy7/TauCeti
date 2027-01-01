@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.Monoidal
-public import TauCeti.Algebra.Module.GradedModule.GradedObject.DirectSum
+import TauCeti.Algebra.Module.GradedModule.GradedObject.DirectSum
 public import TauCeti.Algebra.Module.GradedModule.GradedObject.Shift
-public import TauCeti.Algebra.Module.GradedModule.TensorProduct.GradedObject
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.GradedObject
 public import TauCeti.RingTheory.GradedAlgebra.Trivial
+public import Mathlib.CategoryTheory.GradedObject.Monoidal
 
 /-!
 # Internally graded modules and graded objects

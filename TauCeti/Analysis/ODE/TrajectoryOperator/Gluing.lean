@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.Gluing.Coefficient
 public import TauCeti.Analysis.ODE.TrajectoryOperator
-public import TauCeti.Analysis.Sobolev.GraphStep.Multiplication
+import TauCeti.Analysis.Sobolev.GraphStep.Multiplication
 public import TauCeti.Analysis.Sobolev.GraphStep.Translation
-public import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing trajectory operators along a long neck

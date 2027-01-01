@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Algebra.Module.CharacterModule.Bidual
 public import TauCeti.RepresentationTheory.CharacterModule.Basic
-public import TauCeti.RepresentationTheory.Continuous.Adic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.CharacterModule
+import TauCeti.RepresentationTheory.Continuous.Adic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.CharacterModule
 import TauCeti.Algebra.Module.Torsion.Powers
 import TauCeti.Topology.LocallyConstant.Compact
+public import TauCeti.RepresentationTheory.Smooth.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Adic character duals of representations

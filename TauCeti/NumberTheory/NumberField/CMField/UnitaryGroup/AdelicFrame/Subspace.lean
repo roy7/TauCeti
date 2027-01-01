@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient.Subspace
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic points of an isotropic subspace in frame coordinates

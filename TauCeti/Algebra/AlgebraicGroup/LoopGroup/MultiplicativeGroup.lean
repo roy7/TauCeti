@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.CongruenceSubgroup
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.CongruenceSubgroup
 import Mathlib.Algebra.DualNumber
 import TauCeti.RingTheory.LaurentSeries.Basic
+public import Mathlib.RingTheory.LaurentSeries
+public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 
 /-!
 # Loops in the multiplicative group

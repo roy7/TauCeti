@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.CellPath
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Moore paths of continuation configurations

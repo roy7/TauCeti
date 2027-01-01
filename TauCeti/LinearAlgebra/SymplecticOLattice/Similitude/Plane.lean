@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymplecticOLattice.Plane
+import TauCeti.LinearAlgebra.SymplecticOLattice.Plane
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Prod
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Similitude
 import TauCeti.LinearAlgebra.Determinant.Basic

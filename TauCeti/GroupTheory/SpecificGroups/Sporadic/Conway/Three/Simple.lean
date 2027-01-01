@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Order
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Order
 import TauCeti.Algebra.Group.Subgroup.Closure
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Orbits
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Basic
+public import Mathlib.GroupTheory.Subgroup.Simple
 
 /-!
 # Simplicity of the third Conway permutation model

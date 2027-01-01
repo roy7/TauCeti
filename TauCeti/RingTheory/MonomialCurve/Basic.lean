@@ -9,12 +9,17 @@ public import Mathlib.RingTheory.Nilpotent.Lemmas
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.NumberTheory.NumericalSemigroup.Basic
 public import TauCeti.RingTheory.Conductor
-public import TauCeti.RingTheory.Ideal.Quotient.Pullback
+import TauCeti.RingTheory.Ideal.Quotient.Pullback
 import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.Algebra.MonoidAlgebra.Adjoin
 import TauCeti.Algebra.MonoidAlgebra.Supported
 import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.Nilpotent.Reduced
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Category.Ring.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The algebra of a numerical semigroup and its conductor square

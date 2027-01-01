@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.Basic
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bilinear
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Inclusions between Sobolev sections are bounded

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
-public import TauCeti.Geometry.Symplectic.Floer.Manifold.Affine
+import TauCeti.Geometry.Symplectic.Floer.Manifold.Affine
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Ends of the pair of pants read through affine maps

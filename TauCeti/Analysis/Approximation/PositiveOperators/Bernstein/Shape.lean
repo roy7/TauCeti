@@ -13,6 +13,7 @@ import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.Data.Nat.Cast.Order.Field
+import TauCeti.RingTheory.Polynomial.Bernstein.Basic
 
 /-!
 # Shape preservation by Bernstein polynomials

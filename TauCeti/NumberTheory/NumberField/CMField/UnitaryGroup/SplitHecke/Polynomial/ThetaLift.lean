@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Lift
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Polynomial.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
@@ -13,6 +13,7 @@ public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Alg
 import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Reciprocal
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hecke polynomials of theta lifts to larger definite unitary groups

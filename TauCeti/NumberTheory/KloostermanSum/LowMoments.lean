@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.KloostermanSum.Series
-public import TauCeti.NumberTheory.LegendreSymbol.Three
+import TauCeti.NumberTheory.LegendreSymbol.Three
 import TauCeti.NumberTheory.HyperKloosterman.OrthogonalSum
 import TauCeti.NumberTheory.KloostermanSum.Moment
 import TauCeti.Algebra.BigOperators.GroupWithZero.Units
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # Third and fourth symmetric-power Kloosterman moments

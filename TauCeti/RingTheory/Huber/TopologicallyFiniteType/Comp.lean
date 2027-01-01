@@ -12,6 +12,8 @@ import TauCeti.RingTheory.Huber.WeightedEval.Finite
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Iterate.Pair
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenIdeal
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenQuotient
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.QuotientMapping
+import TauCeti.RingTheory.Huber.OpenIdeal
 
 /-!
 # Composition of topological finite type

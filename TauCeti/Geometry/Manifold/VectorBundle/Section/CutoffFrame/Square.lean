@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.FiberBundle.Basic
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.Square
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Square
+public import Mathlib.Geometry.Manifold.ContMDiffMap
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Square partitions of unity for cut-off frames

@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Kummer.Degree
-public import TauCeti.NumberTheory.NumberField.Kummer.Ramification
+import TauCeti.NumberTheory.NumberField.Kummer.Ramification
 public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
-public import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
 public import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
 import TauCeti.RingTheory.Invariant.Etale
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Ramification
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+import TauCeti.Algebra.Group.Subgroup.Actions
+import TauCeti.RingTheory.Invariant.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Unramified primes in Kummer fields

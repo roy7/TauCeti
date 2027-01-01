@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Pairing
-public import TauCeti.AlgebraicGeometry.Grassmannian.Projective
+import TauCeti.AlgebraicGeometry.Grassmannian.Projective
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Products
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projectivity of transition schemes and flags over an affine base

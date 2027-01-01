@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Combinatorics.Matroid.Minor.Contract
 public import TauCeti.Combinatorics.Matroid.Flat.Lattice
-public import TauCeti.Combinatorics.Matroid.Sum
+import TauCeti.Combinatorics.Matroid.Sum
 import TauCeti.Combinatorics.Matroid.Flat.Interval
 import TauCeti.Order.Interval.Set.Prod
+public import Mathlib.Combinatorics.Matroid.Sum
 
 /-!
 # Flats of a direct sum of matroids

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.NegativeBlock
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.NegativeBlock
 public import TauCeti.Geometry.Manifold.Morse.Bott.Transition
 import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
 import TauCeti.Geometry.Manifold.Morse.Bott.Thom.LinearMap
+public import TauCeti.Geometry.Manifold.Morse.Bott.NegativeBlock
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.CharacteristicMap
+public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The characteristic maps of two Morse–Bott normal forms

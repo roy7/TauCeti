@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Delta.Basic
 import TauCeti.Algebra.Polynomial.Lifts
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Denominator
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The delta operators of Waldschmidt's interpolation matrix

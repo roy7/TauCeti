@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Coordinate
-public import TauCeti.Algebra.Module.GradedModule.Generated
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+import TauCeti.Algebra.Module.GradedModule.Generated
+import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded vertex projectives of a path algebra

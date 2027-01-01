@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
 import TauCeti.LinearAlgebra.RootSystem.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coxeter
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Borel
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
 
 /-!
 # The split Tits system of a Chevalley datum

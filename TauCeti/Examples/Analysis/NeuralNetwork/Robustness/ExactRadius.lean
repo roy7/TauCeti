@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.NeuralNetwork.Robustness.Margin
 public import TauCeti.Geometry.Neuromanifold.MLP.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The exact certified radius of a two-neuron ReLU network

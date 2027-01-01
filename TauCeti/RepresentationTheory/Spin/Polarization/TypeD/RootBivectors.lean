@@ -7,9 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.Basic
 public import TauCeti.RepresentationTheory.Spin.IntegralLattice
-public import TauCeti.RepresentationTheory.Spin.Weight
+import TauCeti.RepresentationTheory.Spin.Weight
 
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Simple-root bivectors for the type-D spin representation

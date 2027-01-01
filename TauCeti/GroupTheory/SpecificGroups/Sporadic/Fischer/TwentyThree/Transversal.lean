@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyThree.Transitive
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyThree.Transitive
 import TauCeti.Data.Nat.Bit.Word
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyThree.Basic
 
 /-!
 # A lower bound for the order of the permutation model of the Fischer group `Fi₂₃`

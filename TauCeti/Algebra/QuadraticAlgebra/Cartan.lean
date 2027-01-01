@@ -17,7 +17,7 @@ public import Mathlib.RingTheory.QuadraticAlgebra
 public import Mathlib.GroupTheory.Index
 -- `ZMod.castHom` occurs in the statements over `ℤ/mʳ`; `QuadraticAlgebra.natCard_units_zmod_pow`
 -- is what they run on.
-public import TauCeti.Algebra.QuadraticAlgebra.LocalHom
+import TauCeti.Algebra.QuadraticAlgebra.LocalHom
 -- `MonoidHom.range_eq_map_conj`, in two proofs.
 import TauCeti.GroupTheory.Subgroup.RangeConj
 -- `QuadraticAlgebra.algEquivProdOfIdempotent`, in one proof only.
@@ -32,6 +32,9 @@ import TauCeti.LinearAlgebra.Matrix.Commute
 import TauCeti.Data.Nat.Totient
 -- `ZMod.card_units_eq_totient` and `ZMod.pow_card`.
 import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cartan subgroups of `GL₂` attached to quadratic algebras

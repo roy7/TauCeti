@@ -6,17 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.ContDiff.Prod
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
-public import TauCeti.Analysis.Sobolev.JetOperator.DetLine
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.InputEnd
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
+import TauCeti.Analysis.Sobolev.JetOperator.DetLine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing.InputEnd
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.BandChart.DetLine
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Rotation
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Rotation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart.Gluing
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing.DetLine
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.UnitTangent
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
 
 /-!
 # The determinant line along a sphere with moving input ends pre-glued at an input end

@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Classical
-public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
-public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing.CochainMap
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing.CochainMap
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Serre
 -- The coefficient complex and its filtration stages are graded cochain complexes; the cochain
 -- maps of this file are built on that description, which stays hidden from consumers.
@@ -20,6 +20,9 @@ import all TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
 -- The fibration comparison cochain map is the coefficient pairing cochain map, a graded cochain map
 -- followed by the cubical identification; that description is hidden from consumers.
 import all TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing.CochainMap
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Skeleton
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
 
 /-!
 # Brown's theorem on spectral sequences

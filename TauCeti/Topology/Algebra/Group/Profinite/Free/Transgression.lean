@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Transgression
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Cohomology
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Transgression
+import TauCeti.Topology.Algebra.Group.Profinite.Free.EmbeddingProblem
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Cohomology
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression
+public import TauCeti.Topology.Algebra.GroupAction.TypeTags
+public import TauCeti.Topology.Algebra.Group.Profinite.Basic
 
 /-!
 # Transgression for a minimal free pro-`p` presentation

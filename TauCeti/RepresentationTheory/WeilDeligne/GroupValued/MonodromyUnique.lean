@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
-public import TauCeti.NumberTheory.WeilNumber.Weight.IotaDecomposition
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.NumberTheory.WeilNumber.Weight.IotaDecomposition
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Adjoint
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.PointCentralizer
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
@@ -16,6 +16,9 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.RepresentationTheory.Intertwining.MonodromyGrading
 import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
 import TauCeti.RepresentationTheory.WeilDeligne.Special
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The monodromy of a pure group-valued parameter is unique

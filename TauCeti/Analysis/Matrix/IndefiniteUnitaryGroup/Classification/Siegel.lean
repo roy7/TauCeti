@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.BoundaryStabilizer
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Classification.TranslationLength
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Classification.TranslationLength
 import Mathlib.Analysis.Normed.Module.Ball.Action
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Classification.Basic
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HyperbolicBall
+public import TauCeti.Topology.MetricSpace.TranslationLength
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The type of an element of the stabilizer of a boundary point

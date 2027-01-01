@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Spectra.MappingSpace
 public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Closed
 import Mathlib.CategoryTheory.Adjunction.Whiskering
+public import TauCeti.CategoryTheory.Monoidal.Mod.Symmetric
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cotensors of symmetric spectra

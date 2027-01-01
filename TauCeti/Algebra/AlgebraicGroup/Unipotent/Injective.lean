@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Fixed
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
-public import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
+import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Fixed
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
+import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
 import Mathlib.Algebra.Group.Ext
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The first cohomology of a unipotent group detects injective representations

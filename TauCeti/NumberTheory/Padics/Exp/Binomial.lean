@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Binomial
-public import TauCeti.NumberTheory.Padics.Exp.Disc
+import TauCeti.NumberTheory.Padics.Exp.Disc
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.RingTheory.Binomial
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
@@ -14,6 +14,12 @@ import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
 import TauCeti.RingTheory.PowerSeries.Exp.Eval
 import TauCeti.RingTheory.PowerSeries.Log.Eval
 import TauCeti.RingTheory.PowerSeries.Restricted.Subst
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The binomial series of `exp (s log (1 + y))` on the `p`-adic disc

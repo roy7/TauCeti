@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Weight
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Weight
 import TauCeti.Algebra.BigOperators.Finset.SDiff
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Recutting a rectangle that starts on the replaced line before a pentagon

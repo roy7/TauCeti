@@ -15,6 +15,9 @@ import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
 import TauCeti.RingTheory.MvPolynomial.HasseDeriv.WeightedHomogeneous
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Laplace–Beltrami operator of the Jack polynomials

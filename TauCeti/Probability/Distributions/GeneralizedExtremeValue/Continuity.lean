@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
 import Mathlib.Analysis.Calculus.DSlope
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Weak continuity of generalized extreme-value laws

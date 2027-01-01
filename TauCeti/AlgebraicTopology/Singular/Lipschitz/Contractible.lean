@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.Homotopy
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
-public import TauCeti.Topology.Homotopy.Affine
+import TauCeti.Topology.Homotopy.Affine
+public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Basic
+public import Mathlib.Topology.Homotopy.TopCat.Basic
 
 /-!
 # Lipschitz singular comparison for contractible spaces

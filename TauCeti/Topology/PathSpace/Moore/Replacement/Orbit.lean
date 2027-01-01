@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
-public import TauCeti.Topology.Homotopy.MappingPath.PathFibration
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
-public import TauCeti.Topology.PathSpace.Moore.Replacement.MappingPathFiber
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.PathSpace.Moore.Replacement.MappingPathFiber
+public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
 
 /-!
 # Orbit maps of the Moore loops on the fibre of the Moore-path replacement

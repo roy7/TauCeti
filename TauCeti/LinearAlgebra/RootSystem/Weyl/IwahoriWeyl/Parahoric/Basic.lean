@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Bruhat.Parabolic
+import TauCeti.GroupTheory.Coxeter.Bruhat.Parabolic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Length
-public import TauCeti.Order.Quotient
+import TauCeti.Order.Quotient
 public import Mathlib.GroupTheory.DoubleCoset
 import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
 

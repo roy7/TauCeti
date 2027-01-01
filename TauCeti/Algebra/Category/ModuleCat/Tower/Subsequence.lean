@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
-public import TauCeti.CategoryTheory.Limits.Final
+import TauCeti.CategoryTheory.Limits.Final
 
 /-!
 # Cofinal subsequences of module towers

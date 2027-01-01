@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Constructions.UnitInterval
-public import TauCeti.MeasureTheory.MeasurableSpace.Finpartition
+import TauCeti.MeasureTheory.MeasurableSpace.Finpartition
+public import TauCeti.Order.Partition.Finpartition
 
 /-!
 # Partitions of the unit interval by groups of cells

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Lacunary
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Lacunary
 import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Little
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for the periodic little Besov spaces

@@ -14,6 +14,8 @@ public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.GroupTheory.QuotientGroup.Map
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Metrizable.Basic
 
 /-!
 # Towers of finite quotients of a topological group

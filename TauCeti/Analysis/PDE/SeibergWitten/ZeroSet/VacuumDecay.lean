@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.ExponentialDecay
-public import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.ScreenedDecay
-public import TauCeti.Analysis.PDE.SeibergWitten.NormSqGradient
+import TauCeti.Analysis.InnerProductSpace.Laplacian.ExponentialDecay
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.ScreenedDecay
+import TauCeti.Analysis.PDE.SeibergWitten.NormSqGradient
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay of the vacuum defect where the spinor is not small

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
-public import TauCeti.Geometry.Manifold.Morse.Boundary.UniqueExtremum
+import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
+import TauCeti.Geometry.Manifold.Morse.Boundary.UniqueExtremum
 import TauCeti.Dynamics.Flow.Lyapunov
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Projectivization
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+public import TauCeti.Geometry.Manifold.Morse.Projectivization
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The stable and unstable manifolds of the moment function on `ℝℙ²`

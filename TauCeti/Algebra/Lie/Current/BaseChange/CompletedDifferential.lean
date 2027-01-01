@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.Current.BaseChange.Completion
 public import TauCeti.Algebra.Lie.Current.Sugawara.CompletedDifferential
-public import TauCeti.Algebra.Lie.Derivation.BaseChange
+import TauCeti.Algebra.Lie.Derivation.BaseChange
 import TauCeti.Algebra.Central.TensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Continuous differentials and coefficient extension of the completed enveloping algebra

@@ -9,8 +9,11 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
 import TauCeti.Topology.UnitInterval
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Lipschitz-parametrizable sets

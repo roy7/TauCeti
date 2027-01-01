@@ -10,6 +10,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Toru
 public import TauCeti.RingTheory.TensorProduct.TriangularLift
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Flat
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Triangular
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The triangular decomposition of the specialized integral form

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Stokes
+import TauCeti.Analysis.Calculus.DifferentialForm.Stokes
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
 import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Calculus.FDeriv.CircleMap
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Green's formula for bilinear pairings on rectangles, annuli, half-annuli and discs

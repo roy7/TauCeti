@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassGroup.Equiv
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
+import TauCeti.NumberTheory.ClassGroup.Equiv
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
 public import TauCeti.RingTheory.ClassGroup.ElementaryTwoQuotient
+public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
+public import Mathlib.RingTheory.ClassGroup.ExtendedHom
 
 /-!
 # Quadratic conjugation acts on the class group by inversion

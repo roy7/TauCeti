@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Digraph.ArrowWalk
-public import TauCeti.Combinatorics.Network.Ear.StrongConnectivity
+import TauCeti.Combinatorics.Network.Ear.StrongConnectivity
+public import TauCeti.Combinatorics.Network.Ear.Basic
 
 /-!
 # Directed ear decompositions of digraphs

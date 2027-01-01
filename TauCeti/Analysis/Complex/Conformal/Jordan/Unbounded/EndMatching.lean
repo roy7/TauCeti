@@ -14,6 +14,8 @@ import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded.BoundaryPrevertex
 import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded.ParallelEnd
 import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distinct accesses to infinity lie in distinct ends

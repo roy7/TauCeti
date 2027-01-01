@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.DynamicPlan
+import TauCeti.MeasureTheory.OptimalTransport.DynamicPlan
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Space
+import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Attainment
+public import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Geodesics of the Gromov–Wasserstein space

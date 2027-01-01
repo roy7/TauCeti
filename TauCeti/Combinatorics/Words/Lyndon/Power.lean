@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Words.Lyndon.Basic
+import TauCeti.Data.List.Lex
+public import Mathlib.Tactic.ToAdditive
 
 /-!
 # Lexicographic comparison of powers of Lyndon words

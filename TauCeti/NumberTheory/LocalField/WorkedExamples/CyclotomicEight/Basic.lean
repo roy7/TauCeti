@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.Gal
-public import TauCeti.NumberTheory.Cyclotomic.Irreducible
-public import TauCeti.NumberTheory.LocalField.Different.Hilbert
+import TauCeti.NumberTheory.Cyclotomic.Irreducible
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
 import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Monogenic
+public import Mathlib.NumberTheory.Padics.LocalField
+public import TauCeti.NumberTheory.LocalField.RamificationGroup
+import TauCeti.RingTheory.Valuation.ValuativeRel.Action
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 
 /-!
 # Ramification of the dyadic eighth-root cyclotomic extension

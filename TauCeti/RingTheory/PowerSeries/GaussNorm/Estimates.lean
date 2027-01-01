@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.GaussNorm
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.RingTheory.PowerSeries.CoeffProd
+public import Mathlib.RingTheory.PowerSeries.GaussNorm
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.RingTheory.PowerSeries.Trunc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Analysis.Normed.Ring.Basic
 
 /-!
 # Estimates for the Gauss norm of restricted series

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.SquareZero.HomotopyEquiv
 public import TauCeti.Algebra.Homology.SquareZero.Quotient
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Filtered chain homotopy equivalences

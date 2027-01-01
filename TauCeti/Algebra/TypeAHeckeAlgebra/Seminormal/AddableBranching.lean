@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathBranching
 public import TauCeti.Combinatorics.Young.StandardTableau.Corner.Path
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projector branching over the addable boxes

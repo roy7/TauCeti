@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Sheaves.KSheaf.Pure.Basic
-public import TauCeti.Topology.Sheaves.KSheaf.ShortExact
+import TauCeti.Topology.Sheaves.KSheaf.ShortExact
 
 /-!
 # Quasi-isomorphisms of homotopy K-sheaves are detected on stalks

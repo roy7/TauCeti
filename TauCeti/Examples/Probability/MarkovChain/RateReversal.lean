@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.RateReversal
-public import TauCeti.LinearAlgebra.Matrix.BirthDeath
+import TauCeti.Probability.MarkovChain.RateReversal
+import TauCeti.LinearAlgebra.Matrix.BirthDeath
 public import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.LinearAlgebra.Matrix.RateReversal
 
 /-!
 # Example: reversing stationary chains with constant rates on three states

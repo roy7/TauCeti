@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Center.Induction.Adjunction
 public import TauCeti.CategoryTheory.Monoidal.Center.Induction.Faithful
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.SquaredNorm
+import TauCeti.CategoryTheory.Semisimple.Rigid
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The left adjunction for induction into the Drinfeld centre

@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
-public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Recurrence
-public import TauCeti.Probability.MarkovChain.Occupation
-public import TauCeti.Analysis.SpecificLimits.CentralBinomial
+import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Recurrence
+import TauCeti.Probability.MarkovChain.Occupation
+import TauCeti.Analysis.SpecificLimits.CentralBinomial
 public import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
+import TauCeti.Probability.Process.Occupation
+public import TauCeti.Probability.MarkovChain.Recurrence
+public import TauCeti.Combinatorics.Enumerative.SuccessorArray
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Infinite mean return time of nearest-neighbor integer walks

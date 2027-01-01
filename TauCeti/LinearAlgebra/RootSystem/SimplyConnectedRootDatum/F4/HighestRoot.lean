@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Positive
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Basic
 
 /-!
 # The height of the highest root of type `F₄`

@@ -7,7 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Span.Basic
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Separation.TypeTags
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Spanning the degree-one graded piece of the lower `p`-series

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.EnergyNorm
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos
+import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos
 import TauCeti.Analysis.InnerProductSpace.Spectral.KatoTemple
 import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.LinearAlgebra.Matrix.Arnoldi
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+public import TauCeti.Analysis.OrthogonalPolynomials.MonicRecurrence
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # Ritz residuals in the Lanczos method

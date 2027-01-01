@@ -12,6 +12,7 @@ import TauCeti.Algebra.Group.Action.Basic
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.GroupAction.Convergence.Collapsing
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # Parabolic points of group actions

@@ -9,12 +9,13 @@ public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.Analysis.Calculus.Implicit
 public import TauCeti.Topology.ImplicitAtlas.Basic
 public import TauCeti.Topology.Algebra.Module.ExtendByZero
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 import TauCeti.Analysis.Normed.Operator.Surjective
+import TauCeti.Topology.Constructions.Pi
 
 /-!
 # The zero-set atlas of a smooth map

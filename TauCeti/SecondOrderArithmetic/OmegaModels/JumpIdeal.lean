@@ -7,6 +7,9 @@ module
 
 public import TauCeti.SecondOrderArithmetic.OmegaModels.Arith
 public import TauCeti.SecondOrderArithmetic.OmegaModels.ScottSet
+import TauCeti.Computability.Hierarchy.Post
+import TauCeti.Computability.Jump.Iterate
+import TauCeti.Computability.Hierarchy.Closure
 
 /-!
 # Jump ideals

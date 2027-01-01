@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Multiplier
-public import TauCeti.Analysis.Fourier.Haar.Randomized
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.Duality
+import TauCeti.Analysis.Fourier.Haar.Grid.Multiplier
+import TauCeti.Analysis.Fourier.Haar.Randomized
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Duality
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.Fourier.Haar.UMDBound
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Projection
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Measure.Haar.Basic
 import Mathlib.Order.SuccPred.IntervalSucc
+import TauCeti.Analysis.Fourier.Haar.Fourier
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Sharp Littlewood–Paley estimates on the line

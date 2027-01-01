@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.BorelRegulator.RelativeCocycle
-public import TauCeti.Algebra.Lie.Cohomology.Relative.Map
+import TauCeti.Algebra.Lie.Cohomology.Relative.Map
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Block restriction of the relative Borel class

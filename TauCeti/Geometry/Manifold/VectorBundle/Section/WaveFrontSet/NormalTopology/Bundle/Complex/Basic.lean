@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distributional sections of a complex bundle with wave front set in a cone

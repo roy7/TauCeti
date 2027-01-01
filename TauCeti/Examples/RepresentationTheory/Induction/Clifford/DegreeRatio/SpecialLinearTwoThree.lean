@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.CharacterTable.Gallagher.SpecialLinearTwoThree
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.QuaternionEight
+import TauCeti.RepresentationTheory.CharacterTable.Automorphism
 
 /-!
 # The degree ratio over `Q₈` in `SL(2, 3)`

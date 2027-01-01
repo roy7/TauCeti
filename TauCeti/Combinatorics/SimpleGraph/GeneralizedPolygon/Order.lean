@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.GeneralizedPolygon.Basic
 import TauCeti.Combinatorics.SimpleGraph.Girth
 import TauCeti.Combinatorics.SimpleGraph.Metric
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 
 /-!
 # Thick generalized polygons have an order

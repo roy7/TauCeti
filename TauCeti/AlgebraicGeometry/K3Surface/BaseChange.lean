@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 public import TauCeti.AlgebraicGeometry.K3Surface.Basic
 import TauCeti.AlgebraicGeometry.Descent.Proper
 import TauCeti.AlgebraicGeometry.Geometrically.Descent
@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Canonical
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Base change of K3 surfaces

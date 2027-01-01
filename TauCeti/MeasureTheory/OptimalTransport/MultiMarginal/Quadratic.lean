@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.CompleteSquare
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
-public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Pair
+import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
+import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Pair
 import TauCeti.Analysis.Normed.Group.WeightedVariance
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Basic
 
 /-!
 # Optimality conditions for the quadratic multi-marginal problem

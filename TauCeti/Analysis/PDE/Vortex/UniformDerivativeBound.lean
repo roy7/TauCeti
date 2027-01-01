@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.AmplitudeForm
+import TauCeti.Analysis.PDE.Vortex.AmplitudeForm
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
@@ -17,6 +17,12 @@ import TauCeti.Analysis.PDE.Regularity.PlanarGradientEstimate
 import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
 import TauCeti.Combinatorics.Pigeonhole.Scales
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import TauCeti.Analysis.PDE.Vortex.Zeros
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform derivative bounds for plane vortices

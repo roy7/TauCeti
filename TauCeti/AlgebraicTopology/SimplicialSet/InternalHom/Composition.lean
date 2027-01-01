@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Composition of functors over a base

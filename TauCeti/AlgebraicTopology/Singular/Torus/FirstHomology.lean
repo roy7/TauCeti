@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Equiv.IntLinear
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
-public import TauCeti.AlgebraicTopology.UniversalCover.Torus.FundamentalGroup
+import TauCeti.Algebra.Module.Equiv.IntLinear
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.UniversalCover.Torus.FundamentalGroup
 public import TauCeti.Topology.Circle.Loop
 public import TauCeti.Topology.Instances.AddCircle.GraphCircle
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+public import TauCeti.Topology.Instances.AddCircle.Torus
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import TauCeti.Topology.Circle.AddCircle
 
 /-!
 # The first homology of a torus, naturally in integer matrices

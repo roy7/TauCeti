@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Higher
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Real Cauchy–Riemann operators with higher-order Sobolev zeroth-order terms

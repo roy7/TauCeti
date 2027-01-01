@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Topology.UniformSpace.Ascoli
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+public import TauCeti.Analysis.Semigroups.GrowthBound
 
 /-!
 # The Trotter–Kato approximation theorem

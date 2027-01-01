@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LogTime
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import Mathlib.Data.Sym.NatCard
 import Mathlib.MeasureTheory.MeasurableSpace.NCard
 import TauCeti.Probability.Distributions.Binomial.Basic
 import TauCeti.Probability.Moments.Chebyshev
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Distributions.SetBernoulli
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # The number of edges of a binomial random graph

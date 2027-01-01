@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
 public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Uniformly local mixed semiclassical Sobolev norms in a tube

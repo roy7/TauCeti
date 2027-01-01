@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.SignedMurphy.Basis
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Faithful
+import TauCeti.RepresentationTheory.Symmetric.SignedMurphy.Basis
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.Faithful
 
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.OfTriangular
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RepresentationTheory.Symmetric.MurphyPairing
+public import TauCeti.RepresentationTheory.Symmetric.SignedMurphy.Basic
+public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 
 /-!
 # Härterich's lemma: the kernel of the place action

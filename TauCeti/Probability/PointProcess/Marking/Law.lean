@@ -18,6 +18,8 @@ import TauCeti.MeasureTheory.Measure.IntegerValued.Enumeration.LocallyFinite
 import TauCeti.MeasureTheory.Measure.WithDensity.Trim
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Probability.RandomMeasure.Determination
+public import TauCeti.Probability.RandomMeasure.LaplaceFunctional
+import TauCeti.MeasureTheory.Measure.Measurability
 
 /-!
 # Markings of a random measure, as a property of laws

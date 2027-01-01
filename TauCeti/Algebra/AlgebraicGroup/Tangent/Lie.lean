@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Infinitesimal
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Commutator
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Lie algebra of the tangent space

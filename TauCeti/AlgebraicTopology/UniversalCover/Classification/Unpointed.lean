@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import Mathlib.Topology.Covering.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.Topology.Connected.LocallyPathConnected
 
 /-!
 # Unpointed connected covers are determined by a conjugacy class of subgroups

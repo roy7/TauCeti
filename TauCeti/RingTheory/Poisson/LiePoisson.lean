@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Lie.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
-public import TauCeti.RingTheory.Poisson.MvPolynomial
+import TauCeti.RingTheory.Poisson.MvPolynomial
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.Poisson.Basic
 
 /-!
 # The Lie–Poisson bracket of a Lie algebra with a 2-cocycle

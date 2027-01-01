@@ -9,11 +9,12 @@ public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 public import TauCeti.Topology.Homotopy.HurewiczFibration.Transport
 public import TauCeti.Topology.Homotopy.MappingPath.Homotopy
 public import TauCeti.Topology.Homotopy.MappingPath.Lift
-public import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
+import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
 public import TauCeti.Topology.Homotopy.MappingPath.Loop
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Topology.Homotopy.MappingPath.PathFibration
 import TauCeti.Topology.UnitInterval.Contractible
+import TauCeti.Topology.PathSpace.Prepend
 
 /-!
 # Transport of homotopy fibres along paths in the base

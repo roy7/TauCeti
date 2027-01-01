@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.InvSqrtTwo
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.InvertibleTwo
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.InvSqrtTwo
+import TauCeti.NumberTheory.NumberField.Global.Adeles.InvertibleTwo
 public import Mathlib.Algebra.Lie.Classical
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # The hyperbolic space with an adelic frame

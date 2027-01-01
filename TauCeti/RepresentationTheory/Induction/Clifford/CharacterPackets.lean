@@ -11,6 +11,7 @@ import TauCeti.RepresentationTheory.CharacterTable.CyclicExtension
 import TauCeti.RepresentationTheory.CharacterTable.CyclicQuotient
 import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.RepresentationTheory.Induction.Clifford.PrimeIndex
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Virtual character expansion in prime index

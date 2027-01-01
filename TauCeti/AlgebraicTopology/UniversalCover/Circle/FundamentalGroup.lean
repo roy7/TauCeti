@@ -13,12 +13,14 @@ public import Mathlib.CategoryTheory.SingleObj
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.AddCircle
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 import TauCeti.Topology.Homotopy.Monodromy.BasepointChange
 public import TauCeti.Topology.Circle.AddCircle
 public import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.Loop
+import TauCeti.Algebra.Group.ZMultiples
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Fundamental groups of additive and complex circles

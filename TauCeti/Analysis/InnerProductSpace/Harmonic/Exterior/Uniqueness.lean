@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.LogNorm
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Comparison
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Uniqueness for the exterior Dirichlet problem

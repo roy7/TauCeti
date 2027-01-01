@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.Mixed.Basic
-public import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.Restriction
+import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.Restriction
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
 import TauCeti.Data.Fin.SuccAbove
+public import TauCeti.AlgebraicGeometry.Chow.Cubical.Degeneracy
+import TauCeti.AlgebraicGeometry.AffineSpace.PureRelativeDimension
 
 /-!
 # Faces and degeneracies of mixed cycles

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.AddChar.Basic
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parabolic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.WeylVectorMultiple
+import TauCeti.Algebra.Group.AddChar.Basic
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parabolic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.WeylVectorMultiple
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
 
 /-!
 # Weyl alternating phase sums

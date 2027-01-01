@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Group
-public import TauCeti.Geometry.Diffeomorphism.Inversion
-public import TauCeti.Geometry.Diffeomorphism.Evaluation
+import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+public import TauCeti.Geometry.Diffeomorphism.Topology
 
 /-!
 # The Whitney topology on Riemannian isometries

@@ -10,11 +10,12 @@ public import Mathlib.Algebra.Polynomial.Expand
 public import Mathlib.Algebra.Polynomial.HasseDeriv
 public import Mathlib.Algebra.Polynomial.Homogenize
 public import Mathlib.RingTheory.PowerSeries.Trunc
-public import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.Analysis.MvPolynomial.L1Norm
 import TauCeti.Algebra.Polynomial.Homogenize.Basic
 import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
 import TauCeti.Algebra.Polynomial.Expand
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
 
 /-!
 # The coefficient l¹-norm of a polynomial

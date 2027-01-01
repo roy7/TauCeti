@@ -14,6 +14,9 @@ import TauCeti.FieldTheory.PurelyInseparable.Exponent
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 import TauCeti.LinearAlgebra.QuadraticForm.OddExtension
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Anisotropic forms over algebraic field extensions

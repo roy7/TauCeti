@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sum.Topology
+import TauCeti.Geometry.Manifold.Riemannian.Sum.Topology
 public import Mathlib.Topology.Connected.PathConnected
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 
 /-!
 # Disjoint unions of isotopies of positive scalar curvature metrics

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
-public import TauCeti.Algebra.Module.Filtration.Basic
+import TauCeti.Algebra.Module.Filtration.Basic
 public import TauCeti.NumberTheory.WeilNumber.Mixed
 public import TauCeti.LinearAlgebra.Eigenspace.Weight.Filtration
 public import TauCeti.LinearAlgebra.End.MonodromyFiltration.Grading
@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.Prod
 import TauCeti.LinearAlgebra.TensorProduct.Subquotient
 import TauCeti.NumberTheory.WeilNumber.Power
 import TauCeti.NumberTheory.WeilNumber.Twist
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
 
 /-!
 # Endomorphisms pure on the graded pieces of a filtration

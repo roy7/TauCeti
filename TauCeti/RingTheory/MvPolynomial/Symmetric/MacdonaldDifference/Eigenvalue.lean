@@ -11,6 +11,13 @@ public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.ZMod.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The eigenvalues of Macdonald's difference operators

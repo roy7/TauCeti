@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Multilinear.Family
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The relation of families of components is a differential

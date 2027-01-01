@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Analysis.Convex.Strong.Basic
 public import TauCeti.Analysis.Calculus.FrechetSubdifferential
-public import TauCeti.Analysis.Convex.Alexandrov
+import TauCeti.Analysis.Convex.Alexandrov
 import Mathlib.Analysis.Convex.Strong.InnerProductSpace
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FrechetSubdifferential.Differentiability
 import TauCeti.Analysis.Convex.Semiconcave.Basic
 import TauCeti.Analysis.Convex.Subdifferential.Nonempty
 import TauCeti.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.InnerProductSpace.Positive
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Superdifferentials and regularity of semiconcave functions

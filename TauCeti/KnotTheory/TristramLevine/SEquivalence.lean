@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.SeifertMatrix.SEquivalence
-public import TauCeti.KnotTheory.TristramLevine.Enlargement
+import TauCeti.KnotTheory.TristramLevine.Enlargement
+public import TauCeti.KnotTheory.TristramLevine.Basic
 
 /-!
 # The Tristram--Levine signature under S-equivalence

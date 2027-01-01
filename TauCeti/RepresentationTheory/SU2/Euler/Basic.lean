@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.SU2.Basic
 import TauCeti.Analysis.Complex.Circle.HalfAngle
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Euler coordinates on `SU(2)`

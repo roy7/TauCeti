@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.JointResidues
+import TauCeti.NumberTheory.ArithmeticProbability.JointResidues
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Algebra.GroupWithZero.Nat
 
 /-!
 # Examples of joint residue laws

@@ -14,6 +14,8 @@ import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Kernel
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
 import TauCeti.MeasureTheory.Measure.ResolventTransform.LogIntegral
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic integral of the limiting shifted singular-value law

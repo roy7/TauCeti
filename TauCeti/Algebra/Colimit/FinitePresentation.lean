@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FinitePresentation
-public import TauCeti.Algebra.Colimit.Ring.Basic
-public import TauCeti.RingTheory.TensorProduct.DirectLimit
+import TauCeti.Algebra.Colimit.Ring.Basic
+import TauCeti.RingTheory.TensorProduct.DirectLimit
 import Mathlib.Data.Fintype.Order
 import TauCeti.Algebra.Category.Ring.DirectLimit
 import TauCeti.Algebra.Colimit.DirectLimit
 import TauCeti.Algebra.Colimit.Ring.Cofinal
+public import Mathlib.Algebra.Colimit.Ring
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # Algebra maps from finitely presented algebras into directed colimits

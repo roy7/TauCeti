@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.VectorField.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.DualNumber.Sections
+import TauCeti.AlgebraicGeometry.Scheme.DualNumber.Sections
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
 import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Torsor
 import TauCeti.AlgebraicGeometry.Scheme.DualNumber.UniversalHomeomorphism
-import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 
 /-!
 # The first-order flow of a vector field

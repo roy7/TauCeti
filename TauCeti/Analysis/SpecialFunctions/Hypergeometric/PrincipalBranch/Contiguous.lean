@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Recurrence
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Contiguous
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Gauss's contiguous relations on the principal branch

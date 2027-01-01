@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Map.Basic
+import TauCeti.Probability.Process.SkorokhodSpace.Map.Basic
 public import TauCeti.Probability.Process.SkorokhodSpace.Reflection
 import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Topology.Order.Monotone.OneSidedLimit
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # The two-sided Skorokhod reflection map

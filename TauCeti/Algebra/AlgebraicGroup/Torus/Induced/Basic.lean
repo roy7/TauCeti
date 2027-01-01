@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Exact
+import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Exact
 public import TauCeti.RepresentationTheory.IsPermutation
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Finite
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.OpenSubgroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Permutation
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.GaloisModule
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Induced tori

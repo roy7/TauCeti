@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.FieldExtension
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Iso
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.FieldExtension
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Iso
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Category
 import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Genus
 import TauCeti.AlgebraicGeometry.ResidueField
+public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Iso
+public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Basic
+public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Blowup
+public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dual graph of a pointed prestable curve

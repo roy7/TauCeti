@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 public import TauCeti.Probability.DysonBrownianMotion.Lyapunov
 public import TauCeti.Probability.Process.EmpiricalMeasure
 import Mathlib.Analysis.Calculus.Deriv.Comp
@@ -15,6 +15,7 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Basic.Complex.OfRealSub
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # The Dyson generator on linear statistics of the empirical measure

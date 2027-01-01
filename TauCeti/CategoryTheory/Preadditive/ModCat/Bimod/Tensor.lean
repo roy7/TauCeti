@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Lift
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Adjunction
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Adjunction
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor products of bimodules over preadditive categories

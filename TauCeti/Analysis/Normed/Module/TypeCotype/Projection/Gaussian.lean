@@ -25,6 +25,8 @@ import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Probability.RandomSums.Norm.Orthogonal
 import TauCeti.Probability.RandomSums.Norm.Symmetric
 import TauCeti.Probability.RandomSums.Realization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Gaussian type two bounds first-order projections

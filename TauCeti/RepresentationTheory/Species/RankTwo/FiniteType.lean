@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Species.RankTwo.Classes
-public import TauCeti.RepresentationTheory.Species.RankTwo.Independent
+import TauCeti.RepresentationTheory.Species.RankTwo.Independent
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.SetTheory.Cardinal.Finite
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # Right duals of a representation-finite arrow

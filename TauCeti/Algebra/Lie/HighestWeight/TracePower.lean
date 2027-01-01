@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
-public import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
-public import TauCeti.Algebra.Lie.HighestWeight.OrbitSum
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+import TauCeti.Algebra.Lie.HighestWeight.OrbitSum
 public import TauCeti.Algebra.Lie.Killing.CartanRestriction
 public import TauCeti.Algebra.Lie.TracePowerPolynomial
-public import TauCeti.Algebra.Lie.Weights.InvariantForm
+import TauCeti.Algebra.Lie.Weights.InvariantForm
 import TauCeti.Algebra.Lie.HighestWeight.Weight.Density
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
+import TauCeti.Algebra.Lie.HighestWeight.Character
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.WeightOrbitSum
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.Dual.Basic
 
 /-!
 # Trace-power polynomials on a Cartan subalgebra

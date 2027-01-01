@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Symplectic.AlmostComplex
-public import TauCeti.LinearAlgebra.Complex.LinearPart
+import TauCeti.LinearAlgebra.Complex.LinearPart
 import Mathlib.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The antilinear part of a complex-valued functional on an orthogonal complex structure

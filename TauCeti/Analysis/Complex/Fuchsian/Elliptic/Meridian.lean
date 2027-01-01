@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Basic
 public import Mathlib.Topology.Path
 import Mathlib.Analysis.Complex.CoveringMap
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
+import Mathlib.Analysis.SpecialFunctions.Artanh
 
 /-!
 # Elliptic meridians and their lifts

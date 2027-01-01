@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
 public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Haar
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ExpMapBasis
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 
 /-!
 # The volume of a unit fundamental domain

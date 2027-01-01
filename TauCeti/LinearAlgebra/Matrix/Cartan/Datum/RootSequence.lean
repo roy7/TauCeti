@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.RealRoot
 import TauCeti.GroupTheory.Coxeter.StrongExchange
 import TauCeti.LinearAlgebra.LinearIndependent.AddSubmonoidClosure
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The root sequence of a reduced word

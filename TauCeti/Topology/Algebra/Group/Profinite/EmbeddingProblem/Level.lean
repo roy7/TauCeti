@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Topology.Algebra.Group.ClosedSubgroup
-public import TauCeti.GroupTheory.QuotientGroup.Map
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Solutions
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.GroupTheory.QuotientGroup.Map
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Solutions
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.PGroupKernel
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finite levels of a lifting problem

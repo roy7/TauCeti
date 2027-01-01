@@ -8,8 +8,9 @@ module
 public import Mathlib.CategoryTheory.IsomorphismClasses
 public import Mathlib.CategoryTheory.Sites.ConcreteSheafification
 public import TauCeti.CategoryTheory.Sites.Descent.Discrete
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.StrongTrans
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # The stackification of the discrete pseudofunctor of a separated presheaf

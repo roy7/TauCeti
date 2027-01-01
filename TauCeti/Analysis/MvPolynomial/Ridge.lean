@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.InnerProductSpace
+import TauCeti.Analysis.MvPolynomial.InnerProductSpace
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.Algebra.Polynomial.Degree.Defs
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import TauCeti.Algebra.Polynomial.Degree.Operations
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Ridge polynomials with prescribed directions

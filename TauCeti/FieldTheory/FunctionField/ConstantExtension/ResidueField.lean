@@ -5,17 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteDescent
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntegralBasis
-public import TauCeti.FieldTheory.FunctionField.Place.Degree
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Embeddings
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FiniteDescent
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntegralBasis
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Embeddings
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.SeparableResidueField
 import TauCeti.FieldTheory.FunctionField.Different.Tame
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residue fields in a constant field extension

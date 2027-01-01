@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.CompactOperator
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Smoothing
+import TauCeti.Analysis.Pseudodifferential.Manifold.CompactOperator
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Smoothing
 import TauCeti.Analysis.Normed.Group.ScaleBootstrap
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
+public import TauCeti.Geometry.Manifold.Sobolev.Completion
 
 /-!
 # Recognising classical operators from remainders gaining Sobolev orders

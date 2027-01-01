@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Lie.InvariantForm
+import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Lie.InvariantForm
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Product
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The level form as an invariant form of the action groupoid of a level

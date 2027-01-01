@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Elementary
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Elementary
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.MapNorm
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Function.Lp.Linfty.Algebra
+public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `S_p` norm of a Schur multiplier

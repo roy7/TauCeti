@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Piecewise
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.ExpKernel
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Smoothness
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.ExpKernel
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Smoothness
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Bootstrap
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Analysis.Distribution.DuBoisReymond
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Kernel and nullity of the geodesic index form

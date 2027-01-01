@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Equivalence
 import TauCeti.Logic.Equiv.Sum
+import TauCeti.Data.Finset.Sum
 
 /-!
 # Stellar equivalence and joins

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MaxTensor.ContinuousMap
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.ContinuousMap
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.Basic
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
 import Mathlib.Analysis.RCLike.ContinuousMap
 import TauCeti.Topology.PartitionOfUnity.Approximation
+public import TauCeti.Topology.ContinuousMap.TensorProduct
 
 /-!
 # `C(X) ⊗min B ≅ C(X, B)`

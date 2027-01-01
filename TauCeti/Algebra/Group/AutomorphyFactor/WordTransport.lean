@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Group.AutomorphyFactor.Basic
 public import TauCeti.GroupTheory.FreeGroup.WordTransport
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.FreeGroup.Basic
+public import Mathlib.GroupTheory.PresentedGroup
 
 /-!
 # Descent of automorphy factors from free words

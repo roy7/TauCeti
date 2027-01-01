@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.SolidTorusNeighborhood.BoundaryTorus
+import TauCeti.LowDimTopology.SolidTorusNeighborhood.BoundaryTorus
+import TauCeti.LowDimTopology.DehnSurgery.Distance
+public import TauCeti.LinearAlgebra.Orientation.IntersectionForm
+public import TauCeti.LowDimTopology.DehnSurgery.Framing
 
 /-!
 # Seifert pairs of fibred solid tori

@@ -7,12 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.AddCommGrp
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Laurent.Sieve
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Restrict
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.AddCommGrp
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Restrict
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.AddCommGrp
 
 import Mathlib.Algebra.Category.Grp.AB
 import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
 import TauCeti.CategoryTheory.Sites.IsSheafFor
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.MayerVietoris
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Čech complexes of Laurent covers of a rational subset

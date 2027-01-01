@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.SingleHomology
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.Algebra.Homology.Single.Homology
+public import Mathlib.Algebra.Homology.HomotopyCategory.SingleFunctors
 
 /-!
 # Chain maps from a projective object placed in one degree

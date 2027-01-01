@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv.Bound
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Logarithmic derivatives of completed Dirichlet L-functions

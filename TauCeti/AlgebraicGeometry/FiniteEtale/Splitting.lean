@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
-public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
-public import TauCeti.RingTheory.Etale.Splitting
+import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.RingTheory.Etale.Splitting
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Relative
 import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
+import TauCeti.RingTheory.Etale.Idempotent
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Splitting finite étale schemes over a field

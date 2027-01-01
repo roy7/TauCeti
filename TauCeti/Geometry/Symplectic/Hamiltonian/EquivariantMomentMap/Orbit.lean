@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isotropic orbits and coisotropic levels of equivariant moment maps

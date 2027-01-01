@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.FreeGroup.GenEq.Basic
 import Mathlib.Algebra.BigOperators.Group.List.Basic
 import Mathlib.Data.Fin.VecNotation
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Solutions of generalised equations over a free group

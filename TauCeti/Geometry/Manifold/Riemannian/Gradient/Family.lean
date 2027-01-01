@@ -6,9 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.Family
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.Family
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import Mathlib.Tactic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuous metric families and squared gradients

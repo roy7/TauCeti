@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Quotient
-public import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.GroupTheory.GroupAction.Hom
 public import Mathlib.GroupTheory.GroupAction.Basic
 public import Mathlib.GroupTheory.GroupAction.Hom
 public import Mathlib.Algebra.Group.Subgroup.Actions
@@ -14,6 +14,7 @@ public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.Algebra.Group.Action.Pointwise.Set.Basic
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Combinatorics.Graph.Serre.Between
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Group actions on trees

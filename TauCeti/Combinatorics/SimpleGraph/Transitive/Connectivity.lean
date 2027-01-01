@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.SimpleGraph.Connectivity.Separator
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Boundary
 import TauCeti.Combinatorics.SimpleGraph.Sum
 import TauCeti.Data.Finset.Card
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Connectivity of vertex-transitive graphs

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.Star.Subalgebra
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.HilbertSum
+import TauCeti.Analysis.InnerProductSpace.HilbertSum
 public import TauCeti.Analysis.InnerProductSpace.EssentialSubspace
 public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
 import TauCeti.Analysis.InnerProductSpace.Amplification
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
+public import TauCeti.Analysis.Normed.Lp.MapCLM
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # The von Neumann density theorem

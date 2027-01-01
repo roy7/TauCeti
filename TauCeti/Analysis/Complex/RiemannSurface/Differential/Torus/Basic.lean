@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.NowhereVanishing
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.NowhereVanishing
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Pullback
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import Mathlib.Algebra.Module.ZLattice.Basic
-import TauCeti.Algebra.Module.ZLattice.Quotient
+public import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Basic
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The holomorphic differential of a complex torus

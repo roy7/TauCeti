@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Converse
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Simple
-public import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
-public import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Ideal
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Converse
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Simple
+import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
+import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.MinimalResolution
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.RingTheory.Idempotents.Projective
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.CategoryTheory.Simple
+import Mathlib.LinearAlgebra.DirectSum.Finite
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Minimal graded projective surjections and resolutions

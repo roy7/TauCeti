@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Data.Part
 public import TauCeti.GroupTheory.InfWord.Basic
+import TauCeti.Algebra.Order.SuccPred
+import TauCeti.Order.SuccPred.Basic
 
 /-!
 # The partial multiplication of reduced infinite words

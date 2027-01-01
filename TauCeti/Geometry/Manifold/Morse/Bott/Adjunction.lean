@@ -9,13 +9,23 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 public import Mathlib.Topology.Category.TopCat.Basic
 public import Mathlib.Topology.Homotopy.Equiv
 public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
-public import TauCeti.Topology.Category.TopCat.Pushout
-public import TauCeti.Topology.Homotopy.Extension.Pushout
+import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Topology.Homotopy.Extension.Pushout
 import TauCeti.Geometry.Manifold.Morse.Deformation.Attachment
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.Homotopy.Extension.Ball
 import TauCeti.Topology.Homotopy.Homotopic.Rel
 import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import TauCeti.Topology.Homotopy.Extension.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.FiniteProducts
 
 /-!
 # The negative disc bundle is attached along its sphere bundle

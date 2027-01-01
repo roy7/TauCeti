@@ -7,8 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
-public import TauCeti.Topology.Sheaves.Cech.Skyscraper.Basic
+import TauCeti.Topology.Sheaves.Cech.Skyscraper.Basic
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.Topology.Sheaves.Skyscraper
+import TauCeti.Topology.Sheaves.Cohomology.Instances
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-!
 # Čech cohomology of a short exact sequence ending in a skyscraper

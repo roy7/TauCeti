@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.Exact
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.Exact
+public import TauCeti.RingTheory.Polynomial.FamilyLimit.Module.Digits
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.IndexMonoid
 
 /-!
 # Digits and exactness of completed polynomial modules: checks

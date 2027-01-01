@@ -5,10 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Homogeneous
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.Homogeneous
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Characteristic
 import TauCeti.Algebra.AlgebraicGroup.Borel.Radical
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Orbit
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Proper homogeneous schemes of connected solvable groups

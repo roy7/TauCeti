@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator.PrincipalSymbol
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
 import TauCeti.Topology.VectorBundle.FrameReading
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition in the norm closure of the pseudodifferential operators

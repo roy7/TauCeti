@@ -15,6 +15,9 @@ import TauCeti.Analysis.Calculus.HermiteInterpolation
 import TauCeti.Analysis.Calculus.IteratedDeriv.Within
 import TauCeti.Analysis.Calculus.Taylor.ThirdOrder
 import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
+import TauCeti.Analysis.Calculus.Deriv.Polynomial
+import TauCeti.Order.Fin.Basic
 
 /-!
 # The error bounds of Hall and Meyer for complete cubic splines

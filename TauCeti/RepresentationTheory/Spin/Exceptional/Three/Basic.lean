@@ -8,7 +8,8 @@ module
 import TauCeti.RepresentationTheory.Spin.OddStructure
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Three
+import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Three
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 
 /-!
 # The chosen even Clifford matrix model in dimension three

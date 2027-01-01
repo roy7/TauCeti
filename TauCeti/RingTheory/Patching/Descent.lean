@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Patching.BeauvilleLaszlo
+import TauCeti.RingTheory.Patching.BeauvilleLaszlo
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
@@ -18,6 +18,9 @@ import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Flat.Stability
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Localization.BaseChange
+public import TauCeti.RingTheory.Patching.Data
+public import TauCeti.RingTheory.Patching.GlueingPair
+import TauCeti.RingTheory.FormalGlueing.Torsion
 
 /-!
 # Descent of finite projectivity and flatness along a glueing pair

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.EulerProduct
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.EulerProduct
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import TauCeti.RingTheory.DiscreteValuationRing.Zeta
+public import TauCeti.LinearAlgebra.Submodule.Zeta
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 
 /-!
 # Comparing the Euler factors of the submodule zeta functions of `Ô^ι` and `Ô`

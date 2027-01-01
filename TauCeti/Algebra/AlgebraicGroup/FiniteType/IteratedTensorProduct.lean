@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Finite tensor coproducts of finite-type commutative Hopf algebras

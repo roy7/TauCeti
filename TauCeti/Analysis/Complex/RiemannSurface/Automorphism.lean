@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Genus
+import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Genus
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.AbelJacobi
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.AlgHom
@@ -16,6 +16,11 @@ import TauCeti.Analysis.Complex.RiemannSurface.Genus
 import TauCeti.FieldTheory.FunctionField.Automorphism.HigherGenus
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finiteness of automorphism groups of compact Riemann surfaces

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.CoefficientField
-public import TauCeti.FieldTheory.FunctionField.Place.Expansion.PowerSeries
+import TauCeti.FieldTheory.FunctionField.Place.Expansion.PowerSeries
+public import Mathlib.RingTheory.PowerSeries.Order
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The completed valuation ring at a place is a power-series ring over the residue field

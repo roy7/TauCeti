@@ -5,8 +5,9 @@ Authors: Chris Birkbeck, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 public import Mathlib.RingTheory.Localization.Defs
+public import Mathlib.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # Valuative comparisons in a localization

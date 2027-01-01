@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GKModule.CommutingAction.Constituent
+import TauCeti.RepresentationTheory.GKModule.CommutingAction.Constituent
+public import TauCeti.RepresentationTheory.GKModule.CommutingAction
 
 /-!
 # Constituents and constant terms

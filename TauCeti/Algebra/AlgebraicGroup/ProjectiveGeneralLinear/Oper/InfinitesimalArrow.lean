@@ -7,8 +7,14 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.LieAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Hamiltonian
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Isomonodromy
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Isomonodromy
 import TauCeti.RingTheory.LaurentSeries.DualNumber
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Isomonodromy
+public import TauCeti.RingTheory.Derivation.DualNumber
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Infinitesimal arrows between `PGL₂`-opers

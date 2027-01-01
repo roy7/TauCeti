@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The class of an extension under quotient relabelling

@@ -13,7 +13,7 @@ public import TauCeti.Algebra.Module.Lattice
 public import TauCeti.Algebra.Module.Submodule.Pointwise
 public import TauCeti.NumberTheory.NumberField.CMType.PeriodMap
 public import TauCeti.NumberTheory.NumberField.CMType.RealTensor
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
 import TauCeti.Data.Matrix.DotProduct
 
 /-!

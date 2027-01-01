@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
-public import TauCeti.Analysis.Normed.Module.TensorProduct.Map
+import TauCeti.Analysis.Normed.Module.TensorProduct.Map
 public import TauCeti.Analysis.OperatorIdeal.Carrier
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Integral bilinear forms

@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moment multipliers for random sums in inner-product spaces

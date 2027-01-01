@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.ReducedRelative
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair
 public import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-!

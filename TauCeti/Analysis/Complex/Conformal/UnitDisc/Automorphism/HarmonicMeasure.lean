@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Boundary
 public import TauCeti.Analysis.Complex.Poisson.HarmonicMeasure
 import TauCeti.Analysis.Bochner.Herglotz
 import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Naturality of disc harmonic measure

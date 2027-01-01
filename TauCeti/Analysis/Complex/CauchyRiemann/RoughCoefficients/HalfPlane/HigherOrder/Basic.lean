@@ -16,6 +16,9 @@ import TauCeti.Analysis.Sobolev.Local.Reflection.Tangential
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.Sobolev.Local.Reflection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Higher-order regularity up to the real axis for rough Cauchy–Riemann equations

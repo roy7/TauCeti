@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Transport of continuous automorphisms along an isomorphism

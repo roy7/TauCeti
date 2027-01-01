@@ -7,8 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.CategoryTheory.MorphismProperty.Retract
-public import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
-public import TauCeti.RingTheory.Smooth.Retract
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+import TauCeti.RingTheory.Smooth.Retract
 
 /-!
 # Smooth morphisms are stable under retracts

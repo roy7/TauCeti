@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
 public import TauCeti.LinearAlgebra.Dimension.FactFinrank
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Measure.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Liouville measure of a product

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
-public import TauCeti.Topology.Algebra.GroupExtension.CohomFp
+import TauCeti.Topology.Algebra.GroupExtension.CohomFp
 import TauCeti.Topology.Algebra.Group.Covering
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous `H²` classifies extensions of nonarchimedean groups with discrete kernel

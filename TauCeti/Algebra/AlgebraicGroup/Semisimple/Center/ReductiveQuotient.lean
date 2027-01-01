@@ -5,15 +5,26 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.Lie.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Lie
-public import TauCeti.Algebra.AlgebraicGroup.Center.Lie
+import TauCeti.Algebra.AlgebraicGroup.Reductive.Lie.Basic
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Lie
+import TauCeti.Algebra.AlgebraicGroup.Center.Lie
 public import TauCeti.Algebra.AlgebraicGroup.Center.RepresentableQuotient
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
 import TauCeti.Algebra.AlgebraicGroup.Smooth.Injective
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.FormallySmooth
 import TauCeti.Algebra.Lie.Solvable.Basic
 import Mathlib.Algebra.Lie.CartanCriterion
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimplicity of the quotient of a reductive group by its center

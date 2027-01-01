@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.LocalDiffeomorph
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.LocalDiffeomorph
 public import TauCeti.Topology.CategoryTheory.Cutoff
 import Mathlib.Topology.UrysohnsLemma
 import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import Mathlib.CategoryTheory.Action
 
 /-!
 # Weighted integration of invariant top forms on étale groupoids

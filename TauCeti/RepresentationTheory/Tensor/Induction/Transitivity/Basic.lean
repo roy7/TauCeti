@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Coset.Basic
 public import TauCeti.RepresentationTheory.Tensor.Induction.Diagonal
 public import TauCeti.LinearAlgebra.PiTensorProduct.Assoc
 import TauCeti.GroupTheory.Perm.WreathProduct.Transitivity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Transitivity of tensor induction

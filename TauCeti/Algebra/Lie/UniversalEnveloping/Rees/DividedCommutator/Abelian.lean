@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
+import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.DividedCommutator.Basic
+public import Mathlib.Algebra.Lie.Abelian
 
 /-!
 # Divided commutator on the PBW Rees algebra of an abelian Lie algebra

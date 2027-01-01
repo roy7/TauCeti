@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.Analysis.Contour.Residue.Quotient
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 import Mathlib.NumberTheory.ModularForms.RamanujanFormula
 import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 import TauCeti.NumberTheory.ModularForms.EllipticPoints
-public import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.HahnSeries.Map
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+public import Mathlib.NumberTheory.ModularForms.Discriminant
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The level-one modular invariant

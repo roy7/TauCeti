@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.ComplexSubfield
+import TauCeti.Algebra.Quaternion.ComplexSubfield
 public import Mathlib.Algebra.QuaternionBasis
 public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+public import Mathlib.Analysis.Quaternion
 
 /-!
 # Left Hamilton actions on complex vector spaces

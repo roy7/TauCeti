@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.FundamentalGroupoid
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.FundamentalGroupoid
 public import TauCeti.CategoryTheory.Exact.QConstruction.FundamentalGroup
+import Mathlib.CategoryTheory.Groupoid.VertexGroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # `K₀` of an exact category is its Grothendieck group

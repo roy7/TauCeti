@@ -12,13 +12,15 @@ public import Mathlib.RingTheory.Finiteness.Prod
 public import TauCeti.Algebra.Module.GradedModule.Basis
 public import TauCeti.Algebra.Module.GradedModule.Concentrated
 public import TauCeti.Algebra.Module.GradedModule.Dual.Basic
-public import TauCeti.Algebra.Module.GradedModule.Finite.Rank
+import TauCeti.Algebra.Module.GradedModule.Finite.Rank
 public import TauCeti.Algebra.Module.GradedModule.Prod
 public import TauCeti.Algebra.Module.GradedModule.Quotient
-public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basis
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basis
 
 import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.LinearAlgebra.Dimension.RankNullity
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+public import Mathlib.RingTheory.TensorProduct.Finite
 
 /-!
 # Formal characters of finitely generated graded modules

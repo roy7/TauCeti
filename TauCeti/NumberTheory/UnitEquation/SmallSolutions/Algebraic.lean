@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.SUnits.Packing
-public import TauCeti.NumberTheory.UnitEquation.SmallSolutions.Basic
+import TauCeti.NumberTheory.NumberField.SUnits.Packing
+import TauCeti.NumberTheory.UnitEquation.SmallSolutions.Basic
+public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
+public import TauCeti.NumberTheory.Height.ScalarSum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Counting small-height solutions over algebraic fields

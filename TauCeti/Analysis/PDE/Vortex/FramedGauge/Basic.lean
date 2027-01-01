@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Complex.Euclidean.Four
 import TauCeti.Analysis.PDE.Vortex.Zeros
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Smooth framed gauge transformations of plane vortex fields

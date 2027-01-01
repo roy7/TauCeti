@@ -7,12 +7,15 @@ module
 
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 public import Mathlib.AlgebraicGeometry.ResidueField
-public import TauCeti.AlgebraicGeometry.Modules.Localization
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.RingTheory.FittingIdeal.Matrix
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Fitting ideal sheaves of quasi-coherent modules

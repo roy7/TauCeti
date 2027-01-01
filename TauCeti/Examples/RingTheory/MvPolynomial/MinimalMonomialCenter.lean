@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.MinimalMonomialCenter
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Minimal monomial centres in small examples

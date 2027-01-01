@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Orthogonal.Quotient
+import TauCeti.LinearAlgebra.QuadraticForm.Orthogonal.Quotient
 public import TauCeti.LinearAlgebra.QuadraticForm.UInvariant
 import Mathlib.Algebra.CharP.Two
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Totally isotropic subspaces from the `u`-invariant

@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
 public import TauCeti.RingTheory.Huber.TensorProduct.Pushout
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.BaseChange
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Pair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of a sheafy Huber pair along a rational localization

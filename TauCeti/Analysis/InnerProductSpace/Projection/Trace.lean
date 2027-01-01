@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 import Mathlib.Analysis.InnerProductSpace.Trace
 import Mathlib.Analysis.Matrix.Hermitian
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Traces, determinants and matrix norms of orthogonal projections

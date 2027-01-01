@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Convergence
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Convergence
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence.BandChart
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Orthonormal jets near a broken member of the input-exchange family

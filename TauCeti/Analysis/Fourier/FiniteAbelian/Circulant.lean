@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 public import Mathlib.LinearAlgebra.Matrix.PosDef
-public import TauCeti.LinearAlgebra.Matrix.Circulant
+import TauCeti.LinearAlgebra.Matrix.Circulant
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.LinearAlgebra.Matrix.Circulant
 
 /-!
 # Positive definite group matrices on finite abelian groups

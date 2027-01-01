@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Plumbing
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Exchange
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Basic
+import TauCeti.Geometry.Symplectic.Cayley.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Almost complex structures on the negative PSS plane and the capping families

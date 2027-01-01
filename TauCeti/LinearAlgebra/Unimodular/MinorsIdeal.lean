@@ -13,6 +13,7 @@ import Mathlib.GroupTheory.Index
 import TauCeti.Algebra.Group.Subgroup.Pi
 import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.RingTheory.FittingIdeal.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The minors of a unimodular vector and a second vector

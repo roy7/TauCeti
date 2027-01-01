@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Category.Standard
-public import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
-public import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Biproduct
-public import TauCeti.CategoryTheory.Dagger.RigidBiproduct
+import TauCeti.Analysis.CStarAlgebra.Category.Standard
+import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Basic
+import TauCeti.Analysis.CStarAlgebra.Category.Monoidal.Biproduct
+import TauCeti.CategoryTheory.Dagger.RigidBiproduct
 import TauCeti.Analysis.CStarAlgebra.Category.Biproduct
 import TauCeti.Analysis.CStarAlgebra.Category.Idempotent
+public import TauCeti.CategoryTheory.Dagger.Standard
+public import TauCeti.Analysis.CStarAlgebra.Category.Basic
 
 /-!
 # Intrinsic dimension in C*-tensor categories

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Torsion
-public import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit.Closure
-public import TauCeti.GroupTheory.SurfaceGroup.PureMappingClass.Twist
+import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit.Closure
+import TauCeti.GroupTheory.SurfaceGroup.PureMappingClass.Twist
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import TauCeti.GroupTheory.GroupAction.ConjugacyClassHom
 import TauCeti.GroupTheory.PresentedGroup
+public import TauCeti.GroupTheory.SurfaceGroup.PureMappingClass
+public import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Characters of surface groups with finite orbit under the pure mapping class group

@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
 import TauCeti.Data.ZMod.LocalRing
 import TauCeti.NumberTheory.Padics.CongruenceQuotients
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Logarithmic labels of decorated graphs

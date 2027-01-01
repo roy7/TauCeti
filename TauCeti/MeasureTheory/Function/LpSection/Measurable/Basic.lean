@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
 public import TauCeti.Topology.VectorBundle.Section.Basic
-public import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Topology.FiberBundle.Countable
 
 /-!
 # Almost everywhere strongly measurable sections of vector bundles

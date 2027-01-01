@@ -11,6 +11,7 @@ import TauCeti.Analysis.AbsoluteValue.Extension.Tower
 import TauCeti.FieldTheory.Separable.GeometricallyReduced
 import TauCeti.NumberTheory.Height.GeneralizedGlobalField.BaseChange
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 
 /-!
 # Heights in a tower of extensions of a generalized global field

@@ -8,11 +8,13 @@ module
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving
 public import TauCeti.AlgebraicTopology.SimplexCategory.LastVertex
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.HeteroMap
-public import TauCeti.CategoryTheory.Elements.ComposableArrows
+import TauCeti.CategoryTheory.Elements.ComposableArrows
 public import Mathlib.CategoryTheory.Category.Cat.Op
 import Mathlib.CategoryTheory.Adjunction.Evaluation
 import Mathlib.CategoryTheory.Limits.Types.Coproducts
 import TauCeti.AlgebraicTopology.SimplexCategory.RestrictFront
+public import TauCeti.CategoryTheory.FiberedCategory.Elements
+public import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
 
 /-!
 # The nerve of the category of simplices and the last vertex map

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Evaluation
-public import TauCeti.NumberTheory.Padics.Exp.Disc
-public import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import TauCeti.NumberTheory.Height.Evaluation
+import TauCeti.NumberTheory.Padics.Exp.Disc
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
 import TauCeti.NumberTheory.Height.FiniteOrder
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Yu's arithmetic lower bound

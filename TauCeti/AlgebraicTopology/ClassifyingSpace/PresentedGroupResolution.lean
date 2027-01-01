@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Comparison
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Resolution
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Comparison
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Resolution
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Quotient
+public import TauCeti.AlgebraicTopology.Cellular.Resolution
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Cellular
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.CWComplex
+import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
 
 /-!
 # The cellular resolution of a presented group

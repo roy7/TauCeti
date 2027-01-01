@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicVal.Basic
-public import TauCeti.Algebra.Squarefree
+import TauCeti.Algebra.Squarefree
 import Mathlib.Data.Rat.Squarefree
 import Mathlib.RingTheory.Localization.NumDen
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Squarefree.Basic
 
 /-!
 # The squarefree part of a rational number

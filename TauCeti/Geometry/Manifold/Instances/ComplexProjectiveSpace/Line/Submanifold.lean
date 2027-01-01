@@ -5,13 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Affine
-public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
+import TauCeti.Analysis.Analytic.Submanifold.Affine
+import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.PointedIncidence
 public import TauCeti.Geometry.Manifold.Instances.Grassmannian
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
+public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic
+import TauCeti.Analysis.Analytic.Submanifold.Transport
+import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import TauCeti.Data.Fin.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The pointed line incidence correspondence is a complex submanifold

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.Conductor.Basic
 public import TauCeti.NumberTheory.LocalField.Herbrand.ArtinConductor
 public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
@@ -16,6 +16,15 @@ import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
 import TauCeti.NumberTheory.ClassFieldTheory.Local.Conductor.UpperNumbering
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
 import TauCeti.NumberTheory.NumberField.Kummer.Ramification
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Ramification
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Admissible moduli and ramification

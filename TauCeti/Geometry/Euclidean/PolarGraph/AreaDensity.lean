@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Euclidean.PolarGraph.Basic
-public import TauCeti.Geometry.Euclidean.PolarGraph.Slope
+import TauCeti.Geometry.Euclidean.PolarGraph.Slope
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import TauCeti.Analysis.SpecialFunctions.Complex.PolarCoord
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # First fundamental form and area density of a polar graph

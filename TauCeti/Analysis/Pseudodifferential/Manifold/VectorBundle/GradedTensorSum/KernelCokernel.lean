@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
-public import TauCeti.MeasureTheory.Function.LpSection.Action.GradedTensorSum.KernelCokernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
+import TauCeti.MeasureTheory.Function.LpSection.Action.GradedTensorSum.KernelCokernel
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.IsometricAction
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianDilation
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
+public import TauCeti.MeasureTheory.Function.LpSection.Action
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.MeasureTheory.Group.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RepresentationTheory.Tensor.External
 
 /-!
 # The kernel and cokernel of the external product of two equivariant elliptic operators

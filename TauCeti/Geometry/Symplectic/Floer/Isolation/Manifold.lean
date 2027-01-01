@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Chart
-public import TauCeti.Geometry.Symplectic.Floer.Isolation
+import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Symplectic.Floer.Isolation
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Cutoff
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Analysis.ODE.DysonSeries
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Floer trajectories in a manifold near a nondegenerate orbit in a symplectic chart

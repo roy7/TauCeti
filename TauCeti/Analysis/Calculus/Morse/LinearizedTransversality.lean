@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Fredholm
-public import TauCeti.Analysis.Calculus.Morse.FlowExistence
+import TauCeti.Analysis.Calculus.Morse.Fredholm
+import TauCeti.Analysis.Calculus.Morse.FlowExistence
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
 import TauCeti.Analysis.Calculus.Morse.GlobalChart
 import TauCeti.Analysis.Calculus.Morse.Transversality
 import TauCeti.Analysis.Calculus.TangentCone.Chart
 import TauCeti.Analysis.ODE.EnergyEstimate.HalfLine
 import TauCeti.Dynamics.Flow.TangentCone
+public import TauCeti.Analysis.ODE.TrajectoryOperator.HalfLine
+import TauCeti.Dynamics.Flow.Variational
+import TauCeti.Analysis.ODE.Caratheodory
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized trajectory operator detects Morse–Smale transversality

@@ -10,6 +10,11 @@ public import TauCeti.RingTheory.WittVector.Primitive.Basic
 import TauCeti.RingTheory.DeltaRing.Distinguished.Quotient
 import TauCeti.RingTheory.DeltaRing.WittVector
 import TauCeti.RingTheory.WittVector.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonzerodivisors and `p`-power torsion modulo a distinguished Witt vector

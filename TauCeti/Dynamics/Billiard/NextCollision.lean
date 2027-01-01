@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Ring.Periodic
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.FDeriv.Linear
@@ -18,6 +18,7 @@ import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Algebra.Order.ToIntervalMod
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.Calculus.PeriodicDeriv
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # The next-collision map of a strictly convex billiard table

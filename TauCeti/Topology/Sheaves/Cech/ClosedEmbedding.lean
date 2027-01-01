@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sheaves.SheafCondition.Sites
-public import TauCeti.Topology.Sheaves.Cech.Splitting
+import TauCeti.Topology.Sheaves.Cech.Splitting
+public import TauCeti.Topology.Sheaves.Cech.Functoriality
 
 /-!
 # Čech cohomology of a pushforward along a closed embedding

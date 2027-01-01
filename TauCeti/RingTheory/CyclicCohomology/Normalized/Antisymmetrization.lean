@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Alternating.Basic
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.Chains
+import TauCeti.RingTheory.CyclicCohomology.Normalized.Chains
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.CoefficientAction
 import Mathlib.GroupTheory.Perm.Fin
 import TauCeti.Algebra.Homology.ModuleCat.Basic

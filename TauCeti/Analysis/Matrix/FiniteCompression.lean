@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CharPowerSeries.GaussContinuity
+import TauCeti.Analysis.Matrix.CharPowerSeries.GaussContinuity
 public import Mathlib.RingTheory.PowerSeries.PiTopology
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import Mathlib.RingTheory.PowerSeries.GaussNorm
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite compressions of principal-minor series

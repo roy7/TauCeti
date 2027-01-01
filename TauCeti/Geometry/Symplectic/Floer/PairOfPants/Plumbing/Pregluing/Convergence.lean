@@ -18,6 +18,7 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Domain
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Metric
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Convergence
 import TauCeti.MeasureTheory.Function.LpSeminorm.Indicator
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 
 /-!
 # Near two pairs of pants broken at an orbit, the jets of `w_k - w_{R_k}` tend to zero

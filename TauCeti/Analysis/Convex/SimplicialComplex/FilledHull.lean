@@ -15,6 +15,8 @@ import TauCeti.Analysis.Convex.Intrinsic.Closure
 import TauCeti.Analysis.Convex.SimplicialComplex.Arrangement
 import TauCeti.Analysis.Convex.SimplicialComplex.Regular
 import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Analysis.Convex.Intrinsic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Triangulating the filled hull of a finite polyhedral set

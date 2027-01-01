@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Variational
-public import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
+import TauCeti.Dynamics.Flow.Variational
+import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 -- Private: compactly supported `C¹` maps are Lipschitz; used only inside the proof.
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 -- Private: the variational derivative is constant when its time derivative vanishes.
 import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Time-dependent flows near a rest point

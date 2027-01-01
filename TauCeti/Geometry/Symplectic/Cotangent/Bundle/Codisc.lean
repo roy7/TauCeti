@@ -13,6 +13,43 @@ import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Topology.VectorBundle.Affine
 import TauCeti.Topology.VectorBundle.Riemannian.OperatorNorm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.RingTheory.Finiteness.Prod
+import TauCeti.Geometry.Manifold.ModelTransport.Immersion
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Manifold
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ZeroChart
+import TauCeti.Analysis.Fredholm.LevelSet.Smooth
+import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Topology.FiberBundle.LocallyCompact
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+import TauCeti.Geometry.Manifold.IntegralCurve.Flow
+import TauCeti.Geometry.Manifold.IntegralCurve.Extension
+import TauCeti.Analysis.ODE.UniformTime
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Analysis.Normed.Module.Seminorm.Comparison
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Topology.PartialHomeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # The unit codisc and cosphere bundles of a Riemannian manifold

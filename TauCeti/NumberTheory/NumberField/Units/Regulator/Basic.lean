@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Units.Regulator
-public import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
-public import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 
 /-!
 # Evaluating and bounding the regulator

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Dart.Matrix
+import TauCeti.Combinatorics.SimpleGraph.Dart.Matrix
 public import TauCeti.Combinatorics.SimpleGraph.Hashimoto
 
 /-!

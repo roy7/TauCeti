@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.VectorBundle.Orientation.Cover
 public import TauCeti.LinearAlgebra.Orientation.Prod
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Direct sums of oriented vector bundles

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
+import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
 import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
 import TauCeti.AlgebraicGeometry.Morphisms.PreIndSpreads
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
+public import Mathlib.CategoryTheory.MorphismProperty.Ind
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 
 /-!
 # Inheritance of morphism properties on affine schemes

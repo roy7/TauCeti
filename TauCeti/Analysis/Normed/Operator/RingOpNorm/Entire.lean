@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
-public import TauCeti.RingTheory.PowerSeries.Entire.Eval
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Entire evaluation along a continuous linear retract

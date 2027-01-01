@@ -8,6 +8,9 @@ module
 import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.WeaklyFiniteType
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyHuberStandard
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.StronglyNoetherian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples for adic spaces locally of Huber's standing class

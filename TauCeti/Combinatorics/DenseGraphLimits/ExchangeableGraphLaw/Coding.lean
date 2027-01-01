@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.ArrayLaw
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Infinite
-public import TauCeti.Probability.Process.Array.AldousHoover.Frozen
+import TauCeti.Probability.Process.Array.AldousHoover.Frozen
 import TauCeti.MeasureTheory.Measure.ProductKernel
 import TauCeti.Probability.Independence.InfinitePi
+public import TauCeti.Probability.Process.Array.AldousHoover.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Aldous–Hoover codings of graphs are graphon samples

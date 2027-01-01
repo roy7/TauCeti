@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.Filter.Basic
 public import TauCeti.RepresentationTheory.PeriodRing.Admissible
-public import TauCeti.RepresentationTheory.RestrictScalars
+import TauCeti.RepresentationTheory.RestrictScalars
 
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Span

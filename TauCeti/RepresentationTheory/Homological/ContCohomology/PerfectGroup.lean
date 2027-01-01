@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.IsPerfect
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.GroupTheory.IsPerfect
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
 import Mathlib.NumberTheory.Padics.PadicNumbers
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Continuous `H¹` of a perfect group with trivial coefficients

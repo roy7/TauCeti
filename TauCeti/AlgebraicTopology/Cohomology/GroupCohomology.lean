@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Bockstein
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.GroupHomology
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.GroupHomology
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.ChangeOfGroups
 public import TauCeti.RepresentationTheory.Rep.Trivial.Basic
 import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # The singular cohomology of the base of a contractible free cover is group cohomology

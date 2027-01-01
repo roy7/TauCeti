@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Quantile
-public import TauCeti.Probability.Distributions.Bernoulli.Quantile
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Quantile
+import TauCeti.Probability.Distributions.Bernoulli.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Quantile
 
 /-!
 # Checks: Skorokhod's representation theorem on the real line

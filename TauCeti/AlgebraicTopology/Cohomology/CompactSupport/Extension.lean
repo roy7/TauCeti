@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Excision
+import TauCeti.AlgebraicTopology.Cohomology.Excision
+public import TauCeti.Topology.Sets.Compacts
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Extension of compactly supported classes along open embeddings

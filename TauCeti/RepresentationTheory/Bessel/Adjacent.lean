@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Basic
-public import TauCeti.RepresentationTheory.Smooth.Dual.Tprod
+import TauCeti.RepresentationTheory.Smooth.Dual.Tprod
 public import TauCeti.RepresentationTheory.Tensor.External
+public import TauCeti.RepresentationTheory.Smooth.Dual.Basic
 
 /-!
 # The smooth-dual description of the adjacent Bessel model

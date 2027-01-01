@@ -9,6 +9,13 @@ public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.MarkedComponent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RationalPoint
+import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.Basic
+import TauCeti.AlgebraicGeometry.AffineSpace.Line
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Curves over the same field through smooth rational points

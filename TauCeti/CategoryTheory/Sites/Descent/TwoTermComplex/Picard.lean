@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.PicardStructure
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Monoidal.Functor
+public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Stack
 
 /-!
 # The Picard structure on the stack `h¹/h⁰`

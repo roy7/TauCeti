@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Cohomology
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Transfer
+public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Components
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The unary and higher parts of an A-infinity bimodule bar differential

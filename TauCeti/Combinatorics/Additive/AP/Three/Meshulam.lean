@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Additive.AP.Three.DensityIncrement
+import TauCeti.Combinatorics.Additive.AP.Three.DensityIncrement
 import TauCeti.Data.Nat.Pow
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.Combinatorics.Additive.AP.Three.Defs
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Meshulam's theorem

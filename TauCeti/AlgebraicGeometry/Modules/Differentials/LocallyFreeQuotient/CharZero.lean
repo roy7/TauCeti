@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Support
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
-public import TauCeti.Topology.PureDimension
+import TauCeti.Topology.PureDimension
 import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.StalkDifferentials
@@ -17,6 +17,13 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.RingTheory.Kaehler.DifferentialCriterion
 import TauCeti.RingTheory.Support.Basic
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The differential smoothness criterion in characteristic zero

@@ -9,9 +9,9 @@ public import Mathlib.LinearAlgebra.BilinearMap
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Ideal.Operations
-import Mathlib.LinearAlgebra.Isomorphisms
+public import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.Projection
-import Mathlib.LinearAlgebra.Quotient.Bilinear
+public import Mathlib.LinearAlgebra.Quotient.Bilinear
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.Algebra.Module.Projective.Schanuel
 

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Eval.Sign
-public import TauCeti.Algebra.Polynomial.LinearFactor.Basic
-public import TauCeti.Algebra.Polynomial.Thom.Basic
-public import TauCeti.Data.Nat.Factorial.NatCast
+import TauCeti.Algebra.Polynomial.Eval.Sign
+import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+import TauCeti.Algebra.Polynomial.Thom.Basic
+import TauCeti.Data.Nat.Factorial.NatCast
 public import Mathlib.Algebra.Polynomial.FieldDivision
 public import Mathlib.Analysis.Polynomial.SignRight
 import Mathlib.Basic.Sign.Basic

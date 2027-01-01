@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 public import TauCeti.RingTheory.Isocrystal.DecentBasis.Fiber
+public import TauCeti.RingTheory.Isocrystal.DecentBasis
 
 /-!
 # The tensor structure of the decent fibre

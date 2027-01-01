@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Translation
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Translation
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.Sobolev.Strip.Glued.GluingMap
 
 /-!
 # The kernel along a Floer cylinder glued to an end of the pair of pants capped at `1`

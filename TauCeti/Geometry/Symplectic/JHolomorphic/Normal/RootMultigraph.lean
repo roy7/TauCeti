@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Root.Collision
-public import TauCeti.Analysis.Complex.Wirtinger.Root.Regularity
+import TauCeti.Analysis.Complex.Wirtinger.Root.Collision
+import TauCeti.Analysis.Complex.Wirtinger.Root.Regularity
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Model
-public import TauCeti.MeasureTheory.Measure.Hausdorff
+import TauCeti.MeasureTheory.Measure.Hausdorff
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Newton coefficient root multigraph is a `J_N`-holomorphic curve of locally finite area

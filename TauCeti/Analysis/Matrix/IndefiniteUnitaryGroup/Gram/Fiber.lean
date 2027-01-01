@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Analysis.Matrix.Hermitian.Gram
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
-public import TauCeti.MeasureTheory.Group.Convolution.Action
+import TauCeti.MeasureTheory.Group.Convolution.Action
 public import TauCeti.MeasureTheory.Measure.FiberMeasure
-public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Block
+import TauCeti.MeasureTheory.Measure.HermitianMatrix.Block
 public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
 import Mathlib.Analysis.Matrix.Hermitian
 import Mathlib.MeasureTheory.Measure.Regular
@@ -25,6 +25,12 @@ import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Haar.Matrix.Fiber
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Polar
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.Complex
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Measures below the Gram fiber

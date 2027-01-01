@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Horizontal
-public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Vertical
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Horizontal
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Vertical
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Empty
+public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Monomial weights of commutation annuli

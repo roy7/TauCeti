@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
-public import TauCeti.RingTheory.IntegralOrder.Etale
+import TauCeti.RingTheory.IntegralOrder.Etale
 import TauCeti.RingTheory.Etale.Field
+public import TauCeti.RingTheory.IntegralOrder.Index
+public import TauCeti.RingTheory.IntegralOrder.Basic
 
 /-!
 # Number-field orders as orders of an étale algebra

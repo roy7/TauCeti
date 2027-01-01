@@ -9,8 +9,10 @@ public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.Norm.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import Mathlib.RingTheory.TensorProduct.Free
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
-public import TauCeti.Algebra.HopfAlgebra.TensorShear
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import TauCeti.Algebra.HopfAlgebra.TensorShear
+public import Mathlib.RingTheory.HopfAlgebra.Basic
+public import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Finite flat commutative Hopf algebras are killed by their rank

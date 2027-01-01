@@ -11,6 +11,10 @@ import Mathlib.LinearAlgebra.Projection
 import TauCeti.CategoryTheory.Thin
 import TauCeti.Topology.Sheaves.DisjointGluing
 import TauCeti.Topology.Sheaves.Presheaf
+public import Mathlib.Topology.Spectral.Prespectral
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Global sections as a complete module over locally constant functions

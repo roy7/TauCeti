@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Almost.Finiteness.Basic
 
 import TauCeti.RingTheory.Ideal.Colon
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finite approximations of almost finitely generated and presented modules

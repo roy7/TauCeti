@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
-public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
-public import TauCeti.Topology.Homotopy.SerreFibration.Exact
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.SerreFibration.Exact
 import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Inner
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # The inclusion of a point into the circle is not a Serre fibration

@@ -12,6 +12,8 @@ public import TauCeti.NumberTheory.NumberField.Global.Places.Connected
 
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The infinity type of a Hecke character

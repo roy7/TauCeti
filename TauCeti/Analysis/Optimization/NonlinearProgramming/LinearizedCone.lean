@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
+import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
+public import Mathlib.Geometry.Convex.Cone.Pointed
 
 /-!
 # The feasible set and the linearized cone of a nonlinear program

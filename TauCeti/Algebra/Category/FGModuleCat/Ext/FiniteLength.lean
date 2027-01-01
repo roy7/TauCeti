@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.RingTheory.FiniteLength
 public import Mathlib.RingTheory.HopkinsLevitzki
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
 import TauCeti.Algebra.Category.FGModuleCat.Projective

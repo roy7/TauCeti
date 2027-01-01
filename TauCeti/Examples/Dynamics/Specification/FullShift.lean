@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Specification.Basic
-public import TauCeti.Dynamics.SymbolicDynamics.Shift
+import TauCeti.Dynamics.SymbolicDynamics.Shift
 public import TauCeti.Dynamics.SymbolicDynamics.TwoSidedShift
 public import Mathlib.Topology.MetricSpace.PiNat
 import Mathlib.Algebra.Order.BigOperators.Group.LocallyFinite
@@ -14,6 +14,7 @@ import Mathlib.Order.Interval.Finset.Fin
 import TauCeti.Dynamics.LocalProduct.FullShift
 import TauCeti.Dynamics.LocalProduct.Specification
 import TauCeti.Dynamics.SymbolicDynamics.TopologicalMixing
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
 
 /-!
 # The one-sided and the two-sided full shift have strong specification

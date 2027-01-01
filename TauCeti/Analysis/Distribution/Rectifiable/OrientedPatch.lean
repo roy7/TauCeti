@@ -6,11 +6,13 @@ Authors: Riccardo Brasca
 module
 
 public import TauCeti.Analysis.Distribution.Rectifiable.Integer.Basic
-public import TauCeti.Analysis.Distribution.Rectifiable.Restriction
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.OrientedFrame
+import TauCeti.Analysis.Distribution.Rectifiable.Restriction
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.OrientedFrame
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Distribution.Mass.Extension
+import TauCeti.Analysis.Distribution.Rectifiable.Mass
 
 /-!
 # Signed multiplicities in bi-Lipschitz current charts

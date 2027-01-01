@@ -14,6 +14,12 @@ public import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.RegularLocalRing.Normal
+import Mathlib.RingTheory.RegularLocalRing.Polynomial
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of ramification, non-étale and branch loci

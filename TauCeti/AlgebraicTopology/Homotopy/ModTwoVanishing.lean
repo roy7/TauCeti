@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.AcyclicCover
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.TwoDivisible
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.Topology.Homotopy.SerreFibration.Exact
+import TauCeti.AlgebraicTopology.Homotopy.AcyclicCover
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.TwoDivisible
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Topology.Homotopy.SerreFibration.Exact
 import TauCeti.AlgebraicTopology.EilenbergMacLane.UniquelyDivisible
 import TauCeti.AlgebraicTopology.PathComponent
 import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
 import TauCeti.AlgebraicTopology.Singular.Coefficients.PrimeField
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Mod-two vanishing of homotopy groups

@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.AdjunctionModel
-public import TauCeti.Topology.Homotopy.Extension.Tower
+import TauCeti.Topology.CWComplex.Classical.AdjunctionModel
+import TauCeti.Topology.Homotopy.Extension.Tower
 import Mathlib.CategoryTheory.Functor.OfSequence
 import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 import TauCeti.Topology.Category.TopCat.DisjointOpens
 import TauCeti.Logic.Equiv.Sum
 import TauCeti.Topology.CWComplex.Abstract.Hausdorff
 import TauCeti.Topology.CWComplex.Classical.SequentialColimit
+public import TauCeti.Topology.CWComplex.Classical.Disk
+import TauCeti.Topology.Category.TopCat.Limits.Basic
 
 /-!
 # CW models of towers of cell attachments

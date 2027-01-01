@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Topology.FiberBundle.Associated.Map
 public import TauCeti.Topology.VectorBundle.Associated.Basic
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Linear maps of associated bundles

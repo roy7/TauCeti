@@ -13,6 +13,9 @@ import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree.Energy
 import TauCeti.MeasureTheory.Integral.EnergyConcentration
 import TauCeti.MeasureTheory.Measure.InterBall
 import TauCeti.Topology.Algebra.Order.Field
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The spheres of a bubble tree are attached to each other and to the limit

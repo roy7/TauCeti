@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.Ideal.Point
 import TauCeti.RingTheory.MvPolynomial.LocalOrder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Equations of the tangent cone of an affine scheme

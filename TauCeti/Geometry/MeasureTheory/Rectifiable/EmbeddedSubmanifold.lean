@@ -12,6 +12,8 @@ import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.LocallyClosed
 import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Parametrization
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.MeasureTheory.Measure.Hausdorff
 
 /-!
 # Hausdorff measure on an embedded submanifold of a normed space

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Balanced
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Balanced
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
+public import TauCeti.CategoryTheory.Monoidal.Braided.Balanced.Functor
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Balanced
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Basic
 
 /-!
 # Torsor modifications of pivotal structures and functorial preservation

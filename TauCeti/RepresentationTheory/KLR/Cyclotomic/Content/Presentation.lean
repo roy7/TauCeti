@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Restrict
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The presentation of a fixed-content cyclotomic quiver Hecke algebra

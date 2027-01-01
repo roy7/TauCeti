@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CohenMacaulay.RegularSequence
+import TauCeti.RingTheory.CohenMacaulay.RegularSequence
 public import TauCeti.RingTheory.LocalRing.SystemOfParameters.Basic
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+public import TauCeti.RingTheory.CohenMacaulay.Basic
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Big Cohen–Macaulay modules

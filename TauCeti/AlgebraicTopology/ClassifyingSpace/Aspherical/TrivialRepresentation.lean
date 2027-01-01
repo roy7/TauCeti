@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.Homology
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.TwistedGroupHomology
 import TauCeti.AlgebraicTopology.Cohomology.Twisted.ConstantNaturality
 import TauCeti.AlgebraicTopology.Cohomology.Twisted.TrivialRepresentation
+import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Local coefficients in a trivial representation

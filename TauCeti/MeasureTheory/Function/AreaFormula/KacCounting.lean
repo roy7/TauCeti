@@ -7,9 +7,16 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import TauCeti.Analysis.Calculus.FDeriv.EuclideanMatrix
-public import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
 import TauCeti.Analysis.Calculus.ContDiff.IsOpen
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Zeros
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Topology.Compactness.Compact
 
 /-!
 # Kac's counting formula

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
 import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 
 /-!
 # Base change and homotopy invariance of the Gysin map of a tube

@@ -9,6 +9,10 @@ public import TauCeti.FieldTheory.FunctionField.Belyi.GaloisAction
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semilinear automorphisms of a Belyi pair and the stabilizer of a point

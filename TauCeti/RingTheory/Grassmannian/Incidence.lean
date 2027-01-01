@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Content
+import TauCeti.RingTheory.FittingIdeal.Content
 public import TauCeti.RingTheory.Grassmannian.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # Incidence conditions between Grassmannian points

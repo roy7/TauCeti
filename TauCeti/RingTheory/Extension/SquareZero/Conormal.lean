@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Extension.Cotangent.Basic
+import TauCeti.RingTheory.Extension.Cotangent.Basic
 public import TauCeti.RingTheory.Extension.SquareZero.BaerSum
 public import TauCeti.RingTheory.Extension.SquareZero.Pushout
 public import TauCeti.RingTheory.Extension.SquareZero.QuotientSq

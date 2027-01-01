@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.GaltonWatson.BrownianLimit
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: the Brownian limit of the walk and the height process of a critical forest

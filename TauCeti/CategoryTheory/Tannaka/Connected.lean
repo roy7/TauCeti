@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.SubquotientHull
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
-public import TauCeti.Algebra.AlgebraicGroup.Connected.HopfSubalgebra
+import TauCeti.CategoryTheory.Monoidal.SubquotientHull
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
+import TauCeti.Algebra.AlgebraicGroup.Connected.HopfSubalgebra
+public import TauCeti.CategoryTheory.Monoidal.SumOfUnits
+public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # The connectedness criterion in an equivalent tensor category

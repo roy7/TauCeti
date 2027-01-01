@@ -7,7 +7,8 @@ module
 
 import TauCeti.Topology.Path.Extend.Basic
 public import TauCeti.Analysis.Green.BoundaryChain.PiecewiseGraph
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Henstock
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Henstock
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Geometric comparison of directional boundary chains

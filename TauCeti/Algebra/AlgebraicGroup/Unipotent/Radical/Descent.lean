@@ -5,12 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Radical.Descent
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Descent
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Classification
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Descent and base change of the unipotent radical

@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Curl
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Line
+import TauCeti.LinearAlgebra.CliffordAlgebra.Kahler
 
 /-!
 # The gauge-fixed normal model at a plane vortex

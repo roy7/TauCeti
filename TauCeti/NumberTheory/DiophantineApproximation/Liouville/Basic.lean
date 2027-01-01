@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Height.NumberField
-public import TauCeti.Analysis.Polynomial.MahlerMeasure
+import TauCeti.Analysis.Polynomial.MahlerMeasure
 public import TauCeti.FieldTheory.Minpoly.Primitive
+public import Mathlib.Analysis.Polynomial.MahlerMeasure
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Liouville's inequality with an explicit constant

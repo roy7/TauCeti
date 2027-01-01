@@ -12,6 +12,7 @@ import TauCeti.Data.ENNReal.Holder
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Curry
+import TauCeti.MeasureTheory.Function.Lp.Iterated
 
 /-!
 # The nonlinear forcing in the dual Strichartz space

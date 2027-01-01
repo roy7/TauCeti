@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Group.Tannery
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 import TauCeti.Topology.Algebra.Support
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel.PairingTail
 
 /-!
 # The pairing with `T1` as a limit

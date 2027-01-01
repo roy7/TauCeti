@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Convergence
-public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Power
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Convergence
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Power
 import Mathlib.Order.Filter.Finite
 import TauCeti.LinearAlgebra.Matrix.Irreducible.CyclicClasses
+public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Cyclicity
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
+public import Mathlib.Algebra.Order.Archimedean.Defs
 
 /-!
 # The cyclicity theorem for max-plus matrices

@@ -8,6 +8,9 @@ module
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.GroupTheory.SemidirectProduct
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-adic affine groups `P(ℤ_p) ⊆ P(ℚ_p)`

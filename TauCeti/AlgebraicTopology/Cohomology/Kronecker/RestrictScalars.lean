@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.RestrictScalars
 public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Kronecker map under a change of coefficient ring

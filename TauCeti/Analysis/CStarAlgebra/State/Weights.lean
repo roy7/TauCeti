@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.State.TraceKernel
-public import TauCeti.RingTheory.Idempotents.Basis
+import TauCeti.RingTheory.Idempotents.Basis
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Positive functionals from weights on a basis of idempotents

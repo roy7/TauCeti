@@ -10,11 +10,11 @@ public import TauCeti.Algebra.GroupAction.TypeTags
 public import TauCeti.Algebra.Module.LinearMap.End
 public import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import TauCeti.GroupTheory.GroupAction.Regular.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Subgroups
-public import TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Irreducible
+import TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Subgroups
+import TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Irreducible
 public import TauCeti.LinearAlgebra.AffineSpace.RestrictScalars
 import Mathlib.Algebra.Module.TransferInstance
-import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Algebra.Field.ZMod
 import Mathlib.FieldTheory.Finiteness
 import TauCeti.Algebra.Module.ZMod.Exponent
 import TauCeti.GroupTheory.GroupAction.Effective
@@ -22,6 +22,9 @@ import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.GroupAction.Primitive.Socle
 import TauCeti.GroupTheory.GroupAction.Regular.MultipleTransitivity
 import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Groups with a commutative regular normal subgroup as groups of affine maps

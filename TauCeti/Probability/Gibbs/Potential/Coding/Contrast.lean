@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Probability.Gibbs.Potential.Coding.Basic
+import TauCeti.Probability.Gibbs.Potential.Coding.Basic
 public import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.Data.Finset.Update
 import TauCeti.MeasureTheory.Measure.PiWithDensity
+public import TauCeti.Probability.Gibbs.Potential.SingleSite
 
 /-!
 # Pseudolikelihood and coding contrasts

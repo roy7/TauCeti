@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Basic
-public import TauCeti.RepresentationTheory.KLR.Symmetries.Restrict
+import TauCeti.RepresentationTheory.KLR.Symmetries.Restrict
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Colour restriction and cyclotomic horizontal reflection

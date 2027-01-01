@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.ScatteringDiagram.Path.Common
+import TauCeti.Geometry.ScatteringDiagram.Path.Common
 import TauCeti.Combinatorics.Quiver.Path.OfFn
 import TauCeti.Data.List.Forall2
 import TauCeti.Topology.Algebra.Affine.Segment
 import Mathlib.Topology.Baire.Lemmas
+public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
+import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
 
 /-!
 # Open and dense loci of admissible polygonal paths

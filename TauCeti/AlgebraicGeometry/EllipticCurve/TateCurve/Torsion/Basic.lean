@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Surjectivity
-public import TauCeti.Algebra.Module.Torsion.Snake
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Surjectivity
+import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.Analysis.Normed.Ring.Finite
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Homomorphism
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Uniformization
+public import TauCeti.Algebra.Module.Torsion.Map
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # The torsion exact sequence of a Tate curve

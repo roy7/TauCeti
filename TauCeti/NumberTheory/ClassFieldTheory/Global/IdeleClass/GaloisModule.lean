@@ -8,8 +8,8 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Level
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
 public import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
 
 /-!
 # Every layer of the idele-class formation as a Galois module

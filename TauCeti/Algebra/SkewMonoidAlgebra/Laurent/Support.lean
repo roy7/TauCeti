@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.SkewMonoidAlgebra.Basic
-public import TauCeti.Algebra.SkewMonoidAlgebra.NoZeroDivisors
+import TauCeti.Algebra.SkewMonoidAlgebra.Basic
+import TauCeti.Algebra.SkewMonoidAlgebra.NoZeroDivisors
 public import TauCeti.RingTheory.GradedAlgebra.Degree.Width
 public import Mathlib.Algebra.Group.Int.TypeTags
+public import Mathlib.Algebra.SkewMonoidAlgebra.Basic
 
 /-!
 # Support bounds and width of skew Laurent operators

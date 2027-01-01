@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.NeuralNetwork.Shallow.Barron.Basic
-public import TauCeti.Analysis.NeuralNetwork.Shallow.Basic
+import TauCeti.Analysis.NeuralNetwork.Shallow.Basic
 public import TauCeti.Analysis.NeuralNetwork.Shallow.Sigmoidal
 import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.Analysis.Convex.Maurey

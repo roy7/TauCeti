@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Meromorphic.NormalForm
 import TauCeti.Analysis.Calculus.LogDeriv.Symmetry
 import TauCeti.Analysis.Contour.Argument.Principle
 import TauCeti.Analysis.Meromorphic.Conj
+import TauCeti.Analysis.Calculus.LogDeriv
 
 /-!
 # Finite part of a logarithmic derivative

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LevyProcesses.SmallTime
+import TauCeti.Probability.LevyProcesses.SmallTime
 import Mathlib.Probability.Independence.Integration
 import Mathlib.Probability.Moments.Variance
 import TauCeti.Analysis.SpecificLimits.Basic
@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.UniformIntegrable
 import TauCeti.Probability.Process.Jump.Window
 import TauCeti.Topology.Order.Cadlag.GridSum
+import TauCeti.Probability.LevyProcesses.Triplet
+public import TauCeti.Probability.LevyProcesses.Basic
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
 
 /-!
 # The expected sum of a function of the jumps of a Lévy process over a time window

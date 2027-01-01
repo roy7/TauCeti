@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Exact
 import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Rank
 import TauCeti.Data.ZMod.MulCastHom
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # `μ_N` as a finite locally free group scheme, and its torsion subgroups

@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Eisenstein
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.SquareClasses
+import TauCeti.NumberTheory.LocalField.Norm.Eisenstein
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.SquareClasses
 public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Basic
 
 import TauCeti.RingTheory.Valuation.Irreducible
+public import TauCeti.NumberTheory.LocalField.UnitSquareClasses
+public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Eisenstein unit-norm polynomials and their square-class composition law

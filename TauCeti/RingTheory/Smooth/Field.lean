@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.Smooth.Field
-public import TauCeti.FieldTheory.Frobenius.Range
+import TauCeti.FieldTheory.Frobenius.Range
 public import TauCeti.RingTheory.Ideal.Quotient.PowLift
 import TauCeti.FieldTheory.PurelyInseparable.PowerBasis
 

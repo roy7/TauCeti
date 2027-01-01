@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.GroupTheory.Amenable.Int
-public import TauCeti.Probability.RandomWalk.Group.AvezEntropy
+import TauCeti.GroupTheory.Amenable.Int
+import TauCeti.Probability.RandomWalk.Group.AvezEntropy
 public import TauCeti.Probability.RandomWalk.Group.Basic
 import TauCeti.Examples.Probability.RandomWalk.Group.FundamentalInequality
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic

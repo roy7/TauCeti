@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Iterated
-public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Iterated
+import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+public import TauCeti.AlgebraicTopology.Quasicategory.InitialVertex
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Join
+public import TauCeti.AlgebraicTopology.SimplicialSet.Join.IteratedSlice
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 
 /-!
 # The functor from cones to cocones given by colimits

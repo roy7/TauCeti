@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Basic
-public import TauCeti.MeasureTheory.Measure.PiWithDensity
-public import TauCeti.Probability.Distributions.Gaussian.Basic
+import TauCeti.MeasureTheory.Measure.PiWithDensity
+import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Tilted

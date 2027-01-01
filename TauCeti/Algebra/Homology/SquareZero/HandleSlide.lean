@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SquareZero
-public import TauCeti.LinearAlgebra.Finsupp.LSum
+import TauCeti.LinearAlgebra.Finsupp.LSum
 public import TauCeti.LinearAlgebra.Finsupp.Transvection
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Handle slides of a differential on a free module

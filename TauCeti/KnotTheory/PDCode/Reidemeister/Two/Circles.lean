@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.DisjointUnion.Planar
+import TauCeti.KnotTheory.PDCode.DisjointUnion.Planar
 public import TauCeti.KnotTheory.PDCode.Circle
+public import TauCeti.KnotTheory.PDCode.DisjointUnion.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reidemeister clasps between two crossing-free circles

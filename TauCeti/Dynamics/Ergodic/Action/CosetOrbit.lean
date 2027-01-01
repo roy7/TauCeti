@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitSection
+import TauCeti.MeasureTheory.Group.OrbitSection
 public import Mathlib.Dynamics.Ergodic.Action.Basic
 import TauCeti.MeasureTheory.Group.ErgodicExtreme
 import TauCeti.MeasureTheory.Group.OrbitLift.Invariance
 import TauCeti.Topology.Algebra.GroupAction.Stabilizer
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ergodic measures on cosets

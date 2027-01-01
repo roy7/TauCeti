@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.Determinant.Exact
 public import TauCeti.LinearAlgebra.Exact
-public import TauCeti.RingTheory.Finiteness.Finsupp
+import TauCeti.RingTheory.Finiteness.Finsupp
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The determinant line of a composition

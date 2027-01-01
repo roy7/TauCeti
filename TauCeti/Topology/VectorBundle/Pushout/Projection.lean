@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
-public import TauCeti.RingTheory.MilnorSquare.Idempotent
+import TauCeti.RingTheory.MilnorSquare.Idempotent
 public import TauCeti.Topology.VectorBundle.IdempotentRange
 public import TauCeti.Topology.VectorBundle.Pushout.Basic
 public import TauCeti.Topology.Algebra.Module.Matrix
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Elementary
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Topology.Category.CompHaus.Pushout
 
 /-!
 # Existence of clutched bundles over a pushout

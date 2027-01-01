@@ -9,16 +9,19 @@ public import Mathlib.Probability.Distributions.Gamma
 public import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.Analysis.RCLike.Basic
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
-public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.CramerWold
+import TauCeti.MeasureTheory.Measure.CharacteristicFunction.CramerWold
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Transforms
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Transforms
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
 public import TauCeti.Probability.RandomSums.Norm
 public import TauCeti.Probability.RandomSums.Symmetry
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Standard coefficient laws of random sums

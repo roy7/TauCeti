@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Homeomorph
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Cone
-public import TauCeti.Topology.PL.Cone
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Cone
+import TauCeti.Topology.PL.Cone
+import TauCeti.Topology.PL.Compact
+public import TauCeti.Topology.PL.Map
 
 /-!
 # Piecewise-linear radial maps of vertex stars

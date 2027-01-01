@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Algebra.Group.Basic
-public import TauCeti.ModelTheory.Encoding.Term
+import TauCeti.ModelTheory.Encoding.Term
+public import TauCeti.ModelTheory.Encoding.Symbols
 
 /-!
 # Primitive encodings of group terms

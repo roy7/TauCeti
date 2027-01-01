@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.ModuliSpace
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Basic
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Contractible ends of Floer trajectories

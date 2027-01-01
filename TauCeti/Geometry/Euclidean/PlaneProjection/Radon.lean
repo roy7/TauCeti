@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Periodic
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.MeasureTheory.Measure.Prod.WithDensity
 import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Radon transform of a density on the plane and the `1`-energy

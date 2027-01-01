@@ -7,8 +7,11 @@ module
 
 public import Mathlib.GroupTheory.Sylow
 public import TauCeti.Topology.Algebra.Group.Profinite.Index.Basic
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Sylow subgroups of profinite groups

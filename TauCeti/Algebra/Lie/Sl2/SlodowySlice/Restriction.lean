@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Basic
+import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Basic
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.AffineRestriction
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Invariant
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Transversal
+public import Mathlib.Algebra.Lie.Sl2
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restriction of invariant polynomial functions to a Slodowy slice

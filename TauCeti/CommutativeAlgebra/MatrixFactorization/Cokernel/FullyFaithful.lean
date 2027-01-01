@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.GorensteinProjective
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.BaseChange
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.BaseChange
+import TauCeti.CategoryTheory.Quotient.Basic
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 
 /-!
 # The cokernel functor on matrix factorizations is fully faithful

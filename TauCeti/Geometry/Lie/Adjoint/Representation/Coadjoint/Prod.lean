@@ -8,6 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Lie.Tangent.Prod
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The coadjoint representation of a product of Lie groups

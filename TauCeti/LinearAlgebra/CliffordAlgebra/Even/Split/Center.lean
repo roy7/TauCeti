@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
 import TauCeti.LinearAlgebra.CliffordAlgebra.HyperbolicPair
 import TauCeti.LinearAlgebra.CliffordAlgebra.LowRank.Two
 import TauCeti.RepresentationTheory.Spin.Structure
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The centre of the even Clifford algebra of the split even form

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.Algebra.Group.LabuteComm
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The relator words of the Demushkin normal forms

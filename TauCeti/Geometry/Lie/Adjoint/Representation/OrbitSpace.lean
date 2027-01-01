@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 public import TauCeti.RepresentationTheory.OrbitSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The adjoint orbit space

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Basic
 public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Unitriangular
 public import Mathlib.Algebra.Group.Commutator
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The triple-bond commutator on the short-root G₂ module

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.FiniteType
 public import Mathlib.RingTheory.Polynomial.Quotient
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+public import Mathlib.RingTheory.Ideal.Height
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Height of the origin over a closed point

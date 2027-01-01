@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Coefficients.Basic
-public import TauCeti.Combinatorics.Network.IntervalExcess
+import TauCeti.Combinatorics.Network.Coefficients.Basic
+import TauCeti.Combinatorics.Network.IntervalExcess
+public import TauCeti.Combinatorics.Network.Flow
+public import TauCeti.Combinatorics.Network.Shift
+public import Mathlib.Algebra.Order.Hom.Monoid
 
 /-!
 # Reflecting excess feasibility along coefficient embeddings

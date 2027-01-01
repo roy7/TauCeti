@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.CubicDiscriminant
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
 import TauCeti.Algebra.Module.Torsion.Basic

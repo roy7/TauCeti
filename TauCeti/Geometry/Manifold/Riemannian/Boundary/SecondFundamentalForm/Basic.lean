@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.TangentSpace
+import TauCeti.Geometry.Manifold.Boundary.TangentSpace
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
 public import TauCeti.Geometry.Manifold.Riemannian.InwardUnitNormal
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.Geometry.Manifold.MFDeriv.Slice
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Unit
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The second fundamental form of the boundary

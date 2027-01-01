@@ -10,6 +10,7 @@ public import Mathlib.Data.Finset.Grade
 public import TauCeti.Order.Grade.Sum
 import Mathlib.Algebra.Polynomial.Coeff
 import TauCeti.Order.Grade.Height
+public import TauCeti.Order.Grade
 
 /-!
 # Rank-generating functions of finite graded orders

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.SecondJet.Normalization
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Incidence
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The jet normalization of incident ruling spheres for the product structure

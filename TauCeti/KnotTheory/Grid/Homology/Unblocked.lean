@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.Linear
 public import TauCeti.Algebra.Homology.SquareZero
-public import TauCeti.Algebra.Module.Equiv.Basic
-public import TauCeti.Algebra.MvPolynomial.AevalConstX
-public import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.MvPolynomial.AevalConstX
+import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+public import TauCeti.KnotTheory.Grid.Chain.Complex
+public import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+public import TauCeti.KnotTheory.Grid.Diagram.Components
 
 /-!
 # Unblocked grid homology as a module over `R[U]`

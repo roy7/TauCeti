@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
-public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Exp
+import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Exp
 public import Mathlib.Algebra.Lie.OfAssociative
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 
 /-!
 # Coefficient maps vanishing on a filtration of analytic vectors

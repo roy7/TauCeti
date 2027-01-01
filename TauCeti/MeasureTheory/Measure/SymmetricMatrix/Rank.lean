@@ -5,9 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Matrix.Basic
-public import TauCeti.LinearAlgebra.Matrix.Rank.Closed
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Basic
+import TauCeti.MeasureTheory.Measure.Matrix.Basic
+import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Basic
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Rank sublevel sets on the symmetric subspace

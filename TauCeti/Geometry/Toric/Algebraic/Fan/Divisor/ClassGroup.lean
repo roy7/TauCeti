@@ -7,6 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Weights
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
 
 /-!
 # The class group of a fan

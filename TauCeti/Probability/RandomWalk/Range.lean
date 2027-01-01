@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Ergodic.SubadditiveProcess
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 public import Mathlib.Dynamics.Ergodic.Ergodic
 public import Mathlib.Probability.ProductMeasure
 public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Function.ConditionalExpectation.Order
 import TauCeti.Probability.Ergodic.Bernoulli.Shift
 import TauCeti.Probability.Ergodic.InvariantSigma
 import TauCeti.Probability.Ergodic.PointwiseErgodic
+public import TauCeti.Probability.Process.PathLaw.Basic
+public import Mathlib.Dynamics.BirkhoffSum.Average
 
 /-!
 # The range of a random walk

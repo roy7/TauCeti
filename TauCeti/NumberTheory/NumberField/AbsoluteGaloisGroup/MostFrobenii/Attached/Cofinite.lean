@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.
 
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Density
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 
 /-!
 # Comparing attachment at almost all places with attachment along most Frobenii

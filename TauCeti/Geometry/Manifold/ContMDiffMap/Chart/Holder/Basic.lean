@@ -10,6 +10,7 @@ public import Mathlib.Topology.MetricSpace.HolderNorm
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Hölder spaces `C^{k,α}` on a compact manifold

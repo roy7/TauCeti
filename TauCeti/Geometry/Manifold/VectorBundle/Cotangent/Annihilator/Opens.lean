@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Diffeomorph.Annihilator
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Opens
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 
 /-!
 # Restricting the annihilator bundle `D⁰` to an open subset

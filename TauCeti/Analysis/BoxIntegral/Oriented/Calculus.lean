@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
-public import TauCeti.Analysis.BoxIntegral.Substitution
+import TauCeti.Analysis.BoxIntegral.Substitution
 import TauCeti.Analysis.Calculus.Deriv.Projection
+import TauCeti.Analysis.BoxIntegral.FundThmCalculus
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fundamental theorem and substitution for oriented Henstock intervals

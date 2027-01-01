@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.List.SignVariations.Basic
+import TauCeti.Data.List.SignVariations.Basic
+public import Mathlib.Data.List.SignVariations
 
 /-!
 # Sign variations under deletion, filling and alternation

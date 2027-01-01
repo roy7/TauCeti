@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Circle.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Ramp graphs in a product with a round circle

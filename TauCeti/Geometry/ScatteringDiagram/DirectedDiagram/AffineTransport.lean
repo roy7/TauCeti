@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Assembly
 public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.AffineTransport
-public import TauCeti.Geometry.ScatteringDiagram.Path.Affine.Product
+import TauCeti.Geometry.ScatteringDiagram.Path.Affine.Product
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Path
 -- Expose `DirectedWall.image.support` privately so transported level supports compute.
 import all TauCeti.Geometry.ScatteringDiagram.DirectedWall.AffineTransport
 import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Uniqueness
 import TauCeti.Geometry.ScatteringDiagram.Path.Restriction.Consistency
 import TauCeti.Geometry.Toric.Algebraic.IntegralAffine.PlaneSwap
+import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Affine transport of directed scattering diagrams

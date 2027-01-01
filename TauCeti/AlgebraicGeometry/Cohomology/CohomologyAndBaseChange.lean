@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 import TauCeti.AlgebraicGeometry.Cohomology.Semicontinuity
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
@@ -13,6 +13,9 @@ import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.Flat.IsBaseChange
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import Mathlib.RingTheory.LocalProperties.Invertible
 
 /-!
 # Cohomology and base change in degree zero on a two-affine cover

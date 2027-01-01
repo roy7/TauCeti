@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Distribution.Horizontal
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Basic
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+public import TauCeti.Geometry.Lie.MaurerCartan
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Horizontal maps into a principal bundle and the group equation

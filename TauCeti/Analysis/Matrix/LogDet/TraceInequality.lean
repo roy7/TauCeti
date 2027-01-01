@@ -11,6 +11,7 @@ public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # The log-determinant and the trace of a positive definite matrix

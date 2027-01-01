@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Correspondence
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Sampling
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Correspondence
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Sampling
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Mixture
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Basic
 
 /-!
 # Graphon mixtures and exchangeable laws on infinite graphs

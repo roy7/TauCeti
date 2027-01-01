@@ -8,8 +8,15 @@ Authors: The Tau Ceti contributors
 
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.Koszul.Quadraticity
-public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Grading
+import TauCeti.RingTheory.GradedAlgebra.Koszul.Quadraticity
+import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Grading
+public import TauCeti.RingTheory.GradedAlgebra.Koszul.Word.Lift
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Grading
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Word length in the canonical quadratic presentation

@@ -8,8 +8,12 @@ module
 public import Mathlib.RingTheory.Bialgebra.Hom
 public import Mathlib.RingTheory.Bialgebra.Primitive
 public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.RankOne
+import TauCeti.LinearAlgebra.SymmetricAlgebra.RankOne
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Primitive.Basis
+public import Mathlib.Algebra.Polynomial.Bivariate
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Primitive elements of the rank-one symmetric algebra

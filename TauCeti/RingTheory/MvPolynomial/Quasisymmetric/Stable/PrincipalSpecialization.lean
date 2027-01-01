@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Descent
+import TauCeti.Combinatorics.Enumerative.Descent
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PrincipalSpecialization
 import TauCeti.Combinatorics.Enumerative.PPartition.GeneratingFunction
 import TauCeti.RingTheory.MvPolynomial.PrincipalSpecialization
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The stable principal specialization of quasisymmetric functions

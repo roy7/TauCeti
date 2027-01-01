@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
 import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.StandardModel
+import TauCeti.NumericalAnalysis.FloatingPoint.Sterbenz
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
 
 /-!
 # Knuth's error-free 2Sum transformation

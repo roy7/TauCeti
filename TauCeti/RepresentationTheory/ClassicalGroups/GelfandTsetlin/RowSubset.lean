@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fin.Basic
-public import TauCeti.Data.Fin.PrefixCount
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.AddMonoid
+import TauCeti.Data.Fin.Basic
+import TauCeti.Data.Fin.PrefixCount
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.AddMonoid
 public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Weight
 public import Mathlib.Algebra.BigOperators.Pi
 public import Mathlib.Algebra.Order.Monoid.Submonoid
 public import Mathlib.GroupTheory.Finiteness
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Row-subset patterns generate the polynomial Gelfand-Tsetlin patterns

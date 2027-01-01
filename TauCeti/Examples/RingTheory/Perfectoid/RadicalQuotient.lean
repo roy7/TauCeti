@@ -6,6 +6,40 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RingTheory.Perfectoid.Integral.RadicalQuotient
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.Algebra.Ring.NonZeroDivisors
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
+import TauCeti.RingTheory.AdicCompletion.Quotient
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.Ideal.CompatibleRoots
+import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.RingTheory.WittVector.Units
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.Ideal.Quotient.Radical
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Algebra.Group.Submonoid.Membership
+import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Ideal.Quotient.PowLift
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Algebra.Group.Pow
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Checks for quotients of perfect rings of characteristic `p`

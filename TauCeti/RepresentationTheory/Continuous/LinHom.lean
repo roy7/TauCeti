@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Continuous.Character
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.RepresentationTheory.LinHom.Irreducible
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The Hom representation of two continuous representations

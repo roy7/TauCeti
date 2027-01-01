@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Matrix.Lift
-public import TauCeti.RingTheory.Idempotents.Lifting.Jacobson
+import TauCeti.RingTheory.Idempotents.Lifting.Jacobson
 import TauCeti.RingTheory.Idempotents.Jacobson
+public import Mathlib.RingTheory.Idempotents
+public import Mathlib.RingTheory.Jacobson.Radical
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Lifting matrix units modulo an ideal in the Jacobson radical

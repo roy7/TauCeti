@@ -7,8 +7,8 @@ module
 
 public import TauCeti.ModelTheory.BackAndForth.Equivalence
 public import TauCeti.ModelTheory.BackAndForth.Family
-public import TauCeti.ModelTheory.Order
-public import TauCeti.Order.Compare
+import TauCeti.ModelTheory.Order
+import TauCeti.Order.Compare
 public import Mathlib.ModelTheory.Order
 
 /-!

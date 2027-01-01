@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Structure
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ProcyclicProdCoordinate
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Structure
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ProcyclicProdCoordinate
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Torsion
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.MvPowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Iwasawa algebra of the CM ray group

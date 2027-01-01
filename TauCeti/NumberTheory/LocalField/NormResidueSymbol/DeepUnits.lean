@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Basic
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Tame.Basic
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+import TauCeti.NumberTheory.LocalField.Teichmuller
+import TauCeti.Algebra.CharP.LocalRing
 
 /-!
 # The norm-residue symbol on deep units

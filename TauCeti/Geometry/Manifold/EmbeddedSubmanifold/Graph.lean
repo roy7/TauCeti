@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Basic
 import TauCeti.Analysis.Calculus.ProjectionGraph
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Graphs in manifold charts

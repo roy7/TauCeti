@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Calculus.ParametricFDeriv
 public import TauCeti.Analysis.PDE.Viscosity.Basic
 import TauCeti.Analysis.PDE.Viscosity.Consistency
 import TauCeti.Topology.Order.LocalExtr
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Viscosity solutions of the Hamilton–Jacobi equation `-∂ₜu + H(x, Dₓu) = 0`

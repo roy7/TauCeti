@@ -9,7 +9,9 @@ public import Mathlib.Algebra.Module.Lattice.Full
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.LinearAlgebra.Basis.Submodule
 public import Mathlib.LinearAlgebra.StdBasis
-public import TauCeti.LinearAlgebra.Eigenspace.Binomial
+import TauCeti.LinearAlgebra.Eigenspace.Binomial
+public import TauCeti.Algebra.Module.Rat
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # The integral lattice in a rational coordinate space

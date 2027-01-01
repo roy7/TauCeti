@@ -7,8 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Group.Integral
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Quotient
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Integrals over the orbit space of a diagonal action

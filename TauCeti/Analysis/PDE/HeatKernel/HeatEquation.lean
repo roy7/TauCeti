@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.Convolution
+import TauCeti.Analysis.Calculus.ContDiff.Convolution
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.PDE.HeatKernel.Bounds
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import TauCeti.Analysis.Calculus.MeanValue.Lipschitz
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Convolution
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
 import TauCeti.Analysis.PDE.HeatKernel.Derivatives
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.Analysis.PDE.HeatKernel.Basic
+import TauCeti.Analysis.Convolution.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # The heat convolution solves the heat equation

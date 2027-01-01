@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Henselization.Algebra
 public import Mathlib.RingTheory.Jacobson.Ideal
 import TauCeti.RingTheory.Henselization.Residue
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Jacobson radical of the henselization

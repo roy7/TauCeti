@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Submonoid.Finiteness
-public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
-public import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Algebra.Group.Submonoid.Finiteness
+import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import Mathlib.RingTheory.Finiteness.Cardinality
 public import Mathlib.RingTheory.Finiteness.Finsupp
 public import Mathlib.RingTheory.FiniteType
+public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
 
 /-!
 # Finite morphisms of group algebras

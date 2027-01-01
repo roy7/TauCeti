@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Alternating.Topology
-import Mathlib.LinearAlgebra.StdBasis
+public import Mathlib.LinearAlgebra.StdBasis
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.LinearAlgebra.Alternating.LinearDependent

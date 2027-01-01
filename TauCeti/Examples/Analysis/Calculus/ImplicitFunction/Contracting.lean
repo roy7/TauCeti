@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Topology.Algebra.Module.Matrix
+import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.Matrix
+public import TauCeti.Topology.MetricSpace.Contracting
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Checks for the derivative of a parametrized fixed point

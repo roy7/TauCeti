@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.BaseChange
-public import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import TauCeti.RepresentationTheory.WeilDeligne.Operations
 public import TauCeti.RepresentationTheory.WeilDeligne.Restriction
-public import TauCeti.RepresentationTheory.WeilDeligne.Special
+import TauCeti.RepresentationTheory.WeilDeligne.Special
 public import TauCeti.RepresentationTheory.WeilDeligne.Unramified
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Invariants
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The inertial type of a raw Weil–Deligne parameter

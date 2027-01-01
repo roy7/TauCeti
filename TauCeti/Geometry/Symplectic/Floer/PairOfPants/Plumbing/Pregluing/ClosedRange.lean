@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.MovingEnds
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Topology.Separation.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 
 /-!
 # The linearized operator along the pre-glued composition has closed range

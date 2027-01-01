@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Basic
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Basic
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
 import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
 import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The homology of the cellular chain complex with local coefficients

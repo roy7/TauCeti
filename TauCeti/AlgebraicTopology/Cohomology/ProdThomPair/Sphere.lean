@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
+import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
 import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
+public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Basic
+import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Cohomology of the Thom pair of a product bundle in degrees at least the rank

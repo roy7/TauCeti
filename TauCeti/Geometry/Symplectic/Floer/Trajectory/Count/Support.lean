@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Index
 import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Cylinder.Finite
 import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.FormIntegral
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The classes of Floer trajectories in a closed symplectic manifold

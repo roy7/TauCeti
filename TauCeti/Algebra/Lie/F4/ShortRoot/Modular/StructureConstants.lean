@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Bracket
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Coordinates of the short-root F₄ bracket in characteristic two

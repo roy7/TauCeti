@@ -8,13 +8,17 @@ module
 public import Mathlib.Algebra.DirectSum.Finsupp
 public import Mathlib.Algebra.Category.ModuleCat.Ext.DimensionShifting
 public import Mathlib.Algebra.Category.ModuleCat.Products
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
-public import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
 import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.LinearAlgebra.FreeModule.PID
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.FiniteLength
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Projective dimension bounds for modules

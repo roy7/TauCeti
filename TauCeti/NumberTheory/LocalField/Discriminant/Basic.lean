@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Different.Basic
-public import TauCeti.NumberTheory.LocalField.Different.AlgEquiv
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
-public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
+import TauCeti.NumberTheory.LocalField.Different.AlgEquiv
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
 import TauCeti.NumberTheory.LocalField.Different.Monogenic
 import TauCeti.NumberTheory.LocalField.Monogenic
 import TauCeti.RingTheory.DedekindDomain.Different.Discriminant
+public import Mathlib.RingTheory.Ideal.Norm.RelNorm
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The local discriminant of an extension of local fields

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPowerSeries.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.ZeroAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.ZeroAtFilter
 
 import Mathlib.Data.Finsupp.Interval
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
+public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
+public import Mathlib.Topology.UniformSpace.Cauchy
 
 /-!
 # Summing the coefficients of a multivariate power series along a ray

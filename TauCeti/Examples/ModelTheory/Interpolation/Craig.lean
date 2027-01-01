@@ -11,6 +11,15 @@ public import TauCeti.ModelTheory.Infinitary.Infinite
 public import TauCeti.ModelTheory.Interpolation.Craig
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.GroupTheory.Perm.Cycle.Type
+public import TauCeti.ModelTheory.Interpolation.PCClass
+import TauCeti.ModelTheory.ModelExistence.CountableModel
+import TauCeti.ModelTheory.ModelExistence.LowenheimSkolem
+import TauCeti.ModelTheory.Infinitary.Sublanguage
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Substructures.Cardinality
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Examples: relational Craig interpolation and PC separation

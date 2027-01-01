@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
 public import TauCeti.Combinatorics.SimpleGraph.Exploration.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # The exploration of the component of a vertex, or of several vertices

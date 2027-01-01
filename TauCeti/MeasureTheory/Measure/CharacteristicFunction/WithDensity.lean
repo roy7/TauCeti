@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
-public import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 

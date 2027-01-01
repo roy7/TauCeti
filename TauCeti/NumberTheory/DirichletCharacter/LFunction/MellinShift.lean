@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.MellinShift
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.PoleClearedGrowth
+import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.MellinShift
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.PoleClearedGrowth
 import TauCeti.Analysis.Contour.Residue.ChangeOfVariables
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Residue
+public import TauCeti.Analysis.Complex.VerticalStrip.Growth
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import TauCeti.Analysis.Contour.Residue.SimplePole
 
 /-!
 # The Gamma contour shift for Dirichlet L-functions

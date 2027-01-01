@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.Deriv.Inv
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import TauCeti.Analysis.SpecificLimits.Fibonacci
+import Mathlib.Tactic.ENatToNat
 
 /-!
 # Distortion of the inverse branches of the Gauss map

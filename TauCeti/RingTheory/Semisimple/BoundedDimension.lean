@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.LinearAlgebra.Dimension.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.RingTheory.Semisimple.Multiplicity
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Bounded dimension over a semisimple algebra

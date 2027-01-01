@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.Unitary
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Residue.Basic
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Residue.Basic
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Norm-one finite ideles at split places of CM fields

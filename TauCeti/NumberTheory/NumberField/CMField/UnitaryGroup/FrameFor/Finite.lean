@@ -22,6 +22,10 @@ import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Finiteness of the classes of definite frames

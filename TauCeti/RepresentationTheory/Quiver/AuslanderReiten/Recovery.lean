@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.Translate
 public import TauCeti.RepresentationTheory.Quiver.Representation.InverseTranslate
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.Algebra.Module.Injective.SelfInjective
 
 /-!
 # Inverse identities for Auslander–Reiten translates of quiver representations

@@ -10,6 +10,8 @@ public import TauCeti.MeasureTheory.MeasurableSpace.FiniteLabels
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.IncreasingSigmaAlgebras
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 
 /-!
 # Measure entropy on countably generated spaces

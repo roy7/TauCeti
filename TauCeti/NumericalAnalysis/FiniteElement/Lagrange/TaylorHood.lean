@@ -11,6 +11,10 @@ import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.Sobolev.W1p.IntegrationByParts
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pressure gradients controlled by the Taylor–Hood element

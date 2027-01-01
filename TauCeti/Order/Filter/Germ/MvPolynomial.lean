@@ -9,7 +9,7 @@ public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Order.Filter.Germ.Basic
 public import Mathlib.RingTheory.Algebraic.Defs
-public import TauCeti.Order.Filter.Germ.Polynomial
+import TauCeti.Order.Filter.Germ.Polynomial
 
 /-!
 # Polynomial relations on germs of functions of several variables

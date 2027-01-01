@@ -7,8 +7,12 @@ module
 
 public import TauCeti.LowDimTopology.Plumbing.Cube.BlowUp
 import TauCeti.Data.Int.MulPred
-public import TauCeti.LowDimTopology.Plumbing.Filtration.Projection
-public import TauCeti.LowDimTopology.Plumbing.Weight.BlowUp
+import TauCeti.LowDimTopology.Plumbing.Filtration.Projection
+import TauCeti.LowDimTopology.Plumbing.Weight.BlowUp
+public import TauCeti.LowDimTopology.Plumbing.Filtration.Lift
+public import TauCeti.LowDimTopology.Plumbing.ChainComplex
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lattice homology is invariant under blowing up a vertex

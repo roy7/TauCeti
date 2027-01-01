@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Semicontinuity.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MaximalIdealPoint.Dense
-public import TauCeti.RingTheory.Affinoid.Subdomain.KrullDimension
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MaximalIdealPoint.Dense
+import TauCeti.RingTheory.Affinoid.Subdomain.KrullDimension
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
 import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Subdomain
@@ -16,6 +16,11 @@ import TauCeti.RingTheory.Huber.Restricted.Noetherian
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.ResidueField
 import TauCeti.RingTheory.KrullDimension.Quotient
+public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MaximalIdealPoint
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Local dimension at points of a rigid affinoid

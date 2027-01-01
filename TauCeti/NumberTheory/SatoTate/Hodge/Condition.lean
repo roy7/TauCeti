@@ -17,6 +17,9 @@ import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Group.ContinuousAut.ClosedSubgroup
+import TauCeti.Geometry.Lie.Subgroup.Unitary.IdentityComponent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hodge circles and the Hodge condition

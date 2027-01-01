@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RealBoundary.Reflection
-public import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
+import TauCeti.Analysis.Complex.CauchyRiemann.RealBoundary.Reflection
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
+public import TauCeti.Analysis.Complex.Wirtinger.RealBoundary.Reflection
+public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The similarity principle up to a real boundary

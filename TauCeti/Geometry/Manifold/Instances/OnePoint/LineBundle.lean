@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Core.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Core.Scalar
 public import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!

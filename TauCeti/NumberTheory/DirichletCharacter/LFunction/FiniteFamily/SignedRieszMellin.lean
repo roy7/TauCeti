@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
 import TauCeti.Analysis.Contour.Residue.Germ
 import TauCeti.Analysis.Meromorphic.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Poles of signed Dirichlet Riesz Mellin sums

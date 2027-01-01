@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.Connected.LocallyConnected
 public import Mathlib.Topology.UniformSpace.Defs
-public import TauCeti.Topology.SeparatedMap
+import TauCeti.Topology.SeparatedMap
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Covering maps from local sections

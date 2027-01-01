@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteSpan
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Zero sets of generic sections as embedded submanifolds

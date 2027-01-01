@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Quotient
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The projective special linear point functor

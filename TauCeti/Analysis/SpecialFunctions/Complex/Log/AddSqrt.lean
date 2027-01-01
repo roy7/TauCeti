@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Log
-public import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.Analysis.Complex.Sqrt
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Complex.SqrtDeriv
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+public import Mathlib.Analysis.RCLike.Sqrt
 
 /-!
 # The function `log (z + √(1 + z²))`

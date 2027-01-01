@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.Normed.Field.ZPowers
-import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
+import TauCeti.Analysis.Normed.Field.ZPowers
+public import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
 
 /-!
 # Tempered complex characters

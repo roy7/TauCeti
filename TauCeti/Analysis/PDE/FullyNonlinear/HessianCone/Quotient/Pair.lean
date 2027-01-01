@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Pair
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Pair
 public import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Quotient.Concave
 import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
 import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Concave
 import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Quotient.Elliptic
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
+public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Hessian quotient pairs

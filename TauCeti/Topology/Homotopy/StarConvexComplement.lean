@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Radial.PuncturedBall
+import TauCeti.Analysis.Normed.Module.Ball.Radial.PuncturedBall
 public import TauCeti.Topology.Category.TopPair
 public import TauCeti.Topology.Homotopy.Punctured.StarConvex
 

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.BaseChange
 public import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.Completion
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Frobenius between the Adams twists of an étale algebra

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.KyFan
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Ky Fan and nuclear seminorms

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Inversion
-public import TauCeti.Geometry.Diffeomorphism.Open
+import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Geometry.Diffeomorphism.Open
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Maps near a section are reparametrized sections

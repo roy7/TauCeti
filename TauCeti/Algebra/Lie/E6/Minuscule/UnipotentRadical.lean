@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.Minuscule.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+import TauCeti.Algebra.Lie.E6.Minuscule.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+public import TauCeti.Algebra.Lie.E6.Minuscule.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 
 /-!
 # The unipotent radical obstruction for the type-E6 minuscule carrier

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.SkewAdjoint
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.SkewAdjoint
 public import TauCeti.Analysis.PDE.Incompressible.Sobolev
 public import TauCeti.Analysis.PDE.Incompressible.Vorticity.Basic
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.GradientEnergy
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.GradientEnergy
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.CrossProduct
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gradient energy of a solenoidal field in dimensions two and three

@@ -8,10 +8,13 @@ module
 public import Mathlib.Topology.Baire.CompleteMetrizable
 public import TauCeti.Analysis.LocallyConvex.DoubleDual
 public import TauCeti.Analysis.LocallyConvex.Schwartz
-public import TauCeti.Analysis.Normed.Operator.Compact.Adjoint
-public import TauCeti.Analysis.Normed.Operator.WeaklyCompact.Bidual
+import TauCeti.Analysis.Normed.Operator.Compact.Adjoint
+import TauCeti.Analysis.Normed.Operator.WeaklyCompact.Bidual
 import TauCeti.Analysis.LocallyConvex.Bounded
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Precomp
+public import TauCeti.Analysis.Normed.Operator.WeaklyCompact.Basic
+import TauCeti.Analysis.LocallyConvex.SeparatingDual
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # The projective limit of the duals of a normed spectrum

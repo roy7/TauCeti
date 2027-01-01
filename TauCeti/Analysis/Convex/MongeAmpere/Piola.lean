@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Hessian.Piola
+import TauCeti.Analysis.Calculus.FDeriv.Hessian.Piola
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Divergence-form linearization of the Monge–Ampère determinant

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.BaseChange
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.BaseChange
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The degree of a hermitian vector bundle under base change

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Stokes.CoordinateFree
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
 import TauCeti.Analysis.InnerProductSpace.Trace.FDeriv
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Covariance of Stokes flow under rigid motions

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.FiniteType.Exceptional
-public import TauCeti.GroupTheory.Coxeter.FiniteType.PosDef
+import TauCeti.GroupTheory.Coxeter.FiniteType.Exceptional
+import TauCeti.GroupTheory.Coxeter.FiniteType.PosDef
 import TauCeti.GroupTheory.Coxeter.Geometric.Component
 import TauCeti.GroupTheory.Coxeter.Geometric.Finite
+import TauCeti.GroupTheory.Coxeter.FiniteType.Graph
+import TauCeti.GroupTheory.Coxeter.Geometric.Comparison
+public import TauCeti.GroupTheory.Coxeter.FiniteType.Basic
+public import TauCeti.GroupTheory.Coxeter.Graph
+public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
 
 /-!
 # Classification of finite Coxeter systems

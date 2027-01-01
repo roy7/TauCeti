@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Relative.Basic
-public import TauCeti.Analysis.Calculus.DifferentialForm.Relative.FirstJet
+import TauCeti.Analysis.Calculus.DifferentialForm.Relative.FirstJet
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+public import TauCeti.Analysis.Calculus.DifferentialForm.Relative.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # First jets of relative Poincaré primitives on a vector bundle and on a tube

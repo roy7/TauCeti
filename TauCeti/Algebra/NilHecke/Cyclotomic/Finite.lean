@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Basic
-public import TauCeti.Algebra.NilHecke.Basis
+import TauCeti.Algebra.NilHecke.Basis
+public import TauCeti.Algebra.NilHecke.Spanning
+public import TauCeti.Algebra.NilHecke.Polynomial.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite generation of cyclotomic nilHecke algebras

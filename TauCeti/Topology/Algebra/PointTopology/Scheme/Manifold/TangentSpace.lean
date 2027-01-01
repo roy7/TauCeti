@@ -9,13 +9,15 @@ public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 public import TauCeti.Geometry.Lie.Tangent.Differential
-public import TauCeti.RingTheory.Ideal.Cotangent.Basic
+import TauCeti.RingTheory.Ideal.Cotangent.Basic
 public import TauCeti.Topology.Algebra.PointTopology.AnalyticChart
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Group
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Group
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Chart
 import TauCeti.Topology.Algebra.PointTopology.Smooth.TangentSpace
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Group
 
 /-!
 # The tangent space of the manifold of points of a smooth affine scheme

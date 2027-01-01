@@ -11,6 +11,8 @@ import TauCeti.Algebra.OreExtension.Nilpotent
 import TauCeti.Algebra.Star.Free
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.QuantumGroups.QuantumInteger.FreeAlgebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Skew derivatives of divided powers in the free algebra and in Lusztig's half algebra

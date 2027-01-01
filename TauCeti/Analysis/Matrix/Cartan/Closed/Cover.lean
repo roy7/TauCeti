@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
-public import TauCeti.Topology.Algebra.Group.CartanLift
-public import TauCeti.Topology.Instances.Matrix.LocallyConvex
+import TauCeti.Topology.Algebra.Group.CartanLift
+import TauCeti.Topology.Instances.Matrix.LocallyConvex
 public import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Topology.Algebra.Group.Covering
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # The Cartan decomposition of a covering group of a closed matrix group

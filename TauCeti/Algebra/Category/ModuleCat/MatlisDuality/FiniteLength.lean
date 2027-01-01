@@ -9,7 +9,9 @@ public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.RingTheory.Length.Algebra
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Matlis duality on modules of finite length

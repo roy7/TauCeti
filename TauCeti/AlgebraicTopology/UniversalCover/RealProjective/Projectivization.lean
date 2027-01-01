@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.LinearAlgebra.Projectivization.UnitSphere
+public import Mathlib.Topology.Algebra.Projectivization
 
 /-!
 # The antipodal quotient and real projectivization

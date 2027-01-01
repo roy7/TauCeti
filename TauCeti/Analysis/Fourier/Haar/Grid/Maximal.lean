@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Pointwise
+import TauCeti.Analysis.Fourier.Haar.Grid.Pointwise
 import TauCeti.Basic.ENNReal.Real
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Affine
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
@@ -13,6 +13,11 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Measure.Lebesgue.AffineLine
 import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+import TauCeti.Analysis.Fourier.Haar.Grid.Shift
+public import TauCeti.Analysis.Fourier.Haar.Grid.Average
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Maximal Haar shifts on the line

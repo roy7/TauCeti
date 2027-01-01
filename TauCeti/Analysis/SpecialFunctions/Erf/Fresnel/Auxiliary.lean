@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Pochhammer
-public import TauCeti.Analysis.Asymptotics.Expansion.Basic
+import TauCeti.Analysis.Asymptotics.Expansion.Basic
 public import TauCeti.Analysis.LaplaceTransform.Ray
 public import TauCeti.Analysis.SpecialFunctions.Erf.Fresnel.Basic
 import TauCeti.Analysis.Complex.Sector.RealPart

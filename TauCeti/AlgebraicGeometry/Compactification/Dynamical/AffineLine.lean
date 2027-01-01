@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Compactification.AffineLine
 public import TauCeti.AlgebraicGeometry.Compactification.Dynamical
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Power
-import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Infinity
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Power
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Infinity
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!

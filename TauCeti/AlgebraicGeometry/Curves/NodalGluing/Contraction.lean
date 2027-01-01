@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Forget
+import TauCeti.AlgebraicGeometry.Curves.DualGraph.Forget
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Clutching
+import TauCeti.Data.Set.Card
 
 /-!
 # Forgetting a mark and contracting a tail or a bridge of a glued nodal curve

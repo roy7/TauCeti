@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Complement
-public import TauCeti.GroupTheory.Amenable.Discrete
+import TauCeti.GroupTheory.Amenable.Discrete
+public import TauCeti.GroupTheory.Amenable.Basic
 
 /-!
 # Subgroups of amenable discrete groups

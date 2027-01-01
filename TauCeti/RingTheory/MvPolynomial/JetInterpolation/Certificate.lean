@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.MvPolynomial.JetInterpolation
 import Mathlib.Data.Finsupp.Weight
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.List.GetD
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Kernel-checked rank certificates for first-jet matrices

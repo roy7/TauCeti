@@ -8,6 +8,8 @@ module
 public import TauCeti.Dynamics.RationalMap.AbsoluteCanonicalHeight
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.NumberTheory.Height.Northcott
+import TauCeti.Dynamics.RationalMap.Height
+import TauCeti.NumberTheory.Height.Projectivization
 
 /-!
 # Preperiodic points of rational maps and canonical heights

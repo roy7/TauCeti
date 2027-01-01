@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Example: the zero module gives the zero big module

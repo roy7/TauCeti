@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
-public import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 
 /-!
 # Functors into finite comodules over the forgetful functor

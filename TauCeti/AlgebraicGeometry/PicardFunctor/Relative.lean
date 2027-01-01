@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import Mathlib.CategoryTheory.Limits.Shapes.Equalizers
 public import TauCeti.Algebra.Category.Grp.Cokernel
 

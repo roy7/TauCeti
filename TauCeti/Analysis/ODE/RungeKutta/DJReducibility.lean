@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.ODE.RungeKutta.NonlinearStability
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # DJ-reducibility and the weights of algebraically stable Runge–Kutta methods

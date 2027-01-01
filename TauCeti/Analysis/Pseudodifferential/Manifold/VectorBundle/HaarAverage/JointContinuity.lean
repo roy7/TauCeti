@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Continuity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Continuity
 public import TauCeti.Geometry.Manifold.VectorBundle.IsometricAction
 import TauCeti.Analysis.LocallyConvex.Barrelled
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Localization
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Complete
-import TauCeti.Geometry.Diffeomorphism.Action
+public import TauCeti.Geometry.Diffeomorphism.Action
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Section.HaarAverage
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Topology.Algebra.Group.Baire
 import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Classical
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugation and averaging over a compact group are continuous on pseudodifferential operators

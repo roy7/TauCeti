@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Values
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Values
 import TauCeti.GroupTheory.SemidirectProduct.CyclicCoset
 import TauCeti.RepresentationTheory.CharacterTable.Coset.Orthogonality
 import TauCeti.RepresentationTheory.CharacterTable.External.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Gallagher
+import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.FieldOfValues
+public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Automorphism
+public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The sign of the canonical extension on a generator coset

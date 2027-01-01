@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.Semigroups.Generator.ComplexLinear
 public import TauCeti.Analysis.Semigroups.GrowthBound
-public import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Slope
+import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Slope
 public import TauCeti.LinearAlgebra.LinearPMap.Shift
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Phase shifts of a complex-linear strongly continuous semigroup

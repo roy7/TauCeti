@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capping
-public import TauCeti.Geometry.Symplectic.Floer.Plane.CappedAction
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Plane.CappedAction
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Compactness.FormIntegral
 import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.FormIntegral
+public import TauCeti.Geometry.Symplectic.Floer.Plane.End.HeightChart.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Closed two-forms over Floer PSS planes of bounded energy

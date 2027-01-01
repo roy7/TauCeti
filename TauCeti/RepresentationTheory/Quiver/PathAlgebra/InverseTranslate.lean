@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.InverseTranslate.Tensor
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.StandardResolution
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.InverseTranslate.Tensor
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.StandardResolution
 import TauCeti.RingTheory.MatlisDuality.Semilocal
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Ext.LeftRegular
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.BimodAdjunction
+public import TauCeti.Algebra.Category.ModuleCat.Ext.MatlisDualRegular
+public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Translate
+import TauCeti.Algebra.Module.Injective.SelfInjective
 
 /-!
 # The inverse Auslander–Reiten translate of a path algebra

@@ -10,6 +10,7 @@ public import TauCeti.Probability.PointProcess.Poisson.PointProcess
 import Mathlib.Order.KonigLemma
 import TauCeti.Probability.PointProcess.Finite.PointMeasure
 import TauCeti.Topology.Constructions.Pi
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
 
 /-!
 # Percolation of the Boolean model

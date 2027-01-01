@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Rep.Basic
 public import TauCeti.RepresentationTheory.Character.Twist
 public import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Dual
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Contragredient duality for representations

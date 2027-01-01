@@ -14,6 +14,12 @@ import TauCeti.Data.Multiset.Count.LE
 import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Index
 import TauCeti.LinearAlgebra.SesquilinearForm.Dual.LengthIndex
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.KrullDimension.PID
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fundamental invariants of an integral Hermitian lattice

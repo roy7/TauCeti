@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FredholmDet
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FredholmDet
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
 public import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
 public import TauCeti.LinearAlgebra.Charpoly.Projective
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.CharPowerSeries
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.Idempotent
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.Topology.MetricSpace.Algebra
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fredholm series along idempotent decompositions

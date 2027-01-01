@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.OfGL
 public import TauCeti.RepresentationTheory.QuotSMulTop
 
 import TauCeti.RingTheory.Ideal.ArtinRees
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet classes are push-forwards of a universal class

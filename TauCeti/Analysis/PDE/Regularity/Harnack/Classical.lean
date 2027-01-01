@@ -11,6 +11,8 @@ import TauCeti.Analysis.PDE.Regularity.Classical
 import TauCeti.Analysis.PDE.Regularity.InverseCoercive
 import TauCeti.Analysis.PDE.Regularity.InverseCoercive.LowerOrder
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Pointwise Harnack inequalities for classical divergence-form solutions

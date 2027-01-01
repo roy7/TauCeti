@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Basic
 public import TauCeti.NumberTheory.Modular.Generators
+import TauCeti.NumberTheory.ModularForms.Cusps.ModularGroup
 
 /-!
 # Manin symbols and the modular relations

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.Invariant.Galois
 public import Mathlib.RingTheory.Invariant.Profinite
-public import TauCeti.Topology.Algebra.GroupAction.Inertia
-public import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.GroupAction.Inertia
+import TauCeti.Topology.Algebra.MulAction.Discrete
 import Mathlib.FieldTheory.Galois.Infinite
 import Mathlib.GroupTheory.GroupAction.FixingSubgroup
 import TauCeti.GroupTheory.GroupAction.Hom

@@ -11,6 +11,9 @@ public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 import TauCeti.Geometry.Manifold.VectorField.Chart.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contracting a chart ball by a compactly supported flow

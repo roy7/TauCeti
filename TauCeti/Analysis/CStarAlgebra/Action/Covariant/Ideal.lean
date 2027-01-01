@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Comap
 public import TauCeti.Analysis.CStarAlgebra.Representation.Ideal
 public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extending covariant representations from closed invariant ideals

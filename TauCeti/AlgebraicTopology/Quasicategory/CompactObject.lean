@@ -8,7 +8,8 @@ module
 public import Mathlib.Order.CompactlyGenerated.Basic
 public import TauCeti.AlgebraicTopology.Quasicategory.CardinalFilteredColimit
 public import TauCeti.AlgebraicTopology.Quasicategory.Comma
-public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
+import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
 
 /-!
 # Compact objects of quasicategories

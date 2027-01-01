@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Group.Measure
 public import TauCeti.Probability.RandomSums.Norm
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Probability.RandomSums.Norm.Index
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Sign changes and deletions in the finite product-law norm

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Space
-public import TauCeti.AlgebraicGeometry.Curves.Image.Basic
+import TauCeti.AlgebraicGeometry.Curves.Image.Basic
 import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveImage
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Intersection numbers of formal real combinations

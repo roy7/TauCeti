@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Acyclic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Acyclic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.ChainComplex
+public import Mathlib.Algebra.Homology.SingleHomology
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # The ordered chains of Milnor's countable join are a resolution

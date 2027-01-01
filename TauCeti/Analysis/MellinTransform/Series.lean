@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MellinTransform
+import TauCeti.Analysis.MellinTransform
 
 import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # Mellin transforms of series of dilates

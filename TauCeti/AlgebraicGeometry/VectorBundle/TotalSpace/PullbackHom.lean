@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.InternalHom
-public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.FunctorOfPoints
+import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.FunctorOfPoints
 
 /-!
 # Pullback of points of the internal-Hom bundle

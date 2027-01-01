@@ -9,6 +9,7 @@ public import TauCeti.Analysis.SpecialFunctions.Airy.Basic
 import TauCeti.Analysis.Complex.HasPrimitives.Basic
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Airy.RayIntegral
+import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 
 /-!
 # The incomplete Airy function

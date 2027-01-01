@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.HaagerupProperty.Basic
-public import TauCeti.GroupTheory.PropertyT.KazhdanPair
-public import TauCeti.RepresentationTheory.Continuous.Unitary.PositiveDefinite
+import TauCeti.GroupTheory.PropertyT.KazhdanPair
+import TauCeti.RepresentationTheory.Continuous.Unitary.PositiveDefinite
+public import TauCeti.GroupTheory.PropertyT.Basic
 
 /-!
 # Property (T) obstructs the Haagerup property

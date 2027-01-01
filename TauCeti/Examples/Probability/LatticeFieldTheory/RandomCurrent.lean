@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
 public import TauCeti.Probability.LatticeFieldTheory.Ising.RandomCurrent.Switching
 
 import TauCeti.Examples.Probability.LatticeFieldTheory.IsingBlock
+import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
 
 /-!
 # Random currents on two sites

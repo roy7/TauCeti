@@ -18,6 +18,8 @@ import TauCeti.RepresentationTheory.CharacterTable.Glauberman.PGroup
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Step
 import TauCeti.RepresentationTheory.CharacterTable.ModPrime
 import TauCeti.RingTheory.IntegralClosure.ModPrime
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Independence of Glauberman's construction from the composition series, and its consequences

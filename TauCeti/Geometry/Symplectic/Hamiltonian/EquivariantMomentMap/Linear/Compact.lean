@@ -12,6 +12,9 @@ import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.PolarCompatible
 import TauCeti.RepresentationTheory.Continuous.Intertwining
 import Mathlib.Analysis.ODE.ExistUnique
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quadratic moment maps of compact groups are open onto their image at the origin

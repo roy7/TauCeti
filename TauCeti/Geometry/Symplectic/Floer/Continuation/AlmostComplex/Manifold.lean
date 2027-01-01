@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Chart
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Covector
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Segment
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Covector
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Segment
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The continuation homotopy of almost complex structures on a manifold

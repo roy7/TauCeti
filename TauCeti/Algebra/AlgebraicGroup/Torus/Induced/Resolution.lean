@@ -10,6 +10,8 @@ import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Rational
 import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Equivalence
 import TauCeti.RepresentationTheory.GaloisLattice.PermutationResolution
 import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Exact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Resolutions of tori by induced tori

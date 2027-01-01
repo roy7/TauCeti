@@ -7,7 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Cup.Basic
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Contraction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Contraction
+import TauCeti.LinearAlgebra.PiTensorProduct.Pairing
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+public import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Cup products of tensor-induced diagonal classes

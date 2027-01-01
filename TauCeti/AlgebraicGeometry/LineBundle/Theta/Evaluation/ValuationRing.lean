@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.AnalyticFamily
-public import TauCeti.Analysis.Complex.AppellHumbert.SchurOrthogonality
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.AnalyticFamily
+import TauCeti.Analysis.Complex.AppellHumbert.SchurOrthogonality
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Theta functions as theta evaluations of sections over a valuation ring

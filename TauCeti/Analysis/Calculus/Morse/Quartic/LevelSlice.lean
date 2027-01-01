@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Quartic.Trajectory
-public import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Dynamics.Flow.LevelCrossing
 public import TauCeti.Dynamics.Flow.ConstantVelocity
 import TauCeti.Order.Interval.Set.Basic
 

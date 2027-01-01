@@ -8,6 +8,7 @@ module
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.DualCurveAction
 public import TauCeti.LowDimTopology.Heegaard.HomologyAction.Exterior
 public import TauCeti.LowDimTopology.Heegaard.Twisted.ConnectedSum.Iterate
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The exterior action on `HF̂(#ᵏ (S¹ × S²))`

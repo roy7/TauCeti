@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.AbelianLayer
+import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.AbelianLayer
+public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.NormSubgroup
 
 /-!
 # Upward closure of local norm subgroups

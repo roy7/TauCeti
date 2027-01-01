@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar.RestrictedProduct
-public import TauCeti.NumberTheory.LocalField.Haar.Character
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar.RestrictedProduct
+import TauCeti.NumberTheory.LocalField.Haar.Character
 public import TauCeti.NumberTheory.LocalField.Topology
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.BorelSpace
@@ -17,6 +17,12 @@ import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.ValuationPair
 import TauCeti.MeasureTheory.Measure.Haar.ResidueClass
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.Topology.Instances.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The normalized Haar measure on the finite adeles

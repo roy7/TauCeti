@@ -7,9 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 public import TauCeti.Dynamics.Ergodic.Action.AEInvariants
-public import TauCeti.Probability.Kernel.Invariant
+import TauCeti.Probability.Kernel.Invariant
 import TauCeti.MeasureTheory.Group.TranslationStabilizer
 import TauCeti.Probability.Kernel.ConditionalExpectation
+public import Mathlib.Probability.Kernel.Condexp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The component kernel of a group action

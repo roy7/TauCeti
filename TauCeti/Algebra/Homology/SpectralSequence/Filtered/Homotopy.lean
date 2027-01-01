@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
 import TauCeti.CategoryTheory.Subobject.FactorThru
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # Filtered homotopies induce equal maps of spectral sequences

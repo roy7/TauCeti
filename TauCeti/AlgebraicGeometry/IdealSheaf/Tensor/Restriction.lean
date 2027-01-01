@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Product
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Vanishing
 import TauCeti.AlgebraicGeometry.Modules.Pullback.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 
 /-!
 # Restriction of modules to a closed subscheme

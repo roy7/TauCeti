@@ -8,6 +8,9 @@ module
 public import TauCeti.Probability.MDP.LinearProgram
 public import TauCeti.Probability.MDP.Occupancy
 import TauCeti.Probability.ProbabilityMassFunction.StdSimplex
+import TauCeti.Probability.MDP.Optimality
+import TauCeti.Probability.ProbabilityMassFunction.Finite
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # State-action occupancies and strong duality for discounted Markov decision processes

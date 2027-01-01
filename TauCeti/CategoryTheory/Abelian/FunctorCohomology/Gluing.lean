@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.MayerVietoris
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Excision
+import TauCeti.Algebra.Homology.Ext.MayerVietoris
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Excision
 public import TauCeti.CategoryTheory.Subfunctor.RelativeFree.MayerVietoris
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 
 /-!
 # Gluing of relative classes

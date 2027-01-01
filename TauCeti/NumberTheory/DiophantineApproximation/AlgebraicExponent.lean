@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Field.Lipschitz
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Mobius
 import TauCeti.NumberTheory.DiophantineApproximation.Mahler.Exponent
 import TauCeti.NumberTheory.Height.Counting
+import TauCeti.Data.Rat.BoundedDen
 
 /-!
 # Approximation by algebraic numbers of bounded degree

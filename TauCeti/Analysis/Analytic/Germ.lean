@@ -15,6 +15,7 @@ import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Analysis.Analytic.Uniqueness
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Rings of analytic function germs

@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.Ring.Real
 public import Mathlib.Topology.Order.Compact
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.Algebra.BigOperators.Fin
+import Mathlib.Data.ZMod.Defs
 
 /-!
 # Last passage along a finite family of lines

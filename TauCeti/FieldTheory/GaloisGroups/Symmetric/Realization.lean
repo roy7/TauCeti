@@ -10,6 +10,12 @@ import Mathlib.Algebra.Polynomial.Eval.Irreducible
 import TauCeti.Algebra.Polynomial.ChineseRemainder
 import TauCeti.FieldTheory.Finite.FactorizationPattern
 import TauCeti.FieldTheory.GaloisGroups.Reduction
+import TauCeti.FieldTheory.Finite.Irreducible
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Symmetric groups as Galois groups over the rationals

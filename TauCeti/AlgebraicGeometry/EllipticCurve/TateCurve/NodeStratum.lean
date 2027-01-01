@@ -10,6 +10,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Strata
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Ring.Ultra
 import Mathlib.Topology.MetricSpace.Contracting
+import TauCeti.Algebra.Field.Basic
 
 /-!
 # Surjectivity of the Tate uniformisation onto the node stratum

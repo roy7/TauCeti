@@ -10,6 +10,9 @@ public import Mathlib.MeasureTheory.Group.Arithmetic
 public import Mathlib.Topology.EMetricSpace.Lipschitz
 import TauCeti.Analysis.Complex.Circle.Line
 import TauCeti.Dynamics.Billiard.PolygonalTable.Measurable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The billiard flow of a polygonal table

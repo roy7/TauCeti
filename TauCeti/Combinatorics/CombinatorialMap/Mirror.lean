@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.CombinatorialMap.EulerCharacteristic
 public import TauCeti.Combinatorics.CombinatorialMap.Graph
 public import TauCeti.Combinatorics.PermutationTriple.Mirror
 import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The mirror image of a combinatorial map

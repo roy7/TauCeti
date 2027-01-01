@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Covariance
-public import TauCeti.Probability.RandomMatrix.SpectralMoment.Expected
+import TauCeti.Probability.RandomMatrix.Covariance
+import TauCeti.Probability.RandomMatrix.SpectralMoment.Expected
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Moments.Variance
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import Mathlib.Combinatorics.Enumerative.DyckWord
 
 /-!
 # Covariance, variance, and concentration of Wigner empirical spectral moments

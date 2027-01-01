@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.Szego
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.Szego
 import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.Constant
+public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for the Szegő condition of a Dirac potential

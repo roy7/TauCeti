@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Shriek.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.Shriek.Sublevel
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
+import TauCeti.AlgebraicTopology.Cohomology.Shriek.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Shriek.Sublevel
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 public import TauCeti.Geometry.Manifold.FiberBundle.ChartedSpaceProd
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Thom
 public import TauCeti.Topology.FiberBundle.Separation
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+public import TauCeti.Geometry.Manifold.Morse.Deformation.Collar
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Subdomain
+public import TauCeti.AlgebraicTopology.Cohomology.Shriek.Lefschetz
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The shriek map of the unit codisc bundle

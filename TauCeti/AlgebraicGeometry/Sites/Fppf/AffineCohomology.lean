@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Fppf
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Cohomology
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Fppf cohomology over an affine base on the affine fppf site

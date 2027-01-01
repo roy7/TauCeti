@@ -12,6 +12,8 @@ import TauCeti.GroupTheory.GroupAction.FixedPoints
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Normalizer
 import TauCeti.GroupTheory.CoprimeAction.FixedPoints
 import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.Simple.Basic
+public import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Invariant irreducible characters under an action by automorphisms

@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Signed
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.SpectralSequence
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Slide.Chain
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.SpectralSequence
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Slide.Chain
+public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Fibration
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Slide.Basic
+public import TauCeti.Geometry.Manifold.Morse.DG.SpectralSequence
+public import TauCeti.Topology.CWComplex.Classical.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cell chain system of the height function on the circle

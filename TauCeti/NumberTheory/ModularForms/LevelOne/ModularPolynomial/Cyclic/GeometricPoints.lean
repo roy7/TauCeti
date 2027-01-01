@@ -12,6 +12,13 @@ import TauCeti.AlgebraicGeometry.Morphisms.Epi
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Coarse
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Points
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Points
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Fibres of the cyclic forgetful map

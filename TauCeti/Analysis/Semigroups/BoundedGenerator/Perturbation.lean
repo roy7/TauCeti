@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
+import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
 import TauCeti.Analysis.SpecialFunctions.Exponential
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # Comparing commuting bounded-generator semigroups

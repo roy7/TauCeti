@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReductionModVariables
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
+import TauCeti.Algebra.Homology.ReductionModVariables
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
 public import TauCeti.KnotTheory.Grid.Stabilization.XHomotopy
+import TauCeti.KnotTheory.Grid.Stabilization.Unblocked
+public import TauCeti.KnotTheory.Grid.Grading.Integer
+public import TauCeti.Algebra.Homology.SquareZero
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stabilization invariance reduced to a comparison modulo the variables

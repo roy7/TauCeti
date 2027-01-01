@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
+import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
 public import TauCeti.Topology.MetricSpace.Length
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # A Riemannian manifold is a length space

@@ -8,12 +8,15 @@ module
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.RelativeTrace
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.RingTheory.Norm.Units
 
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Norm
 import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Trace.Vanishing
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+public import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The relative trace on the first cohomology of roots of unity

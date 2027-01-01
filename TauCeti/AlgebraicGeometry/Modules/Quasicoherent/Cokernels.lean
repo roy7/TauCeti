@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
 public import Mathlib.CategoryTheory.ObjectProperty.Kernels
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Cokernels of quasicoherent sheaves

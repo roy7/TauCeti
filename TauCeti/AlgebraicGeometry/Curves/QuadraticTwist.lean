@@ -7,13 +7,19 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.BaseChange
 public import TauCeti.AlgebraicGeometry.Curves.Normalization
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.AntiEquivalence
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.AntiEquivalence
 public import TauCeti.RingTheory.TensorProduct.QuadraticTwist
 import TauCeti.Algebra.Algebra.Hom.CodRestrictOfInjective
 import TauCeti.AlgebraicGeometry.Curves.Genus.Birational
 import TauCeti.AlgebraicGeometry.Geometrically.FunctionField
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.QuadraticTwist
+import TauCeti.AlgebraicGeometry.Curves.HomOfAlgHom
+public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Subring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Quadratic twists of curves with an involution

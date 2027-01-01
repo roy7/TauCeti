@@ -8,6 +8,26 @@ module
 import Mathlib.Algebra.Ring.Prod
 import Mathlib.Data.Rat.Lemmas
 import TauCeti.RingTheory.Etale.Torsor.Splitting
+import TauCeti.RingTheory.Etale.Torsor.Frame
+import TauCeti.RingTheory.Etale.Torsor.Descent
+import TauCeti.RingTheory.Etale.Torsor.Trivial
+import TauCeti.RingTheory.Etale.FiniteEtaleSplit.ConstantRank
+import TauCeti.RingTheory.Etale.PiTensorProduct
+import TauCeti.RingTheory.Etale.Idempotent
+import TauCeti.RingTheory.Idempotents.BaseChange
+import TauCeti.RingTheory.Idempotents.Refinement
+import TauCeti.RingTheory.Unramified.Section.Idempotent
+import TauCeti.RingTheory.Etale.AdjoinRoot
+import TauCeti.RingTheory.AdjoinRoot.Separable
+import TauCeti.RingTheory.Unramified.AdjoinRoot
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.LinearAlgebra.FreeModule.Filtration
+import TauCeti.LinearAlgebra.DirectSum.Filtration
+import TauCeti.RingTheory.Unramified.Diagonal
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 
 /-!
 # Tests for frame torsors, universal frames, and splitting finite étale covers

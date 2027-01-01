@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Quotient.EquivalenceRelation.Basic
+import TauCeti.AlgebraicGeometry.Quotient.EquivalenceRelation.Basic
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Equalizer
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
+import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
 import TauCeti.AlgebraicGeometry.RelativeSpec.ClosedImmersion
 import TauCeti.CategoryTheory.EquivalenceRelation
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
+import TauCeti.CategoryTheory.Sites.KernelPair
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+public import Mathlib.CategoryTheory.EquivalenceRelation
 
 /-!
 # Quotients of equivalence relations affine over a common base

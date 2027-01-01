@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Semicontinuity
-public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
-public import TauCeti.RingTheory.Spectrum.Prime.Semicontinuity
+import TauCeti.Algebra.Homology.ModuleCat.Semicontinuity
+import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
+import TauCeti.RingTheory.Spectrum.Prime.Semicontinuity
 public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.Support
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
+public import Mathlib.Topology.Semicontinuity.Defs
 
 /-!
 # Semicontinuity of cohomology on the fibres

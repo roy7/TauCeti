@@ -10,6 +10,11 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iw
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CongruenceSubgroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The pro-`p` Iwahori subgroup is pro-`p`

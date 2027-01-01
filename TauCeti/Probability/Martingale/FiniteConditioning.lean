@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.OnCover.SimpleApproximation
+import TauCeti.Probability.Martingale.OnCover.SimpleApproximation
 import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
+public import Mathlib.Probability.Process.Filtration
 
 /-!
 # Approximation by finite conditioning algebras

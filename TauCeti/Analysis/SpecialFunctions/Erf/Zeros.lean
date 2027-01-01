@@ -15,6 +15,8 @@ import TauCeti.Analysis.Complex.GrowthOrder.Zero.Factorization
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Erf.IntegralRepresentation
 import TauCeti.Analysis.SpecialFunctions.Erf.Voigt
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Zeros of the complex error functions

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.RCLike.Sqrt
 public import TauCeti.Analysis.Matrix.Eigenvalues.ConditionNumber
-public import TauCeti.Analysis.Matrix.Eigenvalues.Perturbation
+import TauCeti.Analysis.Matrix.Eigenvalues.Perturbation
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.Analysis.Complex.Sqrt
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Perturbing a simple and a double eigenvalue

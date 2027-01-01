@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.DG.Algebra.Formal
 public import TauCeti.Algebra.Homology.DG.Algebra.Subalgebra
 public import TauCeti.Algebra.Homology.SquareZero.DDcLemma
+import TauCeti.Algebra.Algebra.Subalgebra.LinearMap
 
 /-!
 # Formality from the `ddᶜ`-lemma

@@ -8,6 +8,7 @@ module
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.Triple.Basic
 public import Mathlib.GroupTheory.Index
 import Mathlib.Tactic.IntervalCases
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The group of the triple maps of a code loop

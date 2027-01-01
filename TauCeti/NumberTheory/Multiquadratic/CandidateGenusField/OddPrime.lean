@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
 import TauCeti.NumberTheory.Multiquadratic.CMField.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Square
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Basic
 
 /-!
 # The prime-discriminant compositum of `ℚ(√-p*)`

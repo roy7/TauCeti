@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
 import TauCeti.NumberTheory.Pell.Negative
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+public import TauCeti.RingTheory.ClassGroup.ElementaryTwoQuotient
+public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # The narrow class group of `ℚ(√34)`

@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Geometry.Contact.ContactElements
 public import TauCeti.Geometry.Contact.Symplectization.Annihilator
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.Symplectization
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The symplectization of the space of contact elements of the plane

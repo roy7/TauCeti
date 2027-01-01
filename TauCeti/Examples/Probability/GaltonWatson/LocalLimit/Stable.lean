@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.GaltonWatson.ConditionedTree
-public import TauCeti.Probability.GaltonWatson.LocalLimit.Stable
+import TauCeti.Probability.GaltonWatson.LocalLimit.Stable
 public import Mathlib.RingTheory.Binomial
 import TauCeti.Analysis.Complex.SingularityAnalysis.RingChoose.Basic
 import TauCeti.RingTheory.Binomial

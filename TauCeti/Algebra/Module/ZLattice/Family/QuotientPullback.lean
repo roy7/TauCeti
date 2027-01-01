@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.AffineQuotient
-public import TauCeti.Geometry.Manifold.Quotient.Pullback
+import TauCeti.Geometry.Manifold.Quotient.Pullback
+public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Recovering a torus family through a covering of the base

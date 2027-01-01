@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Family
-public import TauCeti.Geometry.Manifold.Morse.Bott.ScalarComposition
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Degenerate
+import TauCeti.Geometry.Manifold.Morse.Bott.ScalarComposition
+import TauCeti.Geometry.Manifold.Morse.Sphere.Degenerate
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
+import TauCeti.Geometry.Manifold.Morse.ScalarComposition
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse–Bott functions of the height on the sphere

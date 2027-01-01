@@ -8,6 +8,8 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.GroupTheory.BruhatTits.LatticeClass
 import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The lattice classes of a plane form a tree

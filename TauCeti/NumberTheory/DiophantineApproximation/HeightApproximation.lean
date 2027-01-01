@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.NumberTheory.DiophantineApproximation.Exponent
-public import TauCeti.NumberTheory.Height.Rat
+import TauCeti.NumberTheory.Height.Rat
 
 import TauCeti.Data.Int.MaxAbs
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Rational approximation measured by height

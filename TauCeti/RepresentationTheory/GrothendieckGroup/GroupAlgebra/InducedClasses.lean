@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+import TauCeti.RepresentationTheory.Induction.Transitivity
+import TauCeti.RepresentationTheory.OfModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The classes of `G₀(k[G])` induced from a family of subgroups

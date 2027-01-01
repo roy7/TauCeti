@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Yoneda
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Normal
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Categorical
 
 /-!
 # Normal Hopf ideals as categorical normal subgroups

@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Accretive
-public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Integral
-public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Order
+import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Integral
+import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Order
 import TauCeti.Analysis.Matrix.UnitaryGroup.PrincipalMinor.ParametricIntegral
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.PrincipalMinorProd
 import TauCeti.Topology.Algebra.Star.Unitary
+public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Density
+public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Orbit
+public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Basic
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.Analysis.Matrix.MeasurableSpace
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The part of an integral over `U(n)` off the open orbit

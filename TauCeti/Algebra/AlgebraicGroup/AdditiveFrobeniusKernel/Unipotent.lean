@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.PowerBasis
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Morphism
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Morphism
 import TauCeti.Algebra.Bialgebra.Primitive
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
 
 /-!
 # The Frobenius kernel `αₚ` is unipotent

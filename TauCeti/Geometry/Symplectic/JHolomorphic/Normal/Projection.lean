@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Beltrami.Linear
+import TauCeti.Analysis.Complex.Beltrami.Linear
 public import TauCeti.Geometry.Symplectic.AlmostComplex.Quotient
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
+import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
 import TauCeti.Analysis.Calculus.FDeriv.Remainder
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.LinearAlgebra.Complex.Module
+public import TauCeti.Geometry.Symplectic.Complex.Line
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Projecting pseudoholomorphic curves to the base of normal coordinates

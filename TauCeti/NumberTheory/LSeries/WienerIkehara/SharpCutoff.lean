@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Sum.Window
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.Approximation
+import TauCeti.Analysis.Asymptotics.Sum.Window
+import TauCeti.NumberTheory.LSeries.WienerIkehara.Approximation
 import Mathlib.NumberTheory.LSeries.WienerIkehara
 import TauCeti.NumberTheory.LSeries.WienerIkehara.Chebyshev
+public import Mathlib.NumberTheory.LSeries.Basic
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Wiener--Ikehara theorem

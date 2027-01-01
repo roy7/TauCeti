@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
 public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The complex structure of the Bessel-potential spaces of a complex vector bundle

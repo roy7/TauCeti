@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
 import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Archimedean
 import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Quotient
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
+import TauCeti.NumberTheory.DirichletCharacter.Even
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Bounds for completed Dirichlet L-functions on right-hand strips

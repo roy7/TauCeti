@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Algebra.Module.ZLattice.Basic
+public import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-!
 # Integral coordinates for discrete subgroups

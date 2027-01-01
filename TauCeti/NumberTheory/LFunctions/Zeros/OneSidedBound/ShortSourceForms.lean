@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.IntegralSourceForms
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RamifiedSourceForms
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms.ShortSpan
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms.ShortSpan
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.LevelPrime.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Ramified
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.ClassCount
+public import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Short source forms span

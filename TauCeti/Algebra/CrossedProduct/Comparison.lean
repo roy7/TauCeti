@@ -9,6 +9,7 @@ public import TauCeti.Algebra.CrossedProduct.GaloisCocycle.BrauerClass
 public import TauCeti.Algebra.CrossedProduct.Inflation
 import TauCeti.Algebra.CrossedProduct.Comap
 import TauCeti.Algebra.CrossedProduct.Injectivity
+import TauCeti.Algebra.CrossedProduct.TensorProduct
 
 /-!
 # The Brauer group as continuous `H²` of the absolute Galois group

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth and continuous metric families on time sets

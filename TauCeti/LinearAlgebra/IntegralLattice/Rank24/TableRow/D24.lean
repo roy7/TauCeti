@@ -9,6 +9,12 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Niemeier
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
 
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Naturality
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The table lattice `D₂₄` in checkerboard coordinates

@@ -6,8 +6,10 @@ Authors: Tau Ceti
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Least-squares solutions of matrix equations

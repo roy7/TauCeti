@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Naturality
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Scalar extension of Jordan decomposition for algebraic-group points

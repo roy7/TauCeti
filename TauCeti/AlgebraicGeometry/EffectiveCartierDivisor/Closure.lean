@@ -8,11 +8,17 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GenericFiber
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GenericFiber
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
 import TauCeti.RingTheory.UniqueFactorizationDomain.SaturatedIdeal
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.AlgebraicGeometry.FunctionField
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Closures of hypersurfaces of the generic fibre

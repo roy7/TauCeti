@@ -12,6 +12,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
 
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Analysis.MvPolynomial.Jacobian
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The projective differential of a homogeneous family

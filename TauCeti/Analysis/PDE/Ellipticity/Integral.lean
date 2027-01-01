@@ -15,6 +15,7 @@ import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.EuclideanLin.Measurable
 import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integrability and averages of uniformly elliptic coefficient fields

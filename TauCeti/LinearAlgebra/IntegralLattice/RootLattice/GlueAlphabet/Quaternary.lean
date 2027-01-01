@@ -7,7 +7,9 @@ module
 
 public import TauCeti.InformationTheory.Coding.D4
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.CosetMinimum
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Labels
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Labels
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The `D₄` glue labels as a field of four elements

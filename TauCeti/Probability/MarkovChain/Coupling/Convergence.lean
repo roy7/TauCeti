@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Probability.MarkovChain.Coupling.Basic
 public import TauCeti.Probability.MarkovChain.Recurrence
+import TauCeti.Probability.Kernel.Composition.Power
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Asymptotic coupling of recurrent product chains

@@ -19,6 +19,7 @@ import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import Mathlib.Topology.Sion
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
 
 /-!
 # Finite statistical games

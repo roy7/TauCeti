@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.MultipleRoots.Submanifold
+import TauCeti.Analysis.Polynomial.MultipleRoots.Submanifold
 public import TauCeti.Geometry.RealAlgebraic.SignInvariant
 public import TauCeti.Geometry.RealAlgebraic.Stack.Basic
 public import TauCeti.RingTheory.MvPolynomial.Lazard.Lift
@@ -13,6 +13,8 @@ import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Logic.Equiv.Fin.Rotate
 import Mathlib.Topology.Algebra.MvPolynomial
 import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Lazard delineations

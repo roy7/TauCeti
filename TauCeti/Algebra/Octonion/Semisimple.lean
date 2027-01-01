@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
-public import TauCeti.Algebra.Octonion.Idempotent
+import TauCeti.Algebra.Octonion.Idempotent
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
@@ -19,6 +19,12 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GraphAutomorphism
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.GraphAutomorphism
 import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.Algebra.Octonion.Stabilizer
+public import TauCeti.Algebra.Octonion.Automorphism
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Semisimple automorphisms of `𝕆` are determined by their characteristic polynomial

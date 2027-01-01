@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Homotopy.Contractible
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.HomologyConcordance
 public import TauCeti.KnotTheory.SmoothCircle
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Knots in homology spheres and Levine's theorem

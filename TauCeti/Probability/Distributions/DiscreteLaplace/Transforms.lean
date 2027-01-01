@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.DiscreteLaplace.Basic
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Distributions.Geometric.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.MulExpLtOne
 import TauCeti.Probability.Distributions.Sums
 import TauCeti.Probability.Distributions.NegativeBinomial.Transforms
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Moments and transforms of the discrete Laplace law

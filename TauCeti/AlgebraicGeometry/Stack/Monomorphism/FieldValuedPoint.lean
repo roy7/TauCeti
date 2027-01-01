@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Stack.Monomorphism.Rigidity
+import TauCeti.AlgebraicGeometry.Stack.Monomorphism.Rigidity
+public import TauCeti.AlgebraicGeometry.Stack.Monomorphism
+public import TauCeti.AlgebraicGeometry.Stack.Yoneda
 
 /-!
 # Lifting representatives through monomorphisms of stacks

@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.Algebra.Lie.LieTheorem
 import TauCeti.Algebra.Lie.BaseChange.Radical
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nilpotent action of the bracket with a solvable ideal

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SecondOrderArithmetic.Coding.Sequence.Total
+import TauCeti.SecondOrderArithmetic.Coding.Sequence.Formula
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Coded trees and paths in models of `RCA₀`

@@ -23,6 +23,7 @@ import TauCeti.NumberTheory.RamificationInertia.Galois
 import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
 import TauCeti.NumberTheory.Redei.ConicField.GaloisGroup
 import TauCeti.RingTheory.Coprime.Primitive
+import TauCeti.NumberTheory.Multiquadratic.ResidueDegree
 
 /-!
 # Dyadic twists of conic fields

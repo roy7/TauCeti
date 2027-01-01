@@ -8,8 +8,14 @@ module
 public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.PrincipalCharacterRadius
 public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.ProP
 public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Uniform
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.OrbitChar.Analytic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.OrbitChar.Analytic
 import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Character
+public import TauCeti.NumberTheory.Padics.Distribution.MvAnalyticStage
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.OrbitChar
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform.OrderedCoordinates
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Eventual analyticity of weights along principal units

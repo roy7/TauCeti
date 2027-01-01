@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Unitary.Rep
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.DominantWeight
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylCharacter.Product
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.DominantWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylCharacter.Product
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact.Blocks
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
 import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact.Character.Basic

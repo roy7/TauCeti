@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.CoordinatePower
 public import TauCeti.LinearAlgebra.IntegralLattice.CoordinatePower
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Discriminant forms of coordinate powers

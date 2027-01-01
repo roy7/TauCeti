@@ -9,6 +9,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Convolution of multivariate Gaussian laws

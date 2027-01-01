@@ -13,6 +13,7 @@ import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Constructions
 import TauCeti.Combinatorics.SimpleGraph.Maps
 import TauCeti.Combinatorics.SimpleGraph.Perfect.Complement
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 
 /-!
 # Minimal and minimum imperfect graphs

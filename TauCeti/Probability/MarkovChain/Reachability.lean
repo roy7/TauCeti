@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Process.Markov.Chain
 public import TauCeti.Probability.Kernel.Reachability
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # Reachability along Markov-chain paths

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.StarAlgebra.GNS.Basic
 public import TauCeti.RingTheory.Ideal.Quotient.Star
-public import TauCeti.RingTheory.TraceFunctional.Star
+import TauCeti.RingTheory.TraceFunctional.Star
+public import TauCeti.RingTheory.TraceFunctional.Radical
 
 /-!
 # Positive trace quotients

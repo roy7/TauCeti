@@ -13,6 +13,8 @@ import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Matrix
 import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
 import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.Topology.Algebra.Module.Matrix
+public import TauCeti.Analysis.Matrix.Normed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of `O(n)` in the complex matrices

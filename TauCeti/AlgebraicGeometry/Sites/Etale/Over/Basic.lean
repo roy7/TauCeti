@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.Etale
 public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 public import TauCeti.CategoryTheory.MorphismProperty.Over
-public import TauCeti.CategoryTheory.Sites.Equivalence
+import TauCeti.CategoryTheory.Sites.Equivalence
 
 /-!
 # Functoriality and localization of the small étale site

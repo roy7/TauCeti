@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Orientation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exit time of a geodesic

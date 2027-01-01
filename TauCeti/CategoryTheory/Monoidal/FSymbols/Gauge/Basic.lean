@@ -10,7 +10,7 @@ public import Mathlib.Data.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.Algebra.Group.Subgroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
-public import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Kronecker.BlockDiagonal
 

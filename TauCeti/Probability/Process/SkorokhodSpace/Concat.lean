@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Convergence
-public import TauCeti.Probability.Process.SkorokhodSpace.Measurable
+import TauCeti.Probability.Process.SkorokhodSpace.Convergence
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Topology.Instances.NNReal.OrderIso
@@ -15,6 +15,7 @@ import TauCeti.Topology.Order.LeftRightLim
 import TauCeti.Topology.Order.Monotone.GeneralizedInverse
 import TauCeti.Topology.Order.Monotone.JointContinuity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Probability.Process.SkorokhodSpace.Topology
 
 /-!
 # Shift, stopping and concatenation of càdlàg paths

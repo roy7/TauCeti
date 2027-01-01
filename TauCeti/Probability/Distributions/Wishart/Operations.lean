@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.Basic
+import TauCeti.Probability.Distributions.Wishart.Basic
 public import TauCeti.Probability.Distributions.Wishart.Nonsingular
 
 import TauCeti.Probability.Distributions.Wishart.CharFun
 import TauCeti.Probability.Distributions.Wishart.Marginal
+import TauCeti.Probability.Distributions.Wishart.Congruence
+public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Random-variable operations for nonsingular Wishart laws

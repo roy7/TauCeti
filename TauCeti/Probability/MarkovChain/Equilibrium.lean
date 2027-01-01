@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Coupling.Convergence
+import TauCeti.Probability.MarkovChain.Coupling.Convergence
 public import TauCeti.Probability.MarkovChain.Mixing
-public import TauCeti.Probability.MarkovChain.Product.Basic
-public import TauCeti.Probability.MarkovChain.Transient.Occupation
+import TauCeti.Probability.MarkovChain.Product.Basic
+import TauCeti.Probability.MarkovChain.Transient.Occupation
+import TauCeti.Probability.Kernel.Composition.ParallelComp
+public import TauCeti.Probability.MarkovChain.Period
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Kernel.Composition.Power
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Convergence to an invariant probability

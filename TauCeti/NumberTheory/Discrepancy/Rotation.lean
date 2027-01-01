@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Ostrowsk
 import TauCeti.Algebra.Order.Floor.BigOperators
 import TauCeti.Algebra.Order.Floor.Abs
 import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
 
 /-!
 # Discrepancy of rotations

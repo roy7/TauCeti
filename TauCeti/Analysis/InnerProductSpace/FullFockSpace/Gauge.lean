@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.FullFockSpace.Basic
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
-import Mathlib.Analysis.Normed.Lp.lpHolder
+public import Mathlib.Analysis.Normed.Lp.lpHolder
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 
 /-!

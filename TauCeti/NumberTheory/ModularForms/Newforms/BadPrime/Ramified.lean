@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Fricke
 import TauCeti.NumberTheory.ModularForms.Newforms.Fricke
 import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The bad-prime eigenvalue of a newform when the nebentypus is not defined modulo `N / p`

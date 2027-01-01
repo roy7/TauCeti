@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Subcritical
+import TauCeti.Analysis.PDE.Yamabe.Subcritical
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Strong.Elliptic
@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.GroundState
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Order.Filter.Extr
+public import TauCeti.Analysis.PDE.Yamabe.Sobolev
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The bottom of the spectrum of the conformal Laplacian

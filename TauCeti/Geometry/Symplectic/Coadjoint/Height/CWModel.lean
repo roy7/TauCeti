@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
 public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Weyl
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Cohomology
+import TauCeti.Geometry.Manifold.Morse.CWModel.Cohomology
 
 import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Plane
+import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
+import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The CW model of a coadjoint orbit

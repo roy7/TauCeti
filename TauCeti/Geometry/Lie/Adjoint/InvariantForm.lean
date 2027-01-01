@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.InvariantForm
-public import TauCeti.Geometry.Lie.Adjoint.Derivation
-public import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
+import TauCeti.Geometry.Lie.Adjoint.Derivation
+import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.RepresentationTheory.Compact.BilinearForm
+import TauCeti.RepresentationTheory.Compact.BilinearForm
 public import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
@@ -19,6 +19,11 @@ import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 import TauCeti.RepresentationTheory.Compact.Unitarizable
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.Geometry.Lie.Adjoint.Smooth
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Invariant forms on the Lie algebra of a Lie group

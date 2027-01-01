@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Reparam
 public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Normalized
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Time reparametrizations of Hamiltonian isotopies and collared Hamiltonian paths

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Integral
+import TauCeti.Analysis.Complex.Poisson.Integral
 import TauCeti.Geometry.Euclidean.Inversion
+public import Mathlib.MeasureTheory.Integral.CircleAverage
 
 /-!
 # The circle mean of the inverse-square distance

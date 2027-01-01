@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IterativeMethods.SpanMethod
+import TauCeti.Analysis.Matrix.IterativeMethods.SpanMethod
 public import TauCeti.Analysis.Optimization.HeavyBall
 import Mathlib.Tactic.NormNum
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Gradient
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Optimization.SpanMethod.Momentum
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import TauCeti.Analysis.Optimization.SpanMethod.Basic
+public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
 
 /-!
 # First-order methods on a quadratic function with spectrum `{1, 9}`

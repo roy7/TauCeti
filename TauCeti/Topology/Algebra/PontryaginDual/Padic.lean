@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.IntegerQuotient
+import TauCeti.NumberTheory.Padics.IntegerQuotient
 public import TauCeti.NumberTheory.Padics.PruferQuotient
-public import TauCeti.Topology.Algebra.PontryaginDual.ZMod
+import TauCeti.Topology.Algebra.PontryaginDual.ZMod
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.NumberTheory.Padics.InverseLimit
@@ -16,6 +16,10 @@ import TauCeti.Topology.Algebra.PontryaginDual.Profinite
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.GroupTheory.PGroup.TorsionBy
 import TauCeti.GroupTheory.Torsion.Basic
+public import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+public import Mathlib.Topology.Algebra.PontryaginDual
+public import Mathlib.NumberTheory.Padics.RingHoms
+public import Mathlib.Topology.Instances.ZMod
 
 /-!
 # Pontryagin duality for p-adic integers

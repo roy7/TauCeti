@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra.TensorProduct
+import TauCeti.RingTheory.Dagger.SupSeminorm
+import TauCeti.RingTheory.Dagger.NoetherNormalization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rational localisation of dagger algebras

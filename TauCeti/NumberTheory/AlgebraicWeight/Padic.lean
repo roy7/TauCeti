@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.AlgebraicWeight.Embedding
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
+import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.Ideal.PrimesOver
 
 /-!
 # Recovering global algebraic weights from local Hodge–Tate numbers

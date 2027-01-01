@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.CircularUnitary.Kernel
+import TauCeti.Probability.RandomMatrices.CircularUnitary.Kernel
 
 /-!
 # Checks for the CUE kernel

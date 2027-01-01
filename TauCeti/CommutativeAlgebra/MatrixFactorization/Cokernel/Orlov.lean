@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Equivalence
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Equivalence
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Singularity
-public import TauCeti.CategoryTheory.Triangulated.Equivalence
+import TauCeti.CategoryTheory.Triangulated.Equivalence
 public import TauCeti.RingTheory.Flat.NonZeroDivisors
-public import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
+import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.Regular.ProjectiveDimension
+public import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 
 /-!
 # Hypersurface singularity equivalences and Orlov's theorem for matrix factorizations

@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Convex.Segment
 public import Mathlib.Analysis.Normed.Module.Ray
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The closed edges of the Schwarz--Christoffel map are segments

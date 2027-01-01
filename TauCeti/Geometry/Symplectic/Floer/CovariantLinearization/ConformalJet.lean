@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Pullback
+import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Pullback
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.AlongMap
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.FrameCoeff
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized Floer operator of a manifold on conformal jets, in a complex frame

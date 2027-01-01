@@ -8,6 +8,10 @@ module
 public import TauCeti.Probability.Distributions.NoncentralT.Basic
 import TauCeti.MeasureTheory.Measure.Mixture.Basic
 import Mathlib.Probability.HasLaw
+import TauCeti.Probability.Distributions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Densities of noncentral t laws

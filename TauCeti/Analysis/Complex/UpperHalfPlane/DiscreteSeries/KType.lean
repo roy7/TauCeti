@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.Taylor.Homogeneous
 import TauCeti.Analysis.Complex.UpperHalfPlane.Bergman.Nonzero
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The `SO(2)`-types of the holomorphic discrete series

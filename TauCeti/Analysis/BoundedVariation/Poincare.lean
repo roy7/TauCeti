@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Translation
+import TauCeti.Analysis.BoundedVariation.Translation
 public import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.Analysis.BoundedVariation.Convolution
 import TauCeti.Analysis.Convex.Exhaustion
@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Integral.Average.Tendsto
 import TauCeti.MeasureTheory.Integral.Lebesgue.Exhaustion
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Analysis.BoundedVariation.TotalVariation
 
 /-!
 # The Poincaré inequality for functions of bounded variation

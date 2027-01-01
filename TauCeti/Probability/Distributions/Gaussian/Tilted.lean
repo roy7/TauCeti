@@ -18,6 +18,8 @@ import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
 import TauCeti.Probability.Moments.Covariance.Sum
 import TauCeti.Probability.Moments.Determinacy
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential tilting of Gaussian variables

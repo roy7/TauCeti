@@ -9,6 +9,9 @@ public import TauCeti.Combinatorics.Enumerative.ExponentialFormula
 public import TauCeti.RingTheory.Polynomial.Eulerian
 import TauCeti.RingTheory.PowerSeries.Eulerian
 import TauCeti.RingTheory.PowerSeries.Exp.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The exponential generating function of the Eulerian polynomials

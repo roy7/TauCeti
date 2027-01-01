@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubspaceOrbit
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # The stabilizers of a coordinate line and of a coordinate hyperplane

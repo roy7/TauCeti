@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Antidiagonal
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Antidiagonal
 public import TauCeti.LinearAlgebra.SymplecticOLattice.PolarizationType
 public import TauCeti.NumberTheory.NumberField.CMField.Basic
-public import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import TauCeti.Data.Fin.Basic
 import TauCeti.NumberTheory.NumberField.CMField.Different
 import TauCeti.NumberTheory.NumberField.CMField.Trace
 import TauCeti.NumberTheory.NumberField.FractionalIdeal.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Antidiagonal.Basic
+public import Mathlib.RingTheory.DedekindDomain.Different
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
 
 /-!
 # The self-dual lattice of the quasi-split unitary similitude group

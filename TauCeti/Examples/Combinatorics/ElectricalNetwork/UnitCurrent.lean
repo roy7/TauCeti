@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.UnitCurrent
+import TauCeti.Combinatorics.ElectricalNetwork.UnitCurrent
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.EffectiveResistance
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.TransferCurrent
+public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Kirchhoff's current theorem on small networks

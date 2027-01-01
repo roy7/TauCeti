@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
-public import TauCeti.Analysis.Fourier.Torus.Projection
+import TauCeti.Analysis.Fourier.Torus.Projection
 import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.Fourier.Multiplier.Density
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Normed.Lp.MeasurableSpace
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Const
 import TauCeti.MeasureTheory.Integral.Lattice.RiemannSum
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-!
 # Periodic multiplier bounds give Euclidean multiplier bounds

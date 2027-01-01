@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.TotallyComplex
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.TotallyComplex
 public import TauCeti.RingTheory.FractionalIdeal.RelNorm
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.NumberTheory.NumberField.NarrowClassGroup.DegreeOne
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
 
 /-!
 # Relative norms of narrow ideal classes

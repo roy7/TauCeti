@@ -8,7 +8,8 @@ module
 public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 public import TauCeti.Algebra.Module.GradedModule.BaseChange
 public import TauCeti.Algebra.Module.GradedModule.ChangeScalars
-public import TauCeti.RingTheory.GradedAlgebra.Coarsen
+import TauCeti.RingTheory.GradedAlgebra.Coarsen
+public import TauCeti.Algebra.Module.GradedModule.Coarsen
 
 /-!
 # Internal gradings of algebras

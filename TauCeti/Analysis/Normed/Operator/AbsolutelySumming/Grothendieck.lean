@@ -19,6 +19,7 @@ import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 import TauCeti.Topology.ContinuousMap.Grothendieck
 import TauCeti.Topology.ContinuousMap.WeakLpNorm
+public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 /-!
 # Grothendieck's theorems on absolutely summing operators

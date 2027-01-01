@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Composition
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Composition
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CharRing
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Independence
+public import TauCeti.NumberTheory.HeckeRing.GL2.PairCoset
+import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 
 /-!
 # The composite of two nebentypus-twisted slash sums

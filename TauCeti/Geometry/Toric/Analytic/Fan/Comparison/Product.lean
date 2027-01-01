@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.OverClass
-public import TauCeti.Geometry.Toric.Algebraic.Fan.Product.Isomorphism
-public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Manifold
-public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Naturality
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.OverClass
+import TauCeti.Geometry.Toric.Algebraic.Fan.Product.Isomorphism
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Manifold
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Naturality
 public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.TorusAction
-public import TauCeti.Geometry.Toric.Analytic.Fan.Product.Manifold
+import TauCeti.Geometry.Toric.Analytic.Fan.Product.Manifold
+public import TauCeti.Geometry.Toric.Analytic.Fan.Product.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Products and the algebraic–analytic toric comparison

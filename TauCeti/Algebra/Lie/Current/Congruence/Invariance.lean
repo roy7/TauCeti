@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Action
-public import TauCeti.Algebra.Lie.Current.CompletedModules.Twist
+import TauCeti.Algebra.Lie.Current.CompletedModules.Twist
 public import TauCeti.Algebra.Lie.Current.Congruence.Action
 public import TauCeti.CategoryTheory.Monoidal.Action.Congruence
 public import TauCeti.Algebra.Lie.Current.Congruence.Adjoint
 import TauCeti.Algebra.Lie.Current.DepthFiltration
 import TauCeti.Algebra.Lie.InvariantForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Finitely generated smooth modules are congruence invariant

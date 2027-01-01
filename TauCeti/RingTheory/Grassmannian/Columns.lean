@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.LinearAlgebra.Span.Pi
-public import TauCeti.RingTheory.Grassmannian.Basic
-public import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 import TauCeti.RingTheory.Grassmannian.Chart.Basic
+public import Mathlib.RingTheory.Grassmannian
 
 /-!
 # Points of the Grassmannian given by a matrix of coordinates

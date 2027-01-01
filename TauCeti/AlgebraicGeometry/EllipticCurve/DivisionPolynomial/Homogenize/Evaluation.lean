@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
-public import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree
+public import Mathlib.Algebra.Polynomial.Homogenize
 
 /-!
 # Homogeneous division polynomials

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Intertwining
 public import TauCeti.KnotTheory.Grid.SimplyBlocked.CyclicPermutation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cyclic permutations preserve bigraded simply blocked grid homology

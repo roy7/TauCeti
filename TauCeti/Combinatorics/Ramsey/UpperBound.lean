@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Ramsey.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
+import TauCeti.Combinatorics.SimpleGraph.Coloring.EdgeLabeling
 
 /-!
 # Upper bounds for Ramsey numbers

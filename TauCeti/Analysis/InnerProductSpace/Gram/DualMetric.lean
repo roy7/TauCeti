@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Dual
-public import TauCeti.Analysis.InnerProductSpace.Gram.Distance
+import TauCeti.Analysis.InnerProductSpace.Gram.Distance
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 
 /-!
 # The dual metric in a basis

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.CosetNorm
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.CosetNorm
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Minimum norms of the discriminant classes of `E₆`, `E₇` and `E₈`

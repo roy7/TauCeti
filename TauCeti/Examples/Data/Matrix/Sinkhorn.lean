@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Matrix.Sinkhorn.Rate
-public import TauCeti.Data.Matrix.Scaling.TwoByTwo
+import TauCeti.Data.Matrix.Sinkhorn.Rate
+import TauCeti.Data.Matrix.Scaling.TwoByTwo
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Data.Matrix.Sinkhorn.Basic
 
 /-!
 # A rational Sinkhorn iteration with certified errors

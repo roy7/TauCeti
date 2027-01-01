@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Cycle.Basis
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.SpanningTree
+import TauCeti.Combinatorics.Graph.Serre.Cycle.SpanningTree
 public import TauCeti.Combinatorics.Graph.Serre.Parallel
 import TauCeti.Combinatorics.Graph.Serre.Cycle.Coefficients
 import TauCeti.Combinatorics.Graph.Serre.Cycle.Coordinates
+import TauCeti.Combinatorics.Graph.Serre.Cycle.Independence
 
 /-!
 # Cycle modules of roses, of the segment and of parallel edges

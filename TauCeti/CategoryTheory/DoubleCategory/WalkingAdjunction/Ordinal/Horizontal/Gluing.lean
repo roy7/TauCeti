@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Gluing
 import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal
 import TauCeti.CategoryTheory.EqToHom
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.Action
 
 /-!
 # Mixed-to-positive horizontal composition as endpoint gluing

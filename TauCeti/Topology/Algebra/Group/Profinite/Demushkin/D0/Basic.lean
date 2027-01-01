@@ -5,6 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The standard dyadic Demushkin presentation `D₀ = ⟨A, S, Y ∣ A²S⁴(S,Y)⟩`

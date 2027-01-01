@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.ConleyZehnder.Parity
+import TauCeti.Geometry.Symplectic.ConleyZehnder.Parity
 public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 public import TauCeti.Analysis.Calculus.ContDiff.Prod
 
 import TauCeti.Analysis.ODE.DysonSeries.Path
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import TauCeti.Geometry.Symplectic.ConleyZehnder
 
 /-!
 # The Conley–Zehnder index of a Hamiltonian orbit in a symplectic vector space

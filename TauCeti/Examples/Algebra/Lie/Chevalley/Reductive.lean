@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.Reductive
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
+import TauCeti.Algebra.Lie.Chevalley.Reductive
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
+public import TauCeti.Algebra.Lie.Chevalley.Basic
 
 /-!
 # Full-cocharacter checks for the Chevalley central/derived decomposition

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.DoubleFork
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.DoubleFork
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
 import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Branch
 import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.E8
@@ -14,6 +14,9 @@ import Mathlib.Combinatorics.SimpleGraph.Star
 import Mathlib.Tactic.ITauto
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Fork
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Structural classification of `(-2)`-indices

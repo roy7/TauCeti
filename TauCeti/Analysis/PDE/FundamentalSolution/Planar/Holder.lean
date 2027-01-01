@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
-public import TauCeti.Analysis.Convolution.Holder
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+import TauCeti.Analysis.Convolution.Holder
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
+public import Mathlib.Analysis.Convolution
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Fixed-disc Hölder bounds for the planar Newtonian potential

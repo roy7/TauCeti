@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Polygon
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Finite
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Finite
 import TauCeti.Analysis.Complex.Fuchsian.ProperAction
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.HalfPlaneIntersection
 import TauCeti.Topology.MetricSpace.IsometricSMul
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Dirichlet polygons of Fuchsian groups with cusps

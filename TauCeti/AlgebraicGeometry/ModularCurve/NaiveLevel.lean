@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveLevel
-public import TauCeti.AlgebraicGeometry.ModularCurve.HomLevel
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
-public import TauCeti.Data.ZMod.MonoidHomEquiv
-public import TauCeti.Data.ZMod.MulCastHom.Prod
+import TauCeti.AlgebraicGeometry.ModularCurve.HomLevel
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Data.ZMod.MulCastHom.Prod
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 import TauCeti.Algebra.Algebra.NatCast
@@ -19,6 +19,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Rigidity
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion.Etale.Locus
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion.Etale.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # The naive moduli problems `[Γ₁(N)]` and `[Γ(N)]`

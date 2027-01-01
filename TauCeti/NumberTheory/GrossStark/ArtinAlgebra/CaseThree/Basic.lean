@@ -9,12 +9,13 @@ public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.RingTheory.Noetherian.Nilpotent
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # The Artin algebra of Case 3 in the Gross–Stark conjecture

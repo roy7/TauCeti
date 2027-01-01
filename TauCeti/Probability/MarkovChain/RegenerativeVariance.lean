@@ -9,6 +9,8 @@ public import TauCeti.Probability.MarkovChain.PoissonEquation.FirstEntrance
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
 import TauCeti.Probability.MarkovChain.Reachability
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # The regenerative variance of a countable Markov chain

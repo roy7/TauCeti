@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.SubspaceMean.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ThetaFunctional
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ThetaFunctional
 import TauCeti.LinearAlgebra.Matrix.CoordinateSubspace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Constant terms along the coordinates of positive degree

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
 public import TauCeti.RingTheory.Isocrystal.TwistedConjClasses.Newton.Slopes
 import TauCeti.Dynamics.PeriodicPts.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.NewtonPoint
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Newton slopes of the lifts of elements of the Iwahori–Weyl group

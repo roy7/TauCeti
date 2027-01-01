@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Gluing.GlueData
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.ModelChange
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.ModelChange
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
 
 /-!
 # Changing the model of a compatible open gluing

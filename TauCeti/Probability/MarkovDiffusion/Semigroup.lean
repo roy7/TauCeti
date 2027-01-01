@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
+import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 public import TauCeti.Analysis.Semigroups.Generation.Form
 public import TauCeti.Probability.MarkovDiffusion.DirichletForm
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
@@ -17,6 +17,10 @@ import TauCeti.Analysis.Semigroups.Generator.Symmetric
 import TauCeti.Analysis.Semigroups.Generator.Uniqueness
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
+public import TauCeti.Analysis.Semigroups.ExponentialShift
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The generator and the semigroup of a diffusion triple

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.LinearAlgebra.BilinearForm.Contact
 import TauCeti.Geometry.Symplectic.ExistsCompatible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cylindrical complex structures

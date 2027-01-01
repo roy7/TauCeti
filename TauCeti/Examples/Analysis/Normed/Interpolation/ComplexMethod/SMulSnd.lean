@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.SMulSnd
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.SMulSnd
+public import Mathlib.Topology.ContinuousMap.Bounded.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Checks for doubling the second endpoint norm of a complex interpolation couple

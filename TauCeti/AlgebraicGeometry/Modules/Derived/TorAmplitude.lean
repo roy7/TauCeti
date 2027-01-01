@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Tor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Tor
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Tensor
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tor amplitude on a scheme is local

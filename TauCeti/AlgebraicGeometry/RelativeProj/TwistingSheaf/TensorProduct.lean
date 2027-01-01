@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.TensorProduct
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.TensorProduct
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Tensor products of the twisting sheaves of a relative `Proj`

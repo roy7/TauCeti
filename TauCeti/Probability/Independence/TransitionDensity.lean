@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.PartialSums
-public import TauCeti.Probability.Independence.HasLawWithDensity
+import TauCeti.MeasureTheory.Measure.Lebesgue.PartialSums
+import TauCeti.Probability.Independence.HasLawWithDensity
 public import TauCeti.MeasureTheory.Integral.TransitionDensity
+public import TauCeti.LinearAlgebra.Fin.PartialSums
+public import Mathlib.Probability.HasLaw
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transition densities from independent increments

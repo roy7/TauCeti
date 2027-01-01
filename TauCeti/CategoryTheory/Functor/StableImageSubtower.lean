@@ -9,6 +9,9 @@ public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 public import TauCeti.CategoryTheory.Functor.MittagLefflerTower
+import TauCeti.CategoryTheory.Functor.InverseSystem
+import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.CategoryTheory.Subobject.Limits
 
 /-!
 # The stable-image subtower of a Mittag–Leffler tower

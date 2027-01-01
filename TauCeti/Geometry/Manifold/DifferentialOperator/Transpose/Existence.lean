@@ -9,6 +9,9 @@ public import Mathlib.Geometry.Manifold.PartitionOfUnity
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.LocallyFiniteSum
 import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
+import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
+import TauCeti.Geometry.Manifold.ContMDiffMap.Support
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 
 /-!
 # Existence of formal transposes on manifolds

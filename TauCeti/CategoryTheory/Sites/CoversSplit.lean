@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Grothendieck
-public import TauCeti.CategoryTheory.Sites.Sieves.Basic
+import TauCeti.CategoryTheory.Sites.Sieves.Basic
 import Mathlib.Topology.Category.TopCat.Limits.Basic
 
 /-!

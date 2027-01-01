@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 public import TauCeti.LinearAlgebra.Charpoly.EigenvalueModuli
 import TauCeti.Analysis.Normed.Algebra.GelfandRadius
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Yamamoto's theorem

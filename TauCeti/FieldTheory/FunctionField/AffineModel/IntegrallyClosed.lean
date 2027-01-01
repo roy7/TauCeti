@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
-public import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
+import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integrally closed models finite over `k[x]`

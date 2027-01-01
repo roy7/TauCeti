@@ -11,6 +11,8 @@ import TauCeti.Algebra.QuadraticAlgebra.UnitMatrix
 import TauCeti.Data.ZMod.Units
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.QuadraticConjugate
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.FunctionField
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # `γ₂` as a modular function of level six, and its values at quadratic points

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Open
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Open
 
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Chart
 import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Cancel
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Discrete
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chart refinement and composition for morphisms locally of finite presentation

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.DegenerateAffineHeckeAlgebra.Basic
-public import TauCeti.Algebra.MvPolynomial.AevalOfCommute
+import TauCeti.Algebra.MvPolynomial.AevalOfCommute
 public import TauCeti.GroupTheory.Perm.Coxeter
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 public import Mathlib.Algebra.MonoidAlgebra.Basic
@@ -14,6 +14,8 @@ public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 import TauCeti.Algebra.Subalgebra.Center.Generators
 import TauCeti.RingTheory.MvPolynomial.OrderedEval
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomials and permutations in the degenerate affine Hecke algebra

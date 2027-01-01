@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Mixed
 import TauCeti.LinearAlgebra.Eigenspace.CovectorPair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The type of a Williamson normal form is an invariant

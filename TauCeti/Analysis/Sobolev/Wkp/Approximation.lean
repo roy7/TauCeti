@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
-public import TauCeti.MeasureTheory.Function.Lp.LocalApproximateIdentity
+import TauCeti.MeasureTheory.Function.Lp.LocalApproximateIdentity
+public import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
+public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 
 /-!
 # Convergence of interior mollifications of Sobolev derivative fields

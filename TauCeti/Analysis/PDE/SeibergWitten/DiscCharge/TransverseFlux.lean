@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
 public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
 import TauCeti.Analysis.Calculus.ContDiff.Cutoff
 import TauCeti.Analysis.Calculus.DifferentialForm.Const
 import TauCeti.Topology.Discrete
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # The transverse flux of the cutoff current in a tube

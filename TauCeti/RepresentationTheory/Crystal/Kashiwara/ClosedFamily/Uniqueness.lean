@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.ClosedFamily.Basic
 import TauCeti.RepresentationTheory.Crystal.Kashiwara.ClosedFamily.Scaling
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Joseph's uniqueness theorem for closed families of crystals

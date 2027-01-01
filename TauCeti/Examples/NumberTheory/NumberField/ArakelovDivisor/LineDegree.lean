@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.LineDegree
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.LineDegree
 
 /-!
 # The Arakelov degree of the line of an Arakelov divisor: examples

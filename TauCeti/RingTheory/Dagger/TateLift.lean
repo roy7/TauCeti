@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Basic
+import TauCeti.RingTheory.Affinoid.Basic
 public import TauCeti.RingTheory.Dagger.GaussNorm
 
 import TauCeti.RingTheory.Affinoid.PowerBounded
 import TauCeti.RingTheory.Affinoid.QuotientNorm
-import TauCeti.RingTheory.Affinoid.Restricted
+public import TauCeti.RingTheory.Affinoid.Restricted
 import TauCeti.RingTheory.Dagger.SupSeminorm
+import TauCeti.RingTheory.Dagger.Weierstrass
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Universal extension of homomorphisms from Monsky–Washnitzer to Tate algebras

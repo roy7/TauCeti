@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Character.Basic
+import TauCeti.Analysis.Normed.Algebra.Character.Basic
 public import TauCeti.Analysis.Normed.Operator.SeparatingSpace
+public import TauCeti.RingTheory.Jacobson.NonUnital
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Automatic continuity into commutative semisimple Banach algebras

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Index
-public import TauCeti.NumberTheory.Quaternion.Order.Basic
+import TauCeti.NumberTheory.Quaternion.Order.Basic
 public import TauCeti.NumberTheory.Quaternion.Order.ReducedDiscriminant
-public import TauCeti.RingTheory.IntegralOrder.Maximal
+import TauCeti.RingTheory.IntegralOrder.Maximal
 import TauCeti.Data.Int.SumSquares
 -- `round` on `ℚ`, used only in proofs.
 import Mathlib.Data.Rat.Floor

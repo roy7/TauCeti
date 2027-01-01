@@ -12,6 +12,7 @@ public import Mathlib.RingTheory.RamificationInertia.Basic
 import Mathlib.RingTheory.Localization.Integral
 -- Proof-only: the general finite-flat prime-count bound.
 import TauCeti.NumberTheory.RamificationInertia.Tower
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # The intermediate ring of an isogeny has rank the degree, and its fibres count it

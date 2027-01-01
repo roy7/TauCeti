@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.LieRinehartAlgebra.Defs
-public import TauCeti.Algebra.Lie.Abelian
+import TauCeti.Algebra.Lie.Abelian
+public import Mathlib.Algebra.Lie.Abelian
 
 /-!
 # Lie algebras as Lie–Rinehart algebras with zero anchor

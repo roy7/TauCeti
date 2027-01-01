@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
-public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
+import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
+import TauCeti.Geometry.Manifold.DeRham.CompactSupport
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Involution
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Self-dual and anti-self-dual forms on an oriented Riemannian manifold

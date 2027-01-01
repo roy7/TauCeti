@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.FiniteField.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.LowRank
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
 
 /-!
 # Orders of finite orthogonal groups in characteristic two

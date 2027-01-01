@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
 public import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
 
 import TauCeti.MeasureTheory.Constructions.PiLp
+import TauCeti.Analysis.Normed.Lp.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # One-dimensional Gaussian laws and conditioning on one coordinate

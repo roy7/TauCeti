@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Group.Subgroup.BiInvariant
 public import TauCeti.MeasureTheory.Group.Convolution.Basic
 import TauCeti.MeasureTheory.Measure.Haar.Iterate
 import TauCeti.Topology.Algebra.Group.AntiInvolution
+import TauCeti.Algebra.Group.MulOpposite
 
 /-!
 # Gel'fand pairs of topological groups and Gel'fand's criterion

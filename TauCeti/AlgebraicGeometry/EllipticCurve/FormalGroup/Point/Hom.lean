@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.AdicPoint
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Add
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Add
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Basic
 
 /-!
 # The formal parameter map is additive

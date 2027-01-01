@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Comoment
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Comoment
 public import TauCeti.Topology.ComplexProjectiveSpace.HermitianProjector
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Basic
 import TauCeti.Geometry.Manifold.Instances.Sphere.SkewHermitian
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Submersion.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The unitary moment map of complex projective space

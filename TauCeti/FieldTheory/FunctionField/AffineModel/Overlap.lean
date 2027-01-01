@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.Basic
+import TauCeti.Algebra.Algebra.Subalgebra.Basic
 public import TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
-public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Localization
+import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Localization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The overlap of the two affine charts of a function field

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.Classical
-public import TauCeti.Algebra.Cluster.Seed.Separation
-public import TauCeti.Algebra.Cluster.Seed.Specialization.Semifield.Transport
+import TauCeti.Algebra.Cluster.Seed.Separation
+import TauCeti.Algebra.Cluster.Seed.Specialization.Semifield.Transport
+import TauCeti.Algebra.Cluster.Seed.Normalized
+public import TauCeti.Algebra.Cluster.ExchangeData.Normalized
+public import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
 
 /-!
 # Laurent expansions over arbitrary coefficient semifields

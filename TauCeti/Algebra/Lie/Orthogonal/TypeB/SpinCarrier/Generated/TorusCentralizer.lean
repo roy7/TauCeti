@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 
 /-!
 # The schematic weight-torus centralizer in the generated type-B spin carrier

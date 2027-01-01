@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Crosscut.Inside
-public import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Existence
+import TauCeti.Analysis.Complex.Conformal.Crosscut.Inside
+import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Existence
 public import TauCeti.Topology.ClusterSet
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.Analysis.Complex.Conformal.Area
@@ -19,6 +19,10 @@ import TauCeti.Analysis.Complex.Conformal.RiemannMapping.Normalization
 import TauCeti.Analysis.Normed.Module.Ball.Cut
 import TauCeti.Topology.MetricSpace.Cut
 import TauCeti.Topology.UniformlyLocallyConnected
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Basic
 
 /-!
 # Carathéodory's continuity theorem

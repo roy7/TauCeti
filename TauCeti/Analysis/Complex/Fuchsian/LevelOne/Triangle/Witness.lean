@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecificLimits.Basic
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.OrderOf
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+import TauCeti.NumberTheory.Modular.Relations
 
 /-!
 # The systolic witnesses survive cusp filling

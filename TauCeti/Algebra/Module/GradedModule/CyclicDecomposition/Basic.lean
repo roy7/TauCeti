@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.HomogeneousBasis
-public import TauCeti.Algebra.Module.Polynomial
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.Order.SupIndep
+import TauCeti.Algebra.Module.GradedModule.HomogeneousBasis
+import TauCeti.Algebra.Module.Polynomial
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Order.SupIndep
 public import Mathlib.LinearAlgebra.Dual.Lemmas
+import TauCeti.Algebra.Module.GradedModule.Torsion
+import TauCeti.Algebra.Module.GradedModule.Polynomial
+public import TauCeti.Algebra.Module.GradedModule.Internal
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Homogeneous cyclic decomposition of graded `k[X]`-modules

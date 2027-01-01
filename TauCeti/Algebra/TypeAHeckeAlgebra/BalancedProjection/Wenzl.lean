@@ -10,6 +10,10 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.Complement
 import TauCeti.Algebra.Ring.Units
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Wenzl's projection convention for the type-A Hecke algebra

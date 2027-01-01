@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Compact
 public import TauCeti.Analysis.PDE.Schrodinger.BoundedPotential
-public import TauCeti.Analysis.PDE.Schrodinger.FreeHamiltonian.Resolvent
+import TauCeti.Analysis.PDE.Schrodinger.FreeHamiltonian.Resolvent
 public import TauCeti.MeasureTheory.Function.VanishesAtInfinity
 import Mathlib.Analysis.Real.Cardinality
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import TauCeti.Analysis.Fourier.L2Multiplier.HilbertSchmidt
 import TauCeti.Analysis.PDE.Schrodinger.SquareIntegrablePotential
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+public import TauCeti.Analysis.Fourier.Laplacian.Resolvent
 
 /-!
 # Local compactness for the free Hamiltonian

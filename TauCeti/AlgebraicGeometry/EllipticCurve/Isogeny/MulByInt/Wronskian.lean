@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
 -- Proof-only: the universal curve, which carries the elliptic hypothesis so the final statement
 -- need not.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The division-polynomial Wronskian at the generic point

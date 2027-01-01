@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Classification
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Classification
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Minimal
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Fork
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Bounding multiplicities along `(-2)`-configurations

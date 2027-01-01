@@ -8,7 +8,8 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Cayley
 public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric
 public import TauCeti.GroupTheory.PropertyT.KazhdanPair
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Permutation
+import TauCeti.RepresentationTheory.Continuous.Unitary.Permutation
+import TauCeti.RepresentationTheory.Continuous.Invariants
 
 /-!
 # Property (T) gives expanders

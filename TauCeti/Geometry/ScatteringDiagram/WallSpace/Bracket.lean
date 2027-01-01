@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Ray
 import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Brackets between supported-ray wall sums

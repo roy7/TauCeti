@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import Mathlib.Analysis.ODE.Gronwall
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Connection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Time-dependent flows of fields with zero first jet

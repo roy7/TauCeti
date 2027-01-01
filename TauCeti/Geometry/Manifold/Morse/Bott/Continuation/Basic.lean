@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.NegOnePow
+import TauCeti.Data.ZMod.NegOnePow
 public import TauCeti.Geometry.Manifold.Morse.Bott.Complex
 
 /-!

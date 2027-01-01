@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Spectrum
-public import TauCeti.Analysis.Matrix.Sqrt
-public import TauCeti.Probability.Distributions.Gaussian.ChiSquared
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
 import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticBound
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moment-generating functions of Gaussian quadratic forms

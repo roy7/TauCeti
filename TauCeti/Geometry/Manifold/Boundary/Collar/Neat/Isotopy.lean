@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Neat.Embedding
 public import TauCeti.Geometry.Manifold.Immersion.Stabilization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Neat embeddings are isotopic after stabilization

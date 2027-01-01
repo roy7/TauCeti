@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
-public import TauCeti.Analysis.LocallyConvex.DominatedSeries
-public import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.LocallyConvex.DominatedSeries
+import TauCeti.Analysis.Normed.Lp.Basic
 import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
 import TauCeti.Analysis.Normed.Group.Seminorm
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Null sequences as images of the unit vectors of `ℓ¹`

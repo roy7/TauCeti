@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CentralSimple.Degree
-public import TauCeti.Algebra.CrossedProduct.CentralSimple
+import TauCeti.Algebra.CrossedProduct.CentralSimple
 public import TauCeti.Algebra.CrossedProduct.Cyclic.Generator
 public import TauCeti.NumberTheory.LocalField.Unramified.Existence
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The cyclic algebra `D_λ` of a slope

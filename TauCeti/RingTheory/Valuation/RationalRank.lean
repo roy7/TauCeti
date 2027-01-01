@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Height
+import TauCeti.RingTheory.Valuation.Height
 import TauCeti.Algebra.Order.Group.ConvexSubgroup.Rank
 import TauCeti.GroupTheory.Subgroup.AdditiveRank
+public import TauCeti.RingTheory.Valuation.Composite.ValueGroup
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Height and rational rank of a valuation

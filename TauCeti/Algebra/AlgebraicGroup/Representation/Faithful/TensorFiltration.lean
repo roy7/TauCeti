@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Dual
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Generator
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Generator
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Basic
 
 /-!
 # Testing a tensor filtration on one faithful representation

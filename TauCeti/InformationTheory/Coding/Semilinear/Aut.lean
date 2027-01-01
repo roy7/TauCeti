@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Group.Action.Pointwise.Set.Basic
 public import Mathlib.Algebra.Group.Subgroup.Map
 public import Mathlib.GroupTheory.GroupAction.Defs
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 public import TauCeti.InformationTheory.Coding.Semilinear.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The semilinear monomial group and the semilinear automorphism group of a code

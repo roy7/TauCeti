@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Weak.Isometry
+import TauCeti.Analysis.Normed.Lp.Weak.Isometry
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.Topology.ContinuousMap.PiLp
 import TauCeti.Topology.ContinuousMap.Compact
+public import TauCeti.Analysis.Normed.Lp.Weak.Basic
 
 /-!
 # Weak `Lᵖ` norms of finite families in `C(K, 𝕜)`

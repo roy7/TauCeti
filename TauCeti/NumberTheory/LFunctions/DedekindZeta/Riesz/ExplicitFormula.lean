@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Hadamard.Riesz
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Riesz.Gamma
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Riesz.Mellin
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Riesz.Mellin
 public import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder
 import TauCeti.Analysis.MellinTransform.PowerLog
 import TauCeti.Analysis.MellinTransform.Uniqueness
@@ -16,6 +16,11 @@ import TauCeti.NumberTheory.LFunctions.DedekindZeta.Nonvanishing
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.TrivialZeros
 import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.Analysis.Calculus.LogDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The first Riesz explicit formula for Dedekind zeta

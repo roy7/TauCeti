@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.CongruencePart
-public import TauCeti.RingTheory.PowerSeries.Exp.Subst
-public import TauCeti.RingTheory.PowerSeries.GaussNorm.CoeffBound
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import TauCeti.RingTheory.PowerSeries.GaussNorm.CoeffBound
 import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Rescale
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.RingTheory.PowerSeries.Exp
+import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Integral exponential factors from cyclic averaging

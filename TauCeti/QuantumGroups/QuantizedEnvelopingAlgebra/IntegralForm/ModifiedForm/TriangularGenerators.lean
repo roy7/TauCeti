@@ -9,6 +9,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Half
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.ModifiedForm.Relations
 
 import TauCeti.Algebra.Module.GradedModule.WeightIdempotent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The relations of the modified form for the generators `u⁺ 1_μ u⁻` and `u⁻ 1_μ u⁺`

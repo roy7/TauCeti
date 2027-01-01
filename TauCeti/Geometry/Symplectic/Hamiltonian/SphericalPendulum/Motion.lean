@@ -14,6 +14,10 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.MeasureTheory.Function.Jacobian.OneDim
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The equations of motion of the spherical pendulum

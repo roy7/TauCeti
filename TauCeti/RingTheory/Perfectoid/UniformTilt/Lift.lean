@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Lift
+import TauCeti.RingTheory.Perfectoid.PreTilt.Lift
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Theta
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.Huber.Pair.Complete
+import TauCeti.RingTheory.Huber.Pair.Uniform
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Continuous ring homomorphisms from Witt vectors into an untilt

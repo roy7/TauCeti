@@ -12,6 +12,12 @@ import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 import TauCeti.RingTheory.PicardGroup.Frobenius
 import TauCeti.RingTheory.PicardGroup.WittVector
 import TauCeti.RingTheory.WittVector.Quotient
+import TauCeti.RingTheory.PicardGroup.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.FiniteLength
+import TauCeti.Algebra.Group.Pow
 
 /-!
 # Picard groups of integral perfectoid rings

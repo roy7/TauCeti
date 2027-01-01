@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Basic
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.GeneralLinearBaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The short-root type-G2 carrier over the prime field of characteristic three

@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.QuadraticForm
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Kriging with a variogram

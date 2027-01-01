@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Analysis.InnerProductSpace.Graph.Affine
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Lipschitz domains defined by affine inequalities

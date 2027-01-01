@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
+import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
+public import TauCeti.Analysis.Sobolev.Strip.Jet
+public import TauCeti.Analysis.Sobolev.JetOperator
+public import TauCeti.Analysis.Gluing.Coefficient
 
 /-!
 # Glued operators on translated sections

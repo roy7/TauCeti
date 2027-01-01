@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.FirstOrder.Mollification
+import TauCeti.Analysis.Sobolev.Local.FirstOrder.Mollification
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+public import TauCeti.Analysis.Sobolev.Local.FirstOrder
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # Check: mollifications of the absolute value

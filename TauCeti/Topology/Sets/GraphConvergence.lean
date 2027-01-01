@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Sets.OuterInnerLimit
-public import TauCeti.Topology.UniformSpace.Equicontinuity
+import TauCeti.Topology.UniformSpace.Equicontinuity
+public import Mathlib.Topology.UniformSpace.Equicontinuity
 
 /-!
 # Graphical convergence of equicontinuous maps

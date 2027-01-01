@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.Crystal.Character
+import TauCeti.RepresentationTheory.LSPath.Crystal.Character
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.RepresentationTheory.LSPath.Crystal.Operations
+public import TauCeti.RepresentationTheory.LSPath.Crystal.Normal
+public import TauCeti.RepresentationTheory.Crystal.Tensor
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Littelmann's decomposition formula

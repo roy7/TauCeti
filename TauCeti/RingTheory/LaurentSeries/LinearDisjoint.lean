@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 public import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+public import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.RingTheory.Algebraic.LinearIndependent
+public import Mathlib.FieldTheory.LinearDisjoint
 
 /-!
 # Laurent series over a subfield are linearly disjoint from the constants

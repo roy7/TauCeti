@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
 
 /-!
 # Composition with a differential operator

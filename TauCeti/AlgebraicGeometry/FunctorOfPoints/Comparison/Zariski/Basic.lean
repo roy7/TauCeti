@@ -10,7 +10,7 @@ public import Mathlib.AlgebraicGeometry.Sites.BigZariski
 public import Mathlib.CategoryTheory.Sites.DenseSubsite.InducedTopology
 public import Mathlib.CategoryTheory.Sites.InducedTopology
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.Algebra.Category.CommAlgCat.Fppf
+import TauCeti.Algebra.Category.CommAlgCat.Fppf
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.Basic
 
 /-!

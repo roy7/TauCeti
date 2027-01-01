@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Resolution
-public import TauCeti.Algebra.Homology.ChainComplex.Exact
-public import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Abelian.Projective.Resolution
+import TauCeti.Algebra.Homology.ChainComplex.Exact
+import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Exact.Resolution.ChainComplex
-public import TauCeti.CategoryTheory.Exact.Resolution.OfChainComplex
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.CategoryTheory.Exact.Resolution.OfChainComplex
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
 
 /-!
 # Finite resolutions in abelian categories are projective resolutions

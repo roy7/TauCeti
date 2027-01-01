@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Classification
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The central character of a simple representation of `GLₙ`

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Cdf
-public import TauCeti.Probability.Hazard
+import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Hazard
 import TauCeti.Probability.Distributions.Gamma.PDF
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+import TauCeti.Probability.Cdf.Density
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # The Gamma hazard

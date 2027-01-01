@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-public import TauCeti.Algebra.Module.ZLattice.Family.DiffeomorphProd
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.LatticeQuotient
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.Module.ZLattice.Family.DiffeomorphProd
+import TauCeti.Geometry.Manifold.Instances.AddCircle.LatticeQuotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
 public import TauCeti.Topology.Sets.Opens
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The saturated neighbourhood of a Liouville torus as a family of tori

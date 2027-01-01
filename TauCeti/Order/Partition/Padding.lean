@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Data.Fintype.Prod
 public import Mathlib.Order.Partition.Equipartition
-public import TauCeti.Data.Nat.RoundUp
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Data.Nat.RoundUp
+import TauCeti.Order.Partition.Finpartition
 import Mathlib.Tactic.Linarith
 
 /-!

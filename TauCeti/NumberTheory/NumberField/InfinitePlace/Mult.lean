@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Norm.Defs
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.ComplexEmbedding.Extension
 import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
 import TauCeti.RingTheory.Norm.Embeddings
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 
 /-!
 # Multiplicities of infinite places in an extension

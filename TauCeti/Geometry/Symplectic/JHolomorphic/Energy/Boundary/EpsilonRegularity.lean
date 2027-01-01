@@ -16,6 +16,8 @@ import TauCeti.Analysis.Hofer
 import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.MeanValue
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.MeanValue
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # ε-regularity up to a curved totally real boundary

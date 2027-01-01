@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Lipschitz
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MulVolume
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne
+import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Lipschitz
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MulVolume
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne
+public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SignCut
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.UnitAction
+public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne
 
 /-!
 # The volume of the norm-one section of the ray fundamental domain

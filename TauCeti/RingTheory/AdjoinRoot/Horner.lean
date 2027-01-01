@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.Algebra.Polynomial.DivX
+import TauCeti.Algebra.Polynomial.DivX
 
 /-!
 # Horner tails in polynomial quotients

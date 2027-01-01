@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Equiv.Basic
 public import Mathlib.Algebra.Group.Even
 public import Mathlib.Algebra.Group.Hom.Instances
-public import TauCeti.Algebra.Group.Hom.Lift
+import TauCeti.Algebra.Group.Hom.Lift
 import Mathlib.Algebra.Group.Pi.Torsion
 
 /-!

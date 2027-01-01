@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.McKay.FiniteType
+import TauCeti.RepresentationTheory.McKay.FiniteType
 public import TauCeti.RepresentationTheory.SU2.Defining
 import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
 import TauCeti.RepresentationTheory.McKay.Center
 import TauCeti.RepresentationTheory.RankTwo
 import TauCeti.RepresentationTheory.SU2.OddOrder
+public import TauCeti.RepresentationTheory.McKay.Matrix
+public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The McKay matrix of a finite subgroup of `SU(2)`

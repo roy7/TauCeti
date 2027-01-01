@@ -9,6 +9,7 @@ public import TauCeti.Analysis.CStarAlgebra.Pullback.MayerVietoris.Basic
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
 import TauCeti.Analysis.CStarAlgebra.Pullback.Unitization
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Mayer–Vietoris boundary maps on representatives

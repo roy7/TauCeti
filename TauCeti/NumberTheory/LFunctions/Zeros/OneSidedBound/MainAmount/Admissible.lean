@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Admissible
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Admissible
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetSize
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.PrimeSum
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.MainAmount
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cardinality
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RankBounds
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RemainingJetSize
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale
 
 /-!
 # The main amount on admissible theta-lift data

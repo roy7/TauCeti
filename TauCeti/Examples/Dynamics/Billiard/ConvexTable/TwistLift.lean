@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.TwistLift
+import TauCeti.Dynamics.Billiard.ConvexTable.TwistLift
 public import TauCeti.Dynamics.Billiard.ConvexTable.Exit
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map is a twist map: checks

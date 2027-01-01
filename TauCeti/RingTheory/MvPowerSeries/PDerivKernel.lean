@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.HasseDeriv.Basic
+import TauCeti.RingTheory.MvPowerSeries.HasseDeriv.Basic
 public import TauCeti.RingTheory.MvPowerSeries.VariableProjection
 import TauCeti.Algebra.Module.LinearMap.Iterate
 import TauCeti.RingTheory.Derivation.Basic
+public import Mathlib.RingTheory.MvPowerSeries.Derivative
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Kernels of iterated partial derivatives of multivariate power series

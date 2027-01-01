@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Examples of orthogonal group schemes of quadratic forms

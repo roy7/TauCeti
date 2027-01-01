@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.VariableCoefficient
-public import TauCeti.Analysis.Sobolev.Wkp.Leibniz
-public import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
-public import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.PDE.Regularity.Hessian.VariableCoefficient
+import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
+import TauCeti.MeasureTheory.Function.Lp.Norm
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Matrix.Contraction.LpNorm
+public import TauCeti.Analysis.Matrix.Contraction
+public import TauCeti.Analysis.Sobolev.Wkp.Extension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The localized Calderón–Zygmund estimate on a domain

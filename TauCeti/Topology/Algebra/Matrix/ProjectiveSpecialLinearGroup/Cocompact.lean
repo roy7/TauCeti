@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.MetricSpace.ProperSpace
-public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
 
 import TauCeti.Analysis.Matrix.Normed
+public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # Escaping sequences in projective special linear groups

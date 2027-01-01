@@ -15,6 +15,7 @@ import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.Data.Nat.Triangle
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 
 /-!
 # Double partitions, V-partitions and Stanley's sieve

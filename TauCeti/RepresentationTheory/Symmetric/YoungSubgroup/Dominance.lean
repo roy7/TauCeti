@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
-public import TauCeti.GroupTheory.Perm.Parabolic.Intersection
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.GroupTheory.Perm.Parabolic.Intersection
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dominance and simple-generator collisions

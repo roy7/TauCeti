@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
 public import TauCeti.AlgebraicTopology.Cohomology.Local.Orientation
-public import TauCeti.Analysis.Convex.Topology
+import TauCeti.Analysis.Convex.Topology
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
 
 /-!
 # Cohomology with compact supports of a real normed space

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
 
 /-!
 # Frobenius reciprocity for Scharlau transfer

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.SiegelDomain.Heisenberg
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Siegel
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Heisenberg subgroup of the projective unitary group

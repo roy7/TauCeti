@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Enriques.Incidence
 import TauCeti.Data.Int.Cast.Pi
 import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Representative
 import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The square of a two-section in the first ten-curve lattice

@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Module.PUnit
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Topology.Algebra.GroupAction.Geometric
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # A geometric action on two points at distance zero

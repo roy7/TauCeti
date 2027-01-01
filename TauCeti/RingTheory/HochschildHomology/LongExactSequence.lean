@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.RingTheory.HochschildHomology.Functoriality
-public import TauCeti.LinearAlgebra.PiTensorProduct.Flat
+import TauCeti.LinearAlgebra.PiTensorProduct.Flat
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The long exact sequence of Hochschild homology in the coefficients

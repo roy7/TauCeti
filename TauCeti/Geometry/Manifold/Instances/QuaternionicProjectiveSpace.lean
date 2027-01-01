@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Charts
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
+import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
 
 /-!
 # The standard smooth manifold structure on quaternionic projective space

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Basic
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.RestrictScalars.Basic
 public import TauCeti.Algebra.Category.HopfModuleCat.RestrictScalars.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Restriction of scalars for finite-dimensional modules is monoidal

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Markoff.PennerWeight
+import TauCeti.NumberTheory.Markoff.PennerWeight
 public import TauCeti.NumberTheory.Markoff.VietaGroup
 public import Mathlib.Data.ZMod.Basic
 
@@ -15,6 +15,7 @@ import Mathlib.Data.ZMod.ValMinAbs
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # Chen's divisibility theorem for Markoff graphs

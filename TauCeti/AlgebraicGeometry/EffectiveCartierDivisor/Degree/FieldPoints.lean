@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Curve
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Curve
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Functor.FieldPoints
 
 /-!

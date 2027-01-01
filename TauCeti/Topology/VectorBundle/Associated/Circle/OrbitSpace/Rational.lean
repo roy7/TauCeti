@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Topology.Algebra.GroupAction.TorsionOnStabilizers
 public import TauCeti.Topology.VectorBundle.Associated.Circle.OrbitSpace.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The rational first Chern class of a character over an orbit space

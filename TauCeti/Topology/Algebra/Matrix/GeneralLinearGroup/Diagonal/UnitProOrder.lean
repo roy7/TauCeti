@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal
 import Mathlib.Topology.LocalAtTarget
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Invertible pro-order of diagonal tuples in a profinite subgroup of `GL`

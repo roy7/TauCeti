@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Density.Orientation
+import TauCeti.LinearAlgebra.Density.Orientation
 public import TauCeti.Geometry.Manifold.DifferentialForm.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Basic
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.LinearAlgebra.Density.Basic
 
 /-!
 # Rough densities on manifolds and the density of an oriented top form

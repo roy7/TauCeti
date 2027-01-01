@@ -5,8 +5,10 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomWalk.Endpoints
+import TauCeti.Probability.RandomWalk.Endpoints
 import TauCeti.MeasureTheory.Constructions.Cylinder.Events
+public import TauCeti.Probability.RandomWalk.Simple
+public import TauCeti.Probability.IndependentSeries.PartialSum
 
 /-!
 # The reflection principle for the simple random walk

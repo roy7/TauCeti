@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsAlgebraHom
 public import TauCeti.RepresentationTheory.OfGL
-public import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Semisimple
 import Mathlib.RingTheory.Jacobson.Semiprimary
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Semisimple.Semiprime
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Semisimple representations through the semiprimeness of their span

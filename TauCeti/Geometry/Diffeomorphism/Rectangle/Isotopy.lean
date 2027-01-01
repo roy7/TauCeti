@@ -19,6 +19,7 @@ import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Family
 import TauCeti.Geometry.Diffeomorphism.Rectangle.RightEdge
 import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.Topology.Connected.Prod
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Diffeomorphisms of the plane supported in a rectangle are isotopic to the identity

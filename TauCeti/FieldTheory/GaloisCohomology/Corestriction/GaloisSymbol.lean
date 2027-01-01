@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
-public import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Functoriality
-public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Functoriality
+import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegrees
-public import TauCeti.RingTheory.MilnorK.Transfer.Norm
+import TauCeti.RingTheory.MilnorK.Transfer.Norm
 import TauCeti.Algebra.Polynomial.Splits
 import TauCeti.FieldTheory.MilnorK.SymbolGenerators
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.ProjectionFormula
 import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+public import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Kummer.TensorPower
+public import TauCeti.RingTheory.MilnorK.Transfer
 
 /-!
 # Corestriction of the Galois symbol

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Closure
+import TauCeti.Analysis.CompletelyMonotone.Closure
 public import Mathlib.Analysis.Calculus.Deriv.Shift
+public import TauCeti.Analysis.CompletelyMonotone.Basic
 
 /-!
 # Complete monotonicity is closed under nonnegative affine reparametrization

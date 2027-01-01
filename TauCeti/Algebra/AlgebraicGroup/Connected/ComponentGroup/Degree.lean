@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Galois
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Components
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Components
 import TauCeti.Algebra.Algebra.Subalgebra.Basic
 import TauCeti.Algebra.AlgebraicGroup.Connected.Descent
 import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Points
 import TauCeti.RingTheory.TensorProduct.LiftEquiv
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree of the component group

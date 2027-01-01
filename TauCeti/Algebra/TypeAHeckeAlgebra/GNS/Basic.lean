@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Eigenprojection
-public import TauCeti.Analysis.StarAlgebra.GNS.Bounded
+import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Eigenprojection
+import TauCeti.Analysis.StarAlgebra.GNS.Bounded
 import TauCeti.Algebra.Order.Star.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.UnitaryStar
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
+public import TauCeti.Analysis.StarAlgebra.GNS.Basic
 
 /-!
 # Bounded GNS representations of the infinite Hecke algebra

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.FiveLemma
-public import TauCeti.Algebra.DirectSum.Exact
-public import TauCeti.Algebra.DirectSum.Prod
+import TauCeti.Algebra.DirectSum.Exact
+import TauCeti.Algebra.DirectSum.Prod
 public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Restriction
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Cup
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Module
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Cup
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Module
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Mayer–Vietoris gluing step for the Leray–Hirsch map

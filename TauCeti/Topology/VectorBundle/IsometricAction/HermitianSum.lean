@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.IsometricAction.Prod
+import TauCeti.Topology.VectorBundle.IsometricAction.Prod
 public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
+public import TauCeti.Topology.VectorBundle.IsometricAction
 
 /-!
 # Isometric actions on orthogonal direct sums

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.Periodic
-public import TauCeti.LowDimTopology.Heegaard.Reverse.Alpha
+import TauCeti.LowDimTopology.Heegaard.Reverse.Alpha
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Reversing the orientations of some `α`-curves of a bordered diagram

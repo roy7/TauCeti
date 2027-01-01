@@ -7,10 +7,12 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.CompleteReducibility
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Reynolds
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Reynolds
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Filtration
 import TauCeti.Algebra.AlgebraicGroup.Hopf.LeftTranslation
 import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The image of a linearly reductive group is completely reducible

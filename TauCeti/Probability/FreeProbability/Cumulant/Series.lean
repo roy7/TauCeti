@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.PowerSeries
-public import TauCeti.Probability.FreeProbability.Cumulant.Free
-public import TauCeti.RingTheory.PowerSeries.Subst.Inv
+import TauCeti.Combinatorics.NoncrossingPartition.PowerSeries
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.RingTheory.PowerSeries.Subst.Inv
 import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
+import TauCeti.Probability.FreeProbability.Cumulant.Product
+public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+public import TauCeti.Probability.FreeProbability.Variables
+public import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-!
 # The moment series and the free cumulant series of one variable

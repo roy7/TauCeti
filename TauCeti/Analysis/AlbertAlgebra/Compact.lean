@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 public import TauCeti.Algebra.AlbertAlgebra.Compact
-public import TauCeti.Analysis.CayleyDickson.Quaternion
+import TauCeti.Analysis.CayleyDickson.Quaternion
+public import TauCeti.Analysis.CayleyDickson.Basic
+public import Mathlib.Analysis.Quaternion
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The Euclidean structure of the compact Albert algebra

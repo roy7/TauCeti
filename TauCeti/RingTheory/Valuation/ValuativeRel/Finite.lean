@@ -8,6 +8,11 @@ module
 public import Mathlib.RingTheory.Valuation.ValuativeRel.Trivial
 import Mathlib.FieldTheory.Finite.Valuation
 import TauCeti.RingTheory.Valuation.ValuativeRel.Comap
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Valuative relations on finite fields

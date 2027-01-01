@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.FieldTheory.Minpoly.PowDvd
+import TauCeti.FieldTheory.Minpoly.PowDvd
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.LinearAlgebra.Eigenspace.Zero
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Eigenvalues of matrices over a subring

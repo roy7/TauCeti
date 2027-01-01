@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.SchubertBound
 
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for the bounded pieces of the functor of Witt vector lattices

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
+import TauCeti.GroupTheory.Perm.OrbitCount.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Word
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
 
 /-!
 # Markov moves and Markov equivalence of braids

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
+public import Mathlib.NumberTheory.NumberField.AdeleRing
 
 /-!
 # Local compactness of adeles

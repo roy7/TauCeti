@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RootPairing
 public import TauCeti.Algebra.Lie.IndefiniteUnitary.Cartan
 public import TauCeti.Algebra.Lie.IndefiniteUnitary.RankOne
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The restricted root system of `𝔰𝔲(1, n)` has type `BC₁`

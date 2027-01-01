@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
+import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.ModularForms.Newforms.Conjugate
 import TauCeti.NumberTheory.ModularForms.QExpansion.Scalar
+public import TauCeti.NumberTheory.ModularForms.LevelOne.Hecke
+public import TauCeti.NumberTheory.ArithmeticFunction.HeckeEigensequence
+import TauCeti.NumberTheory.Divisors
 
 /-!
 # Prime Hecke equations and unitary coefficients at level one

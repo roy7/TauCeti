@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Schauder
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Backward
+import TauCeti.Analysis.PDE.Parabolic.Holder.Schauder
+import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Backward
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Basic
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A priori estimates in spatially weighted parabolic Hölder classes

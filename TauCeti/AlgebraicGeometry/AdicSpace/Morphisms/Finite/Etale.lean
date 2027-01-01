@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Finite.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyTate
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.FiniteAlgebra
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyTate
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.FiniteAlgebra
 import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Finite.QuasiFinite
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
 import TauCeti.RingTheory.Huber.ModuleTopology.FiniteEtale
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
 
 /-!
 # Finite étale morphisms of adic spaces

@@ -11,6 +11,7 @@ public import TauCeti.Algebra.HopfAlgebra.Milnor.GradedDual
 import TauCeti.Data.Finsupp.DivMod
 import TauCeti.Data.Nat.Choose.Lucas
 import TauCeti.LinearAlgebra.Basis.OfSMulTower
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Freeness of the graded dual of the Milnor Hopf algebra over its finite chain

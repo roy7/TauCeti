@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Choose.Sum
-public import TauCeti.Algebra.Ring.Commutator
+import TauCeti.Algebra.Ring.Commutator
+public import Mathlib.Algebra.Algebra.Defs
 
 /-!
 # Moving powers across powers under an additive shift

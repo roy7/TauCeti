@@ -9,9 +9,14 @@ public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.Ind
 public import Mathlib.CategoryTheory.Sites.CoversTop.Over
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.GeneratingSections
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
 import Mathlib.CategoryTheory.Limits.Constructions.Filtered
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
+public import Mathlib.Algebra.Category.Grp.FilteredColimits
 
 /-!
 # Locally free sheaves of modules

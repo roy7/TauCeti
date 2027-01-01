@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.Unramified.Basic
 import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
 import TauCeti.RingTheory.Kaehler.Section
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Detecting formal unramifiedness at the identity

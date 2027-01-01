@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Comparison
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Comparison
 public import TauCeti.Topology.Homotopy.GenLoop.Loop
 import TauCeti.Algebra.Group.ZMultiples
 import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 
 /-!
 # Hurewicz generators of loop spaces in every positive degree

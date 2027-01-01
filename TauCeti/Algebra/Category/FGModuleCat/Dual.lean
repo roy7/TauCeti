@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 
 /-!
 # Duality for finitely generated projective modules

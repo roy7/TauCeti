@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.SierpinskiGasket.Harmonic
 public import TauCeti.Analysis.SierpinskiGasket.OscillationDecay
-public import TauCeti.Analysis.SierpinskiGasket.Renormalisation
+import TauCeti.Analysis.SierpinskiGasket.Renormalisation
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Set.UnionLift
@@ -15,6 +15,8 @@ import TauCeti.Analysis.SierpinskiGasket.Holder
 import TauCeti.Analysis.SierpinskiGasket.LevelForm
 import TauCeti.Analysis.SierpinskiGasket.PiecewiseHarmonic
 import TauCeti.Topology.UniformSpace.Extension
+public import TauCeti.Analysis.SierpinskiGasket.Energy.Basic
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
 
 /-!
 # The harmonic Dirichlet problem on the Sierpiński gasket

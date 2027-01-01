@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Basic
+public import Mathlib.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # Descending central sections along a covering sieve

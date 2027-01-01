@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Order.Positive.Field
 public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.Analysis.Complex.SiegelDomain.Heisenberg
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The parabolic group of the Siegel domain

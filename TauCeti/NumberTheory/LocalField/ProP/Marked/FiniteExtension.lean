@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Map
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.MaximalProPExtension
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Marked local presentations along finite extensions

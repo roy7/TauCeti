@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Length
-public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.RingTheory.HopkinsLevitzki
@@ -15,6 +15,7 @@ import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.Algebra.Module.Injective.PrincipalIdealRing
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Finitely generated modules over a principal Artinian local ring

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
-public import TauCeti.Geometry.Manifold.Measure.AE
+import TauCeti.Geometry.Manifold.Measure.AE
 public import TauCeti.Geometry.Manifold.Measure.MemLpLoc
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.ChangeOfVariables
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.ExtChartAt.ExtendCoordChange
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.Measure.Atlas
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # First-order local Sobolev functions on a manifold

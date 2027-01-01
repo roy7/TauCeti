@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.GraphIntersection
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.GraphIntersection
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import TauCeti.Geometry.Symplectic.Complex.Line
 public import TauCeti.Geometry.Symplectic.Prod.Basic
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.Calculus.FDeriv.Perturbation
 import TauCeti.Analysis.Normed.Ring.ProdSubProd
 import TauCeti.Geometry.Symplectic.Complex.HolomorphicGraph
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Splitting a tangency into transverse intersections

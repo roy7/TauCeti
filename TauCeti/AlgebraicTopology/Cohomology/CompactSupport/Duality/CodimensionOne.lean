@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
+import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Codimension-one homology of a closed oriented manifold

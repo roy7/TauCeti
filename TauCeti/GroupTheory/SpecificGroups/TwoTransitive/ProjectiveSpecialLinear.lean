@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Projectivization.Action
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.LinearAlgebra.Projectivization.Action
 import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
 
 /-!
 # Multiple transitivity of `PSL(d, K)` on projective space

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MatrixPolynomialAlgebra
-public import TauCeti.GroupTheory.GroupAction.Orbit.Units
-public import TauCeti.FieldTheory.RatFunc.RescaleEval
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.GroupTheory.GroupAction.Orbit.Units
+import TauCeti.FieldTheory.RatFunc.RescaleEval
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+public import TauCeti.FieldTheory.RatFunc.Specialization
+public import TauCeti.FieldTheory.RatFunc.Mobius
+import TauCeti.FieldTheory.RatFunc.NumDenom
 
 /-!
 # Regularity and singular support of rational matrices

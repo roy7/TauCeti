@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.HigherPole.Smoothed.Boundary
-public import TauCeti.NumberTheory.LSeries.HigherPole.WeightedLaplace
+import TauCeti.NumberTheory.LSeries.HigherPole.Smoothed.Boundary
+import TauCeti.NumberTheory.LSeries.HigherPole.WeightedLaplace
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
+public import TauCeti.NumberTheory.LSeries.HigherPole.DelangeWeight
+public import TauCeti.NumberTheory.LSeries.HigherPole.Regularized
+public import TauCeti.NumberTheory.LSeries.HigherPole.SquaredSinc
+public import TauCeti.Analysis.LaplaceTransform.Basic
 
 /-!
 # Integrability in Delange's smoothing argument

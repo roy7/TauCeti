@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
-public import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Basic
+import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Basic
+public import TauCeti.FieldTheory.IntermediateField.ScalarTower
+public import Mathlib.FieldTheory.Normal.Defs
 
 /-!
 # Weighted isomorphism-class sums over a normal intermediate field

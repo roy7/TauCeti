@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Loop
-public import TauCeti.Analysis.Green.IndexOne
+import TauCeti.Analysis.Green.Comparison.Loop
+import TauCeti.Analysis.Green.IndexOne
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Agreement of manifold boundary integration with index-one Green and flux

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.Subtorus
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Star
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Star
+public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
 
 /-!
 # The reflex norm factors through the subtorus `x ι_E(x) ∈ 𝔾_m`

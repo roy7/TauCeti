@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.Component
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Component transport across an arc first Reidemeister move

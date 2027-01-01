@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.Hom.Kernel
 public import TauCeti.RingTheory.FormalGroup.Module.Height.Basic
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 import TauCeti.RingTheory.PowerSeries.Dvd
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # The coordinate rings of torsion of a formal module

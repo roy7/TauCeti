@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Profinite
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
-public import TauCeti.NumberTheory.Cyclotomic.Surjectivity
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
+import TauCeti.NumberTheory.Cyclotomic.Surjectivity
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
@@ -16,6 +16,7 @@ import TauCeti.GroupTheory.Index.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
 import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Surjectivity of rational cyclotomic characters

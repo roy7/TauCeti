@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.GradientFlow
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Gradient
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Gradient
 import TauCeti.Geometry.Manifold.Flow.Diffeomorph
 import TauCeti.Geometry.Manifold.IntegralCurve.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Stable sets of negative gradient flows under isometries and products

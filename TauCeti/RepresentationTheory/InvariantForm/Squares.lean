@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Squares
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Dual
 public import TauCeti.RepresentationTheory.ExteriorPower
 public import TauCeti.RepresentationTheory.InvariantForm
 public import TauCeti.RepresentationTheory.SymmetricPower
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariant forms and the invariants of the two squares

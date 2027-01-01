@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
-public import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
 public import Mathlib.MeasureTheory.Measure.WithDensity
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
-public import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 
 /-!

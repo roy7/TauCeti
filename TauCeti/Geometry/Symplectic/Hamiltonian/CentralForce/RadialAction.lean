@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Quadratic
+import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Quadratic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Basic.Sign.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Radial actions of the Kepler problem and the isotropic oscillator

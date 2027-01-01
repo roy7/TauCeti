@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Localizing
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Stratification by support

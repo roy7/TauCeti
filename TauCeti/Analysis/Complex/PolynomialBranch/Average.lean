@@ -11,6 +11,10 @@ import Mathlib.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Asymptotics.LeadingMonomial
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Complex.PolynomialBranch.Correction
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.RingTheory.RootsOfUnity.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Averages of a family of branches over its orders of contact

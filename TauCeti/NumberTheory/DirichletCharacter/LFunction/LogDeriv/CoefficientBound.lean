@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Meromorphic.Divisor
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Taylor
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Reciprocal
 import TauCeti.Analysis.Calculus.LogDeriv
 import TauCeti.Analysis.Complex.Taylor.LogDeriv
 import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.PoleClearedGrowth
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # Taylor coefficient bounds for Dirichlet logarithmic derivatives

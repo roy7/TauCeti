@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Conj
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
 import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 
 /-!
 # Noncentral subgroups of `SL₂(F)` normalized by an arithmetic subgroup

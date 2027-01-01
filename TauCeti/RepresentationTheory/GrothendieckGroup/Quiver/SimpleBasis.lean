@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
 public import TauCeti.RepresentationTheory.Quiver.Representation.VertexSimpleModule
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The vertex simples as a simple family of a path algebra

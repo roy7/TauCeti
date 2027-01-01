@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
-public import TauCeti.Geometry.Symplectic.Lagrangian.Opens
-public import TauCeti.Geometry.Symplectic.Lagrangian.Prod
-public import TauCeti.Geometry.Symplectic.Lagrangian.Rescale
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Symplectic.Lagrangian.Opens
+import TauCeti.Geometry.Symplectic.Lagrangian.Prod
+import TauCeti.Geometry.Symplectic.Lagrangian.Rescale
+public import TauCeti.Geometry.Symplectic.Manifold.Opens
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Lagrangian embeddings

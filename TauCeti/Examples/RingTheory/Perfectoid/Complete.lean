@@ -8,6 +8,7 @@ module
 import TauCeti.RingTheory.Perfectoid.Complete
 import TauCeti.RingTheory.Perfectoid.IsAlgClosed
 import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for `p`-adic completeness of perfectoid power-bounded rings

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
 public import TauCeti.RingTheory.Isocrystal.DecentBasis
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 import TauCeti.LinearAlgebra.Basis.Span.Extend
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 
 /-!
 # Newton slopes of a decent point

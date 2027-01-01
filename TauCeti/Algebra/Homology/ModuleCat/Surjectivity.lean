@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
+import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
 import TauCeti.RingTheory.LocalProperties.Fiber.Surjectivity
+public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
 
 /-!
 # The homology base change locus for complexes of modules

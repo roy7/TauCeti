@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Tree.ReducedTree
 public import TauCeti.Probability.GaltonWatson.ReducedLaw
-public import TauCeti.Probability.GaltonWatson.Thinning
+import TauCeti.Probability.GaltonWatson.Thinning
 public import TauCeti.Probability.GaltonWatson.Tree
 public import Mathlib.Probability.ConditionalProbability
 import TauCeti.Combinatorics.Tree.Plane.LocalTopology

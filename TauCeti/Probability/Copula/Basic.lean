@@ -10,6 +10,8 @@ public import TauCeti.Probability.Quantile
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Distributions.Uniform.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # Copulas and the Fréchet-Hoeffding bounds

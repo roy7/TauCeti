@@ -8,7 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Lattice.Law
 public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Triplet
 public import TauCeti.Probability.Distributions.Stable.PDF
-public import TauCeti.Probability.Distributions.Stable.Tails
+import TauCeti.Probability.Distributions.Stable.Tails
 public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 import TauCeti.Probability.Distributions.Stable.TailAttraction
 import TauCeti.Probability.LocalLimit.Stable.Lattice

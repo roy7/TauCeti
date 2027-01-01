@@ -7,10 +7,13 @@ module
 
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
 public import TauCeti.Topology.Category.TopCat.Fiber
-public import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Topology.Category.TopCat.Pushout
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
 import TauCeti.CategoryTheory.Limits.Types.Pushouts
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Patching
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Clutching data for vector bundles over a pushout

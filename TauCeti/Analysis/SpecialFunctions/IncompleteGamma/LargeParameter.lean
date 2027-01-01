@@ -7,10 +7,19 @@ module
 
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
-public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.OfReal
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.OfReal
 import TauCeti.Analysis.Complex.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Remainder
 import TauCeti.Analysis.SpecialFunctions.Pochhammer
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Lower
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Complex.Sector.Bounds
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Analysis.Complex.SlitPlane
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The lower incomplete Gamma function for a large parameter

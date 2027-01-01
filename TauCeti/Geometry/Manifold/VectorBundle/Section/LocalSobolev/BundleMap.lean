@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity.BundleMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth bundle maps preserve local `H^{s,p}` regularity

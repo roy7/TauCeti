@@ -5,8 +5,13 @@ Authors: Codex, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.PointwiseQuotient
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.PointwiseQuotient
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Kernel
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dynamic Levi as an fppf quotient

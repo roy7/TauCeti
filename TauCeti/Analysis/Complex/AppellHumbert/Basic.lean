@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Calculus.FDeriv.Defs
-public import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Analysis.Calculus.Bilinear
 public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.Topology.Instances.RealVectorSpace
@@ -18,7 +18,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Topology.Algebra.InfiniteSum.Ring
 import TauCeti.Topology.Algebra.Module.BilinearForm
-import TauCeti.GroupTheory.QuotientGroup.LiftPeriodic
+public import TauCeti.GroupTheory.QuotientGroup.LiftPeriodic
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Integral
 
 /-!

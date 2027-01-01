@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OrthogonalPolynomials.SpectralQuadrature
+import TauCeti.Analysis.OrthogonalPolynomials.SpectralQuadrature
 public import TauCeti.Analysis.SpecialFunctions.Legendre.Measure
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Analysis.OrthogonalPolynomials.Eigenvalues
+public import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # The two-point Gauss–Legendre rule

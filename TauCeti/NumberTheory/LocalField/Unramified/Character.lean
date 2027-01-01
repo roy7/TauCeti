@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Uniformizer
-public import TauCeti.NumberTheory.LocalField.Units.CompactElements
+import TauCeti.NumberTheory.LocalField.Units.CompactElements
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 import TauCeti.NumberTheory.LocalField.DiscreteValuation
 import TauCeti.NumberTheory.LocalField.Henselian
+public import TauCeti.Topology.Algebra.Group.CompactElements
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unramified characters of a local field

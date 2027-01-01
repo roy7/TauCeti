@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Decomposition
 import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Regression examples: `-1` is not a norm from `ℚ₂(i)`

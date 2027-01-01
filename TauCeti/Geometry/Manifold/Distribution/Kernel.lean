@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution
-public import TauCeti.Geometry.Manifold.VectorField.Related
+import TauCeti.Geometry.Manifold.VectorField.Related
 
 /-!
 # Involutivity of differential kernels

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.VectorMeasure.Variation.Basic
-public import TauCeti.MeasureTheory.Measure.Regular
-public import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
 
 /-!
 # Finiteness and regularity of the variation of sums, scalar multiples and densities

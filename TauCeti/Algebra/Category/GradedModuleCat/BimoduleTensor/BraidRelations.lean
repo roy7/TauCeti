@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Monoidal
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
 
 /-!
 # A transfer principle for the Khovanov-Seidel braid relations

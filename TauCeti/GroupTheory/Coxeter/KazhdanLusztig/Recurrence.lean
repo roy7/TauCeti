@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Basis.Polynomial
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Basis.Polynomial
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.QPolynomial
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Basis.Basic
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The descent recurrence of Kazhdan–Lusztig polynomials

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange
-public import TauCeti.LinearAlgebra.Determinant.SMul.ProdRing
+import TauCeti.LinearAlgebra.Determinant.SMul.ProdRing
+public import TauCeti.LinearAlgebra.Basis.ProdRing
 
 /-!
 # The determinant of a scalar action after base change, over a product of rings

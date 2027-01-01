@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Integrability
-public import TauCeti.Algebra.Lie.Sl2.WeightString
+import TauCeti.Algebra.Lie.HighestWeight.Integrability
+import TauCeti.Algebra.Lie.Sl2.WeightString
 public import TauCeti.Algebra.Lie.Submodule.LocallyFinite
 import Mathlib.RingTheory.Finiteness.Nilpotent
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
 
 /-!
 # An irreducible highest weight module of dominant integral weight is integrable

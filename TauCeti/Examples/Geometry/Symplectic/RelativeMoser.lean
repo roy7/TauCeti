@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.Relative.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.Plane
-public import TauCeti.Geometry.Symplectic.Manifold.Plane
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Symplectic.Manifold.Plane
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Determinant.Prod
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
 
 /-!
 # Examples: relative Poincaré and relative Moser along the `x`-axis

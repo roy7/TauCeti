@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Selmer.Basic
 public import TauCeti.AlgebraicGeometry.GoodReduction.AbelianVariety
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Unramified.Inflation
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Etale
@@ -19,6 +19,8 @@ import TauCeti.AlgebraicGeometry.GoodReduction.Inertia
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Unramified.Finiteness
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finiteness of the Selmer group of an isogeny

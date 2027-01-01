@@ -6,10 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
-public import TauCeti.Probability.Moments.ConvolutionPower
-public import TauCeti.Probability.Moments.Mixture
+import TauCeti.Probability.Moments.ConvolutionPower
+import TauCeti.Probability.Moments.Mixture
 public import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.Probability.HasLaw
+import TauCeti.MeasureTheory.Integral.Bind
 
 /-!
 # Absolute moments, means and covariances of compound Poisson laws

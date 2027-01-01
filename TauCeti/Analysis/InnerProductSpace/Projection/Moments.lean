@@ -9,6 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.LinearAlgebra.Projection
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import TauCeti.Analysis.InnerProductSpace.WeakSolution
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Projections preserving prescribed moments

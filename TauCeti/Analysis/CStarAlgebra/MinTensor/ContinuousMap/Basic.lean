@@ -14,6 +14,8 @@ import TauCeti.Algebra.Group.Hom.Defs
 import TauCeti.Algebra.Order.Archimedean.Basic
 import TauCeti.Analysis.CStarAlgebra.MaxTensor.Comparison
 import TauCeti.Analysis.CStarAlgebra.MinTensor.Least
+public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `C(X) ⊙ B` has a unique C*-norm

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Pi
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Pointwise comparison of randomized sums

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Associated.Principal
-public import TauCeti.Topology.FiberBundle.Associated.Pullback
-public import TauCeti.Topology.FiberBundle.Principal.Equivariant
+import TauCeti.Topology.FiberBundle.Associated.Principal
+import TauCeti.Topology.FiberBundle.Associated.Pullback
+import TauCeti.Topology.FiberBundle.Principal.Equivariant
+public import TauCeti.Topology.FiberBundle.Principal.Equiv
+public import TauCeti.Topology.FiberBundle.Associated.Basic
 
 /-!
 # Extension of the structure group of a principal bundle

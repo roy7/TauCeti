@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
-public import TauCeti.Algebra.Coalgebra.Comodule.Hochschild.Cofree
-public import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
+import TauCeti.Algebra.Coalgebra.Comodule.Hochschild.Cofree
+import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
 import Mathlib.Algebra.Group.Ext
 
 /-!

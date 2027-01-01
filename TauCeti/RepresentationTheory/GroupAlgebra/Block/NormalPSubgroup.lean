@@ -14,6 +14,9 @@ import TauCeti.Algebra.MonoidAlgebra.LocalRing
 import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.NormalPSubgroup
 import TauCeti.RingTheory.Idempotents.Jacobson
 import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Groups with a single block

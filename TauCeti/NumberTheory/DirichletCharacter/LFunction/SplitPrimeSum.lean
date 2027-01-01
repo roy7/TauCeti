@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Chebyshev.WeightedPrimeMellin
-public import TauCeti.NumberTheory.DirichletCharacter.Bounds
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
-public import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
+import TauCeti.NumberTheory.DirichletCharacter.Bounds
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
+import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Split primes and the Landau combination `-ζ′/ζ - L′/L`

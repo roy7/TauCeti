@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Category.QSystem
-public import TauCeti.CategoryTheory.Dagger.Frobenius.Connected
+import TauCeti.CategoryTheory.Dagger.Frobenius.Connected
 import TauCeti.Analysis.CStarAlgebra.Category.Order
 
 /-!

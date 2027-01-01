@@ -9,18 +9,20 @@ public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Analysis.Normed.Ring.Basic
 public import Mathlib.RingTheory.MvPowerSeries.Rename
 public import Mathlib.RingTheory.MvPowerSeries.Substitution
-public import TauCeti.Analysis.Normed.Ring.UnitBall
+import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 public import TauCeti.Order.Filter.TendstoCofinite
-public import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.Analysis.Normed.Ring.Basic
-import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Data.Nat.Choose.Multinomial
 import TauCeti.Data.Finsupp.MapDomain
 import TauCeti.Data.Finsupp.Prod
 import TauCeti.Data.Finsupp.Single
 import TauCeti.RingTheory.MvPowerSeries.Rename
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPowerSeries.Rescale
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.RingTheory.MvPowerSeries.Derivative
 
 /-!
 # Substituting a linear combination of copies of the variables

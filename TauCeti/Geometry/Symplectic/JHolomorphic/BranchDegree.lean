@@ -14,6 +14,7 @@ import TauCeti.Topology.Covering.Proper
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Connected
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coincident branches of a closed pseudoholomorphic curve

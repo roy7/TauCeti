@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Sequence.FirstBreak
-public import TauCeti.NumberTheory.NewtonPolygon.ActiveFace
-public import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
+import TauCeti.NumberTheory.NewtonPolygon.ActiveFace
+import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The first break of a Newton polygon

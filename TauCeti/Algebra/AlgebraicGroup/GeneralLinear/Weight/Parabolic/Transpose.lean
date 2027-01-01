@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Transpose
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Character
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.LeftRegular
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # Transposition exchanges opposite weight parabolics of `GLₙ`

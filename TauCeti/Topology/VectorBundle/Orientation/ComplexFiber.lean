@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Complex.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.Determinant
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Oriented frames of an oriented bundle with fibre `ℂ`

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Naturality
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Naturality
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Iterate.Basic
+import TauCeti.Topology.Instances.AddCircle.Loops
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # Integral classes of closed suspension orbits and their tori

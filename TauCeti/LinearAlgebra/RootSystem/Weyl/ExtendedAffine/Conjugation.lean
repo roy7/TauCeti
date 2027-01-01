@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Automorphism
 public import TauCeti.LinearAlgebra.RootSystem.Neg
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Alcove
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!
 # Based automorphisms acting on `Ω` by conjugation

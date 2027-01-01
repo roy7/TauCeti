@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicInt
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.RankOne
+import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicInt
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.RankOne
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Continuous automorphisms of the `p`-adic integers

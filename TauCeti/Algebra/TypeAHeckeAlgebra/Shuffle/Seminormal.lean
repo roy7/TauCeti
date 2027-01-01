@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Regular.Projector
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
 
 /-!
 # Shuffles of simple modules inside the regular shuffle carrier

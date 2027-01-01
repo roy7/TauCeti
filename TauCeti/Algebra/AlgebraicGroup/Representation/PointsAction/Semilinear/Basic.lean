@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Algebra.TensorProduct.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.BaseChange
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Submodule
 import TauCeti.Algebra.TensorProduct.Galois
 import TauCeti.RingTheory.Flat.IsBaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # The semilinear action of a point

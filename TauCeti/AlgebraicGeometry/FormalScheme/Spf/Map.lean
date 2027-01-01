@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.IdealIndependence
+import TauCeti.AlgebraicGeometry.StructureSheaf
+import TauCeti.RingTheory.AdicCompletion.Limit
 
 /-!
 # The structure-sheaf map of a continuous homomorphism of adic rings

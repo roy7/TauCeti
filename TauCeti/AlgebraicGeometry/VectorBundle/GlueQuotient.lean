@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 import TauCeti.AlgebraicGeometry.VectorBundle.Reduced
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Glueing locally free quotients on reduced schemes

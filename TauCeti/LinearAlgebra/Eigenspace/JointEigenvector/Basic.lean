@@ -5,7 +5,7 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Invariant
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Invariant
 import TauCeti.SetTheory.Cardinal.Finite
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import Mathlib.LinearAlgebra.Eigenspace.Pi

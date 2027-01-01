@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.Character.Isotypic.Basic
-public import TauCeti.RepresentationTheory.Compact.LocallyConvex.GFiniteDensity
+import TauCeti.RepresentationTheory.Compact.LocallyConvex.GFiniteDensity
 public import TauCeti.RepresentationTheory.Compact.LocallyConvex.Integrated.Basic
 public import TauCeti.RepresentationTheory.Compact.PeterWeyl
 import TauCeti.Algebra.DirectSum.Internal
@@ -14,6 +14,9 @@ import TauCeti.RepresentationTheory.Compact.Character.Isotypic.Skeleton
 import TauCeti.RepresentationTheory.Compact.LocallyConvex.Integrated.Banach
 import TauCeti.RepresentationTheory.Continuous.GFinite.Model
 import TauCeti.RepresentationTheory.Continuous.Intertwining
+public import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
+public import TauCeti.RepresentationTheory.GFinite
+import TauCeti.RepresentationTheory.AsModule
 
 /-!
 # Isotypic projectors on locally convex representations of compact groups

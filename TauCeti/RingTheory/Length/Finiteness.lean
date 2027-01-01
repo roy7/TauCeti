@@ -7,6 +7,10 @@ module
 
 public import Mathlib.RingTheory.Length
 import TauCeti.LinearAlgebra.Quotient.Prod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Infinite quotient length from a submodule that is not finitely generated

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
 public import Mathlib.NumberTheory.ModularForms.QExpansion
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Algebra.Module.ZLattice.Summable
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import TauCeti.Algebra.Module.ZLattice.Integral
 
 /-!
 # Theta series at the cusp `∞`

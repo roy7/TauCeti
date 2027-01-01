@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder.Regularity
+import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
-public import TauCeti.Geometry.Symplectic.Floer.Translation.Kernel
+import TauCeti.Geometry.Symplectic.Floer.Translation.Kernel
 import TauCeti.Analysis.Calculus.PeriodicDeriv
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 
 /-!
 # The infinitesimal translation in the Sobolev kernel of the linearized Floer operator

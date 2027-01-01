@@ -9,6 +9,8 @@ public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.InvariantDifferential
 import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
 import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Gluing sections of the powers of `ω` over `Ell/R`

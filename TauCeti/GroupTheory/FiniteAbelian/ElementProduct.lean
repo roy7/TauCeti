@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import TauCeti.Algebra.BigOperators.Finset.Involution
+public import Mathlib.Algebra.Group.Submonoid.Defs
 
 /-!
 # Product of all elements of a finite commutative group

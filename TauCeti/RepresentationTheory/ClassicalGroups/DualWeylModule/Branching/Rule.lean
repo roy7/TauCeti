@@ -19,6 +19,17 @@ import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylEquiv
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Decomposition
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Rationality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.Basic.Complex.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Branching rule and intertwiner lines for Schur-matrix Weyl representations

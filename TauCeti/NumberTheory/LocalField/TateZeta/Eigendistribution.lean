@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.CharEigendistribution
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.CharEigendistribution
 public import TauCeti.NumberTheory.LocalField.TateZeta.FunctionalEquation
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
-public import TauCeti.RepresentationTheory.Smooth.CompactSupport.Dirac
+import TauCeti.RepresentationTheory.Smooth.CompactSupport.Dirac
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport.Units
 import TauCeti.RepresentationTheory.Dual
+import TauCeti.NumberTheory.LocalField.TateZeta.Nonarchimedean
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The spaces `S′(ω)` of `ω`-eigendistributions

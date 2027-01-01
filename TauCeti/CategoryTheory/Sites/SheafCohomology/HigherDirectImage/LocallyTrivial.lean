@@ -8,7 +8,10 @@ module
 public import Mathlib.CategoryTheory.Comma.Over.Pullback
 public import Mathlib.CategoryTheory.Sites.LocallyInjective
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.Detection
+import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.Detection
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
+public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 
 /-!
 # Classes equalized over `X ×_Y X` are locally trivial over `Y`

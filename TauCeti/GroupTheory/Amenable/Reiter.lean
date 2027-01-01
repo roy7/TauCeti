@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Amenable.Foelner
-public import TauCeti.GroupTheory.Amenable.LevelSet
+import TauCeti.GroupTheory.Amenable.LevelSet
 
 /-!
 # Følner sets from almost invariant finitely supported functions

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.WeakConvergence
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.KantorovichRubinstein
+import TauCeti.MeasureTheory.OptimalTransport.Cost.WeakConvergence
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.KantorovichRubinstein
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bounded-Lipschitz transport and weak convergence

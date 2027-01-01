@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.HaradaSai
+import TauCeti.Algebra.Category.FGModuleCat.HaradaSai
 public import Mathlib.RingTheory.DualNumber
-public import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
+import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
 import TauCeti.Algebra.Category.FGModuleCat.Residue.Radical
 import TauCeti.Algebra.Category.FGModuleCat.Residue.Indecomposable
 import TauCeti.Data.ZMod.LocalRing
@@ -16,6 +16,8 @@ import TauCeti.Data.ZMod.Nilpotent
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.LocalRing.Length
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 
 /-!
 # Sharpness of the Harada–Sai bound for length two

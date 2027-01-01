@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Sites.Alteration.Pullback
 
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat base change of alterations

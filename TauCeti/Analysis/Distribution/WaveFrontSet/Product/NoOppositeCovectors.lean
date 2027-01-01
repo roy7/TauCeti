@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 import TauCeti.Algebra.Module.Conic
 import TauCeti.Analysis.Normed.Module.Cone
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hörmander's condition for multiplying distributions

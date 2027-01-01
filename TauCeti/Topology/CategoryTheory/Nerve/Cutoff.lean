@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Cutoff
-public import TauCeti.CategoryTheory.ComposableArrows.FiberSum
-public import TauCeti.Topology.CategoryTheory.ComposableArrows
+import TauCeti.CategoryTheory.ComposableArrows.FiberSum
+import TauCeti.Topology.CategoryTheory.ComposableArrows
+public import TauCeti.Topology.CategoryTheory.Nerve
+public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Continuous cutoff contraction on the nerve

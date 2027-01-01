@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.ConditionalProbability
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.MeasureTheory.OptimalTransport.Coupling
+import TauCeti.MeasureTheory.OptimalTransport.Coupling
 public import TauCeti.Probability.Approximation.Poisson.ChenStein
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.MeasureTheory.Integral.Bool

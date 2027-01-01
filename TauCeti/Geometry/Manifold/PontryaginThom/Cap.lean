@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Cross.Rel
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Cross.Rel
 public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.AlgebraicTopology.Cohomology.Excision
@@ -14,6 +14,11 @@ import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.AlgebraicTopology.Singular.Homotopy.IntoSubspace
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.Kunneth.Relative
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Capping with the class pulled back by a Pontryagin–Thom collapse

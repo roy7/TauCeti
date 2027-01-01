@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.VonMisesFisher.Normalizer
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Moments
+import TauCeti.Probability.Distributions.VonMisesFisher.Normalizer
+import TauCeti.Probability.Distributions.Uniform.Sphere.Moments
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import Mathlib.Probability.Moments.MGFAnalytic
 import TauCeti.Analysis.Normed.MulAction
+public import TauCeti.Analysis.SpecialFunctions.Bessel.I
+public import TauCeti.Probability.Distributions.VonMisesFisher.Basic
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moments and covariance of the von Mises–Fisher law

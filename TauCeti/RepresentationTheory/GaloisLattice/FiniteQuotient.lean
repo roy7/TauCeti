@@ -10,6 +10,11 @@ import Mathlib.RepresentationTheory.Stabilizer
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.OpenSubgroup
 public import TauCeti.RepresentationTheory.GaloisLattice.Basic
 import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Finite quotients acting on Galois lattices

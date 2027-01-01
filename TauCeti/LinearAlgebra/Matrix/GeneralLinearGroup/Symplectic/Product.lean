@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.GroupTheory.NormalSubgroup.Perfect.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
+import TauCeti.GroupTheory.NormalSubgroup.Perfect.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Normal subgroups of products of symplectic matrix groups

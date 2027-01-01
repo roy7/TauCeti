@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Prod
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.DensityExponent.JordanSplitting
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.DensityExponent.Sum
 import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+import TauCeti.NumberTheory.IntegralLattice.Localization.Operations
 
 /-!
 # The dyadic density profile of an orthogonal sum

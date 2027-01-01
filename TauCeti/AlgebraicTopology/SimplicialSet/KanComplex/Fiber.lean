@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopySequence
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopySequence
 import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopyGroup
+public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # Homotopy groups of fibres of Kan fibrations

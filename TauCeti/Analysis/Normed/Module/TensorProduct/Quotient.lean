@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
+import TauCeti.Analysis.Normed.Operator.Completion
+import TauCeti.Analysis.Normed.Group.BallSphere
 
 /-!
 # The projective tensor product preserves metric quotient maps

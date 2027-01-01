@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
-public import TauCeti.CategoryTheory.Exact.FullSubcategory
+import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
+import TauCeti.CategoryTheory.Exact.FullSubcategory
+public import TauCeti.CategoryTheory.Exact.Stable.Functor.Basic
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 /-!
 # Frobenius full subcategories and their stable inclusions

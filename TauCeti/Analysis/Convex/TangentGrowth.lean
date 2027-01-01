@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.ContDiff.Puncture
 import TauCeti.Analysis.Calculus.PowerGrowth
 import TauCeti.Analysis.Convex.SupportFunction
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.InnerProductSpace.Continuous
 
 /-!
 # Gradient Hölder bounds from tangent growth

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Probability.HiddenMarkovModel.Forward
 public import TauCeti.Probability.HiddenMarkovModel.PathLaw
-public import TauCeti.MeasureTheory.Measure.PiWithDensity
+import TauCeti.MeasureTheory.Measure.PiWithDensity
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Order.Fin.Clamp
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 
 /-!
 # The finite-dimensional laws of a hidden Markov model

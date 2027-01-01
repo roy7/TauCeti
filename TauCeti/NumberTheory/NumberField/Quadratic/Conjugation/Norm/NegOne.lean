@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
-public import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Quadratic.Norm
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.NumberField.TotallyPositive
 
 /-!
 # Units of norm `-1` and total positivity in a quadratic field

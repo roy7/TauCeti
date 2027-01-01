@@ -12,6 +12,7 @@ public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # Smooth complex Hom bundles over a real base

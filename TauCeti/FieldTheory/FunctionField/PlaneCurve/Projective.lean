@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
-public import TauCeti.FieldTheory.FunctionField.PlaneCurve.Genus
-public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
-public import TauCeti.RingTheory.MvPolynomial.LinearSubst
+import TauCeti.FieldTheory.FunctionField.PlaneCurve.Genus
+import TauCeti.RingTheory.MvPolynomial.Dehomogenization
+import TauCeti.RingTheory.MvPolynomial.LinearSubst
 
 import TauCeti.Algebra.Polynomial.Bivariate.Basic
 import Mathlib.Algebra.MvPolynomial.Funext
@@ -23,6 +23,16 @@ import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
 import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.LinearAlgebra.Span.PowMulPow
 import TauCeti.RingTheory.MvPolynomial.CommonZero
+import TauCeti.FieldTheory.FunctionField.Different.PlaneCurve
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Conorm
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus and the canonical divisors of a smooth projective plane curve

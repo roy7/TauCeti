@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Averaging.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
+import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
+import TauCeti.Topology.Algebra.Module.Equiv.AutomorphismGroup
 
 /-!
 # Averaging classical symbols over a compact group

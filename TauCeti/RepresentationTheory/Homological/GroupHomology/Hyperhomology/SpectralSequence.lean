@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.SecondPage
+import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.SecondPage
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Basic
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Functoriality
+import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.FirstDifferential
 
 /-!
 # The first two pages of the spectral sequence of group hyperhomology

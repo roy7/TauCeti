@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.RingTheory.Huber.TateGauge.Basic
+import TauCeti.RingTheory.Huber.TateGauge.Basic
 
 /-!
 # Tate gauges on tensor products

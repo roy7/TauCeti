@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Action.Concrete
 public import Mathlib.CategoryTheory.Galois.ContAction
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.RingTheory.Etale.Finite
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.TotallySplit
 import Mathlib.FieldTheory.Galois.Infinite
 import TauCeti.Algebra.Algebra.Pi
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
@@ -18,6 +18,10 @@ import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.RingTheory.Etale.Field
+public import TauCeti.Algebra.GroupAction.AlgHom
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finite étale algebras over a field as finite continuous Galois sets

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
-public import TauCeti.RingTheory.RamificationInertia.ConjugateFactors
-public import TauCeti.NumberTheory.NumberField.PrimeIdeal
+import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.RingTheory.RamificationInertia.ConjugateFactors
+import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
 
 import TauCeti.NumberTheory.RamificationInertia.Galois
+public import Mathlib.NumberTheory.NumberField.CMField
+public import Mathlib.NumberTheory.RamificationInertia.Galois
 
 /-!
 # Contraction of primes selected by a conjugate factor

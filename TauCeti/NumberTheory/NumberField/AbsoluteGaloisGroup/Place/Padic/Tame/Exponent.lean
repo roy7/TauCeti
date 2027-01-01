@@ -15,6 +15,8 @@ import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Tame exponents of inertia at a `p`-adic place of `Ω`

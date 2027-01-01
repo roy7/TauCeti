@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Convex.Width
 public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mean width

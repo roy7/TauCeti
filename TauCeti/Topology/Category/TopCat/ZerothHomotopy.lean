@@ -8,6 +8,10 @@ module
 public import Mathlib.CategoryTheory.Filtered.Basic
 public import TauCeti.Topology.Homotopy.CompactApproximation
 import Mathlib.CategoryTheory.Limits.Types.Filtered
+import TauCeti.Topology.PathComponent
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Path components as a functor

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialCharacter.ExactSequence
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
+import TauCeti.Geometry.Manifold.DifferentialCharacter.ExactSequence
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Algebra.Homology.PrincipalIdealRing
 import TauCeti.GroupTheory.Divisible.Extension
 import TauCeti.Topology.Circle.AddCircle
+public import TauCeti.Geometry.Manifold.DifferentialCharacter.Basic
+import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The characteristic class of a differential character

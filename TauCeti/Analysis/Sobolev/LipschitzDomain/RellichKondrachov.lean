@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
-public import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Compactness
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Compactness
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Analysis.InnerProductSpace.OfLinearIsometry
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
 import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Rellich–Kondrachov on bounded Lipschitz domains

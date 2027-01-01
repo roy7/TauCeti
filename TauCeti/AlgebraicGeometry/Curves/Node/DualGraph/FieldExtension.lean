@@ -10,6 +10,14 @@ public import TauCeti.AlgebraicGeometry.Blowup.Pullback
 import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
 import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
 import TauCeti.AlgebraicGeometry.Scheme.ConstantOnClosed
+import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
+import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dual graphs under field extension

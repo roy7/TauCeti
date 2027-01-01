@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.GaltonWatson.GenerationSize
-public import TauCeti.Probability.GaltonWatson.CatalanProgeny
+import TauCeti.Probability.GaltonWatson.CatalanProgeny
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.Probability.Distributions.Binomial.ConvolutionPower
 import TauCeti.Probability.GaltonWatson.Duality
+import TauCeti.MeasureTheory.Group.Convolution.Nat
 
 /-!
 # Examples: the total progeny and the dual of explicit offspring laws

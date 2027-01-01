@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IsGaloisGroup.Defs
-public import TauCeti.Algebra.BigOperators.Pi
+import TauCeti.Algebra.BigOperators.Pi
 public import TauCeti.Algebra.Algebra.Pi
 public import TauCeti.RingTheory.HopfAlgebroid.Hom
 public import TauCeti.RingTheory.Invariant.Free

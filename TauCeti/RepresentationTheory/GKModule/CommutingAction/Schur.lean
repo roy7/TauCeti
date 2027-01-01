@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GKModule.CommutingAction
-public import TauCeti.RepresentationTheory.GKModule.Schur
+import TauCeti.RepresentationTheory.GKModule.Schur
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Basic
 
 /-!
 # Schur's lemma for a `(𝔤, K)`-module with a commuting group action

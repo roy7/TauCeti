@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pushforward
+import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The twisting sheaves of the relative `Proj` of a pulled-back graded algebra

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.AbsMax
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
-public import TauCeti.Analysis.Normed.Module.Ball.Cut
+import TauCeti.Analysis.Normed.Module.Ball.Cut
 public import TauCeti.Topology.ClusterSet
 import TauCeti.Topology.Circle.Metric
+import TauCeti.Topology.MetricSpace.Cut
 
 /-!
 # The circular crosscut of a disc at a boundary point

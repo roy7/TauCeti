@@ -7,9 +7,11 @@ module
 
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.RingTheory.Valuation.RamificationGroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Restriction
 
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.AllDegrees
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Vanishing of restrictions to conjugate subgroups

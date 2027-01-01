@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GaloisModule.Basic
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Integral Galois lattices

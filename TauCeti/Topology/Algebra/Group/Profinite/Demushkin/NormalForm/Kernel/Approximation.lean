@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedFunctional
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedFunctional
+import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Kernel.Span
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ExponentSumKernel
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Prescription
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+import TauCeti.Algebra.Group.CrossedHom.LabuteComm
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Successive approximation inside the kernel of the orientation

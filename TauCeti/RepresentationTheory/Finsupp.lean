@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.AsModule
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Direct sums of copies of a representation

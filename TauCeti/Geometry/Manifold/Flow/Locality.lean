@@ -9,6 +9,13 @@ public import TauCeti.Geometry.Manifold.Flow.Basic
 import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Topology.Connected.Clopen
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Analysis.ODE.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Flows depend only on the field near a trajectory

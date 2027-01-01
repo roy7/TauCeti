@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.RingTheory.PowerSeries.HasFPowerSeriesOnBall
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Radius
+import TauCeti.RingTheory.PowerSeries.HasFPowerSeriesOnBall
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Radius
 public import TauCeti.Topology.MetricSpace.Ultra.EBall
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Calculus.Deriv.Shift
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
 import TauCeti.RingTheory.PowerSeries.OpenDisc.Primitive
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.RingTheory.PowerSeries.Radius
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # Analytic functions on an open disc

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 public import TauCeti.FieldTheory.GaloisCohomology.KalethaGroup.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.Duality
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
 
 /-!
 # The first cohomology of Kaletha's group over the real numbers

@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Lie.Chevalley.Transport
 public import TauCeti.LinearAlgebra.RootSystem.Component.RootString
 
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Component.Basic
 
 /-!
 # Assembly of Chevalley constants from irreducible components
@@ -80,7 +82,7 @@ private noncomputable def componentTable (C : P.Component) :
 
 @[simp] private theorem componentTable_structConst (C : P.Component) (i j : C.supp) :
     (componentTable Q e he c C).structConst i j = (c C).structConst (e C i) (e C j) := by
-  simp only [componentTable, reindex_structConst_apply, Equiv.symm_symm]
+  simp only [componentTable, reindex_structConst_apply, _root_.Equiv.symm_symm]
 
 open Classical in
 private noncomputable def componentConst (i j : ι) : ℤ :=

@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.LaurentSeries
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
 public import TauCeti.RingTheory.Robba.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Power series on the open unit disc in the Robba ring

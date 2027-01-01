@@ -8,7 +8,10 @@ module
 public import Mathlib.RingTheory.Flat.EquationalCriterion
 public import Mathlib.RingTheory.Flat.Equalizer
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Projective dimension under flat and faithfully flat base change

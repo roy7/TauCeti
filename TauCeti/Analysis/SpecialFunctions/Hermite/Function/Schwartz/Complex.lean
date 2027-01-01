@@ -10,6 +10,9 @@ public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Lp
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Schwartz.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Schwartz.Seminorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hermite functions as complex Schwartz functions

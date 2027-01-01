@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.CompactifiedOpen.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Composition
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Composition on the smooth-or-nodal Weierstrass atlas

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Stable.ProjectivePresentation
+import TauCeti.CategoryTheory.Exact.Stable.ProjectivePresentation
+public import TauCeti.CategoryTheory.Exact.Stable.Basic
 
 /-!
 # Loops on a projective stable category

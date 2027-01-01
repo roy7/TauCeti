@@ -15,6 +15,8 @@ import TauCeti.Algebra.Lie.Weights.Semisimple
 import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weight spaces of Lie modules acting by self-adjoint operators

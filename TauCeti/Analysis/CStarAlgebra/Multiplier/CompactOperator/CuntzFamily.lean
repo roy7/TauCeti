@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Star.CuntzFamily
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Multiplier
+import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Multiplier
 import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.CuntzFamily
 import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
 
 /-!
 # Cuntz families in stable multiplier algebras

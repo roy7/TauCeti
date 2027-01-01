@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.Algebra.Hom.Rat
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.NumberTheory.ModularForms.Newforms.Conjugate
+import TauCeti.NumberTheory.ModularForms.Newforms.Conjugate
 public import TauCeti.NumberTheory.ModularForms.Newforms.Embedding.Realization
-public import TauCeti.NumberTheory.ModularForms.Newforms.Fields
+import TauCeti.NumberTheory.ModularForms.Newforms.Fields
 public import TauCeti.NumberTheory.ModularForms.Newforms.Galois.Conjugate
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.FieldTheory.PrimitiveElement
@@ -20,6 +20,8 @@ import TauCeti.FieldTheory.IsAlgClosed.AlgebraicEmbedding
 import TauCeti.GroupTheory.GroupAction.Orbit.Finsum
 import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
 import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Galois orbits of newforms

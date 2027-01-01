@@ -7,11 +7,15 @@ module
 
 public import TauCeti.RingTheory.PolynomialIdentity.GenericMatrices
 public import TauCeti.RingTheory.PolynomialIdentity.GrassmannMatrix
-public import TauCeti.RingTheory.PolynomialIdentity.StandardPolynomial
+import TauCeti.RingTheory.PolynomialIdentity.StandardPolynomial
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Amitsur–Levitzki theorem

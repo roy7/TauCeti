@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Group.IsApply
 public import Mathlib.Algebra.Module.CharacterModule
-public import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
+import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
 
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 import TauCeti.LinearAlgebra.Span.AddMonoidHom
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Character modules of abelian groups

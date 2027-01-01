@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
-public import TauCeti.LinearAlgebra.Determinant.Exact
+import TauCeti.LinearAlgebra.Determinant.Exact
+public import TauCeti.LinearAlgebra.Determinant.Line
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The determinant line of the homology of a mapping torus

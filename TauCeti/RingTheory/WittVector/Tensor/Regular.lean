@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.RingTheory.WittVector.BaseChange
+import TauCeti.RingTheory.WittVector.BaseChange
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.RingTheory.Regular.TensorProduct
 import TauCeti.RingTheory.Flat.TorsionFree
-public import TauCeti.RingTheory.Valuation.AdicSeparated
+import TauCeti.RingTheory.Valuation.AdicSeparated
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.Units
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+public import Mathlib.RingTheory.WittVector.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Regularity of the prime after tensoring with Witt vectors

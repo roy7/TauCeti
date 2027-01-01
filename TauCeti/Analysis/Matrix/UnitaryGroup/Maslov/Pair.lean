@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Multiplicity
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Multiplicity
 import Mathlib.Topology.Homotopy.Product
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Maslov index of a pair of Lagrangian paths

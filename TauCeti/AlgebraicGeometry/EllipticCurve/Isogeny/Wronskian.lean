@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.XRatFunc
 public import Mathlib.RingTheory.Polynomial.Wronskian
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Wronskian of the `x`-coordinate of an isogeny

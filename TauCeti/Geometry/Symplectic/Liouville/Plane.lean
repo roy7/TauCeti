@@ -9,9 +9,10 @@ public import Mathlib.LinearAlgebra.Basis.Fin
 public import Mathlib.LinearAlgebra.Determinant
 public import TauCeti.Analysis.Calculus.DifferentialForm.Plane
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
-public import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
+import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # The one-forms `x dy` and `y dx` on the real plane

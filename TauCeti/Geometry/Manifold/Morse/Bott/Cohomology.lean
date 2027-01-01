@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Attachment
-public import TauCeti.Geometry.Manifold.Morse.Bott.GaugeDiscBundle
-public import TauCeti.Topology.VectorBundle.Attachment
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Thom.Isomorphism
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+import TauCeti.Geometry.Manifold.Morse.Bott.Attachment
+import TauCeti.Geometry.Manifold.Morse.Bott.GaugeDiscBundle
+import TauCeti.Topology.VectorBundle.Attachment
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Thom.Isomorphism
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
 import TauCeti.Topology.VectorBundle.Thom.Attachment.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Basic
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Relative cohomology across the level of a Morse–Bott critical submanifold

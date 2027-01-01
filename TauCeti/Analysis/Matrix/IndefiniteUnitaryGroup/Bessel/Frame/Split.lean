@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Coefficients
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.InverseColumn
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The moved Bessel frame of the split form

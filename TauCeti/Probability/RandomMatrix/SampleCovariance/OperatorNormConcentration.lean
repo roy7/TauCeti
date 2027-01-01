@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
-public import TauCeti.Probability.Moments.SubGaussian.IsotropicRows
+import TauCeti.Probability.Moments.SubGaussian.IsotropicRows
 public import TauCeti.Probability.Moments.SubGaussian.Vector
+import TauCeti.Probability.Moments.SubGaussian.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Operator-norm concentration of sample second moments

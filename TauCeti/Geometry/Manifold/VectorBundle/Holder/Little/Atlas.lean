@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
-public import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Topology.Algebra.Module.Submodule
 
 /-!
 # Independence of the little Hölder space of sections from the atlas

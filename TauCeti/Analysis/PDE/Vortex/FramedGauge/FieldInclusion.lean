@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.FieldTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inclusion of continuous framed fields of different Sobolev orders

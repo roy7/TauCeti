@@ -6,6 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Action
+import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed-point homogeneity of projective orbit schemes

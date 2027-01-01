@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.ConditionalProbability
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity
 public import Mathlib.Probability.HasLaw
+import TauCeti.MeasureTheory.Measure.Real
 
 /-!
 # Folding a real law

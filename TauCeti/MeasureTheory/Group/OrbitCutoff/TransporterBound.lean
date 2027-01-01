@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.CosetMeasure
 
 /-!
 # Bounds for quotient integrals from support transporters

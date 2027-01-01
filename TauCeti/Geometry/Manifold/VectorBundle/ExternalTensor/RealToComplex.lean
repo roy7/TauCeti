@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.RealToComplex
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.RealToComplex
+public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.Complex
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # From real to complex external tensor products of complex vector bundles

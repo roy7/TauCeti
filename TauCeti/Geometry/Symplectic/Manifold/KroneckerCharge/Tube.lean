@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge
-public import TauCeti.Topology.VectorBundle.Contractible
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Contractible
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
 public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
 public import TauCeti.Topology.VectorBundle.Thom.Tube.DiscBundle
 import TauCeti.AlgebraicTopology.Cohomology.Local.Orientation
@@ -17,6 +17,8 @@ import TauCeti.Topology.LocallyFinite.Basic
 import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
 import TauCeti.Topology.VectorBundle.Orientation.ComplexFiber
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative classes on the core of a tube are determined by their charges

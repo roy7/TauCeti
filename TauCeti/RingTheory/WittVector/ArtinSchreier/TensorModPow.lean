@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.TensorProduct.Quotient
 import TauCeti.RingTheory.WittVector.ArtinSchreier.Basic
 import TauCeti.RingTheory.WittVector.ArtinSchreier.WittIdeal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tensor-module Artin–Schreier sequence modulo a Witt ideal

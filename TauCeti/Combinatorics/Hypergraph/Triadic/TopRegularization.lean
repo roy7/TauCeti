@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Increment
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Refinement
+import TauCeti.Combinatorics.Hypergraph.Polyad.Increment
+import TauCeti.Combinatorics.Hypergraph.Polyad.Refinement
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
+public import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Top regularity over most polyads by refining the pair palette

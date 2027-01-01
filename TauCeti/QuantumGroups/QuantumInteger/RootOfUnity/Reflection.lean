@@ -8,6 +8,9 @@ module
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 import TauCeti.QuantumGroups.QuantumInteger.Absorption
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reflection of quantum integers and Gaussian binomials at a root of unity

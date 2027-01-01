@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.CharacterMap
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Basic
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullback of the represented Ree F₄ Steinberg map

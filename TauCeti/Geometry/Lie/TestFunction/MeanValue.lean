@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
 public import TauCeti.Geometry.Lie.Interior
 public import TauCeti.Geometry.Lie.TestFunction.Basic
-public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Basic
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import Mathlib.MeasureTheory.Integral.Prod
@@ -20,7 +20,8 @@ import TauCeti.Geometry.Lie.TransContinuousLinearEquiv
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.ModelTransport.Interior
 import TauCeti.MeasureTheory.Group.ModularCharacter
-import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Mean value property for left-invariant elliptic operators on a Lie group

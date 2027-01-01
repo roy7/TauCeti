@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cpow
-public import TauCeti.Analysis.SpecialFunctions.Pow.LogDeriv
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cpow
+import TauCeti.Analysis.SpecialFunctions.Pow.LogDeriv
+public import Mathlib.Analysis.Calculus.LogDeriv
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Schwarz--Christoffel integrand

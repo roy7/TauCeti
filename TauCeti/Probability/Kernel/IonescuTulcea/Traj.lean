@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Kernel.IonescuTulcea.Traj
 public import Mathlib.Probability.ProductMeasure
-public import TauCeti.Probability.Kernel.IonescuTulcea.Maps
+import TauCeti.Probability.Kernel.IonescuTulcea.Maps
 import TauCeti.MeasureTheory.Measure.ProjectiveLimit.Nat
 
 /-!

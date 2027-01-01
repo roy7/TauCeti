@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Toric.Algebraic.Fan.Product.Scheme
 public import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 public import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
-public import TauCeti.Geometry.Toric.Algebraic.Fan.Category.Product
+import TauCeti.Geometry.Toric.Algebraic.Fan.Category.Product
 
 /-!
 # The scheme of a product fan

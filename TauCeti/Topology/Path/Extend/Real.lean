@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
-public import TauCeti.Topology.Path.Extend.Ioo
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Topology.Path.Extend.Ioo
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The path traced by a curve on the real line with limits at both ends

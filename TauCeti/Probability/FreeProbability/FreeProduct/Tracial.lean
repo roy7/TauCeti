@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.FreeProbability.FreeProduct.Reduced
-public import TauCeti.Probability.FreeProbability.Topology
+import TauCeti.Probability.FreeProbability.Topology
 
 /-!
 # Traciality of the reduced free product state

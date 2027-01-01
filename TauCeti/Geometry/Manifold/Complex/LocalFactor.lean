@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.MaximumPrinciple.NormConstancy
+import TauCeti.Geometry.Manifold.Complex.MaximumPrinciple.NormConstancy
 public import TauCeti.Topology.Covering.SectionGraphData
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Geometry.Manifold.Complex

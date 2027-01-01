@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 public import TauCeti.AlgebraicGeometry.Modules.InternalHom.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Restriction
 public import TauCeti.AlgebraicGeometry.Modules.Reflexive.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.AlgebraicGeometry.Scheme.Depth
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Scheme.Depth
 public import TauCeti.RingTheory.Spectrum.Prime.IsomorphismLocus
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
@@ -19,6 +19,17 @@ import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 import TauCeti.RingTheory.IntegralClosure.Reflexive
 import TauCeti.RingTheory.Localization.Module
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Noetherian
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Dual
+public import Mathlib.Algebra.Module.FinitePresentation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Locality and stalks of reflexive sheaves

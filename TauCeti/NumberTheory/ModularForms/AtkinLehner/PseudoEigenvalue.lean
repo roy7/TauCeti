@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Newform
 public import TauCeti.NumberTheory.ModularForms.Newforms.Fricke
-public import TauCeti.NumberTheory.ModularForms.Petersson.FiniteIndex
+import TauCeti.NumberTheory.ModularForms.Petersson.FiniteIndex
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 import TauCeti.Data.ZMod.Units
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
@@ -17,6 +17,10 @@ import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
 import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
 import TauCeti.NumberTheory.ModularForms.Petersson.AtkinLehner
 import TauCeti.NumberTheory.ModularForms.Petersson.RankinSelberg
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The Atkin–Li pseudo-eigenvalue of a newform at an exact divisor

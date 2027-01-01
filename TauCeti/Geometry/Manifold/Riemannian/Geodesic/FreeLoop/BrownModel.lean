@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectLimit
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Colimit
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Colimit
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Brown's theorem on the contractible free loops as a direct limit over broken geodesics

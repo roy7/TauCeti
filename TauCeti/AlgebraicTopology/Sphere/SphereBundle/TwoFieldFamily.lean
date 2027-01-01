@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Sphere.TwoFieldFamily
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Triple
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Triple
 public import TauCeti.Topology.VectorBundle.SphereBundle.VerticalField
 import TauCeti.Topology.VectorBundle.TangentCircle
+import TauCeti.Topology.Homotopy.Cube.Basic
 
 /-!
 # The family of two-spheres of a sphere bundle with two orthonormal vertical fields

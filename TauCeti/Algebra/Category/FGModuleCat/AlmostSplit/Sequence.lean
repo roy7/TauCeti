@@ -15,6 +15,7 @@ import TauCeti.Algebra.Category.FGModuleCat.Projective
 import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Sequence
 import TauCeti.CategoryTheory.AlmostSplit.Equivalence
 import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Almost-split sequences in `FGModuleCat` over an Artin algebra

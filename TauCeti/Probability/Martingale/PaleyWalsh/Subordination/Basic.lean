@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.PaleyWalsh.Cube
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
 import Mathlib.Analysis.InnerProductSpace.Completion
 import TauCeti.Probability.Martingale.Subordination.Simple
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Independence.FairBits
+public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Differential subordination on Hilbert-valued binary cubes

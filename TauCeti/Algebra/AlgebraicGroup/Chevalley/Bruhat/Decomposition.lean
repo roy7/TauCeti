@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Opposite
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Opposite
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Coordinates
 public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Root
@@ -15,6 +15,11 @@ import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.LinearAlgebra.RootSystem.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.TitsSystem.Basic
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Steinberg's sharp Bruhat normal form for a Chevalley datum

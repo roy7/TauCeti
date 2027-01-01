@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.AssociationScheme.FisherBound
+import TauCeti.Combinatorics.AssociationScheme.FisherBound
 public import TauCeti.Combinatorics.AssociationScheme.Hamming.Eigenmatrices
 import TauCeti.Combinatorics.AssociationScheme.Hamming.Cometric
+public import TauCeti.Combinatorics.AssociationScheme.Design
 
 /-!
 # The Fisher-type bound in the Hamming scheme

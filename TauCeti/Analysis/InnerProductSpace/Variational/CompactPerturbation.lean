@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 public import TauCeti.Topology.Semicontinuity.Sequences
 public import TauCeti.Analysis.Variational.BoundedSublevels
 import Mathlib.Analysis.InnerProductSpace.LinearMap
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.Analysis.LocallyConvex.WeakSpace.Norm
 import TauCeti.Analysis.Variational.MinimizingSequence
 import TauCeti.Analysis.Normed.Operator.DunfordPettis.Basic
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Minimizers of half the squared norm plus a weakly lower semicontinuous term

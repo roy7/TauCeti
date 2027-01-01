@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Lipschitz.Curve.Velocity
 public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Piecewise
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Future-directed causal curves

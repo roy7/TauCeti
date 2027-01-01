@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Functoriality
 import TauCeti.Algebra.Bialgebra.Equiv
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HopfAlgebra
+import TauCeti.RingTheory.Binomial
 
 /-!
 # Root normalization and transport of Kostant integral forms

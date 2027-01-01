@@ -8,6 +8,8 @@ module
 public import TauCeti.LowDimTopology.Bordered.Grading.TypeDA.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Equivalence
 import TauCeti.Algebra.BigOperators.Group.List
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of morphisms and homotopies of type `DA` bimodules

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Domain
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.SemiFredholm
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Integral
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Operator
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 
 /-!
 # The linearized operator along the input-exchange family capped at `0` on `W^{1,2}`

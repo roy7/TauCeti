@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.Topology.Homotopy.AddCircle
-public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.Sphere
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Topology.Homotopy.AddCircle
+import TauCeti.Topology.Homotopy.LusternikSchnirelmann.Sphere
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.CupLength
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Lusternik–Schnirelmann category of a torus

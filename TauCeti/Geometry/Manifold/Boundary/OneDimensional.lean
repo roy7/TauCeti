@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+import TauCeti.Geometry.Manifold.Boundary.Collar.Local
 public import TauCeti.Topology.Order.LocalMonotone
 import Mathlib.Algebra.Order.Interval.Set.Group
 import TauCeti.Order.Monotone.Basic
 import TauCeti.Topology.ConnectedComponents
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary points of compact one-dimensional manifolds

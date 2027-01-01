@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.TwistedAverage
-public import TauCeti.Probability.StationaryProcess.UnitaryGroup
+import TauCeti.Probability.StationaryProcess.UnitaryGroup
+public import TauCeti.Probability.StationaryProcess.Spectral.Measure
 
 /-!
 # Checks: spectral measures of orbits of the circle flow

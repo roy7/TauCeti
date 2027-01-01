@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.RankOne
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.RankOne
+import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Uniqueness in a simple Bruhat cell

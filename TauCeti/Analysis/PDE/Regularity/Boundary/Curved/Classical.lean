@@ -14,6 +14,8 @@ import TauCeti.Analysis.Holder.C2HolderBoundary.Flattening
 import TauCeti.Analysis.PDE.Regularity.Boundary.Curved.SecondDerivatives
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classical `C^{2,α}` regularity up to a `C^{2,α}` boundary

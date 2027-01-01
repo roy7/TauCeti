@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Exact.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 
 /-!
 # The square roots of unity in the Spin group

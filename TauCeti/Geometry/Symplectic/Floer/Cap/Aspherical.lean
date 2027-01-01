@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Product
+import TauCeti.Geometry.Symplectic.Floer.Cap.Product
+public import TauCeti.RingTheory.NovikovModule.Bilinear
+public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The capped product on targets with trivial period group

@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Prismatic.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 import TauCeti.RingTheory.Flat.CompletelyFlat.Pi
 import TauCeti.RingTheory.Flat.FaithfullyFlat.Reduction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Jointly faithfully flat families of maps of prisms

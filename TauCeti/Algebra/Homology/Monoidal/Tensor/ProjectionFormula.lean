@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Summand
 public import Mathlib.Algebra.Homology.Additive
-public import TauCeti.CategoryTheory.Monoidal.ProjectionFormula
+import TauCeti.CategoryTheory.Monoidal.ProjectionFormula
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # The projection formula for homological complexes

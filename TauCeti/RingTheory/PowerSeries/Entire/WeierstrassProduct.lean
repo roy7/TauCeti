@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Entire.Product
+import TauCeti.RingTheory.PowerSeries.Entire.Product
 import TauCeti.RingTheory.PowerSeries.GaussNorm.NearOne
 import TauCeti.RingTheory.PowerSeries.Order
+import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+import TauCeti.RingTheory.PowerSeries.Entire.Taylor
+public import TauCeti.RingTheory.PowerSeries.Taylor
+public import TauCeti.RingTheory.PowerSeries.Entire.Topology
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # The Weierstrass entire product theorem

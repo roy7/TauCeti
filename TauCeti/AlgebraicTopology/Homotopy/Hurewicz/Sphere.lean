@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Topology.LocalAtTarget
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
 public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The Hurewicz class of the tautological loop of a sphere

@@ -7,6 +7,9 @@ module
 
 import TauCeti.Geometry.Manifold.Complex.Ball.Curvature
 import TauCeti.Geometry.Manifold.Complex.Ball.Distance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Distances and curvatures in the complex unit ball

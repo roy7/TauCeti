@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.FreeEndpoint.Basic
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.FreeEndpoint.Basic
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Gauge
 public import Mathlib.Topology.Algebra.Module.Equiv.Pi
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 import Mathlib.Analysis.Calculus.Deriv.Support
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
+import TauCeti.MeasureTheory.Function.Lp.Holder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Changing the trivialization of free endpoint variables over a common domain

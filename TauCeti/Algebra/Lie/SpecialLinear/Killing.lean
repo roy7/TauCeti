@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Lie.Killing.DualBasis
 import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 import TauCeti.Algebra.Lie.GeneralLinear.Killing
 import TauCeti.LinearAlgebra.Trace.Exact
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # The Killing form of the special linear Lie algebra

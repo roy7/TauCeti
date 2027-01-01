@@ -15,6 +15,11 @@ import TauCeti.MeasureTheory.Function.RankOne
 import TauCeti.MeasureTheory.Function.EssSup.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.Probability.Distributions.Gaussian.HeatKernel
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The denoiser and the pointwise Tweedie formulas

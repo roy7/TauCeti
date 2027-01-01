@@ -8,10 +8,11 @@ module
 public import TauCeti.Algebra.DirectSum.Ring
 public import TauCeti.Algebra.DirectSum.Shift
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 public import Mathlib.Algebra.DirectSum.Algebra
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Assoc
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The graded algebra of smooth forms

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
-public import TauCeti.RingTheory.Ideal.IsPrincipal
+import TauCeti.RingTheory.Ideal.IsPrincipal
 public import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 public import Mathlib.RingTheory.Ideal.Operations
 import Mathlib.RingTheory.UniqueFactorizationDomain.Basic

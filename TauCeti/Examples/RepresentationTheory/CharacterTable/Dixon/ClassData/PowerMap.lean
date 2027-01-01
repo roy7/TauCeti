@@ -7,6 +7,7 @@ module
 
 import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Cyclic
 import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.PowerMap
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regression examples: inverse and power maps on class data

@@ -10,6 +10,8 @@ public import Mathlib.CategoryTheory.Sites.DenseSubsite.OneHypercoverDense
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.SmallEtale.Basic
 import Mathlib.CategoryTheory.Sites.Equivalence
 import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
+import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
 
 /-!
 # Schemes étale over an algebraic space

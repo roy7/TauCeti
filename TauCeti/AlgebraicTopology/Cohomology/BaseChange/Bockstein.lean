@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.Unit
 import TauCeti.Algebra.Homology.Linear
 import TauCeti.AlgebraicTopology.Cohomology.Bockstein
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The kernel of a change of the coefficient ring

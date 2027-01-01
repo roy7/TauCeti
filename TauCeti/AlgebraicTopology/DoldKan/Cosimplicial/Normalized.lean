@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.QuasiIso
 public import TauCeti.AlgebraicTopology.DoldKan.Cosimplicial.Projector
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 
 /-!
 # The normalized cochain complex of a cosimplicial module

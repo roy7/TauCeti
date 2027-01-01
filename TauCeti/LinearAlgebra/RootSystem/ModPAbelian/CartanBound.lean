@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.RootSystem.ModPAbelian.TestWeight
 import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
 import TauCeti.LinearAlgebra.RootSystem.Base.CorootBasis
 import TauCeti.LinearAlgebra.RootSystem.RootSpan
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Cartan bound of the minuscule test weights

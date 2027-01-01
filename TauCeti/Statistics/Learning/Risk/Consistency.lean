@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Instances.ENNReal
+import TauCeti.Topology.Instances.ENNReal
+public import Mathlib.Topology.Order.Real
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Consistency from an oracle inequality

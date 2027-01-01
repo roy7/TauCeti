@@ -17,6 +17,7 @@ import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Normalization
 import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
 import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Units
 import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Uniform Banach fields are nonarchimedean fields

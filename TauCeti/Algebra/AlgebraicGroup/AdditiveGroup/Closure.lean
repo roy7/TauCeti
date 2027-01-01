@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
 import TauCeti.Algebra.CharZero.IntCast
 import TauCeti.LinearAlgebra.SymmetricAlgebra.RankOne
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # Powers along an additive one-parameter subgroup

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.SimpleFunctor
+import TauCeti.CategoryTheory.Preadditive.ModCat.SimpleFunctor
+public import TauCeti.CategoryTheory.AlmostSplit.Basic
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 /-!
 # Simple additive functors and finite presentation

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Action
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Finite
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Action
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Finite
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Energy
 import TauCeti.Topology.Order.Monotone.Convergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Finite-energy Floer solutions on the plumbed four-punctured sphere

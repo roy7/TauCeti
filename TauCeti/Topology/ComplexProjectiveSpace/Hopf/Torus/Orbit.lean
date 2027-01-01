@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
-public import TauCeti.Topology.VectorBundle.Associated.Circle.Section
+import TauCeti.Topology.VectorBundle.Associated.Circle.Section
+public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weights trivial on a stabilizer vanish on the Borel construction of its orbits

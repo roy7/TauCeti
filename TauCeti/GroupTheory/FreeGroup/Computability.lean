@@ -8,8 +8,8 @@ module
 public import Mathlib.Computability.Primrec.List
 public import Mathlib.Data.List.ProdSigma
 public import Mathlib.GroupTheory.FreeGroup.Reduce
-public import TauCeti.Computability.Primrec.List
-public import TauCeti.Data.List.Sections
+import TauCeti.Computability.Primrec.List
+import TauCeti.Data.List.Sections
 
 /-!
 # Primitive-recursive operations on free-group words

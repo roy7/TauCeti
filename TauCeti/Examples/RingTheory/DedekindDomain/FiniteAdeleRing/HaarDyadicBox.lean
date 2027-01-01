@@ -9,6 +9,50 @@ public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
 import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar.RestrictedProduct
+import TauCeti.Topology.Algebra.RestrictedProduct.Matrix
+import TauCeti.NumberTheory.LocalField.Haar.Character
+import TauCeti.MeasureTheory.Measure.Haar.InfinitePi
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Topology.Algebra.RestrictedProduct.Units
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralIdeal
+import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
+import TauCeti.Topology.Algebra.RestrictedProduct.Finite
+import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+import TauCeti.Topology.Algebra.RestrictedProduct.Sum
+import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.Topology.Compactification.OnePoint.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.OpenEmbedding
+import TauCeti.RingTheory.Noetherian.Countable
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.Topology.Algebra.ValuationSubring
+import TauCeti.Analysis.SpecialFunctions.Log.Summable
+import TauCeti.Topology.Algebra.Algebra.Subalgebra
+import TauCeti.Topology.Bases
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.NumberTheory.LocalField.NormedField
+import TauCeti.Data.Int.WithZero
+import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.LinearAlgebra.Submodule.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.RingTheory.Valuation.Basic
+import TauCeti.Algebra.GroupWithZero.Range
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
 
 /-!
 # The dyadic box in the finite adeles of `ℚ`

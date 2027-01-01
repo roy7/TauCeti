@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
-public import TauCeti.NumberTheory.LocalField.Quaternion.Invariant
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
+import TauCeti.NumberTheory.LocalField.Quaternion.Invariant
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
+public import TauCeti.Data.ZMod.IntUnitsPower
+public import TauCeti.Algebra.AddCircle
 
 /-!
 # The Hasse invariant in the local Brauer group

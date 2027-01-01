@@ -7,11 +7,13 @@ module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.LoopAtInfinity
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoods
-public import TauCeti.Topology.Homotopy.Monodromy.PreimageComponents
+import TauCeti.Topology.Homotopy.Monodromy.PreimageComponents
 
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Topology.Algebra.Module.LocallyConvex
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+public import Mathlib.Topology.Homotopy.Lifting
 
 /-!
 # The positive triangles of a cover of the thrice-punctured sphere

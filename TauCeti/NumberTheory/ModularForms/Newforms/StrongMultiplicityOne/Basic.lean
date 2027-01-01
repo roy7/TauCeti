@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.EigenvectorVanishing
-public import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
-public import TauCeti.NumberTheory.ModularForms.Newforms.Old.AtPrime
-public import TauCeti.NumberTheory.ModularForms.Newforms.PrimeDecomposition
-public import TauCeti.NumberTheory.ModularForms.Newforms.SupportAwayFromLevel
+import TauCeti.NumberTheory.ModularForms.Newforms.EigenvectorVanishing
+import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+import TauCeti.NumberTheory.ModularForms.Newforms.Old.AtPrime
+import TauCeti.NumberTheory.ModularForms.Newforms.PrimeDecomposition
+import TauCeti.NumberTheory.ModularForms.Newforms.SupportAwayFromLevel
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.Newforms.MainLemma
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Strong multiplicity one

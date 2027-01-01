@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Permutation
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Pi
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Transpose
-public import TauCeti.AlgebraicTopology.Singular.Torus.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Pi
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Transpose
+import TauCeti.AlgebraicTopology.Singular.Torus.AddCircle
+import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
+public import TauCeti.Topology.Algebra.Module.Matrix
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The degree of a self-map of a torus is the determinant on first homology

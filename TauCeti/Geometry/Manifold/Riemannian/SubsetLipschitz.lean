@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.ContMDiff.OnSubset
-public import TauCeti.Topology.EMetricSpace.Lipschitz.Compact
+import TauCeti.Topology.EMetricSpace.Lipschitz.Compact
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 
 /-!

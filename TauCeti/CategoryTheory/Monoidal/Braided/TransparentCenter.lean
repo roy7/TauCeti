@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Braided.Centralizer
-public import TauCeti.CategoryTheory.Semisimple.ObjectProperty
+import TauCeti.CategoryTheory.Semisimple.ObjectProperty
 public import TauCeti.CategoryTheory.Simple.Classes
+public import TauCeti.CategoryTheory.Semisimple.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # The transparent center of a braided monoidal category

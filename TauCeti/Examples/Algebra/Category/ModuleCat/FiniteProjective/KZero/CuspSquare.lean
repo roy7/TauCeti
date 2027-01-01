@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Exact
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Pullback.Cokernel
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Exact
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Pullback.Cokernel
 public import TauCeti.RingTheory.Polynomial.Cusp
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
 import TauCeti.Algebra.Exact.Split
 import TauCeti.Algebra.Group.Prod
 import TauCeti.Algebra.Group.Subgroup.Ker
+public import TauCeti.Algebra.DualNumber.Polynomial
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
+public import TauCeti.Algebra.DualNumber.Basic
 
 /-!
 # Projective K₀ of the cusp

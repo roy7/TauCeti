@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Subgroup.BiInvariant
-public import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.CharacterTable.Values
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Character.Basic
+public import Mathlib.RepresentationTheory.Character
+import TauCeti.LinearAlgebra.End.FiniteOrder
+public import Mathlib.Basic.Complex.Basic
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Spherical functions from finite subgroup averages

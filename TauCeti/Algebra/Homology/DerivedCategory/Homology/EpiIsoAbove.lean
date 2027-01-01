@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.StupidTrunc
 public import Mathlib.CategoryTheory.MorphismProperty.Composition
-public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
 import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 import TauCeti.CategoryTheory.Triangulated.FiveLemma
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 
 /-!
 # Morphisms of derived categories which are epimorphisms on `Hᵐ` and isomorphisms above

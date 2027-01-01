@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.BoundedVariation
 public import Mathlib.Analysis.Calculus.Rademacher
 public import Mathlib.Analysis.Convex.Continuous
-public import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Convex.Measure
 import TauCeti.Topology.EMetricSpace.Lipschitz
 
 /-!

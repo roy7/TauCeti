@@ -12,6 +12,8 @@ import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 import TauCeti.Analysis.Normed.Operator.RowCompact.Compactoid
 import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact diagonal operators on the space of null families

@@ -12,6 +12,8 @@ import Mathlib.MeasureTheory.Integral.Asymptotics
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.MeasureTheory.Integral.NormRpow
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The scalar curvature of asymptotically Euclidean coefficients and existence of the mass

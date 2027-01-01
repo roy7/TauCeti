@@ -5,18 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Charpoly.CoprimeFactor
+import TauCeti.LinearAlgebra.Charpoly.CoprimeFactor
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.MatchingPair
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 public import TauCeti.NumberTheory.NumberField.CMField.Step.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseChange
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Polynomial
-public import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Polynomial
+import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 
 /-!
 # Matched places and norm roots on one side for a step

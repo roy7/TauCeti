@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.Subgroup.Ker
 public import Mathlib.Logic.Equiv.Fin.Basic
 public import Mathlib.Logic.Equiv.Fin.Rotate
 public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
-public import TauCeti.GroupTheory.Perm.SwapFactors
+import TauCeti.GroupTheory.Perm.SwapFactors
 import Mathlib.Data.Finite.Perm
 import Mathlib.GroupTheory.Perm.Finite
 import Mathlib.Tactic.Abel

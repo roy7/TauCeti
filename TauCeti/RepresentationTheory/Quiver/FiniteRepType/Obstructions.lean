@@ -10,6 +10,11 @@ public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.TwoCycle
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.FiniteRepType
 public import TauCeti.RepresentationTheory.Quiver.OneLoop.FiniteRepType
 public import TauCeti.RepresentationTheory.Quiver.Subspace.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+public import TauCeti.RepresentationTheory.Quiver.Subspace.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extended Dynkin subquivers obstruct finite representation type

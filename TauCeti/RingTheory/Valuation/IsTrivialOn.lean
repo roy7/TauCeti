@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.LinearIndependent
+import TauCeti.RingTheory.Valuation.LinearIndependent
+public import Mathlib.RingTheory.Valuation.Basic
+public import Mathlib.Tactic.Continuity
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Valuations trivial on a base ring

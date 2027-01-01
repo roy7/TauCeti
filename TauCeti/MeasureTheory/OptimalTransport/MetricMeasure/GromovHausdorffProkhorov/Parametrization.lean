@@ -9,6 +9,10 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 public import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.Topology.EMetricSpace.Basic
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.Topology.EMetricSpace.MetricCoupling.Infimum
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Gromov–Hausdorff–Prokhorov distance of spaces with a common parametrization

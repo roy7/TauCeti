@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import Mathlib.Data.Fintype.Fin
 import TauCeti.Algebra.BigOperators.Finset.LayerCake
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Powers of column lengths of partitions

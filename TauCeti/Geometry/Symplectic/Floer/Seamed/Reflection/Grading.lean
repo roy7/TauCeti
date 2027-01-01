@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Grading
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Reflection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reflection of the grading on the reference-cylinder covers of seamed paths

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Regularity
+import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Regularity
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Witten.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
 
 /-!
 # The Hodge theorem for the Witten Laplacian

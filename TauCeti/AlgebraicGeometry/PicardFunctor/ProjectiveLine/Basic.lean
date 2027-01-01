@@ -5,10 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Relative
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Relative
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Coproduct
 public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
 import TauCeti.CategoryTheory.Sites.Over.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative Picard classes of the projective line

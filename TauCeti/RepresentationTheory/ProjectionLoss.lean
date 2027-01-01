@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.StarProjection
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Trace
-public import TauCeti.RepresentationTheory.Unitary
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Trace
+import TauCeti.RepresentationTheory.Unitary
 public import TauCeti.Algebra.MonoidAlgebra.Star
 import TauCeti.Algebra.MonoidAlgebra.Parseval
 import TauCeti.RepresentationTheory.AsAlgebraHom
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Projection loss from a compression second moment

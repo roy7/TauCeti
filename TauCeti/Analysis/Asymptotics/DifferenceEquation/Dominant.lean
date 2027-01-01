@@ -13,6 +13,7 @@ import TauCeti.Analysis.Asymptotics.DifferenceEquation.Perturbation
 import TauCeti.Analysis.PSeries.Shifted
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecificLimits.Basic
+import TauCeti.Analysis.Asymptotics.Lemmas
 
 /-!
 # Dominant solutions of second-order linear difference equations

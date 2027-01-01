@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Haar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Pi
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Schwartz–Bruhat functions on an adelic vector space and Fourier inversion

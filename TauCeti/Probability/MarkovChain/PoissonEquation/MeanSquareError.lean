@@ -14,6 +14,8 @@ import TauCeti.Probability.MarkovChain.MartingaleIncrement
 import TauCeti.Probability.MarkovChain.Mixing.PathLaw
 import TauCeti.Probability.MarkovChain.PoissonEquation.Mixing
 import TauCeti.Probability.Moments.Variance.Bounded
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bias and mean-square error of ergodic averages after a burn-in

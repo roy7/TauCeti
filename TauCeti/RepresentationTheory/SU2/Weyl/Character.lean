@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.SU2.SymmetricPower
 import TauCeti.Algebra.Field.Basic
 import TauCeti.Topology.Circle.Metric
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Weyl character formula for `SU(2)`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.NeuralNetwork.Robustness.IntervalBound
 public import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.ExactRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Interval bound propagation for a two-neuron ReLU network

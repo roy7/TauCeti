@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Data.Set.Card
 public import TauCeti.GroupTheory.FreeGroup.Nielsen.PositiveOrbit
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.GeneratingPair
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.GeneratingPair
 import Mathlib.Data.Nat.Totient
 import TauCeti.Data.ZMod.Two
+public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 
 /-!
 # Coarse Nielsen orbits of odd dihedral groups

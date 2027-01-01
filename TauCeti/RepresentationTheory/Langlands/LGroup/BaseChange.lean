@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.BaseChange
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Base change of the affine group in an L-group

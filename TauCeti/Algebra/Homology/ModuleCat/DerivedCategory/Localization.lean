@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import Mathlib.Algebra.Homology.DerivedCategory.Linear
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.Localization.Defs
-public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
 import Mathlib.RingTheory.Flat.Localization
 import TauCeti.Algebra.Algebra.Epi
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
@@ -18,6 +18,7 @@ import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Localization
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.Epi
 import TauCeti.Algebra.Homology.DerivedCategory.Adjunction
 import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Linear
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 
 /-!
 # The derived category of a localization

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.QuotientGroup.Basic
-public import TauCeti.Algebra.Order.Group.DimensionGroup.Basic
+import TauCeti.Algebra.Order.Group.DimensionGroup.Basic
 public import TauCeti.Algebra.Order.Group.DimensionGroup.OrderIdeal
 import Mathlib.Order.Atoms
 import Mathlib.Tactic.Abel

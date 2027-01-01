@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Root
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Root
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Torus
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Span
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The prime-field F4 generators preserve the represented flag

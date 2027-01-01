@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.FourHoledSphere.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
+import TauCeti.Geometry.Symplectic.Floer.Cap.Sewing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing caps of periodic orbits along seamed four-holed spheres

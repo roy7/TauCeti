@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.FullSymbol.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.FullSymbol.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.FullSymbol.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.FullSymbol.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.FullSymbol.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Adjoint
+public import TauCeti.Analysis.Pseudodifferential.Adjoint.Weighted
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 
 /-!
 # Operators modulo order `-∞` as compatible families of full symbols

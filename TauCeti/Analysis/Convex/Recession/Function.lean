@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.ClosedProperConvex
+import TauCeti.Analysis.Convex.ClosedProperConvex
 public import TauCeti.Analysis.Convex.Recession.Basic
 public import TauCeti.Analysis.Convex.Recession.Constant
 public import TauCeti.Analysis.Convex.SupportFunction
@@ -14,6 +14,7 @@ import Mathlib.Analysis.Normed.Affine.AsymptoticCone
 import TauCeti.Analysis.Convex.DirectionalDerivative
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 import TauCeti.Data.EReal.Operations
+import TauCeti.Analysis.Convex.FenchelMoreau
 
 /-!
 # Recession functions of extended-real functions

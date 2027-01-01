@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.HomologyAction
-public import TauCeti.Geometry.Diffeomorphism.LieGroup
+import TauCeti.Geometry.Diffeomorphism.LieGroup
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Rotation
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Rotation
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
-public import TauCeti.Geometry.Symplectic.Manifold.Prod.Stabilizer
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
+import TauCeti.Geometry.Symplectic.Manifold.Prod.Stabilizer
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer
 import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Product rotations and the factor swap of `S² × S²`

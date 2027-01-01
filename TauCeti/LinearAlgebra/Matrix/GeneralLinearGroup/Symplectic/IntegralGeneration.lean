@@ -10,6 +10,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Generation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.SumRootGeneration
 import TauCeti.LinearAlgebra.Matrix.Transvection.Invariant
 import Mathlib.Algebra.EuclideanDomain.Int
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Generation
 
 /-!
 # Generation by coordinate and adjacent-sum transvections

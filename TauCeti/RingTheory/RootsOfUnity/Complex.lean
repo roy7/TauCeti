@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 public import Mathlib.RingTheory.RootsOfUnity.Complex
 public import Mathlib.RingTheory.RootsOfUnity.Minpoly
-public import TauCeti.RingTheory.RootsOfUnity.Adjoin
+import TauCeti.RingTheory.RootsOfUnity.Adjoin
 import TauCeti.Analysis.Complex.Basic
 
 /-!

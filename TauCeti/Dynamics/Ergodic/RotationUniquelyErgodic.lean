@@ -9,6 +9,7 @@ public import TauCeti.Dynamics.Ergodic.InvariantProbabilities
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Group.TranslationStabilizer
 import Mathlib.Topology.Metrizable.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rotations with dense powers are uniquely ergodic

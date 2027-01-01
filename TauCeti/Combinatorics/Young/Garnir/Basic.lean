@@ -8,6 +8,7 @@ module
 public import Mathlib.Order.PiLex
 public import TauCeti.Combinatorics.Young.RowStandardTableau.Dominance
 import TauCeti.Data.Finset.Card
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Row Garnir belts and termination of tableau straightening

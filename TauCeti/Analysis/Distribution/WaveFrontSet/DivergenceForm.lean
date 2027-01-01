@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.DivergenceForm
-public import TauCeti.Analysis.Distribution.WaveFrontSet.EllipticRegularity
+import TauCeti.Analysis.Distribution.WaveFrontSet.EllipticRegularity
 import TauCeti.Analysis.Distribution.DivergenceForm
+public import Mathlib.Analysis.Distribution.Distribution
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Hypoellipticity of divergence-form operators

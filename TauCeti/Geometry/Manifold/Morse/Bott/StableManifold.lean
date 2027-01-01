@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
 public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.StableSubspace
-public import TauCeti.Geometry.Manifold.LinearSlice
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stable and unstable manifolds of a critical submanifold of a Morse–Bott function

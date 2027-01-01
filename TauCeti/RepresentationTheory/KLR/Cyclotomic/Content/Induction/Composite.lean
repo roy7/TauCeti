@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Composite
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Decomposition
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Decomposition
 public import Mathlib.CategoryTheory.Adjunction.CompositionIso
 public import Mathlib.CategoryTheory.Adjunction.Unique
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Induction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transitivity of graded cyclotomic induction

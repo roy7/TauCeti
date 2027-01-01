@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.TautologicalPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.TautologicalPoint
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ProjModel
 
 /-!
 # Global functions on the projective Weierstrass model

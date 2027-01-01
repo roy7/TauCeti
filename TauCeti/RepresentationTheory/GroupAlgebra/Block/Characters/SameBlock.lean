@@ -10,12 +10,13 @@ public import Mathlib.RingTheory.Henselian
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Under
 public import TauCeti.RepresentationTheory.CharacterTable.SameBlock
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RepresentationTheory.CharacterTable.BaseChange
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Congruence
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Principal
 import TauCeti.RepresentationTheory.GroupAlgebra.Split.BaseChange
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The blocks of complex irreducible characters

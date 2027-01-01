@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Sobolev spaces of differential forms

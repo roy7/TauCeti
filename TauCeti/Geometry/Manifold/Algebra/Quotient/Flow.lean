@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorField.Pullback
-public import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
-public import TauCeti.Geometry.Manifold.Flow.Covering
+import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
+import TauCeti.Geometry.Manifold.Flow.Covering
+public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lifting flows from a quotient of a normed space by a discrete subgroup

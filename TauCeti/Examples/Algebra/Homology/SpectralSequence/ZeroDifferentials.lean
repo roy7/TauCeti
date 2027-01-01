@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Filtration.Graded
+import TauCeti.Algebra.Category.ModuleCat.Filtration.Graded
 public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Hom
 public import TauCeti.Algebra.Homology.SpectralSequence.ZeroDifferentials
 import TauCeti.LinearAlgebra.Quotient.Subquotient
+public import TauCeti.Algebra.Category.ModuleCat.Filtration
 
 /-!
 # Compatibility with the comparison isomorphisms is a real condition

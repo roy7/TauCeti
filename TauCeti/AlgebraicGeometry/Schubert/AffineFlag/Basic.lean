@@ -15,6 +15,8 @@ import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 import TauCeti.AlgebraicGeometry.Fibers.SchematicDensity
 import TauCeti.AlgebraicGeometry.IdealSheaf.PointIdeals
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # Flag and transition incidence over an affine base

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Fourier.Haar.Grid.Average
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import Mathlib.Analysis.SpecificLimits.Normed
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Absolute convergence of coarse Haar-shift generations

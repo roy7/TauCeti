@@ -6,11 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
+import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
-public import TauCeti.Topology.Circle.Loop
+import TauCeti.Topology.Circle.Loop
 public import TauCeti.Topology.MappingSpace.FreeLoop.Length
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Length of a regular free loop

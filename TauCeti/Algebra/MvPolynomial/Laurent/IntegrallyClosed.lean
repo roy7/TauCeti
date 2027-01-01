@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
+import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
 import TauCeti.RingTheory.MvPolynomial.IntegrallyClosed
+public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
 
 /-!
 # Multivariable Laurent polynomial rings over integrally closed domains

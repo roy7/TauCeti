@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Parameter.Basic
 import Mathlib.Tactic.Linarith
 import TauCeti.Data.Fin.PrefixCount
+import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Gap
 
 /-!
 # Signs of the theta-lift grid parameters

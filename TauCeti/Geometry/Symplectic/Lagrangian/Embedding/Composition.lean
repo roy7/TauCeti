@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Transverse
+import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Transverse
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
 import TauCeti.Geometry.Manifold.Immersion.Differential
+public import TauCeti.Geometry.Manifold.FiberProduct.Composition
+import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Composition of embedded Lagrangian correspondences

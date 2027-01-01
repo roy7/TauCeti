@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Integral.Integrable
-public import TauCeti.Probability.Process.StochasticInterval
+import TauCeti.Probability.Process.StochasticInterval
 public import TauCeti.Probability.Process.StoppingApproximation
 import Mathlib.MeasureTheory.Integral.Indicator
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Stopping Brownian integrands

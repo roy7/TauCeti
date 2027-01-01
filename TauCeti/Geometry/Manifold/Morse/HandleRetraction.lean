@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
-public import TauCeti.Analysis.Calculus.Morse.HandleRetraction.Basic
-public import TauCeti.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Analysis.Calculus.Morse.HandleRetraction.Basic
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Topology.Homotopy.DeformationRetract
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Milnor's handle retraction in Morse charts

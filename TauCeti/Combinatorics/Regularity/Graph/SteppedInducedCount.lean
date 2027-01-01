@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Regularity.Graph.InducedCount
 public import TauCeti.Combinatorics.Regularity.Partition.Energy
 import TauCeti.Analysis.Normed.Ring.ProdSubProd
 import TauCeti.Data.Fintype.BigOperators
+import TauCeti.Order.Partition.Pi
 
 /-!
 # The stepped prediction of labelled induced three-vertex counts

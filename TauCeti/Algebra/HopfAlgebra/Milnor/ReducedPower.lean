@@ -19,6 +19,7 @@ import TauCeti.Data.Finsupp.Weight
 import TauCeti.LinearAlgebra.Dual.Basis
 import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
 import TauCeti.LinearAlgebra.Span.Unitriangular
+import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Reduced powers in the dual of the Milnor Hopf algebra

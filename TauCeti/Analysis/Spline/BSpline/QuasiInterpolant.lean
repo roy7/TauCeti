@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Spline.BSpline.DualFunctional
+import TauCeti.Analysis.Spline.BSpline.DualFunctional
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Algebra.Polynomial.Eval.SpanSubPow
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
@@ -13,6 +13,10 @@ import TauCeti.Analysis.Spline.BSpline.Marsden
 import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Basic
 import TauCeti.MeasureTheory.Function.Lp.Integral.BoundedSmul
 import TauCeti.MeasureTheory.Integral.Bochner.LinearExtension
+import TauCeti.Analysis.Spline.BSpline.Integral
+public import TauCeti.Analysis.Spline.BSpline.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Quasi-interpolants for B-splines

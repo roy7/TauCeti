@@ -8,8 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Group.Bounded
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.Order.Filter.TendstoCofinite
-public import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
-public import TauCeti.Order.Northcott.Comparison
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Order.Northcott.Comparison
+public import Mathlib.Order.Filter.ZeroAndBoundedAtFilter
+public import Mathlib.Order.Northcott
 
 /-!
 # Height classes: real functions modulo bounded functions

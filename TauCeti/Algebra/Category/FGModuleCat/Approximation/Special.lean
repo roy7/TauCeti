@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.RingTheory.HopkinsLevitzki
-public import TauCeti.Algebra.Category.FGModuleCat.Approximation
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Wakamatsu
+import TauCeti.Algebra.Category.FGModuleCat.Approximation
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Wakamatsu
 import TauCeti.CategoryTheory.ObjectProperty.Approximation.Salce
 import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Special minimal approximations of finitely generated modules

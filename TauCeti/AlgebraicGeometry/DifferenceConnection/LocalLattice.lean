@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.DifferenceConnection.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Basic
+import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
 
 /-!
 # Local lattices and regular extension for rational difference connections

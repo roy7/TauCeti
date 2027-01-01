@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Topology.Separation.Connected
 public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
-public import TauCeti.Topology.Algebra.Group.Compact
-public import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.Topology.Algebra.Group.Compact
+import TauCeti.Topology.Algebra.Group.Profinite.Section
 public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Profinite extensions by a compact kernel are twisted products

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Basic
-public import TauCeti.MeasureTheory.Group.DirichletDomain.Compact
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Basic
+import TauCeti.MeasureTheory.Group.DirichletDomain.Compact
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Finite bisector descriptions of bounded Dirichlet domains

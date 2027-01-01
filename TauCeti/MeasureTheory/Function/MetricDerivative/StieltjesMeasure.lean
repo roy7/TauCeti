@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
+import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
 public import TauCeti.MeasureTheory.VectorMeasure.FiniteHorizon
 import TauCeti.MeasureTheory.Measure.Interval
+public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stieltjes vector measures of absolutely continuous curves

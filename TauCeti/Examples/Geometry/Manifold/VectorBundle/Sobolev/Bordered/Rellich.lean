@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.InfiniteDimensional.Disc
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Rellich
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Basic.ENNReal.Basic
 
 /-!
 # Rellich compactness on the closed disc

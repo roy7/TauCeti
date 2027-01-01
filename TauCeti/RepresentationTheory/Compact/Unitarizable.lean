@@ -13,6 +13,7 @@ import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.RepresentationTheory.Compact.BilinearForm
+import Mathlib.MeasureTheory.Group.Integral
 
 /-!
 # Weyl's unitarian trick

@@ -7,8 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Cat
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Morphism
+import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Morphism
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The point-representation--comodule equivalence

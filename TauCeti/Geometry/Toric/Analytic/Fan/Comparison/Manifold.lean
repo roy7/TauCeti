@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Naturality
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Holomorphic
+import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Naturality
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Holomorphic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex manifold of algebraic toric complex points

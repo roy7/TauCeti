@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Layer.Equiv
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Transporting finite normal layers along open embeddings

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.Ideal.Maps
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.Algebra.Star.Basic
+import TauCeti.Algebra.Star.Basic
 public import TauCeti.Order.Essential
+public import Mathlib.Algebra.Star.Basic
 
 /-!
 # Annihilators of two-sided ideals

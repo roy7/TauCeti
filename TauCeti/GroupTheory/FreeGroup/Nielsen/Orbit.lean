@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Nielsen.Theorem
+import TauCeti.GroupTheory.FreeGroup.Nielsen.Theorem
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
 import TauCeti.GroupTheory.FreeGroup.Basic
+public import TauCeti.GroupTheory.FreeGroup.Nielsen.Step
 
 /-!
 # Nielsen equivalence and automorphism orbits

@@ -7,7 +7,13 @@ module
 
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
 import TauCeti.GroupTheory.HNNExtension.Map
-import TauCeti.GroupTheory.Subgroup.Centralizer
+public import TauCeti.GroupTheory.Subgroup.Centralizer
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # HNN extensions along centralizers mapped to an extension of a centralizer

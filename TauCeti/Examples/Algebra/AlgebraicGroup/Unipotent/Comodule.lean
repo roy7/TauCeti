@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.Unipotent
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the comodule definition of unipotence

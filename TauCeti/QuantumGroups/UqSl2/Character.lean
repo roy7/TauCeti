@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
-public import TauCeti.QuantumGroups.UqSl2.LocallyFinite
-public import TauCeti.QuantumGroups.UqSl2.TensorProduct
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.QuantumGroups.UqSl2.LocallyFinite
+import TauCeti.QuantumGroups.UqSl2.TensorProduct
 public import TauCeti.QuantumGroups.UqSl2.TypeOne
+import TauCeti.RingTheory.Semisimple.Multiplicity
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Formal characters of `U_q(sl₂)`-modules

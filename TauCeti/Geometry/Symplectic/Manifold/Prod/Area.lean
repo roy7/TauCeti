@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.Degree.Global
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Manifold.Degree.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Areas of surfaces in a product

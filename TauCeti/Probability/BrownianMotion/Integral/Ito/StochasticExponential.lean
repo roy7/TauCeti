@@ -14,6 +14,9 @@ import TauCeti.Probability.BrownianMotion.GridExponential.Limit
 import TauCeti.Probability.BrownianMotion.Integral.Energy.Localization
 import TauCeti.Probability.Finance.SimpleStrategy.BoundedApproximation
 import TauCeti.Probability.Process.TimeIntegral
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.MeasureTheory.Function.L2Space
 
 /-!
 # The stochastic exponential of an Itô integral with bounded integrand

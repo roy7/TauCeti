@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
 public import TauCeti.Algebra.DirectSum.Component
 public import TauCeti.Algebra.Module.GradedModule.Internal
 import TauCeti.Algebra.Module.Submodule.RestrictScalars
@@ -20,6 +20,7 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IntegralForm
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The lattices `V_A(λ) = U_A · v_λ`

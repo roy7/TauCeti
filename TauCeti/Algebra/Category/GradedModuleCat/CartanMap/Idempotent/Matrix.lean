@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.EulerAdmissible
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.EulerAdmissible
 import TauCeti.RingTheory.GradedAlgebra.Semisimple
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.PrimitiveHead
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The graded Cartan matrix in idempotent bases

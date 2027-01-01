@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Automorphism.Affine
 import TauCeti.Algebra.MvPolynomial.Variables
 import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Elementary automorphisms and the tame subgroup

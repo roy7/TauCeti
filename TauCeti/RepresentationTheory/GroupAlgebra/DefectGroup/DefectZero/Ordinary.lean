@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Factorization.Defs
-public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
+import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.SimpleModules
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Reduction
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split
-public import TauCeti.RepresentationTheory.Irreducible.Absolute
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.SimpleModules
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Reduction
+import TauCeti.RepresentationTheory.GroupAlgebra.Split
+import TauCeti.RepresentationTheory.Irreducible.Absolute
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.RepresentationTheory.AsAlgebraHom
@@ -24,6 +24,7 @@ import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Orthogonality
 import TauCeti.RepresentationTheory.Irreducible.CentralIdempotent
 import TauCeti.RepresentationTheory.Lattice
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
 
 /-!
 # Ordinary characters of blocks of defect zero

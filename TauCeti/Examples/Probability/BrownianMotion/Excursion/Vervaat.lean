@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.BrownianMotion.Excursion.Vervaat
 import TauCeti.Probability.BrownianMotion.Excursion.Marginal
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: consequences of Vervaat's theorem

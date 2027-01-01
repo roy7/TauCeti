@@ -5,11 +5,20 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FiniteType
 public import Mathlib.Order.Shrink
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GeneratingSections
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.Subobject
 import Mathlib.Data.Fintype.Order
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.AffineScheme
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasi-coherent sheaves as filtered colimits of finite-type subsheaves

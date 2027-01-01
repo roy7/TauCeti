@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.PartitionMaximal
+import TauCeti.Probability.BrownianMotion.PartitionMaximal
 import TauCeti.Analysis.QuadraticSums.Basic
 import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
 import Mathlib.MeasureTheory.Integral.Indicator
+public import Mathlib.Probability.BrownianMotion.Basic
 
 /-!
 # Uniform convergence of Brownian quadratic sums

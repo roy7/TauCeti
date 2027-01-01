@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Nondegenerate
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
 import TauCeti.Algebra.Order.Ring.Square
 import TauCeti.Algebra.Polynomial.EvenComp
 import TauCeti.Algebra.Polynomial.RingDivision
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Symplectic.Restrict
 import TauCeti.Geometry.Symplectic.Spectrum
 import TauCeti.LinearAlgebra.Eigenspace.Aeval
 import TauCeti.LinearAlgebra.Eigenspace.Commute
+import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Williamson's classification of nondegenerate families: the elliptic–hyperbolic case

@@ -16,6 +16,13 @@ import TauCeti.AlgebraicGeometry.PicardFunctor.FinitePresentation
 import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Local
 import TauCeti.AlgebraicGeometry.PicardFunctor.FpqcLocalKernel
 import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+import Mathlib.CategoryTheory.Limits.Shapes.Connected
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Abel map is smooth where the first cohomology vanishes

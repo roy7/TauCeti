@@ -7,7 +7,11 @@ module
 
 public import Mathlib.RingTheory.IsAdjoinRoot
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
-public import TauCeti.RingTheory.Polynomial.Monic.Ideal
+import TauCeti.RingTheory.Polynomial.Monic.Ideal
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Divisors of fixed degree on the relative affine line

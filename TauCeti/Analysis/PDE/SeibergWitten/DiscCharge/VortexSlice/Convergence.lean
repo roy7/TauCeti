@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.VortexSlice.Cutoff
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
 import TauCeti.MeasureTheory.Integral.Dilation
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.NewtonVariance
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dilated slices of converging pairs approach the dilated vortex slices

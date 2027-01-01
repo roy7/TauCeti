@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
-import TauCeti.Algebra.Star.Basic
+public import TauCeti.Algebra.Star.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Algebra of compactly supported complexified sections

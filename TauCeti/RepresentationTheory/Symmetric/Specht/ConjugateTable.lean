@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Extremes
+import TauCeti.RepresentationTheory.Symmetric.Specht.Extremes
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
-public import TauCeti.RepresentationTheory.Symmetric.Specht.SignTranspose
+import TauCeti.RepresentationTheory.Symmetric.Specht.SignTranspose
 
 /-!
 # Conjugating the shape multiplies a row of the character table of `Sₙ` by the signs

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.Nakayama.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.DualHom
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Hom duality for the Nakayama construction

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.Analysis.Analytic.IsolatedZeros
+public import Mathlib.Analysis.Meromorphic.Divisor
 
 /-!
 # Counting zeros and poles in a region

@@ -10,7 +10,7 @@ public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.LinearAlgebra.Basis.Basic
 public import TauCeti.Algebra.GroupWithZero.Range
 public import TauCeti.FieldTheory.Kummer.RadicalSubgroup
-public import TauCeti.RingTheory.Valuation.PValuation.SameRank
+import TauCeti.RingTheory.Valuation.PValuation.SameRank
 public import TauCeti.RingTheory.Valuation.Ramification.Idx
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import Mathlib.RingTheory.Valuation.Algebraic
@@ -20,6 +20,8 @@ import TauCeti.RingTheory.Valuation.Henselian
 import TauCeti.RingTheory.Valuation.LinearIndependent
 import TauCeti.RingTheory.Valuation.PValuation.Comap
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.RingTheory.Valuation.PValuation.Basic
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Radicals in algebraic extensions of the same p-rank

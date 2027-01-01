@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Gluing.GlueData
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 public import TauCeti.Topology.Category.TopCat.GlueData.Star
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Star gluings of manifolds

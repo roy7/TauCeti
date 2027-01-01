@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.SerreFibration.Basic
-public import TauCeti.Topology.Homotopy.Lifting.OpenBox
+import TauCeti.Topology.Homotopy.Lifting.OpenBox
+import TauCeti.Topology.Homotopy.Cube.Basic
+public import TauCeti.Topology.Homotopy.Extension.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # Serre lifting with prescribed cube boundaries

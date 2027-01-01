@@ -7,12 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Basis
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 import TauCeti.Data.Fintype.Fin
 import TauCeti.RepresentationTheory.IsPermutation
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Invariants of a permutation representation

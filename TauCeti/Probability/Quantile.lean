@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-public import TauCeti.MeasureTheory.Function.Monotone
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.MeasureTheory.Function.Monotone
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import TauCeti.Topology.Order.Monotone.GeneralizedInverse
+public import Mathlib.Probability.CDF
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # The quantile function of a real law

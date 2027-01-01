@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.MeasureTheory.VectorMeasure.WithDensity
-public import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
 import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.VectorMeasure.SeparableRange
 import TauCeti.MeasureTheory.VectorMeasure.Variation.Basic
 import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+public import Mathlib.MeasureTheory.VectorMeasure.Variation.Defs
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The Radon–Nikodým property

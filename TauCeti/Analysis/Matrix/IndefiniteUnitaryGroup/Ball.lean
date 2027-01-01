@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Projective
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Algebra.Group.Pi.Sum
@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Normed.Lp.PiLp.Topology
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # The action of `U(1, n)` and `PU(1, n)` on the unit ball

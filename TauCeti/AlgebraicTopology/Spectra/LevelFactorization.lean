@@ -5,16 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
-public import TauCeti.AlgebraicTopology.SimplicialSet.PrismRealization
-public import TauCeti.AlgebraicTopology.Spectra.Colimits
-public import TauCeti.AlgebraicTopology.Spectra.Limits
-public import TauCeti.AlgebraicTopology.Spectra.Suspension
-public import TauCeti.CategoryTheory.MorphismProperty.LiftingProperty
+import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
+import TauCeti.AlgebraicTopology.SimplicialSet.PrismRealization
+import TauCeti.AlgebraicTopology.Spectra.Colimits
+import TauCeti.AlgebraicTopology.Spectra.Limits
+import TauCeti.AlgebraicTopology.Spectra.Suspension
+import TauCeti.CategoryTheory.MorphismProperty.LiftingProperty
 public import Mathlib.CategoryTheory.LiftingProperties.Over
 public import Mathlib.CategoryTheory.Presentable.Finite
 
 import Mathlib.AlgebraicTopology.SimplicialSet.Presentable
+public import TauCeti.CategoryTheory.Monoidal.Mod.Limits
+public import TauCeti.AlgebraicTopology.Spectra.Free
+public import TauCeti.CategoryTheory.Monoidal.Mod.Colimits
+public import TauCeti.CategoryTheory.Monoidal.Mod.Tensor
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakEquivalence
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The level projective weak factorization systems of symmetric spectra

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.IsPerfect
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Torus
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Torus
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Generated
 
 /-!
 # The Suzuki groups are perfect

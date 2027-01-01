@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import TauCeti.LinearAlgebra.IntegralLattice.Norm
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.CompactOpen
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.CompactOpen
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.LinearAlgebra.Basis.RangeSpan
 import TauCeti.Logic.Equiv.Set
 import TauCeti.NumberTheory.Padics.RatCast
+public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.CompactOpen
+public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The local stabilizers of an integral lattice

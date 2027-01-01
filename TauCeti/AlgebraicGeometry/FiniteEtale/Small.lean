@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.ColimitsClosure
-public import TauCeti.AlgebraicGeometry.Cover.Directed
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
-public import TauCeti.CategoryTheory.Aut.Basic
-public import TauCeti.CategoryTheory.Functor.LocallySmall
-public import TauCeti.RingTheory.Etale.Small
+import TauCeti.AlgebraicGeometry.Cover.Directed
+import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+import TauCeti.CategoryTheory.Aut.Basic
+import TauCeti.CategoryTheory.Functor.LocallySmall
+import TauCeti.RingTheory.Etale.Small
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
 
 /-!
 # Smallness of finite étale covers and of étale fundamental groups

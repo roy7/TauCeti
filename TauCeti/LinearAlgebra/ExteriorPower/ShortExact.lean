@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.FreeShortExact
+import TauCeti.LinearAlgebra.ExteriorPower.FreeShortExact
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Top exterior powers of a short exact sequence

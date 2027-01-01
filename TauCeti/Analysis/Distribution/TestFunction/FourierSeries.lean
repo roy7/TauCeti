@@ -7,13 +7,19 @@ module
 
 public import Mathlib.Analysis.Distribution.ContDiffMapSupportedIn
 public import Mathlib.Analysis.Distribution.TestFunction
-public import TauCeti.Analysis.Fourier.Poisson.Lattice
+import TauCeti.Analysis.Fourier.Poisson.Lattice
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.SmoothSeries
 import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.PositiveDefinite.FourierAtom
+import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import TauCeti.Algebra.Module.ZLattice.Dual
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fourier series of test functions supported in a small compact set

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.Conformal.Poincare.Geodesic
 public import TauCeti.Topology.MetricSpace.VisualBoundary.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Radial rays and the visual boundary of the Poincaré disc

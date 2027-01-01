@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Data.Set.Card
 public import Mathlib.RingTheory.Spectrum.Prime.Basic
-public import TauCeti.RingTheory.Ideal.LiesOver
+import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.RingTheory.Ideal.Contraction
+public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
 
 /-!
 # Bounds on the number of primes in towers

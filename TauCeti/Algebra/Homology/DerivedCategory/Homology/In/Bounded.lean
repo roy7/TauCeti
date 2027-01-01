@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Triangulated.Generators
 public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
 import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 /-!
 # Bounded objects of the derived category with homology in a given class

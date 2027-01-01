@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Probability.Independence.InfinitePi
 public import TauCeti.Probability.DirectedLandscape.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Joint laws on disjoint time intervals

@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SurfaceGroup.Prym.Deck
-public import TauCeti.RepresentationTheory.AsModule.Free
-public import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.RepresentationTheory.AsModule.Free
+import TauCeti.RepresentationTheory.FreeOfBasis
 import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 import TauCeti.GroupTheory.SurfaceGroup.Free
+public import Mathlib.RepresentationTheory.Intertwining
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The regular Prym module of a two-point cover with trivial handle monodromy

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.AdicCompletion.Frobenius
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
 public import TauCeti.RingTheory.Perfectoid.Basic
-public import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.Perfectoid.Untilt
 
 import TauCeti.Algebra.Ring.NonZeroDivisors
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+public import Mathlib.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.AdicCompletion.Algebra
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Perfectoid Tate rings from integral perfectoid rings

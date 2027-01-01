@@ -8,7 +8,7 @@ module
 public import TauCeti.Topology.Homotopy.MappingPath.Basic
 public import Mathlib.Topology.Homotopy.Contractible
 public import Mathlib.Topology.Homotopy.HomotopyGroup
-public import TauCeti.Topology.PathSpace.Prepend
+import TauCeti.Topology.PathSpace.Prepend
 public import TauCeti.Topology.Constructions.Basic
 import TauCeti.Topology.Path.Trans
 

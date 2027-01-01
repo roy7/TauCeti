@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Prod
+import TauCeti.LinearAlgebra.BilinearForm.Prod
+public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # The square of a class through a relative lift

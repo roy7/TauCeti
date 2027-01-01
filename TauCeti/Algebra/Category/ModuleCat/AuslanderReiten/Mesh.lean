@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.ValuedQuiver
+public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Quiver
+public import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.RingTheory.Jacobson.MulOpposite
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+public import TauCeti.Algebra.Module.Injective.SelfInjective
 
 /-!
 # The mesh of the Auslander–Reiten quiver of a finite-dimensional algebra

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
-public import TauCeti.Analysis.Complex.Conformal.LocalIndex
+import TauCeti.Analysis.Complex.Conformal.LocalIndex
 public import TauCeti.Analysis.Complex.RiemannSurface.Degree
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import TauCeti.Geometry.Manifold.Complex.Chart
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The homological degree of a holomorphic map between Riemann surfaces

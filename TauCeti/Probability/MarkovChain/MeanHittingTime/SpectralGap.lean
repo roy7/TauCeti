@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.MarkovChain.DirichletForm
 public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
 import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mean hitting times and the spectral gap

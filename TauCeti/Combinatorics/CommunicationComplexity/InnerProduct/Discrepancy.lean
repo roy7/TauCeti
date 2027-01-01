@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.CommunicationComplexity.Discrepancy
 public import TauCeti.Combinatorics.CommunicationComplexity.InnerProduct.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # The discrepancy of the inner product function

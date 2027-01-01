@@ -9,6 +9,10 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Data.Nat.Log
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
 import TauCeti.NumberTheory.Padics.PowSubOne
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Yu's depth parameters `κ` and `θ` (Yu 1990, Lemma 1.1)

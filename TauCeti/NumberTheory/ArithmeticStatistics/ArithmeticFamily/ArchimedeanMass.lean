@@ -15,6 +15,8 @@ import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Real
+import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.RingTheory.Smooth.Flat
 
 /-!
 # Archimedean masses of elliptic families

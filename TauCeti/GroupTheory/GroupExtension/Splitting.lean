@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Complement
 public import Mathlib.GroupTheory.GroupExtension.Basic
-public import TauCeti.GroupTheory.GroupExtension.Basic
+import TauCeti.GroupTheory.GroupExtension.Basic
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 import TauCeti.Algebra.Group.Subgroup.Map
 

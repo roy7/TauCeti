@@ -8,10 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.RepresentationTheory.FiniteIndex
 public import TauCeti.Algebra.GroupAction.CosetRepresentation
-public import TauCeti.CategoryTheory.Linear.Endomorphism
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.RepresentationTheory.FDRep.Basic
 public import TauCeti.RepresentationTheory.Induction.Basic
 public import TauCeti.RepresentationTheory.FiniteIndex
+public import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Finite-dimensional induced representations

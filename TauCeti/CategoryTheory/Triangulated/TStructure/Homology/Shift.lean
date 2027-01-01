@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Int.Interval
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Homology.Basic
 
 /-!

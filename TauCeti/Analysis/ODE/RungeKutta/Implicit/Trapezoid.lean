@@ -7,10 +7,14 @@ module
 
 public import Mathlib.Analysis.ODE.Basic
 public import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.Analysis.ODE.RungeKutta.Solvability
+import TauCeti.Analysis.ODE.RungeKutta.Solvability
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
+import TauCeti.Analysis.ODE.OneStep.Convergence
+public import TauCeti.Analysis.ODE.OneStep.Basic
+public import TauCeti.Analysis.ODE.RungeKutta.Basic
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # The trapezoidal rule

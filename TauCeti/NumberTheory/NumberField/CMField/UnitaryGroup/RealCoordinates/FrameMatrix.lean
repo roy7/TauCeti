@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Tight-frame matrices in real coordinates

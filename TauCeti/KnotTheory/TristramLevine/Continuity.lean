@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.TristramLevine.Alexander
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import TauCeti.KnotTheory.TristramLevine.Alexander
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
 public import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.KnotTheory.TristramLevine.Basic
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local constancy of the Tristram--Levine signature

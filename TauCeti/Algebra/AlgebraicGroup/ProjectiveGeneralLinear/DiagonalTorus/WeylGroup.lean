@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.DiagonalTorus.RootDatum
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.WeylGroup
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.WeylGroup
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # The Weyl group of the projective diagonal root datum

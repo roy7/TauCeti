@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.YangMills.Rough.Bundle.SmulAdd
 public import TauCeti.Analysis.PDE.YangMills.Rough.Connection.Equivalence
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Function.Lp.Translation
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Translations and dilations of rough connections

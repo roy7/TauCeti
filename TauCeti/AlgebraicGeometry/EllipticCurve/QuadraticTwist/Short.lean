@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.JacobianCurve
-public import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
+import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
+import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
 public import TauCeti.FieldTheory.SquareClassGroup.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Quadratic twists of a short Weierstrass curve by square classes

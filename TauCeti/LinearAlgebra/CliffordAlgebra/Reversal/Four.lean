@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Grading
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Filtration
+import TauCeti.LinearAlgebra.CliffordAlgebra.Filtration
 -- Private: the homogeneity of the powers of the vectors is used only in the parity bookkeeping.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 -- Private: the reversal of a product of three vectors is used only in the odd-part computation.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Conjugation
 
 /-!
 # Reversal on odd elements in dimension at most four

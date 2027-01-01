@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Prime
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Prime
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Global Artin symbols in the Gaussian rationals

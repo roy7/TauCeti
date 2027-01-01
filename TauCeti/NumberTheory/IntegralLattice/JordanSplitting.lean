@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Henselian
+import TauCeti.LinearAlgebra.BilinearForm.Henselian
 public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
 import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.UnitDet
@@ -13,6 +13,8 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Multiplicity
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Jordan splittings of a localized integral lattice

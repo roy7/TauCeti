@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Descent
+import TauCeti.Algebra.Coalgebra.Comodule.Descent
 public import TauCeti.Algebra.Coalgebra.DirectLimit
-public import TauCeti.Algebra.Colimit.Module
+import TauCeti.Algebra.Colimit.Module
+public import TauCeti.Algebra.Coalgebra.Comodule.Basic
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Finite comodules over a directed colimit of coalgebras descend to a stage

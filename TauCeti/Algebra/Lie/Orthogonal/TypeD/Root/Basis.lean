@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.DiagonalBasis
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.DiagonalBasis
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Coordinates
+import TauCeti.Algebra.Ring.Invertible
 
 /-!
 # A native type-D basis with the numbered simple coroots

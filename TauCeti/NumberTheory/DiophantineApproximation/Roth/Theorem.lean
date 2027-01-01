@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.HeightApproximation
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.Auxiliary.Basic
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.IndexEstimate
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.KeyInequality.Basic
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.Parameters
-public import TauCeti.Algebra.Order.Ring.MulGrowth
-public import TauCeti.Order.Northcott.Sequence
+import TauCeti.NumberTheory.DiophantineApproximation.HeightApproximation
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.Auxiliary.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.IndexEstimate
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.KeyInequality.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.Parameters
+import TauCeti.Algebra.Order.Ring.MulGrowth
+import TauCeti.Order.Northcott.Sequence
 import TauCeti.Algebra.MvPolynomial.Degrees
+import TauCeti.NumberTheory.Height.Rat
+public import TauCeti.NumberTheory.DiophantineApproximation.Exponent
+public import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Roth's theorem

@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Group.Pi.Units
 public import Mathlib.RingTheory.Norm.Basic
 public import Mathlib.RingTheory.Trace.Basic
 public import TauCeti.RingTheory.Norm.Units
-public import TauCeti.LinearAlgebra.Pi
-public import TauCeti.LinearAlgebra.Trace.Pi
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Trace.Pi
 
 /-!
 # Norms and traces of finite products

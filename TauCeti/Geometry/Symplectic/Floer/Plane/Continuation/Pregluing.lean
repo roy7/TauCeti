@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.EndLift
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
 
 /-!
 # Uniformly bounded right inverses along a PSS plane glued to a continuation cylinder

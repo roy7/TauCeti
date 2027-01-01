@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.GroupAlgebra.Cancellation
-public import TauCeti.NumberTheory.Padics.GroupAlgebra.Swan
+import TauCeti.NumberTheory.Padics.GroupAlgebra.Cancellation
+import TauCeti.NumberTheory.Padics.GroupAlgebra.Swan
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import Mathlib.RingTheory.Finiteness.Prod
 import TauCeti.RingTheory.KrullSchmidt.Localization
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.Algebra.MonoidAlgebra.Basic
 
 /-!
 # From a stable isomorphism to an isomorphism over `ℤ_p[G]`

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.Meyers.Example
-public import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+import TauCeti.Analysis.PDE.Regularity.Meyers.Example
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # The exponent in De Giorgi's theorem degenerates with the ellipticity ratio

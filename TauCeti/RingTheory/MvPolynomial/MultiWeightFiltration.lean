@@ -13,6 +13,7 @@ import Mathlib.Data.Finsupp.Interval
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.Box
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Polynomials of bounded multidegree

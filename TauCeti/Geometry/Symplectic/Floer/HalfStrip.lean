@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.ChordLimit
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+import TauCeti.Analysis.ODE.ChordLimit
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
 import TauCeti.Dynamics.Flow.TimeDependent.Chord
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Hamiltonian chords at the ends of finite-energy Floer half-strips

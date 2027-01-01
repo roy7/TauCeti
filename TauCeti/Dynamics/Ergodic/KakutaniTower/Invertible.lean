@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 public import TauCeti.Dynamics.Ergodic.KakutaniTower.Induced
 public import TauCeti.Dynamics.Ergodic.Rokhlin
+import TauCeti.Dynamics.Ergodic.InducedMap.Kac
 
 /-!
 # An invertible system is isomorphic to the tower over its induced map

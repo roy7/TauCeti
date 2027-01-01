@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralF.Cdf
-public import TauCeti.Probability.Distributions.NoncentralF.Moments
+import TauCeti.Probability.Distributions.NoncentralF.Cdf
+import TauCeti.Probability.Distributions.NoncentralF.Moments
 
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.NoncentralF.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
 
 /-!
 # Observables of random variables with noncentral F laws

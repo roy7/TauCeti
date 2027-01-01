@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.Basis.Basic
 public import TauCeti.Data.Option.Iterate
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 import TauCeti.LinearAlgebra.Basis.CoordinateSubspace
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Divided powers along strings, and the filtration by string length

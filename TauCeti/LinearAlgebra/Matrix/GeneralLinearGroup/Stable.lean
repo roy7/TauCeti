@@ -7,9 +7,9 @@ module
 
 public import Mathlib.GroupTheory.IsPerfect
 public import TauCeti.Algebra.Colimit.Abelianization
-public import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.Algebra.Colimit.CommonStage
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
 
 /-!
 # The stable general linear group and algebraic `K₁`

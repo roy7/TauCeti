@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.GroupTheory.Subgroup.NormalizerOrbit
 import TauCeti.Geometry.Lie.Subgroup.Torus.Exhaustion
 import TauCeti.Topology.Algebra.Group.Conjugacy
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugacy classes and the normalizer of a maximal torus

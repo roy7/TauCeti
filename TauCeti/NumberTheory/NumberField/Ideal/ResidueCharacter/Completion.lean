@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.MulChar.Circle
-public import TauCeti.NumberTheory.NumberField.Ideal.ResidueCharacter.Basic
+import TauCeti.NumberTheory.MulChar.Circle
+import TauCeti.NumberTheory.NumberField.Ideal.ResidueCharacter.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.NumberTheory.MulChar.Basic
 
 /-!
 # Residue characters on the integers of adic completions

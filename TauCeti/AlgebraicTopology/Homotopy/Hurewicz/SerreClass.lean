@@ -9,13 +9,14 @@ public import TauCeti.AlgebraicTopology.EilenbergMacLane.SerreClass
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.NConnectedCover
 public import TauCeti.AlgebraicTopology.SerreClass.Torsion
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Torsion
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
 import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 
 /-!
 # Serre's Hurewicz theorem modulo a class

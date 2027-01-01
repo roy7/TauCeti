@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CoproductBasis
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AttachedDisk
-public import TauCeti.Geometry.Manifold.Morse.Cell.Homology
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.NormalizedChart
-public import TauCeti.Geometry.Manifold.Morse.Stable.CharacteristicDisc
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
+import TauCeti.Algebra.Category.ModuleCat.CoproductBasis
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AttachedDisk
+import TauCeti.Geometry.Manifold.Morse.Cell.Homology
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.NormalizedChart
+import TauCeti.Geometry.Manifold.Morse.Stable.CharacteristicDisc
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.AlgebraicTopology.Singular.Attach
+public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Latour cells of a critical level generate the relative homology across it

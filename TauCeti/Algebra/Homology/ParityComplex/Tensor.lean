@@ -10,13 +10,14 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.CategoryTheory.GradedObject.Monoidal
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import TauCeti.Algebra.Homology.CochainComplex.SignedDifferential
-public import TauCeti.Algebra.Homology.Monoidal.Braiding
+import TauCeti.Algebra.Homology.Monoidal.Braiding
 public import TauCeti.Algebra.Homology.ParityComplex.Basic
 import TauCeti.Algebra.Homology.Monoidal.Summand
 import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.Data.ZMod.IntUnitsPower
 import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # The super sign convention for tensor products of complexes with independent parity

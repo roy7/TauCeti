@@ -8,10 +8,14 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.FieldTheory.RatFunc.Basic
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split.RootsOfUnity
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
+import TauCeti.RepresentationTheory.GroupAlgebra.Split.RootsOfUnity
 import TauCeti.FieldTheory.Finite.RootsOfUnity
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Splitting `C₃` in characteristic `2`

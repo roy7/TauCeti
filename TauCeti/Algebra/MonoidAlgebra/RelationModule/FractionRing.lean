@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.Algebra.MonoidAlgebra.Maschke
+import TauCeti.Algebra.MonoidAlgebra.Maschke
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.RingTheory.Flat.FractionRing
 import TauCeti.RingTheory.KrullSchmidt.Localization
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
 
 /-!
 # The rational representation of a relation module

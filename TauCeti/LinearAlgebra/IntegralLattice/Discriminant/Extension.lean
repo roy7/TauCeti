@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
-public import TauCeti.LinearAlgebra.IntegralLattice.PrimitiveEmbedding
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Saturation
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.OrthogonalExtension
+import TauCeti.LinearAlgebra.IntegralLattice.PrimitiveEmbedding
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Saturation
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.OrthogonalExtension
+public import TauCeti.LinearAlgebra.BilinearForm.LeftAdjoint
+public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Extending the discriminant kernel along an integral isometric embedding

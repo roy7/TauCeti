@@ -6,11 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import Mathlib.RingTheory.GradedAlgebra.TensorProduct
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 
 /-!
 # Graded base change of symmetric algebras

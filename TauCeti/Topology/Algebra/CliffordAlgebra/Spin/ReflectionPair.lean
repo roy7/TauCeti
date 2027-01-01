@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.ReflectionPair
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.UnitLevel
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.UnitLevel
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Paths to normalized reflection-pair lifts

@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.CenterProjection
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Adjoint
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
+public import TauCeti.Topology.VectorBundle.Associated.LinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The central projection of the adjoint bundle

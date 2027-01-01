@@ -7,11 +7,18 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.NumberTheory.Padics.WeightSpace.Analytic.Extension
-public import TauCeti.NumberTheory.Padics.WeightSpace.Analytic.Level
+import TauCeti.NumberTheory.Padics.WeightSpace.Analytic.Level
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Ring.CompactMonoid
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.Padics.Exp.Binomial
+import TauCeti.NumberTheory.Padics.Exp.Disc
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Power series expansions of `κ(cz + d)`

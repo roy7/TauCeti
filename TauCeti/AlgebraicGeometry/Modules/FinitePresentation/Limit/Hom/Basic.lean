@@ -5,14 +5,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Basic
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.AlgebraicGeometry.Limits.Affine.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
 import TauCeti.Algebra.Category.ModuleCat.FinitePresentation.Descent
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-!
 # Morphisms of sheaves on affine inverse limits

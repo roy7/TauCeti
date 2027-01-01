@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Analysis.Normed.Ring.UnitBall
+import TauCeti.Analysis.Normed.Ring.UnitBall
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Power series over the closed unit ball

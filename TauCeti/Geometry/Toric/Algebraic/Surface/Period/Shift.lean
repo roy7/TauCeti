@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.Algebra.Module.Projective.Complement
 import TauCeti.RingTheory.PruferDomain.Dedekind
 import TauCeti.RingTheory.PruferDomain.Projective
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Translating toric periods by moving centres

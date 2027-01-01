@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
 public import TauCeti.Geometry.Manifold.Morse.Cell.Map
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
-public import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Geometry.Manifold.Morse.AdmissibleCharts
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The handle-to-cell comparison across a critical level

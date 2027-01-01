@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.ExponentialFormula.Lah
+import TauCeti.Combinatorics.Enumerative.ExponentialFormula.Lah
+public import TauCeti.Combinatorics.Enumerative.Lah
+public import Mathlib.Order.Partition.Finpartition
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # Partitions into linearly ordered blocks

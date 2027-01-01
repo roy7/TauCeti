@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
 public import TauCeti.RepresentationTheory.Rep.TensorInvariant
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cup product with a degree-zero class

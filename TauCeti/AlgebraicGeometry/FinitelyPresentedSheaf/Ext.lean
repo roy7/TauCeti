@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
+import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 import TauCeti.Algebra.Homology.Ext.Realization
 import TauCeti.AlgebraicGeometry.Modules.Linear
 import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.ShortExact
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 
 /-!
 # Extensions of a vector bundle by a coherent sheaf

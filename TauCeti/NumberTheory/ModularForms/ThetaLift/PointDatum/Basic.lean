@@ -8,7 +8,7 @@ module
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.Data.Matrix.Diagonal
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Matrix.Vec
+import TauCeti.LinearAlgebra.Matrix.Vec
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
 
 /-!

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
-public import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
+import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
 public import TauCeti.LinearAlgebra.Orientation.Transverse
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Subbundle
+import TauCeti.Topology.VectorBundle.Subbundle
+import TauCeti.LinearAlgebra.Basis.Fin
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Orientations of codimension-one subbundles transverse to a section

@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.MvPowerSeries.Order
 import Mathlib.Algebra.MvPolynomial.Funext
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPowerSeries.Rescale
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Restricting multivariate power series to lines

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberCoact
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberCoact
 public import TauCeti.CategoryTheory.Tannaka.Reconstruction.Equivalence
 public import TauCeti.RepresentationTheory.Quiver.DiagramCoalgebra.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+public import Mathlib.CategoryTheory.Monoidal.Mon
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The universal property of Nori's diagram category

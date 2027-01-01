@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Sphere
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Regularity
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Sphere
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Concentration
 import TauCeti.MeasureTheory.Integral.EnergyConcentration
 import TauCeti.Topology.Separation.Basic
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A bubble at every bubbling point of the associativity family in a closed manifold

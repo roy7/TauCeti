@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.ComplSingleton
 public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Cohomology
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The top class of `Sⁿ⁺¹ ∪_f Dᵏ⁺¹` in local (co)homology

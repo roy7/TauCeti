@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.LocallyConstant.CompactSupport.OpenClosed
-public import TauCeti.Topology.Sets.CompactOpens
+import TauCeti.Topology.Sets.CompactOpens
 public import Mathlib.LinearAlgebra.Isomorphisms
 import TauCeti.Topology.Spectral.Prespectral
 

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Spectrum.Box
 public import TauCeti.Analysis.PDE.Spectrum.Mixed.MinMax
-public import TauCeti.Analysis.PDE.Spectrum.Operator.PoincareFriedrichs
+import TauCeti.Analysis.PDE.Spectrum.Operator.PoincareFriedrichs
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp

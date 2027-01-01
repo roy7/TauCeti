@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.QuadraticAlgebra.Trichotomy
 import Mathlib.Tactic.NormNum
+import TauCeti.Algebra.QuadraticAlgebra.Split
+public import Mathlib.Algebra.Field.ZMod
+import TauCeti.Algebra.QuadraticAlgebra.DualNumber
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
 
 /-!
 # The three shapes of finite quadratic algebras

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.Algebra.Polynomial.Degree.PrimeQuotient
+import TauCeti.Algebra.Polynomial.Degree.PrimeQuotient
 import Mathlib.RingTheory.Polynomial.SmallDegreeVieta
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
+public import Mathlib.RingTheory.Ideal.Prime
 
 /-!
 # Right cancellation and compositional inverses

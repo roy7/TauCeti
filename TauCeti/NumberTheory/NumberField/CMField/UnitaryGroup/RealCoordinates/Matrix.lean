@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real matrix of a matrix over the infinite adeles

@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Fourier.HaagerupZsido.Basic
 import TauCeti.Analysis.Fourier.ExpNegAbs
 import TauCeti.Analysis.Fourier.HaagerupZsido.Mass
 import TauCeti.Analysis.Fourier.HaagerupZsido.OddPole
+import TauCeti.MeasureTheory.Integral.Exp.Decay
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Fourier integral of the Haagerup–Zsidó kernel

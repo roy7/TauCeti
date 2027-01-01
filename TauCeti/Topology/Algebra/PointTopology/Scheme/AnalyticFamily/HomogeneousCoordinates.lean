@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Quotients of homogeneous coordinates along an analytic family

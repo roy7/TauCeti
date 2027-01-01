@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Rep.Iso
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Derived
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.PointInclusion
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Regular
+import TauCeti.AlgebraicTopology.DGLocalSystem.Regular
 
 /-!
 # DG local systems with homology in degree zero are modules over the group ring

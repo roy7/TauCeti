@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Product
 public import TauCeti.Geometry.Shimura.ShimuraData.SpecialPair
-import TauCeti.Algebra.AlgebraicGroup.Center.Product
+public import TauCeti.Algebra.AlgebraicGroup.Center.Product
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
 import TauCeti.Algebra.AlgebraicGroup.Product.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
-import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.ReductiveQuotient
-import TauCeti.Algebra.AlgebraicGroup.Semisimple.CommutativeImage
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.ReductiveQuotient
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.CommutativeImage
 import TauCeti.Algebra.AlgebraicGroup.Torus.Product
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Products of pure Shimura data

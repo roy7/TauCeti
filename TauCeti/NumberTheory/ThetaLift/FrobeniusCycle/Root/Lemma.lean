@@ -14,6 +14,9 @@ import Mathlib.Data.Finsupp.Weight
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.LocalRing.ResidueField.RootCount
 import TauCeti.RingTheory.MvPolynomial.OrderAt
+public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Forms
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.RootSL
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The root lemma

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
-public import TauCeti.Analysis.Sobolev.Mollification.TestField
-public import TauCeti.Analysis.Sobolev.Leibniz
-public import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
-public import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
-public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
+import TauCeti.Analysis.Sobolev.Mollification.TestField
+import TauCeti.Analysis.Sobolev.Leibniz
+import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 
 /-!
 # Weak divergence tested against Sobolev functions

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.Category.CommAlgCat.Fppf.Over
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.BaseChange
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.FlatCohomology

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.PartialCosets.Operator.Basic
-public import TauCeti.RepresentationTheory.Smooth.Iwahori.ParahoricShift
+import TauCeti.RepresentationTheory.Smooth.Iwahori.ParahoricShift
 
 import Mathlib.Order.Interval.Finset.Fin
 import TauCeti.RingTheory.Valuation.PrincipalMaximalIdeal
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.TorusCharacter
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Dominant
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Exponent evaluation on partial minuscule Hecke sums

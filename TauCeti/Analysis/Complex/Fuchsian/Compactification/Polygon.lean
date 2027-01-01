@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Compactness
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Quotient
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Truncation
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.ParabolicCycle
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Compactness
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.Quotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Truncation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.ParabolicCycle
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
 import TauCeti.Analysis.Complex.Fuchsian.Polygon.CuspDatum
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Ideal
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # Compactifying a quotient with a cuspidal fundamental polygon

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.WeightTorus
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
 import TauCeti.Algebra.Lie.D4.Tripled.MaximalTorus
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 
 /-!
 # The schematic torus centralizer of the generated tripled D₄ carrier

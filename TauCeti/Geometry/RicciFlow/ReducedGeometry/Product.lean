@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Distance
-public import TauCeti.Geometry.RicciFlow.ReducedAction.Product
+import TauCeti.Geometry.RicciFlow.ReducedAction.Product
 import TauCeti.Analysis.Real.Sqrt
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 
 /-!
 # Reduced distance on products

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.PiecewiseRescale
+import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.PiecewiseRescale
+public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.Density
 
 /-!
 # Example of piecewise rescaling

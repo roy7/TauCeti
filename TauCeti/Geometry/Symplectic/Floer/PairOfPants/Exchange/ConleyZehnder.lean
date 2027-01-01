@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Translation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Translation
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Fredholm
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index along the input-exchange family in terms of Conley–Zehnder indices

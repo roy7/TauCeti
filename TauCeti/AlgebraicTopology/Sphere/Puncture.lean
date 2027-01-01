@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Segment.Basic
-public import TauCeti.Analysis.Normed.Module.Normalize
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Analysis.Convex.Segment.Basic
+import TauCeti.Analysis.Normed.Module.Normalize
+import TauCeti.Topology.Homotopy.Path
 public import Mathlib.Analysis.Normed.Group.BallSphere
 -- Private: these supply the affine homotopy and the antipode inequality used in proofs below.
 import Mathlib.Analysis.Normed.Module.Ball.Action
 import Mathlib.Topology.Homotopy.Affine
+public import Mathlib.Analysis.Normed.Module.Normalize
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # The punctured unit sphere

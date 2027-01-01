@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.Padics.Complex.Basic
 
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.IntermediateField
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.Topology.Algebra.Valued.ValuativeRel
 
 /-!
 # The integers of an extension of `ℚ_[p]` inside `𝓞_ℂ_[p]`

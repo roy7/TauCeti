@@ -12,6 +12,7 @@ import TauCeti.Probability.Process.SkorokhodSpace.Complete
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Unit.Restriction
 import TauCeti.Topology.Bases
+import TauCeti.Probability.Process.SkorokhodSpace.Separable
 
 /-!
 # The Skorokhod space of the unit interval is Polish

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Compactified
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Integral
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Compactified
+import TauCeti.NumberTheory.ModularForms.QExpansion.Integral
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ScaledJ.QExpansion
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Adjoin
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ScaledJ.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Compactified
+public import TauCeti.NumberTheory.ModularForms.QExpansion.LinearDisjoint
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
+import Mathlib.RingTheory.Radical.NatInt
 
 /-!
 # Coefficient fields of modular functions on X₀(N)

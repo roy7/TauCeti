@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Pullback of corestriction along a transitive coset map

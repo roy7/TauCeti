@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Twist
+import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Twist
+public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Character twists of Hodge–Tate jumps

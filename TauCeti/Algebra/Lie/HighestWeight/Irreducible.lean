@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.Algebra.Lie.HighestWeight.Module
-public import TauCeti.Algebra.Lie.Prod
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.Prod
 -- Non-public: this supplies an input of the proofs, never the vocabulary of a statement.
 import TauCeti.Algebra.Lie.Submodule.Atom
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Irreducible highest weight modules are classified by their weight

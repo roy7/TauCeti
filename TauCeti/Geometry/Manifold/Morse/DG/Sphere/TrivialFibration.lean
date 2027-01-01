@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration.TopColumn
+import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration.TopColumn
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trivial fibration over a sphere in DG Morse homology

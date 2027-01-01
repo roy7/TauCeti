@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Operator.Bilinear
 public import Mathlib.Analysis.RCLike.Lemmas
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
-public import TauCeti.Analysis.Normed.Operator.Basic
-public import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Normed.Ring.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The distance from an invertible operator to the non-invertible ones

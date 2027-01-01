@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.OrthogonalLast
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.UnitSection
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restricting orthonormal frames to the orthogonal complement of a unit section

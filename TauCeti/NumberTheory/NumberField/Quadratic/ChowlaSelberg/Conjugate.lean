@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.ChowlaSelberg
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Conjugate.Lattice
+import TauCeti.NumberTheory.NumberField.Quadratic.ChowlaSelberg
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Conjugate.Lattice
 public import TauCeti.NumberTheory.ComplexMultiplication.LatticeClass.Maximal
 import TauCeti.Algebra.Algebra.Operations
 import TauCeti.Analysis.Normed.Ring.Ultra
@@ -16,6 +16,17 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.SquareIdealRepresentative
 import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
 import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice.PeriodBasis
+import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Lattice
+import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # One scale for the conjugates of a CM lattice

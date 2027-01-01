@@ -7,8 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Rigid.OfEquivalence
 public import TauCeti.Algebra.Homology.LinearHomComplex.Evaluation
-public import TauCeti.Algebra.Homology.Monoidal.Preadditive
+import TauCeti.Algebra.Homology.Monoidal.Preadditive
 import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The coevaluation of a chain complex of modules and its regrading

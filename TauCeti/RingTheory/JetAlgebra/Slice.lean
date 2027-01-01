@@ -9,13 +9,14 @@ public import TauCeti.LinearAlgebra.SymmetricAlgebra.AffineRestriction
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Slice
 public import TauCeti.RingTheory.JetAlgebra.Derivation
-public import TauCeti.RingTheory.JetAlgebra.MvPolynomial
+import TauCeti.RingTheory.JetAlgebra.MvPolynomial
 import Mathlib.RingTheory.Nakayama
 import TauCeti.Algebra.Module.Projective.LinearMap
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.JetAlgebra.Truncation
 import TauCeti.RingTheory.MvPolynomial.Ideal.Derivative
 import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Invariants of formal currents and transversal slices

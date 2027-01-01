@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
 import TauCeti.Combinatorics.Young.Rect.Partitions
 import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Straightening
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The skew Jacobi--Trudi identities

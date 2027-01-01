@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.LocalInvariantManifold
-public import TauCeti.Analysis.Calculus.ProjectionGraph
+import TauCeti.Analysis.Calculus.ProjectionGraph
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ambient charts for local Morse stable and unstable disks

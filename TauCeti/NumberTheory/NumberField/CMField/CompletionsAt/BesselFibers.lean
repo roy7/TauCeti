@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Pi
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Pi
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt.UnitaryFibers
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FiniteBesselFunction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Congruence subgroups and finite Bessel functions over the completions along fibres

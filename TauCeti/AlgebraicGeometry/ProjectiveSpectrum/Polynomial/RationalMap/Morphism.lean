@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.Composition
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Finite
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Integral
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 
 /-!
 # Morphisms of projective spaces given by forms

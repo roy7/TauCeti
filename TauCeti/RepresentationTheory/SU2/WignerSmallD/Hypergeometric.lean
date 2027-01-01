@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
 public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Jacobi
+public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
 
 /-!
 # Wigner's small `d`-functions as terminating Gauss series

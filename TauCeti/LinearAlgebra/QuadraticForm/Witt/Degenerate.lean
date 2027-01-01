@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Nonsingular
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Nonsingular
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Witt decomposition for degenerate forms

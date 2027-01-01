@@ -6,7 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Ratio
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Ratio
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import TauCeti.Geometry.Euclidean.Volume.UnitBall
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Normalizing collapsing balls in ancient Ricci flows

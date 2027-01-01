@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Coroot
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ConjugationWeight
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Coroot
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ConjugationWeight
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Differential
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection.Opposite
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Over
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The root groups of the general linear group

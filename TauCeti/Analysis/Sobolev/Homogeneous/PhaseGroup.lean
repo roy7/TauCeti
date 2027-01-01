@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Sobolev.Homogeneous.Fourier
 public import TauCeti.Analysis.Fourier.PhaseGroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unitary groups of real Fourier multipliers on `\dot H^1(E)`

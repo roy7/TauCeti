@@ -7,7 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Dimension shifting along approximations

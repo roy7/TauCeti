@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Norm
+import TauCeti.NumberTheory.Cyclotomic.PadicTower.Norm
 import Mathlib.RingTheory.Norm.Transitivity
 import TauCeti.Topology.Algebra.Algebra.Norm.Basic
+public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Reduction
 
 /-!
 # Relative norms between consecutive integer rings of the local cyclotomic tower

@@ -7,12 +7,16 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-public import TauCeti.Analysis.SpecialFunctions.Exp.Negative
+import TauCeti.Analysis.SpecialFunctions.Exp.Negative
 public import TauCeti.Geometry.Euclidean.Voronoi.Flower
-public import TauCeti.Geometry.Euclidean.Voronoi.Tessellation
-public import TauCeti.Probability.PointProcess.Poisson.Laplace
+import TauCeti.Geometry.Euclidean.Voronoi.Tessellation
+import TauCeti.Probability.PointProcess.Poisson.Laplace
 import TauCeti.Probability.PointProcess.Poisson.ConvexHull
 import TauCeti.Probability.PointProcess.Poisson.IntegerValued
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+public import TauCeti.Geometry.Convex.Tessellation.Basic
+public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # The Poisson–Voronoi tessellation and its containment probabilities

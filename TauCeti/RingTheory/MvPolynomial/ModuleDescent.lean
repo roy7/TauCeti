@@ -7,7 +7,12 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Supported
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.LinearAlgebra.Matrix.BaseChange
+import TauCeti.LinearAlgebra.Matrix.BaseChange
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Finite-variable descent of module presentations

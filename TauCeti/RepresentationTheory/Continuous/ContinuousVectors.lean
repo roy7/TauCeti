@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.Continuous.LinHom
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 import Mathlib.Topology.Baire.LocallyCompactRegular

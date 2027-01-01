@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Product
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Product
 public import TauCeti.Analysis.PositiveDefinite.FourierAtom
+public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Laplace--Fourier atoms for semigroup-group positive-definite functions

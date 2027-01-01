@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
-public import TauCeti.RingTheory.PowerSeries.Evaluation
+import TauCeti.RingTheory.PowerSeries.Evaluation
 
 /-!
 # Algebra maps out of `A⟦X⟧` killing a distinguished polynomial

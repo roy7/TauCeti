@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.SecretSharing.Realizability
+import TauCeti.InformationTheory.SecretSharing.Realizability
+public import TauCeti.InformationTheory.SecretSharing
 
 /-!
 # Two-party reconstruction and the number of parties

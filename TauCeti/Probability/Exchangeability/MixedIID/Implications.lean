@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.MixedIID.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Basic implications from mixed i.i.d.-ness

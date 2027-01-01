@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.Pullback
+import TauCeti.Algebra.Category.Ring.Pullback
 public import TauCeti.RingTheory.Node.Basic
-public import TauCeti.RingTheory.Pullback.Equalizer
+import TauCeti.RingTheory.Pullback.Equalizer
 import TauCeti.RingTheory.Node.Wedge
 import TauCeti.RingTheory.RingHom.Etale
 import TauCeti.RingTheory.Smooth.Section
+public import Mathlib.RingTheory.RingHom.Etale
 
 /-!
 # Pinching two smooth sections of relative dimension one gives a node

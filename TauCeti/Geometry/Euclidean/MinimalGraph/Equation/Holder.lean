@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.Gradient
+import TauCeti.Analysis.Holder.OpenSet.Gradient
 public import TauCeti.Analysis.Holder.OpenSet.Laplacian
 public import TauCeti.Geometry.Euclidean.MinimalGraph.Equation.Operator
-public import TauCeti.Analysis.Holder.Product
+import TauCeti.Analysis.Holder.Product
+import TauCeti.Analysis.Holder.OpenSet.FDeriv
 
 /-!
 # The minimal graph operator between Hölder spaces

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Dominance
+import TauCeti.Combinatorics.Young.Dominance
 public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic
 public import TauCeti.RepresentationTheory.Symmetric.Symmetrizer
+import TauCeti.RepresentationTheory.SubgroupCharSum
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+public import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dominance between the shape of a tableau and the shape of a tabloid

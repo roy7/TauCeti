@@ -19,6 +19,15 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 import TauCeti.RingTheory.KrullDimension.Integral
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Stalk
+import TauCeti.RingTheory.RegularLocalRing.Normal
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import TauCeti.RingTheory.RegularLocalRing.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-!
 # Purity of the branch locus for morphisms of schemes

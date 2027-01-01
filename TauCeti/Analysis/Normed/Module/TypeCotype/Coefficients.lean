@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.RandomSums.Symmetry
+import TauCeti.Probability.RandomSums.Symmetry
 public import TauCeti.MeasureTheory.Function.Lorentz.Embedding
 import TauCeti.Algebra.BigOperators.Group.Finset.Indicator
 import TauCeti.Analysis.Normed.Module.TypeCotype.Bochner
@@ -16,6 +16,10 @@ import TauCeti.MeasureTheory.Function.Lorentz.JointTail
 import TauCeti.Probability.RandomSums.FiniteSpace
 import TauCeti.Probability.RandomSums.Norm.Synthesis
 import TauCeti.Probability.RandomSums.UnitRandomization
+import TauCeti.MeasureTheory.Function.Lp.CountableFamily
+import TauCeti.MeasureTheory.Function.Lp.Indicator
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Random sums with function coefficients under finite cotype

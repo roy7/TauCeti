@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.Analysis.Matrix.Frobenius.Transpose
+import TauCeti.Analysis.Matrix.Frobenius.Transpose
 import TauCeti.Algebra.Order.Ring.Abs
 import TauCeti.Analysis.Matrix.GramFactorization.Uniqueness
+import TauCeti.Analysis.Matrix.Frobenius
 
 /-!
 # The Hilbert–Schmidt bound for matrices with `F * F.map star = c • 1`

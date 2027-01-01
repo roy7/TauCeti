@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.NormalOrdering
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
 public import TauCeti.RingTheory.DividedPowers.Basis
 public import Mathlib.Algebra.Algebra.Operations
 import TauCeti.Algebra.Ring.Subgroup
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Adjoining divided powers in ordered form

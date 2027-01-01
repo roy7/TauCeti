@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Automorphism.Rigidity
+import TauCeti.FieldTheory.FunctionField.Automorphism.Rigidity
 public import Mathlib.Data.Fintype.Perm
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.FieldTheory.FunctionField.Place.BoundedDegree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite automorphism groups from invariant places

@@ -5,11 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Parabolic.ProjectiveOrbit
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.ProjectiveOrbit
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.BaseChange
 import TauCeti.AlgebraicGeometry.Descent.Proper
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Proper homogeneous quotients over a field

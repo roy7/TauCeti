@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Dirac
-public import TauCeti.Probability.Distributions.Poisson.SizeBias
-public import TauCeti.Probability.Independence.RandomPrefix
+import TauCeti.MeasureTheory.Integral.Lebesgue.Dirac
+import TauCeti.Probability.Distributions.Poisson.SizeBias
+import TauCeti.Probability.Independence.RandomPrefix
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Measure.GiryMonad
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Integral.Pi
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Mecke's identity for Poisson sampling

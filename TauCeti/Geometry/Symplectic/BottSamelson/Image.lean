@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.BottSamelson.Moment
 
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The moment image of the word `121` Bott–Samelson variety

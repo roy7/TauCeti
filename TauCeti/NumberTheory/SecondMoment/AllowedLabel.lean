@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.RingTheory.Polynomial.Monic.Count
+import TauCeti.RingTheory.Polynomial.Monic.Count
 import Mathlib.Algebra.Polynomial.FieldDivision
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.RingTheory.Polynomial.DegreeLT
+public import Mathlib.Algebra.Squarefree.Basic
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.Polynomial.Degree.Defs
+public import Mathlib.Data.Set.Card
 
 /-!
 # Allowed labels: monic polynomials avoiding squares, `0` and the `M`-th roots of unity

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
+import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
+public import TauCeti.RepresentationTheory.SU2.Basic
 
 /-!
 # Commutators in `SU(2)`

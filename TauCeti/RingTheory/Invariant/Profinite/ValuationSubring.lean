@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Invariant.Profinite.Frobenius
-public import TauCeti.RingTheory.Valuation.LocalizationAtCenter
+import TauCeti.RingTheory.Invariant.Profinite.Frobenius
+import TauCeti.RingTheory.Valuation.LocalizationAtCenter
 
 import TauCeti.RingTheory.Frobenius
 import TauCeti.Topology.Algebra.MulAction.Discrete
+public import Mathlib.RingTheory.Frobenius
+public import TauCeti.RingTheory.Valuation.Center
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Algebra.Group.Subgroup
 
 /-!
 # Frobenius elements at a valuation subring for profinite actions

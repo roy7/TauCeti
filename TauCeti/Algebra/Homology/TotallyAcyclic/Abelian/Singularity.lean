@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 public import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
-public import TauCeti.Algebra.Homology.DerivedCategory.Perfect
+import TauCeti.Algebra.Homology.DerivedCategory.Perfect
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Frobenius.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Syzygy
-public import TauCeti.CategoryTheory.Triangulated.Triangle.Iso
-public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Triangulated.Triangle.Iso
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
 
 import TauCeti.Algebra.Homology.DerivedCategory.Singularity.Syzygy
+public import TauCeti.Algebra.Homology.DerivedCategory.Singularity.Basic
+public import TauCeti.CategoryTheory.Exact.Stable.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Gorenstein-projective objects in the singularity category

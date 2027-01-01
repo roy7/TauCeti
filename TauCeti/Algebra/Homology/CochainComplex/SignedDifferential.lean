@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.ZMod.IntUnitsPower
 public import TauCeti.Algebra.Homology.CochainComplex.ScaleDifferential
-public import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.Data.ZMod.IntUnitsPower
 
 /-!
 # Multiplying the differential of a cochain complex by a sign

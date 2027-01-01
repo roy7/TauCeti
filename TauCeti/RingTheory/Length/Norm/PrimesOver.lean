@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Length.Norm.Basic
-public import TauCeti.RingTheory.Localization.AtPrime.Extension
+import TauCeti.RingTheory.Length.Norm.Basic
+import TauCeti.RingTheory.Localization.AtPrime.Extension
 import Mathlib.RingTheory.DedekindDomain.Instances
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # The order of a norm, over the primes above a prime

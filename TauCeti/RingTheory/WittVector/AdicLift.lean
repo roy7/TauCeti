@@ -16,6 +16,7 @@ import TauCeti.RingTheory.AdicCompletion.Pow
 import TauCeti.RingTheory.Ideal.Quotient.Frobenius
 import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.Perfection
 
 /-!
 # Ring homomorphisms out of the Witt vectors of a perfect ring

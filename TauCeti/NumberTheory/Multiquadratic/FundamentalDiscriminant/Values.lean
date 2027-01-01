@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
 public import TauCeti.NumberTheory.LegendreSymbol.DiscriminantValue
 import Mathlib.Tactic.NormNum.LegendreSymbol
 import TauCeti.Algebra.Group.Even
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+public import TauCeti.NumberTheory.FundamentalDiscriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Values of fundamental-discriminant characters

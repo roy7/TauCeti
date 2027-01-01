@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Homology.DG.Twisted.Map
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Homotopy
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Evaluating twisting chain systems into Moore loops

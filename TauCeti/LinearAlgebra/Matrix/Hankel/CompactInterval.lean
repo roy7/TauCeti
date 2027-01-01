@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
 import TauCeti.LinearAlgebra.Matrix.Hankel.Hamburger
 import TauCeti.MeasureTheory.Integral.Bochner.Markov
+import TauCeti.LinearAlgebra.Matrix.Hankel.PosSemidef
 
 /-!
 # The moment problem on a compact interval

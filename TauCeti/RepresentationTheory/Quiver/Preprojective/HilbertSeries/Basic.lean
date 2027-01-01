@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Complex
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Complex
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.PathsInto
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # The matrix Hilbert series of a preprojective algebra

@@ -7,6 +7,18 @@ module
 
 public import TauCeti.ModelTheory.Scott.DenseLinearOrder
 public import Mathlib.Analysis.Real.Cardinality
+import TauCeti.ModelTheory.Scott.ExtensionPair
+import TauCeti.ModelTheory.BackAndForth.ExtensionPair
+import TauCeti.ModelTheory.BackAndForth.AllLevels
+import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.Scott.PotentialIso
+import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.PartialEquiv
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Syntax
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Regression examples for the Scott analysis of dense linear orders

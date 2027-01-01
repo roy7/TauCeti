@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.RingTheory.GradedAlgebra.Generators
+public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 
 /-!
 # Straightening weighted words

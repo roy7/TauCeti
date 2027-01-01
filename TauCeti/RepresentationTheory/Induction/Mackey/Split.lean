@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Mackey.Sufficient
+import TauCeti.RepresentationTheory.Induction.Mackey.Sufficient
+public import TauCeti.RepresentationTheory.Induction.Mackey.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Mackey criterion over splitting fields

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 public import Mathlib.Geometry.Euclidean.Volume.Measure
-public import TauCeti.Analysis.BoundedVariation.Perimeter
+import TauCeti.Analysis.BoundedVariation.Perimeter
 public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
 import Mathlib.Analysis.Convex.Measure
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner

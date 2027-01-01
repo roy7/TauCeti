@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 
 /-!
 # Finite matrix-coefficient submodules

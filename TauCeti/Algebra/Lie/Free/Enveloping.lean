@@ -5,9 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.Free.LowerCentral
-public import TauCeti.Algebra.Lie.Presentation.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Cofinality
+import TauCeti.Algebra.Lie.Free.LowerCentral
+import TauCeti.Algebra.Lie.Presentation.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Cofinality
+public import TauCeti.Algebra.Lie.Free.Grading
+public import TauCeti.Algebra.Lie.UniversalEnveloping.DegreeFiltration
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Augmentation powers and the lower central series of a free Lie algebra

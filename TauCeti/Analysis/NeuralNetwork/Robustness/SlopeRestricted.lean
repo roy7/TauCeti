@@ -9,8 +9,11 @@ public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.LinearAlgebra.AffineSpace.Slope
 public import Mathlib.Order.Interval.Set.UnorderedInterval
 public import Mathlib.Topology.MetricSpace.Lipschitz
-public import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import Mathlib.Algebra.Order.Group.Pointwise.Interval
+public import Mathlib.Analysis.Normed.Group.AddTorsor
+public import Mathlib.Analysis.Complex.Trigonometric
+public import Mathlib.Analysis.Normed.Ring.Basic
 
 /-!
 # Slope-restricted activation functions

@@ -5,9 +5,12 @@ Authors: pi
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Filtered.Path
-public import TauCeti.Probability.Process.StoppedValue.Basic
-public import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.Probability.MarkovChain.Filtered.Path
+import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.MeasureTheory.Integral.Bind
+public import TauCeti.Probability.MarkovChain.Filtered.Basic
+public import TauCeti.Probability.Process.PathLaw.ProcessShift
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Filtration-relative strong Markov laws for the whole future

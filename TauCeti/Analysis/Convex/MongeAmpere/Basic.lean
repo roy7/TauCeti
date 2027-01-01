@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Hessian
-public import TauCeti.Analysis.Convex.Subgradient.Image
-public import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Convex.Hessian
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.Measure
 public import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.Analysis.Convex.Alexandrov
 import TauCeti.Analysis.Convex.Extrema
@@ -16,6 +16,13 @@ import TauCeti.Analysis.InnerProductSpace.Positive.Determinant
 import TauCeti.MeasureTheory.Measure.Smul
 import TauCeti.Topology.Bornology.Basic
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Analysis.Convex.Differentiability
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Analysis.InnerProductSpace.Positive
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The Aleksandrov Monge–Ampère measure of a convex function

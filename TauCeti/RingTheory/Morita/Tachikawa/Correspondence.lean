@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
-public import TauCeti.RingTheory.Morita.Progenerator
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.RingTheory.Morita.Progenerator
 
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Endomorphism
 import TauCeti.Algebra.Category.ModuleCat.Injective.AdditiveClosure
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
+import TauCeti.Algebra.Module.Injective.AdditiveClosure
+public import Mathlib.RingTheory.Morita.Basic
+public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # The Morita-Tachikawa correspondence: injectivity on marked pairs

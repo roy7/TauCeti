@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Degree
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.Colength
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.DeterminantShift
+import TauCeti.NumberTheory.HeckeStacks.ADLV.Colength
+import TauCeti.NumberTheory.HeckeStacks.ADLV.DeterminantShift
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Spherical
 public import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
@@ -16,6 +16,12 @@ import TauCeti.RingTheory.Perfect.PerfectClosure
 import TauCeti.RingTheory.WittVector.Frobenius.Inverted
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.Topology.LocallyClosed
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.Superbasic
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.HodgeType
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.Degree
+import TauCeti.RingTheory.Valuation.AddValuation
+import Mathlib.RingTheory.KrullDimension.PID
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The stratification of the superbasic spherical locus by extended semi-modules

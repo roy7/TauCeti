@@ -10,10 +10,11 @@ public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.Topology.Algebra.ClopenNhdofOne
 public import Mathlib.Topology.CompactOpen
-public import TauCeti.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Topology.ContinuousMap.LocallyConstant
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Locally constant functions on topological groups

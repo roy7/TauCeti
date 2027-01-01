@@ -7,11 +7,26 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Coefficients
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Coefficients
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.Ext.EulerAdmissible
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.ProjectiveCover
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.PowerSeries
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.ProjectiveCover
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.PowerSeries
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+public import TauCeti.Algebra.Category.GradedModuleCat.Ext.Finite
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Simple
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.Euler
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Unbounded formal-power-series Cartan–Poincaré identities and linearity criteria

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.SpinorForms.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Dual
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.HodgeStar
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Dual
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.HodgeStar
 -- Private: existence of a full spinor module forces even dimension.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dual
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Complex
 
 /-!
 # Hodge duality and chiralities on spinor endomorphisms and spinor tensors

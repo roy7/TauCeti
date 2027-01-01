@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.TestFunction.Topology
-public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
+import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Geometry.Lie.Basic
 import TauCeti.Geometry.Lie.InvariantVectorField.Frame

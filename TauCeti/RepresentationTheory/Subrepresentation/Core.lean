@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Intertwining
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import TauCeti.Algebra.Module.Submodule.GroupAction
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The largest subrepresentation contained in a submodule

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import TauCeti.AlgebraicGeometry.Morphisms.NoetherianAlteration
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The maximally dominating part of a scheme over a base

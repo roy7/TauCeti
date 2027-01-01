@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 public import TauCeti.RingTheory.FractionalIdeal.RelNorm
 import TauCeti.FieldTheory.Galois.Compositum
 import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # Change of base field for the ideal-theoretic Artin map

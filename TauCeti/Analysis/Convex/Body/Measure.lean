@@ -7,12 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Measure.Real
-public import TauCeti.Analysis.Convex.Body
+import TauCeti.Analysis.Convex.Body
 
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.MeasureTheory.Integral.Indicator
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.Topology.MetricSpace.Thickening
+public import Mathlib.Analysis.Convex.Body
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Continuity of the measure of convex bodies

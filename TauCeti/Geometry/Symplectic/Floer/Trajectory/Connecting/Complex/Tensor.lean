@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth
+import TauCeti.Algebra.Homology.DG.Twisted.Kunneth
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Complex
 
 import Mathlib.Algebra.Field.ZMod
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+public import Mathlib.Algebra.Homology.Monoidal
+public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The Floer complex with coefficients is a tensor product

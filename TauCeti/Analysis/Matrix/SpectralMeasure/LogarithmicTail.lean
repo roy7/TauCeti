@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Matrix.SpectralMeasure.SingularValues
 
 import TauCeti.Analysis.Matrix.SingularValues.RowDistance
 import TauCeti.Analysis.Real.SumInvSqrt
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Logarithmic tails of singular-value measures

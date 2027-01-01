@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.FreeGroup.GenEq.Solution
 import Mathlib.Data.Fin.VecNotation
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Tied boundaries of a generalised equation

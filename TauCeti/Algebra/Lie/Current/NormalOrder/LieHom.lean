@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Enveloping
+import TauCeti.Algebra.Lie.Current.Enveloping
 public import Mathlib.Topology.Algebra.InfiniteSum.Ring
 
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+public import TauCeti.Algebra.Lie.Current.ResidueCocycle
+public import TauCeti.Algebra.Lie.Extension.Basic
 
 /-!
 # Normally ordered products under a morphism from the central extension

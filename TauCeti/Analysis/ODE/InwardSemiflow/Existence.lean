@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Analysis.ODE.InwardSemiflow.Basic
+import TauCeti.Analysis.ODE.InwardSemiflow.Basic
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Topology.MetricSpace.Contracting
+public import TauCeti.Analysis.ODE.ForwardSemiflow.Basic
+public import TauCeti.Analysis.Convex.Cone.StrictInward
 
 /-!
 # Local existence, joint continuity, and completeness of inward forward semiflows

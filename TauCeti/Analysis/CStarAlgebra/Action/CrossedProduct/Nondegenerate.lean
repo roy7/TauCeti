@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Multiplier
-public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.CoefficientApproximateUnit
+import TauCeti.Analysis.CStarAlgebra.Action.Convolution.CoefficientApproximateUnit
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
-public import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nondegeneracy of the canonical coefficient map

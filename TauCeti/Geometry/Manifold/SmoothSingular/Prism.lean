@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothSingular.Homotopy
-public import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
+import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
+public import TauCeti.Geometry.Manifold.SmoothSingular.Chains
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # Integration over smooth prisms

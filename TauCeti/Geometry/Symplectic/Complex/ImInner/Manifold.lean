@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+import TauCeti.Geometry.Symplectic.Lagrangian.Exact
 public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry
+public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isotropic and Lagrangian maps into a complex inner product space

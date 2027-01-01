@@ -6,12 +6,14 @@ Authors: Claude
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
-public import TauCeti.RepresentationTheory.Induction.DimensionShift
+import TauCeti.RepresentationTheory.Induction.DimensionShift
 import Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 import TauCeti.RepresentationTheory.Homological.GroupHomology.DimensionShift
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coinflation is an isomorphism when the normal subgroup is acyclic

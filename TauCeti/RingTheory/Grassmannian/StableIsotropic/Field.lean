@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Grassmannian.StableIsotropic.Basic
+import TauCeti.RingTheory.Grassmannian.StableIsotropic.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isotropic
 import TauCeti.LinearAlgebra.BilinearForm.SemisimpleRank
 import TauCeti.LinearAlgebra.Dimension.RestrictScalarsQuotient
 import TauCeti.RingTheory.Etale.Discriminant
+import TauCeti.LinearAlgebra.BilinearForm.Transfer
+public import Mathlib.RingTheory.Grassmannian
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Component ranks for isotropic submodules over an étale algebra

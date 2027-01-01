@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.BackAndForth.Family
+import TauCeti.ModelTheory.PartialEquiv
 
 /-!
 # Potential isomorphisms

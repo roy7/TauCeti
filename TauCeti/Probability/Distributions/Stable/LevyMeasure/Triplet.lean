@@ -12,6 +12,9 @@ import TauCeti.Probability.InfinitelyDivisible.Gaussian
 import TauCeti.Probability.InfinitelyDivisible.Uniqueness
 public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 import TauCeti.Analysis.SpecialFunctions.ExpIntegral.SinCosIntegral.CompensatedSine
+import TauCeti.Probability.Distributions.Stable.LevyMeasure.LevyKhintchine
+import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
 
 /-!
 # The Lévy–Khintchine triplet of a stable law

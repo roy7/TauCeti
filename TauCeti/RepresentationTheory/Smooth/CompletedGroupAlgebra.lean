@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Smooth.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Intertwining
+public import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Smooth representations as modules over the completed group algebra

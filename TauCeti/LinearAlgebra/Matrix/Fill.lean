@@ -15,6 +15,11 @@ import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Basic
 import TauCeti.Analysis.Matrix.LDL
 import TauCeti.LinearAlgebra.Matrix.Cholesky.Equiv
 import TauCeti.LinearAlgebra.Matrix.PosDef.Sylvester
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Combinatorics.SimpleGraph.AdjMatrix
+import Mathlib.Tactic.Measurability.Init
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Fill of LU and Cholesky factorizations

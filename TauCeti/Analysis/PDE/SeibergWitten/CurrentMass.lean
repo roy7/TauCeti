@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Integral
+import TauCeti.Analysis.Calculus.DifferentialForm.Integral
 public import TauCeti.Analysis.Distribution.Mass.Basic
-public import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
+import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
 import TauCeti.Analysis.InnerProductSpace.Comass
 import TauCeti.Analysis.Normed.Module.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # `r`-independent mass bounds for the curvature and cutoff currents

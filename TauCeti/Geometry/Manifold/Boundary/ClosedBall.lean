@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
 public import TauCeti.Geometry.Manifold.Orientation.ClosedBall
 public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Outward
+import TauCeti.Analysis.InnerProductSpace.Orientation
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orientation of the sphere as the boundary of the ball

@@ -16,6 +16,8 @@ import TauCeti.Topology.Constructions.UnreducedSuspension.Cones
 import TauCeti.Topology.Constructions.UnreducedSuspension.Reduced
 import TauCeti.Topology.Homotopy.HomotopyClassGroup.Basic
 import TauCeti.Topology.PathSpace.Moore.Comparison.Homotopic
+public import TauCeti.Topology.Category.TopCat.MonObj
+import TauCeti.Algebra.Homology.Semisimple
 
 /-!
 # The homology of the loop space of a suspension

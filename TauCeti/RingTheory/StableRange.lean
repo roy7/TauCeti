@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Unimodular
-public import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.LinearAlgebra.Unimodular
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # Bass stable range of a ring

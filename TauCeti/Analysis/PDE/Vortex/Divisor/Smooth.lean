@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Divisor.Family
-public import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Inverse
+import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Inverse
 import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction
 import TauCeti.Analysis.PDE.Vortex.Reduced.HigherSmoothness
 import TauCeti.Analysis.Polynomial.AtInfinity
@@ -14,6 +14,11 @@ import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import Mathlib.Analysis.Complex.CauchyIntegral
+import TauCeti.Analysis.PDE.Vortex.Reduced.SmoothDependence
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Basic
+public import TauCeti.Analysis.InnerProductSpace.OrthogonalLeftInverse
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth dependence of the plane vortices on the divisor

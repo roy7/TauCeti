@@ -8,10 +8,17 @@ module
 public import Mathlib.Combinatorics.Young.SemistandardTableau
 public import Mathlib.Data.Finsupp.Multiset
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 public import TauCeti.Combinatorics.Young.SemistandardTableau
 import Mathlib.Algebra.BigOperators.Intervals
 import TauCeti.Combinatorics.Young.Diagram
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Kostka numbers

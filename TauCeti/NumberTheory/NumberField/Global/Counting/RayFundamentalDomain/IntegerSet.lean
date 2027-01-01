@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.UnitAction
 
 /-!
 # Algebraic integers in the ray fundamental domain

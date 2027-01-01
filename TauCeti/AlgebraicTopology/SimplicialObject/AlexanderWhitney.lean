@@ -10,10 +10,12 @@ public import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 public import Mathlib.Algebra.BigOperators.NatAntidiagonal
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
-public import TauCeti.Algebra.Homology.Monoidal.Summand
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
-public import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+public import Mathlib.Algebra.Homology.Monoidal
+public import Mathlib.CategoryTheory.Monoidal.Preadditive
 
 /-!
 # The Alexander–Whitney map of simplicial objects

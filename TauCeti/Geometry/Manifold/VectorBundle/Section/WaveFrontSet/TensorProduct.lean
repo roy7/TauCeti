@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.IntermediateScalars
-public import TauCeti.Analysis.Distribution.WaveFrontSet.TensorProduct
+import TauCeti.Analysis.Distribution.WaveFrontSet.TensorProduct
 public import TauCeti.Geometry.Manifold.ModelWithCorners.ProdWithLp
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.TensorProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
 import TauCeti.Topology.FiberBundle.Trivial
+public import TauCeti.Analysis.Distribution.TensorProduct
+import TauCeti.Geometry.Manifold.ModelWithCorners.LinearEquiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of an external tensor product on manifolds

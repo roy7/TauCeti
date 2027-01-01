@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Datum.DirectMap
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Datum.Fibration
-public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.DirectMap.Fibration
+import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.DirectMap.Fibration
 import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+public import TauCeti.Topology.PathSpace.Moore.Track.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Direct maps between DG Morse data and maps of homotopy pullbacks

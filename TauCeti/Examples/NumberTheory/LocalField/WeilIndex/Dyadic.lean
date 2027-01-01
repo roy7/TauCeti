@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.LocalField
-public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.GaussSum
-public import TauCeti.NumberTheory.Padics.StandardAddChar
+import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.GaussSum
+import TauCeti.NumberTheory.Padics.StandardAddChar
 import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
+public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
 
 /-!
 # The Weil index of `x²` over `ℚ₂`

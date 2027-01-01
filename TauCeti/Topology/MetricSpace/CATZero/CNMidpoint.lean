@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.CATZero.Midpoint
+import TauCeti.Topology.MetricSpace.CATZero.Midpoint
 import TauCeti.Analysis.Normed.Lp.ProdLp.Dist
 import TauCeti.Topology.MetricSpace.CATZero.Barycenter
+public import TauCeti.Topology.MetricSpace.CATZero
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Midpoint maps satisfying the CN inequality

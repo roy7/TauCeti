@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra
 public import TauCeti.Algebra.Homology.DG.Algebra.Defs
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.RingTheory.GradedAlgebra.Trivial
+import TauCeti.RingTheory.GradedAlgebra.Trivial
 import TauCeti.Algebra.GradedMonoid
 import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
 import TauCeti.Data.List.ProdOfFn

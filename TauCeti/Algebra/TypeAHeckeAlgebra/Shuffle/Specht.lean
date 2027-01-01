@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.GroupAlgebra
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.GroupAlgebra
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Specht
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Coset
+import TauCeti.RepresentationTheory.Induction.Basic
+public import TauCeti.RepresentationTheory.Tensor.External
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Specht induction model of a seminormal shuffle at parameter one

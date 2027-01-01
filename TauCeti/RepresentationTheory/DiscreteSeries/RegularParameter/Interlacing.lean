@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Position
+import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Position
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Data.Finset.Card
+public import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Basic
 
 /-!
 # Interlacing of doubled Harish-Chandra parameters and horizontal-strip branching

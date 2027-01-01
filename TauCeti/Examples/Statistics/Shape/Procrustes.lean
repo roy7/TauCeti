@@ -9,6 +9,8 @@ public import TauCeti.Statistics.Shape.Procrustes
 import TauCeti.Analysis.Matrix.SingularValues
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks of the pre-shapes and the Procrustes cosine

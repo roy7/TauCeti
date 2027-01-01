@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-public import TauCeti.CategoryTheory.Filtration.Concentrated
+import TauCeti.CategoryTheory.Filtration.Concentrated
+public import TauCeti.CategoryTheory.Filtration.Decreasing
 
 /-!
 # Additive invariants of finitely filtered objects

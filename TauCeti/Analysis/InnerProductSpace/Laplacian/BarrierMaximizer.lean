@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 -- Proof-only: the interior branch closes through `not_isLocalMax_of_laplacian_add_fderiv_pos` and
 -- `laplacian_add_fderiv_add_const_smul`. Neither occurs in the statement below, so this import is
 -- not public and importing this module does not pull in the drift maximum principle.
 import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The maximizer step of the lower-order weak maximum principle

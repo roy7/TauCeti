@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Network.Walk
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Walks in induced arrow families

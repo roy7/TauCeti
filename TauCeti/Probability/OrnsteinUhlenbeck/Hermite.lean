@@ -21,6 +21,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Hermite.Rotation
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.RingTheory.Polynomial.Hermite.Derivative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hermite polynomials are eigenfunctions of the Ornstein–Uhlenbeck semigroup

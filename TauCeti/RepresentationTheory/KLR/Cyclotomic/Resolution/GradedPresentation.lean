@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Grading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.MapGrading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degreewise exactness of the cyclotomic induction presentation

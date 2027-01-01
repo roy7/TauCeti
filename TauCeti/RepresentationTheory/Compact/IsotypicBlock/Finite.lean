@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.Character.Isotypic.Basic
-public import TauCeti.RepresentationTheory.Compact.Finite
-public import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Isotypic
+import TauCeti.RepresentationTheory.Compact.Finite
+import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Isotypic
+public import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Basic
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # For a finite group the Peter-Weyl block projections are the isotypic projectors

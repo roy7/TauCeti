@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.PoleBounded.Basic
-public import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.HahnSeries.Map
 
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RingTheory.MvPolynomial.Ideal

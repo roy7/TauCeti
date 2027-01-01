@@ -11,6 +11,9 @@ import TauCeti.Analysis.MvPolynomial.Poincare
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
 import TauCeti.NumericalAnalysis.FiniteElement.ContinuousRepresentative
 import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Lagrange functions on interval meshes

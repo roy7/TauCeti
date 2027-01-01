@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
+import TauCeti.Algebra.Homology.LinearHomComplex.Basic
+public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 
 /-!
 # Hom complexes with a zero argument

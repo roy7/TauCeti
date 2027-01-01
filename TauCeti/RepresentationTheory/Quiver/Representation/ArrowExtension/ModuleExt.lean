@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.ArrowExtension.HomDifferentialExt
-public import TauCeti.Algebra.Homology.Ext.Equivalence
+import TauCeti.Algebra.Homology.Ext.Equivalence
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-!
 # The Hom cokernel computes `Ext¹` over the path algebra

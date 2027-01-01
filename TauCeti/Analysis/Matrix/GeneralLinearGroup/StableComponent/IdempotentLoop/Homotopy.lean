@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.IdempotentLoop.Basic
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.IdempotentLoop.Basic
 import TauCeti.Algebra.Algebra.Prod
 import TauCeti.Algebra.Polynomial.Eval.AlgebraMap
 import TauCeti.Analysis.Fourier.AddCircle.VectorValued
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.Circle
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.FiniteDimensional
 import TauCeti.LinearAlgebra.Matrix.Companion.Pencil
 import TauCeti.Topology.Algebra.Ring.Idempotent
+public import TauCeti.Analysis.Fourier.AddCircle.FourierUnit
+public import TauCeti.LinearAlgebra.Matrix.Idempotent.Monoid
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Homotopies of loops of idempotents

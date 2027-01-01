@@ -7,9 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 public import TauCeti.Algebra.Module.Primitive.Basic
-public import TauCeti.LinearAlgebra.Determinant.Cons
-public import TauCeti.LinearAlgebra.Orientation.Basis
-public import TauCeti.LinearAlgebra.PerfectPairing.Determinant
+import TauCeti.LinearAlgebra.Determinant.Cons
+import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.PerfectPairing.Determinant
+public import Mathlib.LinearAlgebra.Orientation
+public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 
 /-!
 # The intersection form of an oriented rank-two lattice

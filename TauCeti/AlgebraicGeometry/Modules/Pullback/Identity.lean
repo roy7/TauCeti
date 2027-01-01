@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Identity
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Identity
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 
 /-!

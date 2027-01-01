@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
-public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Projection
-public import TauCeti.Analysis.Normed.Operator.Completion
+import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Projection
+import TauCeti.Analysis.Normed.Operator.Completion
 import TauCeti.Topology.Closure
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Completion of finite coefficient spaces

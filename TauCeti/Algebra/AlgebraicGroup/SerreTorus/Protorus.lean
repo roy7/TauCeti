@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.DirectLimit
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.DirectLimit
 public import TauCeti.Algebra.AlgebraicGroup.SerreTorus.Cocharacter
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.FiniteGaloisCMIntermediateField
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Finite
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Faithful
 import TauCeti.FieldTheory.IntermediateField.Inclusion
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DirectLimit
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Serre protorus

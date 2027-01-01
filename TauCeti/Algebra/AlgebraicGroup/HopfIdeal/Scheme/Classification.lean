@@ -8,10 +8,14 @@ module
 public import Mathlib.Order.Hom.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
-public import TauCeti.CategoryTheory.Subobject.FactorThru
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.CategoryTheory.Subobject.FactorThru
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+public import Mathlib.CategoryTheory.Subobject.FactorThru
 
 /-!
 # Closed subgroup schemes and Hopf ideals

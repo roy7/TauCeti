@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.RadicalQuotient
 import TauCeti.Algebra.Module.Primitive.Rational
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Splitting
+public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Splitting the orthogonal complement of an isotropic vector

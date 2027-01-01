@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.GradedIntegral
 public import TauCeti.Geometry.Manifold.Morse.Stable.Unstable.Integral
 import TauCeti.Geometry.Manifold.Morse.Boundary.Stokes
 import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Witten integration map in every degree

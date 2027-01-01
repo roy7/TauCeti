@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.Topology.ContinuousMap.CompactlySupported
-public import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.MeasureTheory.Measure.Interval
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.MeasureTheory.Integral.CompactlySupported
 import Mathlib.Topology.UniformSpace.HeineCantor

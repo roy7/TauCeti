@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.DerivativeDecay
+import TauCeti.Analysis.InnerProductSpace.Laplacian.DerivativeDecay
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.SmulCommutator
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Prod
 import TauCeti.Analysis.Normed.Group.Prod
 import TauCeti.Topology.Compactness.Normed
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Exponential decay of all derivatives of families of linear screened solutions

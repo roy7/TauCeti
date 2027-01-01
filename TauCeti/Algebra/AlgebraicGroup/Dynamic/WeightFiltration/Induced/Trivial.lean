@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Trivial
 import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.TensorProduct
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weights of a cocharacter on the functions on `P(λ)/Z(λ)`

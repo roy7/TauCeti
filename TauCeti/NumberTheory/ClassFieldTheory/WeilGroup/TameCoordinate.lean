@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
 public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
 public import TauCeti.NumberTheory.LocalField.Tame.Coordinate
 public import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
 import Mathlib.Tactic.LinearCombination
 import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Cyclotomic
+import TauCeti.Algebra.Group.End
 
 /-!
 # The tame coordinate of the local Weil group

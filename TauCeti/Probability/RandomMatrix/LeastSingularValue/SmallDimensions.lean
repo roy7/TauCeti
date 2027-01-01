@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 public import Mathlib.Probability.Moments.SubGaussian
 import TauCeti.Analysis.Matrix.DeterminantBound.L2OpNorm
 import TauCeti.Probability.Moments.SubGaussian.Matrix
 import TauCeti.Probability.RandomMatrix.Determinant
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Uniform invertibility in bounded dimension

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Ambient
-public import TauCeti.Topology.Homeomorph.Discrete
+import TauCeti.Topology.Homeomorph.Discrete
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import Mathlib.Data.Finite.Perm
 

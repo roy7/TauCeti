@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.QuotientGroup.Basic
-public import TauCeti.GroupTheory.GroupAlgGeom.CoefficientFree
+import TauCeti.GroupTheory.GroupAlgGeom.CoefficientFree
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Basic
-public import TauCeti.GroupTheory.SurfaceGroup.LowGenus
+import TauCeti.GroupTheory.SurfaceGroup.LowGenus
 import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Surface
-import TauCeti.Logic.Equiv.Set
+public import TauCeti.Logic.Equiv.Set
+public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
+public import Mathlib.GroupTheory.OrderOfElement
 
 /-!
 # The groups of the standard quadratic equations without coefficients

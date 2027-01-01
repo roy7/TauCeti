@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
+import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 import TauCeti.Analysis.Complex.Liouville
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Integral
 import TauCeti.Geometry.Symplectic.Floer.Linearization.Quadratic
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Analysis.Normed.Module.RCLike.Extend
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator of the quadratic model plane is onto

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative.Complexification
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The complexified codifferential on complex-valued forms

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Basic
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Geometry.Manifold.IsManifold.MaximalAtlas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence of full symbols of operators between bundles

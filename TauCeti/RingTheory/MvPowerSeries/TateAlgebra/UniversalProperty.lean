@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
-public import TauCeti.RingTheory.Huber.WeightedEval.UniversalProperty
+import TauCeti.RingTheory.Huber.WeightedEval.UniversalProperty
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Reduction
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
-import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+public import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
 import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+public import TauCeti.RingTheory.Huber.WeightedEval.Hom
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # The universal property of Gauss-normed Tate algebras at power-bounded arguments

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 public import TauCeti.Analysis.Normed.Lp.ProdLp
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.ProdLp
 public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain

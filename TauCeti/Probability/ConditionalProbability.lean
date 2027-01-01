@@ -13,12 +13,13 @@ public import Mathlib.MeasureTheory.Integral.IntegrableOn
 public import Mathlib.MeasureTheory.Measure.Interval
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Basic
-public import TauCeti.MeasureTheory.Measure.Support
-public import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.MeasureTheory.Measure.Restrict.Singleton
 import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Conditional measures and the law of total probability

@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Skellam.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.Skellam.Cdf
+import TauCeti.Probability.Quantile.Discrete
 public import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Probability.Distributions.Poisson.Quantile
+public import TauCeti.Probability.Distributions.Skellam.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of Skellam laws

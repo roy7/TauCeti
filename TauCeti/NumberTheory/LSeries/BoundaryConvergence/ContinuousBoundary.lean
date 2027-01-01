@@ -12,6 +12,8 @@ import TauCeti.Analysis.SpecificLimits.Cesaro.Basic
 import TauCeti.NumberTheory.LSeries.BoundaryConvergence.BlockCoefficients
 import TauCeti.NumberTheory.LSeries.BoundaryConvergence.Endpoint
 import TauCeti.Topology.Order.OrderClosed
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuous boundary values do not force Dirichlet convergence at `s = 1`

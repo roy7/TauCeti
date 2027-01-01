@@ -5,12 +5,20 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Modular.Criterion
+import TauCeti.Analysis.VonNeumannAlgebra.Modular.Criterion
 import TauCeti.Analysis.VonNeumannAlgebra.Modular.ProjectionRelation
 import TauCeti.Analysis.InnerProductSpace.StandardSubspace.StripExtension
 import TauCeti.Analysis.InnerProductSpace.Modular.WeightedOrbit
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry.OrbitIntegral
 import TauCeti.Analysis.Fourier.WeightedSechUniqueness
+import TauCeti.Analysis.VonNeumannAlgebra.Modular.Data
+public import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
+public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Data
+import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Basic
+import TauCeti.Analysis.InnerProductSpace.Modular.StripExtension
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The bounded Tomita–Takesaki theorem

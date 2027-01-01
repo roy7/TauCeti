@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.Specht.FormRadical
+import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+import TauCeti.RepresentationTheory.InvariantForm.Radical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The equivariant endomorphisms of a Specht module

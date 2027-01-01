@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Basic
-public import TauCeti.Topology.ContinuousMap.Ascoli.Exhaustion
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Topology.ContinuousMap.Ascoli.Exhaustion
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 import TauCeti.Analysis.Sobolev.Local.Morrey.Equicontinuity
 import TauCeti.Geometry.Manifold.Riemannian.DerivativeBound
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Euclidean
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Calculus
 import TauCeti.Topology.UniformSpace.Equicontinuity
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locally uniform compactness of manifold-valued Sobolev maps

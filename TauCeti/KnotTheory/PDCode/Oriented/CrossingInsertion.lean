@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.CrossingInsertion.Basic
-public import TauCeti.KnotTheory.PDCode.Oriented.Reconnect
+import TauCeti.KnotTheory.PDCode.Oriented.Reconnect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Crossing insertion on oriented diagrams

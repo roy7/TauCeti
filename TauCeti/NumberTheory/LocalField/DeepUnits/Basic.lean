@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ExpLog
+import TauCeti.NumberTheory.LocalField.ExpLog
 import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.NumberTheory.LocalField.Logarithm
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The logarithm identifies deep units with a deep additive group

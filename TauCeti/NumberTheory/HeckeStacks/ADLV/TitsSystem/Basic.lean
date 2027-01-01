@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TitsSystem.WeylDistance
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
+import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
 
 /-!
 # Affine Deligne–Lusztig point loci of a Tits system

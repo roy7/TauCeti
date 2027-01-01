@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Basic
 public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Measure.FrechetMean.Selection
 import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Existence
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FrechetMean
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 
 /-!
 # Wasserstein barycenters as a multi-marginal problem

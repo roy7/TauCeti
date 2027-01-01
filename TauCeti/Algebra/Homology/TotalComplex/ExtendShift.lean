@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.TotalComplexShift
-public import TauCeti.Algebra.Homology.Functor.Extend
+import TauCeti.Algebra.Homology.Functor.Extend
+public import TauCeti.Algebra.Homology.Embedding.MapExtend
 
 /-!
 # Total complexes of extended bicomplexes commute with the second shift

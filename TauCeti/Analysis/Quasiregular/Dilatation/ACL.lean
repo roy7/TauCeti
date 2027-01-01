@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Quasiregular.ACL
+import TauCeti.Analysis.Quasiregular.ACL
 public import TauCeti.Analysis.Quasiregular.Dilatation.Basic
+import TauCeti.Analysis.Calculus.ACL.OfWeakDeriv
+public import TauCeti.Analysis.Calculus.ACL.Basic
 
 /-!
 # The dilatations of Martio, Rickman and Väisälä

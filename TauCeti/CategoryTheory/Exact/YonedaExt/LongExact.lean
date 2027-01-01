@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
+import TauCeti.CategoryTheory.Exact.BaseChange
+public import Mathlib.Algebra.Exact.Basic
 
 /-!
 # The long exact `Hom`–`Ext¹` sequences of a conflation

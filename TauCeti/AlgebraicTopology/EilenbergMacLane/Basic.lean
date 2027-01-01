@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Product
-public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
 
 /-!
 # Aspherical spaces and Eilenberg--Mac Lane spaces of type `K(G, 1)`

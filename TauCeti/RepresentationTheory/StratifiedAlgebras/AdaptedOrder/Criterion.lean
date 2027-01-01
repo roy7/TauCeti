@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.CommonFactor
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Pseudostandard
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.CommonFactor
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Pseudostandard
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Pseudostandard
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+import TauCeti.Order.OfLT
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Projective criteria for adaptedness

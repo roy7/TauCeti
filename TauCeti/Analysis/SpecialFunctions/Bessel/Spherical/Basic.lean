@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.HalfOrder
+import TauCeti.Analysis.SpecialFunctions.Bessel.HalfOrder
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
-public import TauCeti.Analysis.Calculus.Deriv.Second
+import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Analysis.SpecialFunctions.Pow.TwoDivPi
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.SquareArgument
+public import TauCeti.Analysis.SpecialFunctions.Bessel.ComplexI
+public import TauCeti.Analysis.SpecialFunctions.Bessel.Y
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Spherical Bessel functions

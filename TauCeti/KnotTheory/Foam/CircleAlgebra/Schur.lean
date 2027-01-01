@@ -6,10 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Chern
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.DualJacobiTrudi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Chern
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.DualJacobiTrudi
 import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.LinearAlgebra.Matrix.Block
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Schur representatives in the circle presentation

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Tangent
+import TauCeti.Analysis.Normed.Module.UMD.Tangent
 import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
 import TauCeti.Probability.Martingale.PaleyWalsh.Symmetry
+public import TauCeti.Probability.IdentDistrib.Conditional
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # Exchangeable martingale tests characterize real-sign UMD bounds

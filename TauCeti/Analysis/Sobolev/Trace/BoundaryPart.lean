@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.Kernel
-public import TauCeti.Analysis.Sobolev.Trace.Multiplication
-public import TauCeti.Analysis.Sobolev.Trace.Translation
+import TauCeti.Analysis.Sobolev.Trace.Kernel
+import TauCeti.Analysis.Sobolev.Trace.Multiplication
+import TauCeti.Analysis.Sobolev.Trace.Translation
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 import TauCeti.Analysis.SpecialFunctions.LinearCutoff
 import TauCeti.Analysis.Sobolev.Wkp.Translation
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+public import TauCeti.Analysis.Sobolev.Trace.Extension
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Functions whose half-space trace vanishes on a half-hyperplane

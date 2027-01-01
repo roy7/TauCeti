@@ -7,16 +7,19 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.PadicModel.Basic
 public import TauCeti.GroupTheory.DoubleCoset.DeltaForm.TwistedModel
-public import TauCeti.Topology.Algebra.Group.FiniteType
+import TauCeti.Topology.Algebra.Group.FiniteType
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Density
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Density
 import TauCeti.FieldTheory.IsAlgClosed.ULift
 import TauCeti.NumberTheory.NumberField.Embeddings
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.ContinuousMap.Compact
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
+public import TauCeti.Combinatorics.Young.BetaNumbers.Free
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Density for algebraic modular forms with varying weights

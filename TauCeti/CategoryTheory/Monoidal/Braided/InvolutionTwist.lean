@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Monoidal.InvolutionTwist
 import TauCeti.CategoryTheory.Monoidal.Braided.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import TauCeti.CategoryTheory.Monoidal.Linear
 
 /-!
 # Braidings twisted by a monoidal involution

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Perspective
+import TauCeti.Analysis.Convex.Perspective
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 import TauCeti.Analysis.Convex.Deriv

@@ -12,6 +12,7 @@ import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.Topology.Connected.Clopen
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Geometry.Euclidean.Cospherical
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Arcs crossing a closed set finitely often

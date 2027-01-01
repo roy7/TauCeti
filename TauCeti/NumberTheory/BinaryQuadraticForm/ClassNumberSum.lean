@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Reduction
+import TauCeti.NumberTheory.BinaryQuadraticForm.Reduction
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.NumberTheory.Harmonic.Bounds
 import TauCeti.Algebra.BigOperators.Intervals
@@ -14,6 +14,7 @@ import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Analysis.SumIntegralComparisons
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Reduced
 
 /-!
 # Mertens' count of positive definite binary quadratic forms

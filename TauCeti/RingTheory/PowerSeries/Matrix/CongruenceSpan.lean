@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.CongruenceSpan
-public import TauCeti.RingTheory.PowerSeries.Adic.Hom
+import TauCeti.RingTheory.PowerSeries.Adic.Hom
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Power-Series Matrix Congruence Spans

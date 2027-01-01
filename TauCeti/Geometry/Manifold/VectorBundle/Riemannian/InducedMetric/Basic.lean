@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 public import TauCeti.Topology.VectorBundle.Riemannian.Induced.Metric
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth Hermitian metrics induced by bundle isomorphisms

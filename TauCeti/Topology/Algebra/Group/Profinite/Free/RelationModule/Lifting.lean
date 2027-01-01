@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Extension
-public import TauCeti.Topology.Algebra.GroupExtension.Comparison
+import TauCeti.Topology.Algebra.GroupExtension.Comparison
 
 /-!
 # Lifting a free presentation onto a class-module extension

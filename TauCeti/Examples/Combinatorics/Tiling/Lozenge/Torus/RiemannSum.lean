@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.RiemannSum
+import TauCeti.Combinatorics.Tiling.Lozenge.Torus.RiemannSum
 import TauCeti.Examples.Combinatorics.Tiling.Lozenge.CharacteristicFunction
 import TauCeti.Examples.Combinatorics.Tiling.Lozenge.GoodTorusSizes
 import TauCeti.Examples.Combinatorics.Tiling.Lozenge.KernelAngles
+public import TauCeti.Combinatorics.Tiling.Lozenge.GoodTorusSizes
+public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
 
 /-!
 # Checks: inverse twisted Kasteleyn matrices for uniform weights

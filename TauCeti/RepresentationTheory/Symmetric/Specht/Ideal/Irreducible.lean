@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Maschke
-public import TauCeti.RepresentationTheory.Symmetric.Factorization
+import TauCeti.RepresentationTheory.Symmetric.Factorization
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic
-public import TauCeti.RingTheory.Semisimple.NilpotentIdeal
+import TauCeti.RingTheory.Semisimple.NilpotentIdeal
+import TauCeti.RepresentationTheory.OfModule
 
 /-!
 # The Specht ideal is irreducible

@@ -8,6 +8,8 @@ module
 public import TauCeti.FieldTheory.Galois.SimpleComposita
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.FieldTheory.KrullTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Strongly linearly disjoint families of normal extensions

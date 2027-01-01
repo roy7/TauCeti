@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Schur matrices for one-row diagrams and symmetric powers

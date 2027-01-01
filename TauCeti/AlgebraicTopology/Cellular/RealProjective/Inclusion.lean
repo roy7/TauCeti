@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
 public import TauCeti.Topology.CWComplex.Classical.RealProjective.Inclusion
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
 
 /-!
 # Connectivity of the inclusion `RPⁿ ⊆ RPⁿ⁺¹`

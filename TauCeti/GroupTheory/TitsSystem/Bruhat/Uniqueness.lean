@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Separation
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Separation
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
 
 /-!
 # Uniqueness in Bruhat decomposition

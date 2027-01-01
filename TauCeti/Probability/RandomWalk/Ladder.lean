@@ -22,6 +22,7 @@ import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.Stopping
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.RandomWalk.Oscillation
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # Descending ladder epochs of a real random walk

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 import TauCeti.Algebra.Polynomial.Doubling
 import Mathlib.Algebra.Polynomial.AlgebraMap
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # Actions on vector groups in characteristic zero are linear

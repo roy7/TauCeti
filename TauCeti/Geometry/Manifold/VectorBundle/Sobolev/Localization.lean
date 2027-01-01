@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AEZeroOff
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
 import TauCeti.MeasureTheory.Function.Lp.Dual
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Transfer
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Functionals on `Lᵖ` sections localized to one chart

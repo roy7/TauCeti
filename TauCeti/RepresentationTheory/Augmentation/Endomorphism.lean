@@ -7,6 +7,8 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
 public import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # Scalar endomorphisms of the augmentation representation

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DiscreteValuationRing.Uniformizer
 public import TauCeti.RingTheory.LocalRing.UnitFiltration
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Uniformizer coordinates on the unit filtration of a discrete valuation ring

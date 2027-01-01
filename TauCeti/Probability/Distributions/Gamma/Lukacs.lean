@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Gamma.Beta
 import Mathlib.Probability.Independence.Integration
 import Mathlib.Probability.Moments.MGFAnalytic
 import TauCeti.Analysis.Calculus.Deriv.MeanValue
@@ -14,6 +14,9 @@ import TauCeti.Analysis.ODE.Riccati
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Moments.Convex
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Gamma
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Lukacs' characterization of the gamma law

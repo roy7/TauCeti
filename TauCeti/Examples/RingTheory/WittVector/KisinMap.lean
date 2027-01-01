@@ -8,10 +8,14 @@ module
 public import Mathlib.FieldTheory.Finite.GaloisField
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.NumberTheory.Padics.RingHoms
-public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
-public import TauCeti.RingTheory.WittVector.KisinMap
+import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
+import TauCeti.RingTheory.WittVector.KisinMap
 import TauCeti.FieldTheory.Finite.PowNeOne
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+public import Mathlib.RingTheory.WittVector.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for the Kisin maps and their specializations

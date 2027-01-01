@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.MetricSpace.CodedTree
 import TauCeti.Topology.MetricSpace.Dilation
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Diameter
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
 
 /-!
 # Gromov–Hausdorff distances between coded trees

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
-public import TauCeti.RingTheory.Perfectoid.PerfectRing
+import TauCeti.RingTheory.Perfectoid.PerfectRing
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # When the tilt of a uniform Tate ring is Tate

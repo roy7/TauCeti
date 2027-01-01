@@ -33,6 +33,11 @@ import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Quotient
 import TauCeti.RepresentationTheory.Semisimple.Induction
 import TauCeti.RepresentationTheory.Unipotent.Semisimple
+import TauCeti.RepresentationTheory.Semisimple.Restriction
+import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weakly and strongly primitive representations

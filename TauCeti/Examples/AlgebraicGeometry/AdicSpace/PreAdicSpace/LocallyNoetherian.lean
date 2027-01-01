@@ -7,6 +7,9 @@ module
 
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyNoetherian
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.StronglyNoetherian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tests for locally noetherian adic spaces

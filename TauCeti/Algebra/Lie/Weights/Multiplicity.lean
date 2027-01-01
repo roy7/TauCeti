@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Basic
+import TauCeti.Algebra.Lie.Weights.Basic
 public import TauCeti.Algebra.Lie.Isotypic
 public import TauCeti.Algebra.Lie.Multiplicity
 -- Non-public: these declarations support the internal-decomposition proof.
@@ -13,6 +13,9 @@ import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Lie.Submodule.Decomposition
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.Algebra.Lie.Submodule.DirectSum
+public import Mathlib.Algebra.Lie.Weights.Basic
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Weight-space multiplicities in isotypic Lie modules

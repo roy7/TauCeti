@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.Extrapolation.Richardson
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.EulerMaclaurin
-public import TauCeti.LinearAlgebra.Lagrange
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.EulerMaclaurin
+import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Calculus.ContDiff.Polynomial
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule
+public import Mathlib.NumberTheory.Bernoulli
+public import Mathlib.LinearAlgebra.Lagrange
 
 /-!
 # Romberg integration

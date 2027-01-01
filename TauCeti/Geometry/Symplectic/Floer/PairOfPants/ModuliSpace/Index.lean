@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Monotone.Orbit
+import TauCeti.Geometry.Symplectic.Floer.Cap.Monotone.Orbit
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere.Index
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Class
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Energy
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Energy
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Fredholm
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a Floer pair of pants

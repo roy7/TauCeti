@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.FirstPassage
+import TauCeti.Combinatorics.Tree.Plane.FirstPassage
 public import TauCeti.Probability.GaltonWatson.TiltedLaw.Basic
-public import TauCeti.Probability.GaltonWatson.VertexCount
+import TauCeti.Probability.GaltonWatson.VertexCount
 public import TauCeti.Combinatorics.Tree.Plane.SimplyGenerated.Basic
 public import TauCeti.Combinatorics.Tree.Plane.Vervaat
 public import TauCeti.MeasureTheory.MeasurableSpace.List
@@ -15,6 +15,8 @@ public import Mathlib.Probability.Distributions.Geometric
 public import Mathlib.Probability.UniformOn
 import TauCeti.Probability.Distributions.Geometric.Basic
 import TauCeti.Probability.GaltonWatson.Forest
+public import TauCeti.Probability.GaltonWatson.Tree
+import TauCeti.Probability.Distributions.Poisson.Basic
 
 /-!
 # Size-conditioned Bienaymé–Galton–Watson trees

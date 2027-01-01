@@ -8,8 +8,11 @@ module
 public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
 public import TauCeti.LowDimTopology.Heegaard.JoinBasepoints
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.Diagram
-public import TauCeti.LowDimTopology.Heegaard.PointStabilization
+import TauCeti.LowDimTopology.Heegaard.PointStabilization
 public import TauCeti.LowDimTopology.Heegaard.Stabilization
+public import TauCeti.LowDimTopology.Heegaard.BetaComponent
+public import TauCeti.LowDimTopology.Heegaard.AddBasepoint
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Balanced multipointed Heegaard diagrams of genus `g`

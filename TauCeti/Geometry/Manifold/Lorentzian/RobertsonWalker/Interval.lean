@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Pullback
 public import TauCeti.Geometry.Manifold.Lorentzian.WarpedProd
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Robertson–Walker spacetimes over an open set of times

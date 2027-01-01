@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.EquivariantIndex
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.EquivariantIndex
 public import TauCeti.MeasureTheory.Function.LpSection.Action.ExternalTensor
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.IdAddComp
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 
 /-!
 # The equivariant index of the external product of two elliptic operators

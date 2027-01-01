@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.Algebra.Algebra.Equiv
+import TauCeti.Algebra.Algebra.Equiv
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conjugation
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Conjugation
 import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.NumberTheory.NumberField.Frobenius
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conjugation of ring class fields and the dihedral relation

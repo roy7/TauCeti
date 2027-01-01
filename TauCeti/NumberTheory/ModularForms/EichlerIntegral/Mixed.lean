@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.ModularForms.EichlerIntegral.Functional
 
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import Mathlib.NumberTheory.ModularForms.NormTrace
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The mixed Eichler integrand

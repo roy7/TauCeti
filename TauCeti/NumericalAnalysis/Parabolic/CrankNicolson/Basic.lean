@@ -11,6 +11,11 @@ public import TauCeti.NumericalAnalysis.Parabolic.ThetaScheme
 import TauCeti.Analysis.Calculus.Deriv.IncrementLIntegral
 import TauCeti.MeasureTheory.Integral.Lebesgue.OrdConnected
 import TauCeti.NumericalAnalysis.Parabolic.Semidiscrete.Error
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Analysis.Calculus.FDeriv.Linear
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Error of the Crank–Nicolson Galerkin method

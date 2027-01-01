@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Basic
 public import Mathlib.Algebra.BigOperators.Finprod
 import TauCeti.Geometry.Manifold.Complex.Chart
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local products over coincident branches

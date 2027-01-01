@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
-public import TauCeti.CategoryTheory.Comma.Adjunction.Preadditive
-public import TauCeti.CategoryTheory.Comma.Reflection.Indecomposable
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.CategoryTheory.Comma.Adjunction.Preadditive
+import TauCeti.CategoryTheory.Comma.Reflection.Indecomposable
+import TauCeti.CategoryTheory.Skeletal
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.CategoryTheory.Comma.Adjunction
+import TauCeti.CategoryTheory.Comma.Reflection.Preadditive
+public import TauCeti.CategoryTheory.Comma.Reflection.Basic
+public import TauCeti.CategoryTheory.Preadditive.Comma
 
 /-!
 # Reflection with a change of functor

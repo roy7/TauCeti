@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
+import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
 public import Mathlib.LinearAlgebra.Semisimple
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.FieldTheory.Minpoly.Squarefree
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.LinearAlgebra.ExponentialPolynomial.MatrixFamily
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Semisimplicity on the character subgroup

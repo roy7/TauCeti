@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orientation
+import TauCeti.Analysis.InnerProductSpace.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Cover
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
 import TauCeti.Analysis.Normed.Module.Orientation
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The orientation double cover as a quotient of the orthonormal frame bundle

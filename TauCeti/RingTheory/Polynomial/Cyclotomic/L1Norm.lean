@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 public import TauCeti.Analysis.Polynomial.L1Norm
 
 import TauCeti.Analysis.Polynomial.CoeffBound
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coefficient length of cyclotomic polynomials

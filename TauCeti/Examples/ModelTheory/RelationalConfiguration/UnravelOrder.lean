@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.ModelTheory.RelationalConfiguration.UnravelTree
+import TauCeti.Examples.ModelTheory.RelationalConfiguration.UnravelTree
 public import TauCeti.Examples.ModelTheory.RelationalConfiguration.Unravelling
 public import TauCeti.ModelTheory.RelationalConfiguration.UnravelOrder
+public import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
+import TauCeti.Data.List.Lex
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for the linear order of an unravelled graph code

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.FreeProbability.Law.Basic
-public import TauCeti.Probability.Moments.WeakConvergence
+import TauCeti.Probability.Moments.WeakConvergence
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak convergence of scalar laws

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Gram
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # The relative volume density and oriented volume forms

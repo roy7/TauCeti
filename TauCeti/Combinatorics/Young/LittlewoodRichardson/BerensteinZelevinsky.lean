@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hive.LittlewoodRichardson
+import TauCeti.Combinatorics.Hive.LittlewoodRichardson
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LittlewoodRichardson
+public import TauCeti.Combinatorics.Young.LittlewoodRichardson.Basic
 
 /-!
 # Berenstein–Zelevinsky patterns

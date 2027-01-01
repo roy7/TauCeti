@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Trace.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.ConnectedComponents.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.ConnectedComponents.MayerVietoris
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.SimplePole.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.Trace.MayerVietoris
@@ -14,6 +14,14 @@ import TauCeti.AlgebraicGeometry.Modules.Differentials.SimplePole.Rational
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.LinearAlgebra.Trace.RestrictScalars
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
+import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import TauCeti.Topology.KrullDimension.Irreducible
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The residue trace of a differential with simple poles

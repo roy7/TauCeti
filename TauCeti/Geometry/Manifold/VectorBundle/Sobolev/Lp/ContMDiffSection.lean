@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LowerExponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Duality
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Surjective
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HolderEmbedding
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.ContMDiffSection
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth sections in the Bessel-potential spaces `H^{s,p}`

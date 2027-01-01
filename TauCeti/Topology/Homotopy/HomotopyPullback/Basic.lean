@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.Homotopic.Homotopy
-public import TauCeti.Topology.Homotopy.HurewiczFibration.MappingPath
+import TauCeti.Topology.Homotopy.HurewiczFibration.MappingPath
+public import TauCeti.Topology.Homotopy.MappingPath.Fiber
+public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 
 /-!
 # Homotopy pullbacks of topological spaces

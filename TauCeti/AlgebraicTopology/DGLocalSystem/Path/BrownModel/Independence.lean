@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Brown's theorem for every Brown model

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Unitary
 public import TauCeti.RepresentationTheory.DiscreteSeries.DoubledParameter
-public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Basic
+import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Basic
 
 import TauCeti.Algebra.Ring.Int.Units
 import Mathlib.Tactic.Linarith

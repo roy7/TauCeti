@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Enumerative.Macaulay.Expansion
 public import TauCeti.Data.Finsupp.LexSegment
 import Mathlib.Algebra.Order.Antidiag.FinsuppEquiv
+import TauCeti.Data.Finsupp.Weight
 
 /-!
 # How lex segments of monomials grow

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomMatrix.SpectralMoment.Second
-public import TauCeti.Probability.RandomMatrix.SpectralMoment.Variance
+import TauCeti.Probability.RandomMatrix.SpectralMoment.Variance
 import Mathlib.Analysis.PSeries
+import TauCeti.Probability.RandomMatrix.SpectralMoment.Expected
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.Probability.Moments.Variance
+import Mathlib.Combinatorics.Enumerative.DyckWord
 
 /-!
 # Almost-sure convergence of Wigner spectral moments

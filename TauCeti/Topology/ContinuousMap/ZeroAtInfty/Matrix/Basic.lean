@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.LinearCombination
-public import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.LinearCombination
+import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+public import TauCeti.Analysis.Normed.Operator.RingOpNorm
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Matrices of continuous linear maps between model spaces

@@ -9,10 +9,10 @@ public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.Dynamics.Ergodic.Ergodic
 public import Mathlib.Dynamics.SymbolicDynamics.Basic
 public import Mathlib.Probability.ProductMeasure
-public import TauCeti.Dynamics.BirkhoffSum.BowenProperty
+import TauCeti.Dynamics.BirkhoffSum.BowenProperty
 public import TauCeti.Dynamics.Entropy.Pressure.Equilibrium.Basic
 public import TauCeti.Dynamics.Entropy.Pressure.Gibbs
-public import TauCeti.Dynamics.Specification.Basic
+import TauCeti.Dynamics.Specification.Basic
 public import TauCeti.Dynamics.SymbolicDynamics.TwoSidedShift
 import TauCeti.Dynamics.Entropy.Pressure.Equilibrium.Compact
 import TauCeti.Dynamics.Entropy.Pressure.Gibbs.Ergodic

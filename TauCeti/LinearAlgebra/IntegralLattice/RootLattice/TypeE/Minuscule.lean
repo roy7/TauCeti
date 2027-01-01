@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.CosetMinimum
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.CosetMinimum
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.MinusculeWeight
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Reflection
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The 27 minuscule weights as dual vectors of the E₆ lattice

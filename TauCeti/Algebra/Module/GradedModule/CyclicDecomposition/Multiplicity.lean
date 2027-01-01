@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-public import TauCeti.Algebra.Module.GradedModule.Polynomial
+import TauCeti.Algebra.Module.GradedModule.Polynomial
 import Mathlib.LinearAlgebra.Isomorphisms
 import TauCeti.Algebra.DirectSum.Internal
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Multiplicities of the summands of a homogeneous cyclic decomposition

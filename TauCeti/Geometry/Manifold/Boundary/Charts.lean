@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.Boundary.Basic
-public import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Geometry.Manifold.Boundary.Invariance
 public import TauCeti.Geometry.Manifold.Boundary.Model
-public import TauCeti.Geometry.Manifold.Boundary.OfHomeomorph
+import TauCeti.Geometry.Manifold.Boundary.OfHomeomorph
 import TauCeti.Topology.Homeomorph.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary of a manifold with boundary is a manifold

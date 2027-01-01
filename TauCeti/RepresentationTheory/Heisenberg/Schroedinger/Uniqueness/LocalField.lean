@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.CharacterReflexive
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Uniqueness.Basic
+import TauCeti.NumberTheory.LocalField.AddChar.CharacterReflexive
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Uniqueness.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
+public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
+public import TauCeti.RepresentationTheory.Smooth.Basic
 
 /-!
 # Uniqueness of the smooth Schrödinger model over a nonarchimedean local field

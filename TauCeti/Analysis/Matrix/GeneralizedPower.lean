@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SelfAdjoint
+import TauCeti.Analysis.Matrix.SelfAdjoint
 public import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
 public import TauCeti.LinearAlgebra.Matrix.LU
 public import Mathlib.Analysis.SpecialFunctions.Complex.Log
@@ -13,6 +13,10 @@ import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Analysis.Matrix.LDL
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.Analysis.Matrix.Triangular
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.Block
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Triangular decomposition and generalized powers on the cone of positive definite matrices

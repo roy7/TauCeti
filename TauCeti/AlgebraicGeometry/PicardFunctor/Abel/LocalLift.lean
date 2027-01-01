@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Section
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affine-local lifts under the Abel map

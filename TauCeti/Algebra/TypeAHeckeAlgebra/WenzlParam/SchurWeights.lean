@@ -13,6 +13,8 @@ import TauCeti.Combinatorics.Young.Covers
 import TauCeti.Order.Grade
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri
+public import TauCeti.Combinatorics.Young.Interlacing
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Schur weights for the unit-circle Hecke tower

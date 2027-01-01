@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.NormDet
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.NormDet
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.MeasureTheory.Function.SpecialFunctions.GramSchmidt.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+public import Mathlib.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Topology.Algebra.UniformField
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measurable oriented frames on images of regular parametrizations

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Dualizable
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Endofunctor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Endofunctor
 public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
 
 import TauCeti.CategoryTheory.Monoidal.Braided.TensoringLeft
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Dualizable objects are compact if the unit is compact

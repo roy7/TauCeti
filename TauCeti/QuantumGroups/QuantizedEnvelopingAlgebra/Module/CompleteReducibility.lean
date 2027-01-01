@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Simple
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Simple
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import TauCeti.Algebra.Group.Action.List
 import TauCeti.LinearAlgebra.Submodule.ScalarOn
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Casimir.HighestWeight
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Vector
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Complete reducibility of `O_int`

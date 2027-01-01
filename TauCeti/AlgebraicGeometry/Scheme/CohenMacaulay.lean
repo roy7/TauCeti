@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Tilde
-public import TauCeti.AlgebraicGeometry.LineBundle.Stalk
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
-public import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 public import TauCeti.RingTheory.CohenMacaulay.Ring
 import TauCeti.AlgebraicGeometry.Modules.Tilde.Stalk
 import TauCeti.RingTheory.CohenMacaulay.Localization
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
 
 /-!
 # Cohen–Macaulay schemes and modules

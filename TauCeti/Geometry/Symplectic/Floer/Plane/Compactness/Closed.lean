@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.End
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.End
 import TauCeti.Geometry.Symplectic.Floer.Tameness
 import TauCeti.Order.Interval.Set.Prod
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Plane.CappedAction
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of PSS planes in a closed manifold

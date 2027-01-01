@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar.Torsion
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar.Torsion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Integrality at finite points under Heisenberg translations

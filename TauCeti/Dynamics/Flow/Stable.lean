@@ -8,7 +8,7 @@ module
 public import Mathlib.Dynamics.Flow
 public import Mathlib.Topology.Instances.Real.Lemmas
 public import TauCeti.Dynamics.Flow.Basic
-public import TauCeti.Dynamics.Flow.Conjugacy
+import TauCeti.Dynamics.Flow.Conjugacy
 -- Private: used only for the arithmetic progression tending to infinity.
 import Mathlib.Order.Filter.AtTopBot.Archimedean
 import TauCeti.Dynamics.Flow.OmegaLimit

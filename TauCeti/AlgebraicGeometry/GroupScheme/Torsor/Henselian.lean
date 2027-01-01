@@ -14,6 +14,13 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Henselian
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.RingTheory.Henselian.Ideal
+public import Mathlib.AlgebraicGeometry.Fiber
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.CategoryTheory.Sites.LocallyBijective
+import Mathlib.RingTheory.FiniteLength
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Torsors over henselian local rings

@@ -5,13 +5,19 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Restriction
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+import TauCeti.AlgebraicGeometry.IdealSheaf.Restriction
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
 public import Mathlib.AlgebraicGeometry.Cover.Directed
+import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Unit
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-!
 # Gluing ideal sheaves on open covers

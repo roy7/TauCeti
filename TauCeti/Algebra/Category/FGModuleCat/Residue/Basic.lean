@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RingTheory.SimpleModule.Basic
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 public import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
 public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.Algebra.Category.FGModuleCat.End

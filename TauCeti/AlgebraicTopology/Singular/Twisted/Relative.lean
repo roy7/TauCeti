@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Coeff
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Basic
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!
 # Relative singular chains and homology with local coefficients

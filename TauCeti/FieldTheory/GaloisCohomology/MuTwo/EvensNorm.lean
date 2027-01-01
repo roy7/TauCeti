@@ -7,7 +7,7 @@ module
 
 public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.KummerCharacter
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Inhomogeneous
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Inhomogeneous
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.DihedralPullback
 
 /-!

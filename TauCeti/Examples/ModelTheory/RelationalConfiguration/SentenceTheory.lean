@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression example: every Boolean sequence is a truth sequence

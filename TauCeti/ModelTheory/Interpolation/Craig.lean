@@ -7,6 +7,9 @@ module
 
 public import TauCeti.ModelTheory.Interpolation.PCClass
 import TauCeti.ModelTheory.Interpolation.Lyndon
+import TauCeti.ModelTheory.ModelExistence.CountableModel
+public import TauCeti.ModelTheory.Sublanguage
+import TauCeti.ModelTheory.LanguageMap
 
 /-!
 # Craig interpolation and projective-class separation for `L_{ω₁ω}`

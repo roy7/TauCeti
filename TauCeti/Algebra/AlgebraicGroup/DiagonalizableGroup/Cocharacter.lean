@@ -8,6 +8,27 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.PointAction
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Augmentation
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
+import TauCeti.Algebra.Coalgebra.Subcomodule.Projection
+import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
+import TauCeti.Algebra.Coalgebra.Comodule.OfInjective
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Topology.Algebra.MvPolynomial.Aeval
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Cocharacters through a diagonalizable subgroup

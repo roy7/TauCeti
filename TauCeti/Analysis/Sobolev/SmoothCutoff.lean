@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Function.LpSeminorm.SMul
 import TauCeti.Analysis.Calculus.ContDiff.Scaling
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactly supported approximation of smooth Sobolev functions

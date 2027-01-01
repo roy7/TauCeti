@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.LocalRing.Quotient
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import Mathlib.RingTheory.RingHom.Unramified
 public import Mathlib.RingTheory.Unramified.LocalRing
-public import TauCeti.RingTheory.LocalRing.Localization
+import TauCeti.RingTheory.LocalRing.Localization
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!

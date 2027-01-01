@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.CrossingValue.Curvature
+import TauCeti.Analysis.Contour.Winding.CrossingValue.Curvature
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import Mathlib.Topology.MetricSpace.Bounded
+public import TauCeti.Analysis.Contour.Winding.Integrand
 
 /-!
 # Boundedness of the real winding integrand at crossings

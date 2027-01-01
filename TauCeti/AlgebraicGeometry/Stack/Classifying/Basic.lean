@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 public import TauCeti.AlgebraicGeometry.Stack.Gerbe.Over
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Classifying
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+public import TauCeti.CategoryTheory.Sites.Precoverage
 
 /-!
 # Classifying stacks

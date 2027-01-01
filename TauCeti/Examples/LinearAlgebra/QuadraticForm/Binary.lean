@@ -8,6 +8,7 @@ module
 import Mathlib.Data.ZMod.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Arf.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Nonsingular binary forms `[a, b]`: checks

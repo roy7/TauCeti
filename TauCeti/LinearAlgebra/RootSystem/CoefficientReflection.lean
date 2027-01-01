@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 public import TauCeti.LinearAlgebra.Matrix.Cartan.ColumnReflection
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
 import TauCeti.LinearAlgebra.RootSystem.IsValuedIn
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Reflections on simple-root coefficients

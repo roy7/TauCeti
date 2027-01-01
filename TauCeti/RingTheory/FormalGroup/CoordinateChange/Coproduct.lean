@@ -8,6 +8,12 @@ module
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Grading
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.HopfAlgebroid
 import TauCeti.RingTheory.PowerSeries.Coordinate.Graded
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The graded coproduct of strict coordinate changes

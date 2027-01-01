@@ -9,9 +9,9 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
-public import TauCeti.Algebra.Group.Action.TwistedConj
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
-import TauCeti.Algebra.Algebra.Hom
+import TauCeti.Algebra.Group.Action.TwistedConj
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import TauCeti.Algebra.Algebra.Hom
 import TauCeti.GroupTheory.FixedSubgroup.Torus
 import TauCeti.LinearAlgebra.Matrix.Defs
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
@@ -22,6 +22,7 @@ import TauCeti.RingTheory.DiscreteValuationRing.DifferenceEquation
 import TauCeti.RingTheory.DiscreteValuationRing.Valuation
 import TauCeti.RingTheory.LocalRing.DifferenceEquation
 import TauCeti.RingTheory.Valuation.ZPow
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 
 /-!
 # `P`-alcove elements and fundamental elements of the Iwahori–Weyl group of `GL_n`

@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.LocalField.Haar.Basic
 public import TauCeti.NumberTheory.LocalField.Units.FormMeasure
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.Haar.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Convergence factors for the finite ideles

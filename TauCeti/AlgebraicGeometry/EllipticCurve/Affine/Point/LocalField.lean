@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
-public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.NumberTheory.LocalField.AdicCompletion
 import TauCeti.NumberTheory.LocalField.NatCastValuation
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
 import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Division
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
+import TauCeti.Algebra.Module.Torsion.Map
 
 /-!
 # Torsion lifting over a local field

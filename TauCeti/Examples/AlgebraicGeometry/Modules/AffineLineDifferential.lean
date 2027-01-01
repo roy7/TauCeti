@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Unramified
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Unramified
 import TauCeti.Examples.AlgebraicGeometry.Morphisms.InfinitesimalLifting
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Basic
 
 /-!
 # Check: the differential of the affine line is not linear

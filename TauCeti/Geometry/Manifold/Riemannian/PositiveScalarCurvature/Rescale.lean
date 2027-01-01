@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Rescale
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Rescale
 public import Mathlib.Topology.Connected.PathConnected
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 
 /-!
 # Rescaling isotopies of metrics of positive scalar curvature

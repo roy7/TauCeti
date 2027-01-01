@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Spectra.Cotensor
-public import TauCeti.CategoryTheory.Adjunction.Parametrized
+import TauCeti.CategoryTheory.Adjunction.Parametrized
 
 import Mathlib.CategoryTheory.Adjunction.ParametrizedLimits
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Simplicial tensors, cotensors, and mapping-space bifunctors of symmetric spectra

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Analysis.SpecificLimits.ShiftDoubling
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Analysis.ODE.DysonSeries
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay along a long Floer neck near a nondegenerate orbit

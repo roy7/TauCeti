@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Factorial
-public import TauCeti.RingTheory.Polynomial.FamilyLimit.Basic
+import TauCeti.RingTheory.Polynomial.FamilyLimit.Basic
 import TauCeti.Algebra.Group.Pow
 import TauCeti.RingTheory.AdjoinRoot.Basic
 

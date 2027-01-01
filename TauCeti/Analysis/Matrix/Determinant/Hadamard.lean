@@ -9,6 +9,7 @@ public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hadamard's inequality for `Zᴴ * Z`

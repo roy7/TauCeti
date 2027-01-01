@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Integral
+import TauCeti.Analysis.Fourier.Multiplier.Integral
 public import Mathlib.MeasureTheory.Group.Circle
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Interchange
 import TauCeti.MeasureTheory.Function.Lp.Iterated
+public import Mathlib.Analysis.Fourier.FourierTransform
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integrating randomized Fourier estimates

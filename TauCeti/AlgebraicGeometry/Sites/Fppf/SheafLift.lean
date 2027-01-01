@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
+import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
 public import TauCeti.AlgebraicGeometry.Sites.Big.Kummer
-public import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
-public import TauCeti.CategoryTheory.Sites.ComparableTopologies
-public import TauCeti.CategoryTheory.Sites.ULift
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
+import TauCeti.CategoryTheory.Sites.ComparableTopologies
+import TauCeti.CategoryTheory.Sites.ULift
+public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Lifting fpqc sheaves of abelian groups to fppf coefficients

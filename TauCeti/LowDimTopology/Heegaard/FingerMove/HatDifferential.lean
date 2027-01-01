@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
-public import TauCeti.LowDimTopology.Heegaard.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.HatDifferential
 import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!

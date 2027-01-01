@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.YSliceOrientation
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.TargetBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.TargetBroken
 import TauCeti.Analysis.Normed.Module.Orientation
+import TauCeti.LinearAlgebra.Orientation.Breaking
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orientations of the Y-slices near a Y-flow line broken at a leaf

@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.Localization.Submodule
 
 import TauCeti.QuantumGroups.QuantumInteger.LeadingTerm
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The left and right strings of a primitive vector agree modulo the maximal ideal

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BimoduleResolution.Basic
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.Quotient
 public import TauCeti.Algebra.Module.GradedModule.Opposite
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 import TauCeti.RingTheory.GradedAlgebra.TensorProduct

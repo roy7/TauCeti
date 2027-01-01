@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Pullback
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Comparison
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Comparison
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
 
 /-!
 # The symmetric-power pullback comparison for sheaves of modules

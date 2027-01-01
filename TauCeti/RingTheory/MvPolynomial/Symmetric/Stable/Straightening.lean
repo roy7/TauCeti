@@ -8,6 +8,9 @@ module
 public import TauCeti.Combinatorics.Young.BetaNumbers
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
 import TauCeti.Data.Fin.StrictAnti
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Jacobi--Trudi determinants of integer sequences and the straightening rule

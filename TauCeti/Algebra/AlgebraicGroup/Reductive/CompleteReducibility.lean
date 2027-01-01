@@ -5,12 +5,22 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.LinearlyReductive
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.Lie.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Representation.LieStable
+import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Reductive.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.Reductive.Lie.Basic
+import TauCeti.Algebra.AlgebraicGroup.Reductive.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.LieStable
 import TauCeti.Algebra.Lie.Reductive.CompleteReducibility
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complete reducibility for reductive affine groups

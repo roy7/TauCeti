@@ -7,9 +7,12 @@ module
 
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
 import TauCeti.RingTheory.Henselian.Integral
+public import TauCeti.Algebra.MonoidAlgebra.Center
+import TauCeti.RingTheory.Henselian.Idempotent
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting blocks from `k[G]` to `O[G]`

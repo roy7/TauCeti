@@ -9,7 +9,10 @@ public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Grading
 public import TauCeti.LowDimTopology.Heegaard.Flavor.GradedLongExactSequence
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.Grading
 public import TauCeti.LowDimTopology.Heegaard.Stabilization.Flavor
-public import TauCeti.LowDimTopology.Heegaard.StableInvariant
+import TauCeti.LowDimTopology.Heegaard.StableInvariant
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Maslov grading of the hat homology under the two stabilizations

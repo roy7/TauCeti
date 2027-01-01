@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.Cylinder
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Pullback
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Pullback
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.RectangleTrans
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.Topology.VectorBundle.Complex.RectangleTrans
+import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index through two seamed cylinders and the torus they sweep

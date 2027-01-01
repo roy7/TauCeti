@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Banding.LocallyEssSurj
+import TauCeti.CategoryTheory.Sites.Descent.Banding.LocallyEssSurj
+public import TauCeti.CategoryTheory.Sites.Descent.Banding
+public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Sites.Whiskering
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Descent of an abelian banding

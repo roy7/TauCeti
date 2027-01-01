@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 public import Mathlib.Algebra.Group.AddChar
 public import Mathlib.LinearAlgebra.Quotient.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Torus points annihilating a character sublattice

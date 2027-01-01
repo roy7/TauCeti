@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.NumberTheory.EffectiveBounds.IdealCount.Basic
+import TauCeti.NumberTheory.EffectiveBounds.IdealCount.Basic
 public import TauCeti.Algebra.Group.ElementaryTwoQuotient.Basic
 import TauCeti.NumberTheory.EffectiveBounds.Discriminant.Basic
 import TauCeti.NumberTheory.EffectiveBounds.UnitSquares.Basic

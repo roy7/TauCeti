@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.DiophantineApproximation.Exponent
 import Mathlib.RingTheory.PowerBasis
 import TauCeti.NumberTheory.DiophantineApproximation.Dirichlet
 import TauCeti.RingTheory.Algebraic.LinearIndependent
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The linear-form exponent and Mahler's exponent

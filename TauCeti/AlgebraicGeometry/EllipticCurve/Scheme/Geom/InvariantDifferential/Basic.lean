@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Chart
 public import TauCeti.AlgebraicGeometry.LineBundle.Cocycle.Generator
-public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Triviality
+import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Triviality
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The invariant differential line of an elliptic curve

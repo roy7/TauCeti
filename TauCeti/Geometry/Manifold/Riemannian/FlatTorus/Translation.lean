@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Icc
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Orientation
+public import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 
 /-!
 # Translations of the flat torus

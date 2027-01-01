@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Category.Preorder
 public import Mathlib.CategoryTheory.Limits.IsLimit
 public import Mathlib.RingTheory.AdicCompletion.RingHom
 
-import TauCeti.RingTheory.AdicCompletion.AlgHom
+public import TauCeti.RingTheory.AdicCompletion.AlgHom
 
 /-!
 # Adic completions as limits of commutative rings

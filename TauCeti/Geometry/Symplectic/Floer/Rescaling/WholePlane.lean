@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Soft
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Threshold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Infinity
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Soft
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Threshold
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Geometry.Manifold.ExtChartAt.ClosedBall
@@ -16,6 +16,13 @@ import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.ShrinkingAffineImage
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer solutions rescaled at a bubbling point, on the whole plane

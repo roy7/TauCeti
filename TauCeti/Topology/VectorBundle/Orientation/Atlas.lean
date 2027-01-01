@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Topology.VectorBundle.Coordinates
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Orientations from positive bundle atlases

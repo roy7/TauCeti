@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Floor.Semifield
-public import TauCeti.NumberTheory.Harmonic.Basic
+import TauCeti.NumberTheory.Harmonic.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Nat.Cast.Order.Field
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith
+public import Mathlib.NumberTheory.Harmonic.Defs
+public import Mathlib.Order.Interval.Finset.Nat
 
 /-!
 # Floor sums and harmonic numbers

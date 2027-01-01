@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Besov
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Besov.BundleDistribution
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.GeneralizedInverse
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic estimates without lower-order term on the Besov and Hölder–Zygmund spaces

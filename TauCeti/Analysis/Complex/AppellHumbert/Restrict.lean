@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.Positive
 public import TauCeti.Analysis.Complex.AppellHumbert.Pullback
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restriction of Appell–Humbert data to a subgroup

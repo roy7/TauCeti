@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.ENNReal.BigOperators
-public import TauCeti.Analysis.Normed.Group.Real
+import TauCeti.Analysis.Normed.Group.Real
 import TauCeti.Algebra.BigOperators.Finset.WeightedVariance
+public import Mathlib.Analysis.Normed.Group.Real
 
 /-!
 # The weighted variance decomposition in `ℝ≥0∞`

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PontryaginDual
+import TauCeti.Topology.Algebra.PontryaginDual
+public import Mathlib.Topology.Algebra.PontryaginDual
 
 /-!
 # Functoriality and evaluation of Pontryagin characters

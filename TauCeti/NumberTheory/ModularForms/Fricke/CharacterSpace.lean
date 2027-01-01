@@ -6,6 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.ModularForms.Fricke.Involution
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The Fricke operator on nebentypus character spaces

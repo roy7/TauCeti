@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.FieldTheory.SquareClassGroup.Real
 public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
 
 import TauCeti.Data.ZMod.Two
 import TauCeti.NumberTheory.NumberField.SignApproximation
+public import TauCeti.FieldTheory.SquareClassGroup.Basic
 
 /-!
 # The signature of a square class

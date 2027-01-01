@@ -7,7 +7,9 @@ module
 
 import TauCeti.Algebra.BigOperators.Intervals
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
-public import TauCeti.Analysis.SpecialFunctions.BarnesG.GlaisherConstant
+import TauCeti.Analysis.SpecialFunctions.BarnesG.GlaisherConstant
+public import TauCeti.Analysis.SpecialFunctions.BarnesG.Asymptotic
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
 
 /-!
 # The asymptotic expansion of `∑ j log j`

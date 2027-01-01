@@ -8,6 +8,11 @@ module
 public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 public import TauCeti.RingTheory.WittVector.KisinMap
 import TauCeti.Algebra.Polynomial.Degree.Map
+import Mathlib.RingTheory.WittVector.DiscreteValuationRing
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Kisin map on Eisenstein polynomials

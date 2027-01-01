@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Archimedean
-public import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Archimedean
+import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
 import TauCeti.Algebra.Module.ZLattice.BaseChange
-import TauCeti.Algebra.MonoidAlgebra.Basic
+public import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Lattice
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Augmentation
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Herbrand quotient of the global units

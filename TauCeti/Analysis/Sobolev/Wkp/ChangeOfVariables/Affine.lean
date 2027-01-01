@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 public import TauCeti.Analysis.Calculus.IteratedGradient.Pullback
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Affine scaling of Sobolev seminorms

@@ -8,6 +8,12 @@ module
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Schur
 public import TauCeti.Algebra.Category.GradedModuleCat.Algebra
 public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded equivariant circle algebra

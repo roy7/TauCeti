@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.MvPolynomial.PDeriv
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.RingTheory.Derivation.Basic
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 

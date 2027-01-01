@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
+import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Cutoff
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Maps with `Lᵖ` orthonormal jets lie in `W^{1,p}_0` of the pair of pants

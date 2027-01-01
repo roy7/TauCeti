@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.ClassicalSolution
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Solvability
+import TauCeti.Analysis.PDE.ClassicalSolution
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Solvability
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
 import TauCeti.Analysis.Holder.C2HolderBoundary.Extension
 import TauCeti.Analysis.Holder.LipschitzDomain
 import TauCeti.Analysis.PDE.DirichletProblem.Uniqueness
 import TauCeti.Analysis.PDE.Regularity.DifferentiatedEquation
 import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
+public import TauCeti.Analysis.Holder.OpenSet.Frontier
+public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The divergence-form Dirichlet problem in `C^{2,α}` on a domain with `C^{2,α}` boundary

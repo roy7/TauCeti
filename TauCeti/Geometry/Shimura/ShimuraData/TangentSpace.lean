@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Shimura.ShimuraData.AdjointHodge
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.LinearAlgebra.Complex.Finrank
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The complex structure on the tangent space of a Shimura conjugacy class

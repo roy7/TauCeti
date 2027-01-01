@@ -10,6 +10,8 @@ public import TauCeti.Probability.GaltonWatson.Extinction
 public import TauCeti.Probability.GaltonWatson.Tree
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Independence.IdenticallyDistributed
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+import TauCeti.Probability.Independence.ConvolutionPower
 
 /-!
 # The generation sizes of the Bienaymé–Galton–Watson tree

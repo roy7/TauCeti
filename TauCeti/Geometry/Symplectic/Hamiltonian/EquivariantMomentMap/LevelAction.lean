@@ -7,12 +7,15 @@ module
 
 public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
-public import TauCeti.Geometry.Manifold.GroupAction.Restrict
+import TauCeti.Geometry.Manifold.GroupAction.Restrict
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
 
 import TauCeti.GroupTheory.GroupAction.SubMulAction
 import TauCeti.Topology.Algebra.GroupAction.SubMulAction
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coadjoint stabilizer acting on a level of an equivariant moment map

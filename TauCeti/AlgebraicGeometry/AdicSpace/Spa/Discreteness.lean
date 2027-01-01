@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.SeparationQuotient
-public import TauCeti.Topology.Algebra.GroupCompletion
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.SeparationQuotient
+import TauCeti.Topology.Algebra.GroupCompletion
 import TauCeti.RingTheory.Huber.Continuous.ValuativeCriterion
 import TauCeti.RingTheory.Ideal.OneAddLocalisation
 import Mathlib.RingTheory.Valuation.LocalSubring
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Emptiness of the analytic locus

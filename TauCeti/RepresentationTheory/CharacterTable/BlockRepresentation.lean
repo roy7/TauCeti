@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.SetTheory.Cardinal.Finite
-public import TauCeti.RepresentationTheory.CharacterTable.Wedderburn
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.CharacterTable.Wedderburn
+import TauCeti.RepresentationTheory.Irreducible
 public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The irreducible representations carried by the Wedderburn blocks

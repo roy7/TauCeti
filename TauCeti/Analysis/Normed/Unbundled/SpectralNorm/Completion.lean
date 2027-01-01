@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Topology.Algebra.Algebra.Equiv
 public import TauCeti.Analysis.Normed.Field.Completion
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.Topology.Algebra.UniformRing
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.FieldTheory.Normal.Defs
+public import Mathlib.FieldTheory.IntermediateField.Algebraic
 
 /-!
 # Algebra isomorphisms of algebraic extensions extend to completions

@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Free.Enveloping
-public import TauCeti.Algebra.Lie.UniversalEnveloping.BCH
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
-public import TauCeti.RingTheory.Nilpotent.BCH
+import TauCeti.Algebra.Lie.Free.Enveloping
+import TauCeti.Algebra.Lie.UniversalEnveloping.BCH
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
+import TauCeti.RingTheory.Nilpotent.BCH
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import TauCeti.Algebra.Lie.Free.LowerCentral
+public import TauCeti.Algebra.Lie.Free.Grading
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
+public import TauCeti.RingTheory.Nilpotent.Log
+import TauCeti.Algebra.DirectSum.Component
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The universal Baker–Campbell–Hausdorff element

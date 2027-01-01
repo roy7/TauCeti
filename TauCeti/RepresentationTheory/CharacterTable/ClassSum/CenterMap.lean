@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Center
-public import TauCeti.LinearAlgebra.Basis.AlgHom
+import TauCeti.Algebra.MonoidAlgebra.Center
+import TauCeti.LinearAlgebra.Basis.AlgHom
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
 public import TauCeti.RepresentationTheory.GroupAlgebra.OrbitSum
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Changing the coefficients of the centre of a group algebra

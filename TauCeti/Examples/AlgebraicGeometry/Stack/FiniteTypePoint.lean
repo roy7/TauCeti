@@ -10,7 +10,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 public import TauCeti.AlgebraicGeometry.Stack.PointSet.FiniteType
 
-import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.RingTheory.Jacobson.Ring
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic

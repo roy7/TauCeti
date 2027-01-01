@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Quiver
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Sequence
-public import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
-public import TauCeti.CategoryTheory.AlmostSplit.Residue
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Sequence
+import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
+import TauCeti.CategoryTheory.AlmostSplit.Residue
 public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Valued
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The valued Auslander–Reiten quiver of an Artin algebra

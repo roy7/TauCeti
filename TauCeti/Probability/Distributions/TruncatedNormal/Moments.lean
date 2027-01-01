@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.Distributions.TruncatedNormal.Basic
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.Probability.Distributions.Tilted
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import TauCeti.Probability.Distributions.Gaussian.Basic
 
 /-!
 # Moments and transforms of the truncated normal distribution

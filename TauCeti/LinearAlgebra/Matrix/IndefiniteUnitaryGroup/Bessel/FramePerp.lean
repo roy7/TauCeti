@@ -11,6 +11,8 @@ import TauCeti.Algebra.GroupWithZero.Pi
 import TauCeti.LinearAlgebra.Matrix.Determinant.FrameGram
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.CategoryTheory.Category.Basic
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # The orthogonal complement of two Bessel frames

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Arakelov.SiegelsLemma
+import TauCeti.NumberTheory.Height.Arakelov.SiegelsLemma
 import TauCeti.Algebra.Algebra.Pi
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 import TauCeti.LinearAlgebra.Matrix.BaseChange
@@ -19,6 +19,10 @@ import Mathlib.FieldTheory.Normal.Closure
 import Mathlib.FieldTheory.PrimitiveElement
 import Mathlib.RingTheory.Trace.Basic
 import TauCeti.RingTheory.Trace.NormalClosure
+import TauCeti.NumberTheory.Height.Arakelov.KernelBasis
+public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
+public import TauCeti.NumberTheory.Height.ProjectiveTuple
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 
 /-!
 # Siegel's lemma relative to a field extension

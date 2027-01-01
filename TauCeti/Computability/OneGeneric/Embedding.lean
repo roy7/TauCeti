@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.OneGeneric.Independence
+import TauCeti.Computability.OneGeneric.Independence
 import TauCeti.Computability.OneGeneric.Existence
+public import TauCeti.Computability.OneGeneric.Basic
+public import TauCeti.Computability.VeryIndependent
 
 /-!
 # Embedding countable partial orders into the degrees below `0′`

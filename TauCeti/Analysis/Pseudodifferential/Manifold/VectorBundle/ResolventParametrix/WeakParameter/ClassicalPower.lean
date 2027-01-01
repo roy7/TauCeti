@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Balakrishnan
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Balakrishnan
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.NegativePower
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.Parametrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Balakrishnan integrals of chart quantizations of expansion parametrices on a bundle

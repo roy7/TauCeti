@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Pushforward
+import TauCeti.Analysis.Distribution.WaveFrontSet.Pushforward
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Analysis.Fourier.Inversion
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+public import TauCeti.Analysis.Distribution.CutoffPushforward
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a smooth density pushed forward along an immersion

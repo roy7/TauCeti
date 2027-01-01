@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.Matrix.Unique
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Algebra.Ring.Commute
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.Combinatorics.Enumerative.Pentagonal.EulerFunction
 
 /-!
 # Invertibility of one minus the square of a random matrix

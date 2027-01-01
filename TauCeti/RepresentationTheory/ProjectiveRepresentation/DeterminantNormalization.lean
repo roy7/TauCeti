@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
 public import Mathlib.LinearAlgebra.Determinant
 import TauCeti.LinearAlgebra.Determinant.Idempotent
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Linearizing a projective representation by a determinant identity

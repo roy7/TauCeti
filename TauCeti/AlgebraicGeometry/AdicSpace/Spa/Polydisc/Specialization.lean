@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Classification
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Classification
 
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.DiscPoint
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closures of the points `η_{a,r}` and `η_{a,r±}` of the closed unit disc

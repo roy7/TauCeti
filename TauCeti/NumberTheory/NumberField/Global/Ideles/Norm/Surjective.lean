@@ -6,14 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Frobenius
-public import TauCeti.GroupTheory.Solvable.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
+import TauCeti.GroupTheory.Solvable.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
 import TauCeti.Algebra.Group.Subgroup.Normalizer
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.RamificationInertia.Galois
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Idele classes are norms from an extension that splits almost everywhere

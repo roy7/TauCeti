@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Lie.UniversalEnveloping.DegreeFiltration
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.RingTheory.FilteredAlgebra.TensorProduct.Basic
-public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
+import TauCeti.RingTheory.GradedAlgebra.TensorProduct
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The comultiplication of a graded enveloping algebra

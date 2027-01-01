@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.Stabilizer
-public import TauCeti.Analysis.Sobolev.Strip.Glued.Index
+import TauCeti.Analysis.Sobolev.Strip.Glued.Index
 import TauCeti.Analysis.Fredholm.SmallPerturbation
 import TauCeti.Analysis.Normed.Operator.Restrict
 import TauCeti.Analysis.Sobolev.Strip.Stabilizer

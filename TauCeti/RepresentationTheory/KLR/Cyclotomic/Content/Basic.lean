@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Fixed-content cyclotomic quiver Hecke algebras

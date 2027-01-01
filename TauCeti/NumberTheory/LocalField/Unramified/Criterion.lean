@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.Etale
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
-public import TauCeti.NumberTheory.LocalField.Different.Basic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import TauCeti.NumberTheory.LocalField.Different.Basic
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 
 /-!
 # Unramified extensions of local fields via generators

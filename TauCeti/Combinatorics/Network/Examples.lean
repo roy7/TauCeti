@@ -15,6 +15,7 @@ import TauCeti.Combinatorics.Network.Acyclic
 import TauCeti.Combinatorics.Network.Coefficients.Basic
 import TauCeti.Combinatorics.Network.Cycle.Adjustment
 public import TauCeti.Combinatorics.Network.ShortestAugmentation
+public import TauCeti.Combinatorics.Network.AugmentingPath
 
 /-!
 # Examples of bounded assignments and flows

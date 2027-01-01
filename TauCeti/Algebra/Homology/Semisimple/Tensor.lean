@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
-public import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
-public import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Split
+public import Mathlib.Algebra.Homology.Monoidal
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Tensor products of quasi-isomorphisms over a semisimple ring

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.MatrixProd
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.MatrixProd
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Even
 public import TauCeti.RepresentationTheory.Spin.Structure
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+public import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Spin group of a four-dimensional hyperbolic space

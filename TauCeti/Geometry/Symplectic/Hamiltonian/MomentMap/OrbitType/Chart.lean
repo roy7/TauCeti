@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Level
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.OrbitPreimage
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Level
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.OrbitPreimage
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
@@ -18,6 +18,11 @@ import TauCeti.Logic.Equiv.PartialEquiv
 import TauCeti.Topology.Algebra.GroupAction.OpenPartialHomeomorph
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Maps.IsEmbedding
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Nondegenerate
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Logic.Function.Basic
 
 /-!
 # Local charts of a singular reduced space

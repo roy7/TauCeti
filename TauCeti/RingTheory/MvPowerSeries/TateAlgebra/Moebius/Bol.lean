@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Moebius.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Derivation.Bol
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bol's identity on the unit polydisc

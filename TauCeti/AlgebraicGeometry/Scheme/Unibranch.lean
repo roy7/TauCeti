@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 public import TauCeti.RingTheory.LocalRing.Unibranch
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Geometrically unibranch schemes

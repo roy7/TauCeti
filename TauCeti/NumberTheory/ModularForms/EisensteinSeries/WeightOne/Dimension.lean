@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Raising
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Raising
 import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.Data.Nat.Factorization.GcdSplit
 import TauCeti.NumberTheory.DirichletCharacter.Basic
@@ -20,6 +20,9 @@ import TauCeti.NumberTheory.ModularForms.Parity
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Subspace
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Count
+import TauCeti.NumberTheory.DirichletCharacter.LValues
 
 /-!
 # The weight-one cusp–Eisenstein decomposition with nebentypus

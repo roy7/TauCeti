@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Exponent
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Exponential
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.SobolevFiber
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Exponent
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Linearization
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann section as a Fredholm map

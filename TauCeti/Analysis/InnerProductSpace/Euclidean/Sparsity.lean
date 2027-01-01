@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.InformationTheory.Hamming
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
-public import TauCeti.Basic.Real.Sign
+import TauCeti.Basic.Real.Sign
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Algebra.Order.Chebyshev
 import TauCeti.Analysis.SpecialFunctions.Pow.FiniteSum
 import TauCeti.InformationTheory.Hamming
+public import Mathlib.Basic.Real.Sign
 
 /-!
 # Sparse vectors: restricted `ℓ¹` norms and best sparse approximation

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.TensorProduct
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
 import TauCeti.RingTheory.Flat.Ideal
 import TauCeti.RingTheory.Ideal.Extended
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.RingHom
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.RingTheory.Flat.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Annihilators under flat scalar extension

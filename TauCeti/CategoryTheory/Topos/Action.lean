@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Action.Limits
 public import Mathlib.CategoryTheory.Limits.Types.Pullbacks
-public import TauCeti.CategoryTheory.Action.Projective
-public import TauCeti.CategoryTheory.EffectiveEpi.Action
+import TauCeti.CategoryTheory.Action.Projective
+import TauCeti.CategoryTheory.EffectiveEpi.Action
 public import TauCeti.CategoryTheory.Topos.LocallyWeaklyContractible
+public import TauCeti.CategoryTheory.Action.Basic
 
 /-!
 # The topos of `G`-sets is locally weakly contractible

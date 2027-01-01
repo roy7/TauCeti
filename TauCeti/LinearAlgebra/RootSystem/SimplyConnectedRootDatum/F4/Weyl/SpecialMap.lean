@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.SpecialMap
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Weyl.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Weyl.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.RootSubgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Weyl transport and the special F₄ root permutation

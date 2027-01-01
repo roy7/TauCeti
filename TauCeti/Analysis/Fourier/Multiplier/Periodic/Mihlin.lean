@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.HatExtension.Mihlin
-public import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Isotropic
-public import TauCeti.Analysis.Fourier.Multiplier.Periodic.DyadicBlock
+import TauCeti.Analysis.Fourier.Multiplier.HatExtension.Mihlin
+import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Isotropic
+import TauCeti.Analysis.Fourier.Multiplier.Periodic.DyadicBlock
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
+public import TauCeti.Analysis.Fourier.Multiplier.Periodic.Norm
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Hat
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+public import TauCeti.Algebra.Group.InwardDifference
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Periodic Mihlin multiplier estimates

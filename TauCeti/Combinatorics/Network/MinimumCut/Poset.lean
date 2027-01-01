@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Order.UpperLower.CompleteLattice
 public import TauCeti.Combinatorics.Network.CutSubmodular
-public import TauCeti.Combinatorics.Network.MinimumCut.Residual
+import TauCeti.Combinatorics.Network.MinimumCut.Residual
 public import TauCeti.Combinatorics.Quiver.StronglyConnectedComponent
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.Group.Int
 import Mathlib.Order.Interval.Set.Disjoint
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Network.MinimumCut.Basic
+import TauCeti.Combinatorics.Network.AugmentingPath
+public import TauCeti.Combinatorics.Network.Walk
 
 /-!
 # The poset of all minimum cuts

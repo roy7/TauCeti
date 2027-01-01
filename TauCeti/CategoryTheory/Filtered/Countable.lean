@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Countable
-public import TauCeti.CategoryTheory.Presentable.Directed
+import TauCeti.CategoryTheory.Presentable.Directed
 
 import TauCeti.CategoryTheory.Products.Basic
 

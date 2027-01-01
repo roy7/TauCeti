@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
-public import TauCeti.Analysis.Complex.Fuchsian.FreeLocus
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
+import TauCeti.Analysis.Complex.Fuchsian.FreeLocus
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.NumberTheory.Modular.Orbits
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The signature of the level-one modular curve

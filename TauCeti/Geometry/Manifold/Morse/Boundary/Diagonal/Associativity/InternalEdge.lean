@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Gluing
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Gluing
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.OrientingCoordinates
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Basic
 import TauCeti.Analysis.Normed.Module.Orientation.LinearMapSign
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.YSliceOrientation
 import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.TargetBroken
 import TauCeti.Topology.Separation.Finsum
 import Mathlib.Geometry.Manifold.Metrizable
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.LongEdge
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signs of metric flow trees with a long internal edge

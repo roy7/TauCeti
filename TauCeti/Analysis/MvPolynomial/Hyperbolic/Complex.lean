@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.MvPolynomial.Complexification.Basic
+import TauCeti.Analysis.MvPolynomial.Complexification.Basic
 public import TauCeti.Analysis.MvPolynomial.Hyperbolic
 import Mathlib.Analysis.SpecificLimits.RCLike
 import TauCeti.Analysis.MvPolynomial.Homogeneous.Dilation
 import TauCeti.Analysis.Polynomial.RootLocation
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Hyperbolic complex polynomials

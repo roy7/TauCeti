@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.Pullback
-public import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.Tensor
+import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.Ample
+import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm.Tensor
+public import TauCeti.AlgebraicGeometry.LineBundle.AnalyticFamily.AlternatingForm
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
 
 /-!
 # The forms of line bundles on a complex abelian scheme

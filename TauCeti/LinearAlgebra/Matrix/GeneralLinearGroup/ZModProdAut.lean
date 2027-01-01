@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.LinearAlgebra.Basis.Fin
 public import TauCeti.Data.ZMod.MulCastHom.Prod
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Algebra.Module.ZMod.Exponent
 import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.GeneratingTuples
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # `GL₂(ℤ/Nℤ)` is the automorphism group of `(ℤ/Nℤ)²`

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Matroid.Linear.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Homogenization
+import TauCeti.LinearAlgebra.AffineSpace.Homogenization
+public import Mathlib.LinearAlgebra.AffineSpace.Homogenization
+public import Mathlib.LinearAlgebra.AffineSpace.Independent
 
 /-!
 # The affine matroid of a family of points

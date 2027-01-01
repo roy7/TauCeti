@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Real.Subfield
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 import TauCeti.NumberTheory.Chebyshev.ProgressionTail
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The extra local cost at primes of odd conjugate type

@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curve.Ramp.Graph
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Winding
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Winding
+public import TauCeti.Topology.Circle.FreeLoop
 
 /-!
 # Winding bounds in the ramp metric

@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Coefficie
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.CellEvaluation
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Append.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibration comparison of the DG Morse complex of a saturated region

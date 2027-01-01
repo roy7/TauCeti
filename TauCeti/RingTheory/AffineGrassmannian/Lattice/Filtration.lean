@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Pi
 import TauCeti.Algebra.Algebra.IsUnit
 
 /-!

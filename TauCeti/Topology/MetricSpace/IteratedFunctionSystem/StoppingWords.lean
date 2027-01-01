@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Dimension
+import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Dimension
 
 import Mathlib.Data.Set.Finite.List
 import TauCeti.Data.List.OfFn
 import TauCeti.Analysis.SpecialFunctions.Pow.MoranEquation
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Stopping words of an iterated function system

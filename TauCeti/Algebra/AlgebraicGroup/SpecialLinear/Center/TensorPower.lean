@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarPoint
 import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic

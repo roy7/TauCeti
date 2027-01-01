@@ -8,8 +8,9 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 public import TauCeti.Algebra.Homology.LinearHomComplex.ExactPairing
 public import TauCeti.Algebra.Homology.LinearHomComplex.Functional
-public import TauCeti.Algebra.Homology.Monoidal.Braiding
+import TauCeti.Algebra.Homology.Monoidal.Braiding
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Sewing
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 
 /-!
 # Right evaluation, the identity functional and sewing of functionals

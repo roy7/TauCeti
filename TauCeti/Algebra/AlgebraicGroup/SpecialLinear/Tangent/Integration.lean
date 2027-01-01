@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Differential
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.Fixed
 import TauCeti.Algebra.AlgebraicGroup.Representation.LieStable
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Connected

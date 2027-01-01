@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Meromorphic.Ramification
 public import Mathlib.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Dual
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Dual
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.RestrictScalars
 import TauCeti.Logic.Equiv.Fin.Basic
@@ -16,6 +16,8 @@ import TauCeti.RingTheory.TotallySplit
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 import Mathlib.Algebra.Order.Floor.BigOperators
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Semilinear.Equiv
 
 /-!
 # Pure q-difference normal forms

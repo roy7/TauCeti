@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Tactic.ReduceModChar
+public import TauCeti.RingTheory.FormalGroup.Height.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.InvariantDifferential
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
 
 /-!
 # Height two in characteristic three

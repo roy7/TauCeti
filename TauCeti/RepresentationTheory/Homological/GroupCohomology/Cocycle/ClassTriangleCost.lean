@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Pi.Detection
+import TauCeti.LinearAlgebra.Pi.Detection
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Character
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Vanishing
 public import TauCeti.RingTheory.FittingIdeal.TriangleCost
 
 import TauCeti.RepresentationTheory.ScalarAction
 import TauCeti.RingTheory.Length.Kernel
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Class triangle costs and detection of classes

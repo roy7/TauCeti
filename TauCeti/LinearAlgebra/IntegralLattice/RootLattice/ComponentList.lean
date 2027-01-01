@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Operations
 -- The discriminant quadratic module of an orthogonal sum is the orthogonal product of the
 -- component discriminant quadratic modules, the induction step of the list construction.
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 -- Each component's glue alphabet, with its isometry to the discriminant form of the component's
 -- root lattice.
 

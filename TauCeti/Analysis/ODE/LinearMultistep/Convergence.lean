@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LinearMultistep.Stability
+import TauCeti.Analysis.ODE.LinearMultistep.Stability
 import TauCeti.Analysis.Calculus.ContDiff.ClosedInterval
 import TauCeti.Analysis.ODE.LinearMultistep.RootCondition
+public import TauCeti.Analysis.ODE.LinearMultistep.ZeroStability
+import TauCeti.Analysis.Calculus.IteratedDeriv.Within
 
 /-!
 # The rate of convergence of linear multistep methods

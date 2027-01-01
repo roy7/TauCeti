@@ -11,6 +11,7 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Calculus.FDeriv.InverseProduct
+import TauCeti.Analysis.Calculus.FDeriv.Mul
 
 /-!
 # Proportionality of holomorphic solutions of first-order linear equations

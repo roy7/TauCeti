@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectrumOf
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
+public import TauCeti.MeasureTheory.Measure.Decomposition.SingularContinuous
 
 /-!
 # The singular continuous spectrum of a projection-valued measure

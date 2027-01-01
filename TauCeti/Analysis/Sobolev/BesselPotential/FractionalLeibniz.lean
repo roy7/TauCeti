@@ -15,6 +15,8 @@ import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Synthesis
 import TauCeti.Analysis.Sobolev.BesselPotential.Multiplication
 import TauCeti.MeasureTheory.Function.LpSeminorm.SquareSum
+import TauCeti.Analysis.Fourier.LittlewoodPaley.BesselPotential
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Inhomogeneous
 
 /-!
 # The fractional Leibniz rule in `Lᵖ`

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.Defs
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.TensorMultiplicity
+import TauCeti.LinearAlgebra.RootSystem.Weyl.TensorMultiplicity
 import Mathlib.Algebra.FiniteSupport.Basic
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import TauCeti.Data.Finsupp.Coset
 import TauCeti.LinearAlgebra.LinearMap.Range
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Kac–Walton formula for a root datum

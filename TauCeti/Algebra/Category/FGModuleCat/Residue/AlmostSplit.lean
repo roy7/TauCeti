@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
-public import TauCeti.CategoryTheory.Exact.YonedaExt.AlmostSplit
+import TauCeti.CategoryTheory.Exact.YonedaExt.AlmostSplit
 import TauCeti.Algebra.Category.FGModuleCat.Basic
 import TauCeti.RingTheory.LocalRing.Module
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 
 /-!
 # The residue sequence is almost split

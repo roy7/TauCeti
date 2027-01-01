@@ -13,6 +13,7 @@ import Mathlib.RingTheory.Regular.Flat
 import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
 import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A regular sequence in the group algebra of a free abelian group

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
-public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Aggregation
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.MultivariateHypergeometric.Aggregation
+public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Basic
+public import Mathlib.Probability.HasLaw
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Category counts in a uniform sample without replacement

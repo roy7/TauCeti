@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unipotent.Maximal
+public import TauCeti.Geometry.Lie.Subgroup.Units
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Connected unipotent subgroups of maximum Lie dimension

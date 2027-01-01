@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullDimension.PureDimension
-public import TauCeti.RingTheory.TrivSqZeroExt
+import TauCeti.RingTheory.KrullDimension.PureDimension
+import TauCeti.RingTheory.TrivSqZeroExt
 import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.KrullDimension
@@ -16,6 +16,10 @@ import Mathlib.RingTheory.DualNumber
 import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.PID
+import TauCeti.RingTheory.KrullDimension.Quotient
+public import TauCeti.Topology.PureDimension
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Tests for the pure dimension of torsion-free algebras and of supports

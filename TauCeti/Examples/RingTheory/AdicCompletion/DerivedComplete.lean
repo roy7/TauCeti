@@ -7,6 +7,7 @@ module
 
 import Mathlib.NumberTheory.Padics.PadicIntegers
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Checks for derived completeness of modules

@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ProP.Rank
+import TauCeti.NumberTheory.LocalField.ProP.Rank
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 
 /-!
 # The lower bound for the generator rank of a local absolute Galois group

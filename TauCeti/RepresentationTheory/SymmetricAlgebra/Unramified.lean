@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Operations
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
 public import Mathlib.RingTheory.Unramified.Locus
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.Invariant.Etale
+import TauCeti.Algebra.Group.Subgroup.Actions
+public import TauCeti.RepresentationTheory.Pseudoreflection
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.RingTheory.Invariant.Basic
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Ideal.Height
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unramifiedness of the residual pseudoreflection quotient

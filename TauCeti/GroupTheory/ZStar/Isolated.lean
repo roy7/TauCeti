@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.OrderOfElement.Involutions
+import TauCeti.GroupTheory.OrderOfElement.Involutions
 public import TauCeti.GroupTheory.ZStar.Basic
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.GroupTheory.Subgroup.Centralizer

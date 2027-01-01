@@ -22,6 +22,12 @@ import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.Geometrically.Integral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Albanese property for pointed curves

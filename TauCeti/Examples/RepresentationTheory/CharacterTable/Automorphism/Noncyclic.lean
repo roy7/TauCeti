@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Invariant
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Invariant
+public import TauCeti.RepresentationTheory.CharacterTable.Automorphism
+import Mathlib.RepresentationTheory.Maschke
 
 /-!
 # Brauer's permutation lemma needs a cyclic acting group

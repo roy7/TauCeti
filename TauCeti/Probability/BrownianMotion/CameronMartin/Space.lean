@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Reproducing
 public import TauCeti.Probability.BrownianMotion.CameronMartin
-public import TauCeti.Probability.BrownianMotion.Integral.Isonormal
+import TauCeti.Probability.BrownianMotion.Integral.Isonormal
 import TauCeti.Analysis.InnerProductSpace.Reproducing
+public import TauCeti.Probability.Malliavin.Isonormal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Cameron–Martin space of Brownian motion as a reproducing kernel space

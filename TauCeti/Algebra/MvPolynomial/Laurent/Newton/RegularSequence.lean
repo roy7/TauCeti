@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Laurent.LatticeCount
+import TauCeti.Algebra.MvPolynomial.Laurent.LatticeCount
 public import TauCeti.Algebra.MvPolynomial.Laurent.Newton.Graded
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.LinearAlgebra.Basis.CoordinateSubspace
+import TauCeti.LinearAlgebra.Basis.CoordinateSubspace
 import Mathlib.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.SpecificLimits.IteratedDifference
 import TauCeti.RingTheory.Regular.Finrank

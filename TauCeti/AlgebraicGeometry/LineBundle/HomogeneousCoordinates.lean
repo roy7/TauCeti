@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Homogeneous coordinates of a point for sections of a line bundle

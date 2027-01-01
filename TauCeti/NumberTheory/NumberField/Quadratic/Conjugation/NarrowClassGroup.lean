@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.NegOne
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # The narrow-versus-ordinary defect of a quadratic field

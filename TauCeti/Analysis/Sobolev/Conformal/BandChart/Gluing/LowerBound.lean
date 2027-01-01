@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Restriction
@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.SmoothTransition.SlowCutoff
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
 
 /-!
 # The lower bound of a glued operator with a constraint, and its approximate kernel

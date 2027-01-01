@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable.EnergyMomentumMap
+import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
+import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable.EnergyMomentumMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Example: the energy–momentum map of the rotations of space

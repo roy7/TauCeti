@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Eisenstein.Quadratic
-public import TauCeti.NumberTheory.LocalField.Norm.Quadratic
-public import TauCeti.RingTheory.Norm.LocalRing
+import TauCeti.NumberTheory.LocalField.Norm.Quadratic
+import TauCeti.RingTheory.Norm.LocalRing
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unit norms in an Eisenstein quadratic basis

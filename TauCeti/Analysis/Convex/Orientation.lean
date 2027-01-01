@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Basic
-public import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.Orientation.Basis
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # Convexity of the positive vectors of an oriented line

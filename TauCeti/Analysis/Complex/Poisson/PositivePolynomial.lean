@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Poisson.Dilation
-public import TauCeti.Analysis.Fourier.AddCircle.PositiveApproximation
+import TauCeti.Analysis.Fourier.AddCircle.PositiveApproximation
 
 /-!
 # Poisson dilation bounds from strictly positive trigonometric polynomials

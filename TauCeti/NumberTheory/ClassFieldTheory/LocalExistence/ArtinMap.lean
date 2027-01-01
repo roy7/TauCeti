@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
-public import TauCeti.Topology.Algebra.Group.Profinite.Completion
+import TauCeti.Topology.Algebra.Group.Profinite.Completion
 import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.Existence
+public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
 
 /-!
 # The absolute local Artin map and the profinite completion of `Kˣ`

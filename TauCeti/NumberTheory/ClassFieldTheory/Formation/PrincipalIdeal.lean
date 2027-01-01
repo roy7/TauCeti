@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
 import TauCeti.GroupTheory.Transfer.Commutator
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The principal ideal theorem for a class formation

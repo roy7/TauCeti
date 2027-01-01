@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SingularSupport
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
+import TauCeti.Analysis.Distribution.SingularSupport
+import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
 public import TauCeti.Analysis.Sobolev.BesselPotential.Local
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
@@ -20,6 +20,8 @@ import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Multiplication
 import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Besov regularity of distributions

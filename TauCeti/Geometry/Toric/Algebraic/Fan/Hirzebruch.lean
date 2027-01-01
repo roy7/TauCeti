@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Ray
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
 
 /-!
 # The fan of a Hirzebruch surface

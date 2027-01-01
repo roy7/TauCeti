@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
+import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
 public import TauCeti.Analysis.Normed.Module.RademacherSum.OptimalConstant.Basic
 import TauCeti.Probability.Distributions.Gaussian.LpSpan
+public import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Asymptotics of the optimal Rademacher moment constants

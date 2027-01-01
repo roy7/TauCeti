@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Axioms
 public import Mathlib.Algebra.Group.IsApply
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Morphisms of formal vertex algebras

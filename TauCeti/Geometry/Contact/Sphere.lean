@@ -7,11 +7,11 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
-public import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.Normed.Module.Ball.Action
 public import TauCeti.Geometry.Contact.Reeb
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Rotation
+import TauCeti.Geometry.Symplectic.AlmostComplex.Rotation
 public import TauCeti.Geometry.Symplectic.Liouville.ContactType
 public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
@@ -21,6 +21,8 @@ import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Sphere
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The contact form of the unit sphere of a symplectic vector space

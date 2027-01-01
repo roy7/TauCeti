@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Algebra.Polynomial.Div
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Algebra.LinearRecurrence.NatShift
+import TauCeti.Algebra.LinearRecurrence.NatShift
 public import TauCeti.Analysis.ODE.LinearMultistep.Order
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Algebra.Polynomial.Roots

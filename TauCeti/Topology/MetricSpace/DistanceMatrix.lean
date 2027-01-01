@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.EMetricSpace.MetricCoupling
 import TauCeti.Topology.EMetricSpace.Basic
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The distance matrix of a family of points

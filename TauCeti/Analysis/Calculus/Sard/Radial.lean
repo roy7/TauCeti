@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Sard.EqualDimension
-public import TauCeti.Analysis.Calculus.FDeriv.Norm
+import TauCeti.Analysis.Calculus.Sard.EqualDimension
+import TauCeti.Analysis.Calculus.FDeriv.Norm
 import Mathlib.Analysis.Normed.Module.RCLike.Real
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Critical values of radial Lipschitz functions

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.DeRham
-public import TauCeti.RepresentationTheory.BaseChange.OfGL
+import TauCeti.RepresentationTheory.BaseChange.OfGL
+public import TauCeti.RepresentationTheory.OfGL
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Comparing de Rham representations in different frames

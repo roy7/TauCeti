@@ -14,6 +14,8 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The fixed set of a rotation of the first factor of `ℂ × ℂ`

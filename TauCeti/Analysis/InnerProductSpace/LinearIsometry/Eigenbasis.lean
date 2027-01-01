@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Reindex
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Reindex
 public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.PurePoint
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Linear isometries with simple pure point spectrum

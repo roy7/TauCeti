@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.DiscSphere
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.DiscSphere
 public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
-public import TauCeti.Topology.VectorBundle.UnitSection
+import TauCeti.Topology.VectorBundle.UnitSection
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
 
 /-!
 # The normal collar of a two-sided compact hypersurface

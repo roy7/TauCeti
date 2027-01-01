@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Conj
-public import TauCeti.Algebra.Group.SquareRoot
+import TauCeti.Algebra.Group.SquareRoot
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Real elements of a group of odd order

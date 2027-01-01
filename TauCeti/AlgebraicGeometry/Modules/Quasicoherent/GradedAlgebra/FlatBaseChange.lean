@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Pushforward
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Flat base change for pushforwards of graded quasicoherent algebras

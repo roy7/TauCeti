@@ -5,11 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralT.Cdf
-public import TauCeti.Probability.Distributions.NoncentralT.Transforms
+import TauCeti.Probability.Distributions.NoncentralT.Cdf
+import TauCeti.Probability.Distributions.NoncentralT.Transforms
 
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Distributions.NoncentralT.Moments
+public import TauCeti.Probability.Distributions.NoncentralT.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Observables of random variables with noncentral t laws

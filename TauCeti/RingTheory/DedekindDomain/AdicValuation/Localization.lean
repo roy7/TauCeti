@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
-public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+public import TauCeti.RingTheory.Localization.AtPrime.FractionRing
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # A local ring inside the completed integer ring

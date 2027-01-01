@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Martingale.Centering
 public import TauCeti.Probability.Martingale.ClassD
-public import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.Probability.Process.Filtration.Comp
 import TauCeti.MeasureTheory.Function.UniformIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Probability.Martingale.Basic

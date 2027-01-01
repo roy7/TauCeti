@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Algebra.BigOperators.Field
 public import Mathlib.InformationTheory.Hamming
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.CosetMinimum
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.CosetMinimum
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Labels
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.OrthogonalSum
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.CosetMinimum
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.CosetMinimum
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.CosetMinimum
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.CosetMinimum
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.CosetMinimum
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.CosetMinimum
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.CosetNorm
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The shortest norm of a glue label

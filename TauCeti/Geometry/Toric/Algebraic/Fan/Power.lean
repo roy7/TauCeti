@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Fan.Over
+import TauCeti.Geometry.Toric.Algebraic.Fan.Over
+public import TauCeti.Geometry.Toric.Algebraic.Fan.Scheme
 
 /-!
 # Toric power morphisms

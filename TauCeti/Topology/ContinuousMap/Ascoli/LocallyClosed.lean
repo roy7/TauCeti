@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Topology.ContinuousMap.Ascoli
 public import Mathlib.Topology.LocallyClosed
+public import Mathlib.Topology.UniformSpace.Equicontinuity
 
 /-!
 # Arzelà–Ascoli on a locally closed set

@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Triple.Normalization
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Triple.Normalization
+import TauCeti.Geometry.Manifold.IsManifold.Pi
 import Mathlib.Geometry.Manifold.SmoothEmbedding
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
+public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # `PSL(2, ℂ)` is biholomorphic to the ordered triples of distinct points of the Riemann sphere

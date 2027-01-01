@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Covariant
 public import TauCeti.Analysis.CStarAlgebra.Representation.Compression
 import Mathlib.Algebra.FreeAlgebra
+import TauCeti.Analysis.InnerProductSpace.PartialIsometry
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Twisted covariant subpairs and the size of their Hilbert spaces

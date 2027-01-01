@@ -10,6 +10,13 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.BaseChan
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Kernel
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Thick classes of finitely generated comodules

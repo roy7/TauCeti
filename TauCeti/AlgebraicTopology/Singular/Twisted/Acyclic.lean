@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
+import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+public import TauCeti.Topology.Category.TopTriple
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Pairs with trivial relative homology with local coefficients

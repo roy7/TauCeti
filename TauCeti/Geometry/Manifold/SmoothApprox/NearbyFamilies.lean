@@ -5,10 +5,17 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 import Mathlib.Topology.Homotopy.Affine
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Homotopies of nearby differentiable families

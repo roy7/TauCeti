@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.Parallelogram
 import TauCeti.Analysis.Normed.Group.Real
 import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.LpNorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Energy and finite-time bounds for the forced wave equation on the line

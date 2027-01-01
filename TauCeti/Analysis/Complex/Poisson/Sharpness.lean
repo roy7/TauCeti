@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Fourier
+import TauCeti.Analysis.Complex.Poisson.Fourier
 import TauCeti.MeasureTheory.Function.LpSeminorm.Perturbation
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
+public import TauCeti.Analysis.Complex.Poisson.Dilation
 
 /-!
 # Necessary exponents for Poisson hypercontractivity

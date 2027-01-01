@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
-public import TauCeti.RingTheory.Polynomial.Bernstein.Interval
+import TauCeti.RingTheory.Polynomial.Bernstein.Interval
 public import TauCeti.RingTheory.Polynomial.Bernstein.Operator
 import Mathlib.Analysis.Normed.Operator.Bilinear
 import TauCeti.Algebra.BigOperators.Finset.Range
@@ -15,6 +15,8 @@ import TauCeti.Algebra.Order.Group.Indicator
 import TauCeti.Analysis.Approximation.PositiveOperators.Bernstein.Shape
 import TauCeti.Data.Nat.Cast.Order.Field
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.Data.List.SignVariations
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Bernstein polynomials diminish variation and sign changes

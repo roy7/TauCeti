@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.ConjFinite
-public import TauCeti.Algebra.Group.Subgroup.Finite
+import TauCeti.Algebra.Group.Subgroup.Finite
 public import TauCeti.GroupTheory.Perm.Partition
 
 /-!

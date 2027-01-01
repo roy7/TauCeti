@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Indexed
 public import Mathlib.Topology.Algebra.MulAction
-public import TauCeti.Topology.Order.Lattice
+import TauCeti.Topology.Order.Lattice
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Milnor's join with the strong coordinate topology

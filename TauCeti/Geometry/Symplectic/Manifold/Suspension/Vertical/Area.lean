@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
 
 /-!
 # The vertical area of pseudoholomorphic curves in a symplectic suspension

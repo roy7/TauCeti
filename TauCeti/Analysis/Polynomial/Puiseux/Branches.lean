@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
-public import TauCeti.Topology.Covering.PowerSubstitution
+import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
+import TauCeti.Topology.Covering.PowerSubstitution
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Analysis.Analytic.Constructions
 import TauCeti.Analysis.Polynomial.Puiseux.PowerSubstitution
 import TauCeti.Topology.ContinuousOn.Extension
+import TauCeti.RingTheory.Polynomial.SymmetricPower
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Analytic root branches after a power substitution

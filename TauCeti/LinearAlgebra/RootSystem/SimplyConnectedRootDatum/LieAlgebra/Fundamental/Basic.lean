@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Basis
+import TauCeti.Algebra.Lie.HighestWeight.Basis
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Chevalley
 -- Non-public: these supply the inputs of the proofs, never the vocabulary of a statement.
 import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
 import TauCeti.Algebra.Lie.HighestWeight.Module
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.Lie.Weights.WeightLattice
+import TauCeti.Algebra.Lie.HighestWeight.Integrability
 
 /-!
 # The fundamental modules of the pinned rational Lie algebra

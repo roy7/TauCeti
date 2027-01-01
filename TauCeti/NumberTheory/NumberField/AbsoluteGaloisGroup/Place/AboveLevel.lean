@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Action.Sum
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 public import TauCeti.RingTheory.Valuation.Center
-public import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.RingTheory.Valuation.ValuationSubring
 
 /-!
 # The places above `N` and infinity

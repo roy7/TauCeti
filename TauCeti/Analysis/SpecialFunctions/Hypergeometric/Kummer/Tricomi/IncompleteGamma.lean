@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Basic
 public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Continuation
-public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Erfc
-public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.OfReal
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Erfc
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.OfReal
 import TauCeti.Analysis.Complex.IntegerCompl
 import TauCeti.Analysis.Complex.RealIdentity
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Transformation
+import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Complementary
+public import TauCeti.Analysis.SpecialFunctions.Erf.Complex
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Tricomi's function at `b = a`: incomplete Gamma and error functions

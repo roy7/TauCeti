@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Datum.DirectMap
 import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Datum.DirectMap.Independence
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.DGMorse.Basic
 import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Category.Grp.FilteredColimits
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # DG Morse homology of the free loop space

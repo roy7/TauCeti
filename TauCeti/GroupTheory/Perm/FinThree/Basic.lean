@@ -26,6 +26,9 @@ import Mathlib.GroupTheory.SpecificGroups.Alternating.Centralizer
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.GroupTheory.Perm.AlternatingCharacter
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The two subgroups of the symmetric group on three points

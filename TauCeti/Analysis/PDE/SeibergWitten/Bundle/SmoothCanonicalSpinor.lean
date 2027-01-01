@@ -9,6 +9,8 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Smoothness of the canonical spinor

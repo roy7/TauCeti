@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DysonSeries.Parameter
+import TauCeti.Analysis.ODE.DysonSeries.Parameter
 public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
 
 /-!

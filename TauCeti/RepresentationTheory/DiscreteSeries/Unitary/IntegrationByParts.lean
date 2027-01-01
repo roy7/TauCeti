@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Relation
-public import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
+import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.MeasureTheory.Group.TranslationDeriv
+public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Lie
 
 /-!
 # Integration by parts for unitary representations of `U(J)`

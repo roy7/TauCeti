@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.DoubleCoset.Basic
+public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
+import TauCeti.GroupTheory.DoubleCoset.Map
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Changing the compatible compact-open tuple

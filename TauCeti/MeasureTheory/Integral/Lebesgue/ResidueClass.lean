@@ -9,6 +9,7 @@ public import Mathlib.Data.ZMod.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Topology.Algebra.InfiniteSum.NatInt
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weil's formula along residue classes

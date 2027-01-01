@@ -7,9 +7,16 @@ module
 
 public import TauCeti.Algebra.Lie.Killing.Basic
 public import TauCeti.Algebra.Lie.Sl2.Exponents
-public import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Regular
+import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Regular
 import TauCeti.Algebra.Lie.Killing.SymmetricAlgebra
 import TauCeti.Algebra.MvPolynomial.Eval
+import TauCeti.Algebra.Lie.Sl2.Principal
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The degrees of the basic invariants are the exponents plus one

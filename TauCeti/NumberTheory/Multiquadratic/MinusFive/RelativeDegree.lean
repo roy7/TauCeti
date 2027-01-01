@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.CMField.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Classification
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Classification
 import TauCeti.NumberTheory.Multiquadratic.RelativeDegree
+public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
 
 /-!
 # The candidate genus field over `ℚ(√-5)`

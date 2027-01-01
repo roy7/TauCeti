@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Boundary.SmallMeanOscillation
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
+import TauCeti.Analysis.PDE.Regularity.Boundary.SmallMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.PDE.Ellipticity.Perturbation
-import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Sobolev
+public import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Sobolev
 import TauCeti.Analysis.Sobolev.W1p.CompactSupport
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.Lp.Const
@@ -17,6 +17,16 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Absorption
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Divergence
+import TauCeti.Analysis.PDE.Regularity.SmallMeanOscillation
+import TauCeti.Analysis.PDE.EnergyForm.Cutoff
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # The `W^{1,p}` estimate near a flat boundary portion for coefficients of vanishing mean oscillation

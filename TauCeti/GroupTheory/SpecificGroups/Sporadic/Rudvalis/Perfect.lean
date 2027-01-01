@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Rudvalis.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Presentation
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Rudvalis.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Presentation
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.GroupTheory.Subgroup.NormalGeneration
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Rudvalis.Basic
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness and normal generation of the permutation model of `Ru`

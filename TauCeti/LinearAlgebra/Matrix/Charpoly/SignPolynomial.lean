@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Lagrange
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Basic.Sign.Defs
-public import TauCeti.RingTheory.Polynomial.RootEnumeration
+import TauCeti.RingTheory.Polynomial.RootEnumeration
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import TauCeti.LinearAlgebra.Matrix.Charpoly.MarkedReflection
 import Mathlib.Analysis.Complex.Polynomial.Basic

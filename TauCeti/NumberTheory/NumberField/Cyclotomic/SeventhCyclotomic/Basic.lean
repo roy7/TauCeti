@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
+import TauCeti.FieldTheory.Galois.FixedField
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 
 /-!
 # The quadratic subfield of a seventh cyclotomic field

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
 public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Class
 
 import TauCeti.Algebra.Homology.Ext.Equivalence
 import TauCeti.Data.ENat.Monoid
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 
 /-!
 # Bounded injective dimension subcategories

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ENat.Lattice
-public import TauCeti.ModelTheory.OMinimal.Cell.Decomposition.Existence
+import TauCeti.ModelTheory.OMinimal.Cell.Decomposition.Existence
 import TauCeti.ModelTheory.OMinimal.Cell.Chart
 import TauCeti.ModelTheory.OMinimal.Topology
 import TauCeti.Topology.LocallyClosed
+public import TauCeti.ModelTheory.OMinimal.Cell.Decomposition.Basic
 
 /-!
 # Definable dimension

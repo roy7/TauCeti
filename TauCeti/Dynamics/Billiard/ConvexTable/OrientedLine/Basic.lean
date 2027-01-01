@@ -13,6 +13,7 @@ public import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Topology.Instances.AddCircle.Coe
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Oriented lines and the phase cylinder of a convex table

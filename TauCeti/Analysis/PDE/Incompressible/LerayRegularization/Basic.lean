@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.Convective.Functional
-public import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
-public import TauCeti.MeasureTheory.Function.Lp.Young
+import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
+import TauCeti.MeasureTheory.Function.Lp.Young
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.PDE.Incompressible.Convolution
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convective term of Leray's regularized equations

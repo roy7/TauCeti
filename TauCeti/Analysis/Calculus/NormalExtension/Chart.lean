@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 public import TauCeti.Analysis.Calculus.NormalExtension.Basic
 import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Charts given by a normal extension

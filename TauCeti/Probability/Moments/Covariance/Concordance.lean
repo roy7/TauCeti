@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Cdf.Joint
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Moments.Covariance.Hoeffding
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Covariance and the concordance order

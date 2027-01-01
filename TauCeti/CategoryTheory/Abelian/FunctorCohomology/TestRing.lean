@@ -10,12 +10,15 @@ public import TauCeti.Algebra.Category.Ring.LocallyConstant
 public import TauCeti.Algebra.Category.Ring.TestRing
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithAction
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.PartitionDescent
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.PartitionDescent
 public import TauCeti.CategoryTheory.Subfunctor.Antitone
 
 import TauCeti.Algebra.Category.Grp.FilteredColimits
 import TauCeti.CategoryTheory.Types.Basic
 import TauCeti.RingTheory.Idempotents.Product
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.CoeffSupport
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Cohomology of functors on rings, computed on test rings

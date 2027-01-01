@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Support
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
 
 /-! # The signed support-local cap connecting square
 

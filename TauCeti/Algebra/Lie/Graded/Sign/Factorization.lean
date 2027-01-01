@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.BCHGroup
-public import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
+import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
 public import TauCeti.Algebra.Lie.Graded.Sign
 import TauCeti.Data.SignType.Finite
 import TauCeti.GroupTheory.GroupExtension.Factorization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sign factorization at finite degree

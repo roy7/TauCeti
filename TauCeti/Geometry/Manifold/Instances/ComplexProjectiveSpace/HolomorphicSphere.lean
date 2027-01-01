@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Generator
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Basic
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Unitary
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Basic
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Unitary
 public import TauCeti.Geometry.Manifold.Projectivization.HolomorphicSphere
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Unitary
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Unitary
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic spheres in complex projective space and the line class

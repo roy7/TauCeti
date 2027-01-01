@@ -11,7 +11,8 @@ public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
 public import Mathlib.Order.Filter.AtTopBot.Basic
 public import Mathlib.Order.Filter.Finite
-public import TauCeti.Algebra.Category.ModuleCat.Annihilated
+import TauCeti.Algebra.Category.ModuleCat.Annihilated
+public import TauCeti.CategoryTheory.ObjectProperty.KilledBy
 
 /-!
 # Serre classes of abelian groups

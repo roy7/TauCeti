@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descending retractions of `SL(n, 𝕜)` onto `SU(n)` to `PSL(n, 𝕜)`

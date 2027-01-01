@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SingularValues
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
+import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # The KAK decomposition of the real and complex general linear groups

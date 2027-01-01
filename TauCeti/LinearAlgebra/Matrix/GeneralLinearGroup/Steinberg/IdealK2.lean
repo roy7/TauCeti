@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.K2
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Quotient
 public import TauCeti.RingTheory.TwoSidedIdeal.Double
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
 
 /-!
 # The relative Steinberg group and the relative `K₂` of an ideal

@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Lie.F4.ShortRoot.Datum
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Frobenius
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integral realization of the short-root F₄ Chevalley datum

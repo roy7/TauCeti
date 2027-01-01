@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Basic
+import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Basic
 public import Mathlib.RingTheory.Jacobson.Ideal
 import Mathlib.RingTheory.Jacobson.Semiprimary
 import TauCeti.LinearAlgebra.Charpoly.Nilpotent
 import TauCeti.RingTheory.Jacobson.Basic
+public import TauCeti.RingTheory.PolynomialLaw.Determinant.Kernel
+public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 
 /-!
 # Kernel of the determinant of a matrix representation

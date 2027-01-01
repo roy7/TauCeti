@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Glue
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Lift
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Banding
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The intrinsic band of a gerbe with abelian inertia

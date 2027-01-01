@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.InformationTheory.LabelEntropy
-public import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.ConditionalProbability
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 
 /-!

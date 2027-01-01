@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.STFT.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.MeasureTheory.Function.Lp.Star
 public import TauCeti.MeasureTheory.Group.Inversion
 public import Mathlib.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.Fourier.LpSpace.Modulation
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.Probability.HasLaw
+import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 
 /-!
 # Covariance of the short-time Fourier transform

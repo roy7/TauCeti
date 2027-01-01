@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.PushoutI.Basic
+import TauCeti.GroupTheory.PushoutI.Basic
 import TauCeti.Algebra.Group.Subgroup.EqOn
+public import Mathlib.GroupTheory.PushoutI
 
 /-!
 # Dehn twists of amalgamated products

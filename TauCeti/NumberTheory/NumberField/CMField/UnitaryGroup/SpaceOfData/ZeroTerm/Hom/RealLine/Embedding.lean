@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.Matrix
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.Matrix
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The line in the mixed models of the real terms

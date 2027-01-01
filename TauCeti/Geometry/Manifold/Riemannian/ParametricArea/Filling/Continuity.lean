@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.GeodesicCollar
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Topology.MetricSpace.Annulus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Stability of filling area under geodesic collars

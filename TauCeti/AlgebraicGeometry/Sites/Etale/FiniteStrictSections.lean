@@ -9,8 +9,10 @@ public import Mathlib.Algebra.Category.Grp.Ulift
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import TauCeti.AlgebraicGeometry.Sites.Etale.DisjointCover
 public import TauCeti.AlgebraicGeometry.Sites.Etale.StrictlyHenselian
-public import TauCeti.RingTheory.Henselian.FiniteDecomposition
+import TauCeti.RingTheory.Henselian.FiniteDecomposition
 import TauCeti.CategoryTheory.Limits.Preserves.FunctorCategory
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Exact sections over a strictly henselian local base

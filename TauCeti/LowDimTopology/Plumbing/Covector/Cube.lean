@@ -14,6 +14,9 @@ import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LowDimTopology.Plumbing.Cube.Face.Translation
 import TauCeti.LowDimTopology.Plumbing.OneVertex
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The lattice complex on characteristic covectors

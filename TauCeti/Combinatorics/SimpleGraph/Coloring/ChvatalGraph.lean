@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Extremal
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Compl
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Degeneracy
 import TauCeti.Combinatorics.SimpleGraph.Degree
+import TauCeti.Data.Fintype.Fin
 
 /-!
 # Colouring Chvátal's graphs

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Filtered
+import TauCeti.RepresentationTheory.KLR.Polynomial.Filtered
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Grading
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.LinearAlgebra.Submodule.Pi.Coordinate
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.LinearAlgebra.Submodule.Pi.Coordinate
+public import TauCeti.RepresentationTheory.KLR.Filtered
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The shifted filtration of coloured polynomial summands

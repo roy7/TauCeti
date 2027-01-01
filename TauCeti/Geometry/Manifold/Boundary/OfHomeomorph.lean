@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Invariance
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary of a manifold from a homeomorphism of the model boundary

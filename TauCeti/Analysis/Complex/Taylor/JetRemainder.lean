@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Taylor.Basic
+import TauCeti.Analysis.Complex.Taylor.Basic
 import Mathlib.Analysis.Complex.Liouville
 import TauCeti.Analysis.Calculus.IteratedDeriv.Polynomial
 import TauCeti.Analysis.SpecificLimits.DescFactorialGeometric
+public import Mathlib.Analysis.Calculus.DiffContOnCl
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Higher Taylor-jet remainder bounds

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.AbsoluteValue.Place
-public import TauCeti.FieldTheory.Hilbertian.FullGroup
-public import TauCeti.FieldTheory.Hilbertian.NumberField
+import TauCeti.FieldTheory.Hilbertian.FullGroup
+import TauCeti.FieldTheory.Hilbertian.NumberField
 import TauCeti.Analysis.Normed.Field.WithAbs
 import TauCeti.FieldTheory.RatFunc.RescaleEval
+public import TauCeti.FieldTheory.Hilbertian.Basic
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
 
 /-!
 # Hilbert specialization with local conditions

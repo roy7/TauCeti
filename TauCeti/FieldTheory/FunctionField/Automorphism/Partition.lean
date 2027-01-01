@@ -7,7 +7,7 @@ module
 
 -- `TauCeti.IsFunctionField`, `IntermediateField.fixedField` and `TauCeti.genus` occur in the
 -- statements below, as do the instances making `F` a finite Galois extension of a fixed field.
-public import TauCeti.FieldTheory.FunctionField.Automorphism.Tame
+import TauCeti.FieldTheory.FunctionField.Automorphism.Tame
 -- Non-public, in the proofs only: the count of a partition of a finite subgroup, the elements of
 -- square one in a group of odd order, the invariance of the genus under field isomorphisms, the
 -- conjugacy of involutions, and the order and the partition of a generalized dihedral group.
@@ -17,6 +17,13 @@ import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import TauCeti.GroupTheory.OrderOfElement.Involutions
 import TauCeti.GroupTheory.Subgroup.CyclicExtension
 import TauCeti.GroupTheory.Subgroup.InvertingInvolution
+public import TauCeti.FieldTheory.FunctionField.Different.Tame
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.Galois.FixedField
+public import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Groups of automorphisms partitioned by subgroups

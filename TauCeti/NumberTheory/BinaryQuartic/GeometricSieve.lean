@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.BinaryQuartic.DiscriminantLocus
 public import TauCeti.RingTheory.MvPolynomial.StronglyDvd
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.GeometricSieve.Ekedahl
+import Mathlib.NumberTheory.Chebyshev
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The geometric sieve for binary quartic discriminants

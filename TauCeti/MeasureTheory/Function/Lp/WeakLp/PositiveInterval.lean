@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.WeakLp.StandardBorel
+import TauCeti.MeasureTheory.Function.Lp.WeakLp.StandardBorel
 import TauCeti.MeasureTheory.Function.Lp.WeakLp.ProbabilityFactor
 import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.PositiveInterval
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.MeasureTheory.Function.Lp.WeakLp.Pullback
+public import TauCeti.MeasureTheory.Function.Lp.WeakLp.Basic
+public import TauCeti.Analysis.Normed.Module.Dual.Grothendieck.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Grothendieck property of real weak Lᵖ spaces

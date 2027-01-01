@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Representability
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
+import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
@@ -19,6 +19,12 @@ import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Sites.Big.OpenRepresentability
 import TauCeti.CategoryTheory.Subfunctor.Pullback
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+import TauCeti.CategoryTheory.Sites.Whiskering
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonspecial divisors in the relative Picard fppf sheaf

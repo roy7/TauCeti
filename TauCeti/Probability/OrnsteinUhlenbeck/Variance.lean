@@ -9,6 +9,7 @@ public import Mathlib.Probability.Moments.Variance
 public import TauCeti.Probability.Distributions.Gaussian.Hermite.Pi.StdGaussian
 public import TauCeti.Probability.OrnsteinUhlenbeck.Hermite
 import TauCeti.Probability.OrnsteinUhlenbeck.Mehler
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Decay of variance along the Ornstein–Uhlenbeck semigroup

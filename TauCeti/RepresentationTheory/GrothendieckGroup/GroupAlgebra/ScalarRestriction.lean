@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.BaseChange
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.RestrictScalars
-public import TauCeti.Algebra.MonoidAlgebra.Finite
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.RestrictScalars
+import TauCeti.Algebra.MonoidAlgebra.Finite
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction of scalars on `G₀` along a field extension

@@ -11,6 +11,9 @@ import TauCeti.Analysis.CStarAlgebra.Category.Order
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.CategoryTheory.Monoidal.Rigid.Simple
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Rescale
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Standard solutions of the conjugate equations in C*-categories

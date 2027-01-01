@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Adapted
-public import TauCeti.Geometry.ScatteringDiagram.Path.Meridian
+import TauCeti.Geometry.ScatteringDiagram.Path.Meridian
 public import Mathlib.GroupTheory.Subgroup.Center
 import TauCeti.Geometry.ScatteringDiagram.Path.PolyhedralComplex
+import TauCeti.Geometry.Convex.PolyhedralComplex.Chamber
 
 /-!
 # Chamber trivializations of directed scattering diagrams

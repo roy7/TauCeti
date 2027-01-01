@@ -9,6 +9,7 @@ public import Mathlib.FieldTheory.Finite.GaloisField
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.NumberTheory.JacobiSum.Basic
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Sums over a finite field weighted by the quadratic character

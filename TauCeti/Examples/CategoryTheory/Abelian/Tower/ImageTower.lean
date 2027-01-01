@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Limits
-public import TauCeti.Algebra.Category.ModuleCat.Replete
+import TauCeti.Algebra.Category.ModuleCat.Replete
 public import TauCeti.CategoryTheory.Abelian.Tower.ImageTower
 
 /-!

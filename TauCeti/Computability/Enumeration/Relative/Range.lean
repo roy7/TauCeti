@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Computability.Enumeration.Relative.Code
 public import TauCeti.Computability.Enumeration.Unpaused
-public import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.Hierarchy.One
 import TauCeti.Computability.SingleOracle.Staged.Search
 import TauCeti.Data.PFun.Basic
+public import TauCeti.Computability.Hierarchy.Basic
+import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # Total and injective ranges relative to an oracle

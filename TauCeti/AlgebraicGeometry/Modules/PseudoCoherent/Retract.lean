@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FiniteLevel
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
 import TauCeti.CategoryTheory.Triangulated.Biproduct
 
 /-!

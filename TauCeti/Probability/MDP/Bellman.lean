@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MDP.Basic
-public import TauCeti.Probability.ProbabilityMassFunction.Finite
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 public import Mathlib.Order.ConditionallyCompleteLattice.Finset
 public import Mathlib.Topology.MetricSpace.Contracting
 import TauCeti.Analysis.Normed.Group.Basic

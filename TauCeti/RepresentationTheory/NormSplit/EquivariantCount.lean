@@ -10,7 +10,7 @@ import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Dimension.Torsion.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Zero
-import Mathlib.LinearAlgebra.Matrix.Permutation
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.End.Idempotent
@@ -19,6 +19,9 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.RepresentationTheory.TorsionBy
+import TauCeti.RepresentationTheory.NormSplit.Basic
+import Mathlib.RepresentationTheory.Invariants
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Counting equivariant maps into a Higman-projective module

@@ -12,6 +12,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
 import TauCeti.Analysis.Convex.AffineOn
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # Kantorovich duality on finite spaces

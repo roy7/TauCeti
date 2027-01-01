@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitSpace
-public import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitSpace
+import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus
 import Mathlib.Algebra.Module.Submodule.Union
 import TauCeti.Geometry.Lie.FundamentalVectorField.FixedTangentSubspace
 import TauCeti.Geometry.Lie.FundamentalVectorField.Linearization
@@ -18,6 +18,20 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Vertex
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Index
 import TauCeti.LinearAlgebra.Dual.Codimension
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Face
+public import TauCeti.Geometry.Toric.Delzant.Face.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
+public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Lie.Interior
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Preimages of faces of a moment polytope are symplectic submanifolds

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MatlisDuality.Complete
-public import TauCeti.RingTheory.MatlisDuality.Completion.Envelope
+import TauCeti.RingTheory.MatlisDuality.Complete
+import TauCeti.RingTheory.MatlisDuality.Completion.Envelope
 import TauCeti.Algebra.Module.Dual.Bidual
 import TauCeti.RingTheory.AdicCompletion.Small
 import TauCeti.RingTheory.Artinian.LocalRing
+import TauCeti.RingTheory.MatlisDuality.Finite
+public import TauCeti.RingTheory.MatlisDuality.Endomorphism
+import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.Artinian.LinearMap
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # General Matlis duality over the completion

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Gap
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Quasimode
+import TauCeti.Analysis.Calculus.WittenLaplacian.Gap
+import TauCeti.Analysis.Calculus.WittenLaplacian.Quasimode
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Calculus.WittenLaplacian.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.SquarePartition
+public import TauCeti.Analysis.Calculus.FDeriv.DiagonalQuadratic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The low-energy forms of the Witten Laplacian are counted by the critical points

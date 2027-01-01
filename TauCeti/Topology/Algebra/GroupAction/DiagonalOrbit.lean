@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Transitive
+import TauCeti.Topology.Algebra.GroupAction.Transitive
 public import Mathlib.Topology.Maps.Proper.Basic
 import Mathlib.Topology.Algebra.ProperAction.Basic
 import TauCeti.Algebra.GroupAction.DiagonalOrbits
 import TauCeti.Topology.Algebra.GroupAction.LocallyClosedOrbit
 import TauCeti.Topology.DiscreteSubset
+import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+public import Mathlib.Topology.Algebra.Group.Quotient
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Closed diagonal orbits and their stabilizer quotients

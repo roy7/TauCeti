@@ -13,7 +13,12 @@ public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.HomGluing
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
-import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+public import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Equivariant descent along a torsor

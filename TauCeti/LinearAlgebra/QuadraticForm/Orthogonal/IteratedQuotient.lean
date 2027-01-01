@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Orthogonal.Quotient
 import TauCeti.LinearAlgebra.Quotient.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Iterated orthogonal quotients

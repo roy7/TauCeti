@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Real roots and inversion sets of a Cartan datum

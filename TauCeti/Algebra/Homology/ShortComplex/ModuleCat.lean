@@ -8,10 +8,10 @@ module
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.Dual.Defs
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
 public import Mathlib.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.Colon
-public import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!

@@ -5,10 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Polar
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Circle
+import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Polar
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Circle
 public import TauCeti.RepresentationTheory.Multiplier.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin.Transpose
+public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Angle
+public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Basic
+public import TauCeti.Geometry.Euclidean.Circle
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The circle model of the plane motion group

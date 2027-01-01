@@ -9,6 +9,9 @@ public import TauCeti.MeasureTheory.Integral.RieszPotential.Basic
 public import Mathlib.MeasureTheory.Measure.Support
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Riesz potentials off the support of a measure

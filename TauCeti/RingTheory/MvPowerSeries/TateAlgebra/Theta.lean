@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.DiscSlash
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Moebius.Bol
 import TauCeti.RingTheory.Derivation.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Partial theta operators for analytic weights

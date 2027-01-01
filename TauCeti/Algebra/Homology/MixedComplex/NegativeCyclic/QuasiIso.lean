@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Limits
 public import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Quasi-isomorphism invariance of negative cyclic homology

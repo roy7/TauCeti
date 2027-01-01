@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Spectrum
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Spectrum
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
 import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FredholmDet
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Invertibility and the nonzero spectrum of a row-compact operator

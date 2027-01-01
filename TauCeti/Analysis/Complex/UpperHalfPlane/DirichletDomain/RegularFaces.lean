@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Intersection
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
+import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Intersection
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Regular points of Dirichlet faces

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.JordanChevalley.Matrix
+import TauCeti.LinearAlgebra.JordanChevalley.Matrix
 import Mathlib.Algebra.Group.ConjFinite
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Semisimple
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
 import TauCeti.RingTheory.Polynomial.Monic.Count
+import TauCeti.Algebra.Group.Conj
+public import Mathlib.LinearAlgebra.Semisimple
 
 /-!
 # The semisimple conjugacy classes of `GL_n`

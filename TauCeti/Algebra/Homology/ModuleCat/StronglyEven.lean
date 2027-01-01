@@ -9,9 +9,12 @@ public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.Algebra.Homology.Double
 public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Fiber
+import TauCeti.Algebra.Homology.EulerCharacteristic.Fiber
 public import TauCeti.Algebra.Homology.LinearHomComplex.Bidual
-public import TauCeti.LinearAlgebra.Dual.Rank
+import TauCeti.LinearAlgebra.Dual.Rank
+import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # Strongly even complexes of modules

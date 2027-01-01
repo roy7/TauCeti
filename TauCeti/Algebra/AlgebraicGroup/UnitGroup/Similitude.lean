@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Similitude
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
-public import TauCeti.Algebra.AlgebraicGroup.FixedPoints.Involution
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Functoriality
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
+import TauCeti.Algebra.AlgebraicGroup.FixedPoints.Involution
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
 import TauCeti.Algebra.AlgebraicGroup.FixedPoints.Smooth
 import TauCeti.Algebra.Group.Prod
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Group
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The group scheme of similitudes of an algebra with involution

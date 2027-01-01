@@ -11,6 +11,7 @@ public import Mathlib.Basic.Real.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.SpecialOrthogonal
 import TauCeti.FieldTheory.SquareClassGroup.Real
+public import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # The spinor norm of a real quadratic form

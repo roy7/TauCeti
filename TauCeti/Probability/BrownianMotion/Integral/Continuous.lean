@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.BrownianMotion.Integral.Integrable
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.MeasureTheory.Function.LpSeminorm.Monotonicity
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Continuous multipliers of locally Brownian-integrable processes

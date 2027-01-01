@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
-public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
-public import TauCeti.CategoryTheory.Simple.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
+import TauCeti.Algebra.Category.GradedModuleCat.Ideal
+import TauCeti.CategoryTheory.Simple.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # Exhaustive families of graded simple modules

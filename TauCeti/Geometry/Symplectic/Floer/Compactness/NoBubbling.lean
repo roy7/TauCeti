@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.SmallEnergy
-public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Bubble
+import TauCeti.Geometry.Symplectic.Floer.Compactness.SmallEnergy
+import TauCeti.Geometry.Symplectic.Floer.Rescaling.Bubble
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Geometry.Symplectic.JHolomorphic.Regularity
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # No bubbling for Floer solutions in a symplectic vector space

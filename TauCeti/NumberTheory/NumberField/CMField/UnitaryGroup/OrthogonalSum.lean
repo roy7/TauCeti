@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Block
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Orthogonal sums and reindexing of hermitian spaces with an adelic frame

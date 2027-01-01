@@ -6,6 +6,9 @@ Authors: Wentao Li
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Isotropic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Two-neighbors

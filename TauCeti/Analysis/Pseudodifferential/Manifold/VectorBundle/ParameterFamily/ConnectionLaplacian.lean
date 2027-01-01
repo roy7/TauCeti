@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily.DifferentialOperator
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.ContinuousFamily
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Powers of connection Laplacians depend continuously on the connection

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Descent
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Descent
 public import TauCeti.Geometry.Manifold.Instances.UniversalCover
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Tensorial forms as equivariant forms on the universal cover

@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Prequantization.CircleBundle
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Trivial
+import TauCeti.Geometry.Lie.MaurerCartan.Circle
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Sections of the exact prequantum line as equivariant functions

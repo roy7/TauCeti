@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ConductorDichotomy
+import TauCeti.NumberTheory.ModularForms.ConductorDichotomy
 public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Basic
+public import TauCeti.NumberTheory.ModularForms.Newforms.QSupport
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # A form with a periodic level-`l` descent is old

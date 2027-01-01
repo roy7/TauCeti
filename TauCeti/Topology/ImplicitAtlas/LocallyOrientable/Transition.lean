@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.Cocycle
-public import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.LocallyConstant
+import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.LocallyConstant
 
 /-!
 # Transitions between the orientation lines of an implicit atlas

@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Pushforward
 
 import TauCeti.AlgebraicGeometry.Cover.Open
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
 
 /-!
 # The universal family over the Hopf-ideal locus of a group scheme over an arbitrary base

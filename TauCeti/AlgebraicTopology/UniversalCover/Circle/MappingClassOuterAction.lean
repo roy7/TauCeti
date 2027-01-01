@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.OuterAction
-public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Circle.Degree
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.OuterAction
+import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Circle.Degree
+import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.CompactManifold
+public import TauCeti.AlgebraicTopology.FundamentalGroup.OuterAction
+public import TauCeti.Topology.Circle.FreeLoop
 
 /-!
 # The outer action of the mapping class group of the circle is an isomorphism

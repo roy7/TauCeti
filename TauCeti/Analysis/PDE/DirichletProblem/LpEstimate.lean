@@ -10,6 +10,7 @@ import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.Sobolev.W1p.Truncation
 import TauCeti.Basic.Real.ConjExponents
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The `Lᵖ` bound for divergence-form equations with a positive zero-order term

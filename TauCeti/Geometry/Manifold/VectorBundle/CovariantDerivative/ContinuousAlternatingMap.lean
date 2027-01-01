@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap.Multilinear
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap.Multilinear
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousMultilinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import Mathlib.Topology.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The induced connection on a bundle of continuous alternating maps

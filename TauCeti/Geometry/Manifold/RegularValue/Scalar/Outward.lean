@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Orientation
+import TauCeti.Geometry.Manifold.Boundary.Orientation
 public import TauCeti.Geometry.Manifold.Boundary.TangentSpace
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The outward co-orientation of regular sublevels and bands

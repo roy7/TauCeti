@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
 public import TauCeti.RingTheory.MvPolynomial.DividedDifference
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import TauCeti.RingTheory.MvPolynomial.Prime
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The braid relation in the polynomial representation

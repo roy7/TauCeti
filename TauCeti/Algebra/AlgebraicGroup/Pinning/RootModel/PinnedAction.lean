@@ -10,6 +10,13 @@ public import TauCeti.Algebra.Group.Action.End
 public import TauCeti.LinearAlgebra.RootSystem.DualAction.Based
 public import TauCeti.RepresentationTheory.ToMultiplicative
 import TauCeti.LinearAlgebra.RootSystem.DualAction.Cocharacter
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Lifting a based action to the pinned group

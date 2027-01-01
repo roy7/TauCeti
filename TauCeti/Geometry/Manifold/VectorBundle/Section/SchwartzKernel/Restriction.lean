@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.ProperSupport
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.ProperSupport
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Operator
 
 /-!
 # Restricting operators and their Schwartz kernels to open sets

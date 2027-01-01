@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Cdf.BoundedLipschitzDist
+import TauCeti.Probability.Cdf.BoundedLipschitzDist
 public import TauCeti.Probability.RandomLaw.TendstoInLaw
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.Probability.Cdf.Polya
+public import TauCeti.Probability.Cdf.KolmogorovDist
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Conditional convergence in law on the real line and the Kolmogorov distance

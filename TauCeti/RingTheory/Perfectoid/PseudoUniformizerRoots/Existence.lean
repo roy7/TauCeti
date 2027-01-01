@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Perfectoid.Basic
 public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
 import Mathlib.RingTheory.Teichmuller
 import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Existence of pseudouniformisers with compatible `p`-power roots

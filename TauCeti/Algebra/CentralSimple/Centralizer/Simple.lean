@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CentralSimple.Centralizer.Basic
-public import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.Algebra.CentralSimple.Centralizer.Basic
+import TauCeti.Algebra.Subalgebra.Center.Basic
 public import TauCeti.Algebra.Subalgebra.Centralizer
+import TauCeti.Algebra.CentralSimple.TensorProduct
+public import Mathlib.Algebra.Central.Defs
+import Mathlib.Data.Rat.Floor
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Centralizers of simple subalgebras

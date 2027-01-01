@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.MeasureTheory.Measure.Restrict.Partition
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # The branching property of the Bienaymé–Galton–Watson tree

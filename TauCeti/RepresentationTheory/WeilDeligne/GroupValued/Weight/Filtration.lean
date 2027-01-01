@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.LeviLimit
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Pure
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Pure
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Stabilizer
 import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Restriction
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.RepresentationTheory.WeilDeligne.Pure
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pure graded pieces along a cocharacter filtration

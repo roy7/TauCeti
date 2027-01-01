@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Circle.RotationNumber.Displacement
-public import TauCeti.Dynamics.Rotation.Orbit
+import TauCeti.Dynamics.Circle.RotationNumber.Displacement
+import TauCeti.Dynamics.Rotation.Orbit
+public import Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber
+public import Mathlib.NumberTheory.Real.Irrational
 
 /-!
 # Strict comparison of translation numbers at irrational values

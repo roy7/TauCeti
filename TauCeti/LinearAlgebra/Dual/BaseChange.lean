@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Dual.BaseChange
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.LinearAlgebra.Dual.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Tower
 public import TauCeti.LinearAlgebra.Coevaluation
 public import Mathlib.LinearAlgebra.TensorProduct.Projective

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.DirectedOpenCover
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.Spf
-public import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Comma.Over
+public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # The formal completion of a scheme along a closed subscheme

@@ -7,15 +7,19 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.CategoryTheory.Abelian.Injective.Envelope
-public import TauCeti.CategoryTheory.Abelian.Projective.Cover
-public import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Abelian.Injective.Envelope
+import TauCeti.CategoryTheory.Abelian.Projective.Cover
+import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
-public import TauCeti.CategoryTheory.ObjectProperty.OfObjOn
+import TauCeti.CategoryTheory.ObjectProperty.OfObjOn
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.CategoryTheory.Abelian.Injective.SimpleSocle
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Ext
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Orthogonal
+public import TauCeti.CategoryTheory.Injective.Envelope
+public import TauCeti.CategoryTheory.Projective.Cover
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Standard and costandard objects for a partially ordered set of simple objects

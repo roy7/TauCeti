@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Finset
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.AtMostOneNontrivialComponent
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LargeComponentCount
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # The law of the size of a component of a binomial random graph

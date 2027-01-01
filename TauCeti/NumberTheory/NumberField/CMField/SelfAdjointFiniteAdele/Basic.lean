@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
-public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
+import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.BorelSpace
-public import TauCeti.Topology.Algebra.Star.SelfAdjoint
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
 import TauCeti.NumberTheory.NumberField.CMField.AddChar
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The self-adjoint finite adeles of a CM field and their dual lattice

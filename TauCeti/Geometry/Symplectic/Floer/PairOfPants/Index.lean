@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModelKernel
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Quadratic
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Invariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModelKernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Quadratic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Invariance
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of pairs of pants with the quadratic model ends

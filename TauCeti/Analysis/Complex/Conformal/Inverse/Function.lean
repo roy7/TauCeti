@@ -8,7 +8,10 @@ module
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Analytic
 import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
-public import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import TauCeti.Analysis.Complex.Conformal.LocalDegree
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Holomorphic inverse functions

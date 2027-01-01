@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Ring.Quotient.Principal
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Analysis.Normed.Unbundled.RingSeminorm.UnitClosedBall
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.Analysis.Normed.Ring.Completion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Distinguished elements generate closed ideals in interval rings

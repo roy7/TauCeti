@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
 
 import TauCeti.Analysis.Fredholm.SemiFredholm
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # Self-adjoint operators that are Fredholm on their graph space

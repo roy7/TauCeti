@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.WidthRatio
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.WidthRatio
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Tactic.Bound
 
 /-!
 # Cusp ramification indices in a tower of Fuchsian groups

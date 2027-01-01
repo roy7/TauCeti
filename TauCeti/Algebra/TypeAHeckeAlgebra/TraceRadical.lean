@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Basis
+import TauCeti.Algebra.TypeAHeckeAlgebra.Basis
 public import TauCeti.Algebra.TypeAHeckeAlgebra.MarkovTrace
 public import TauCeti.RingTheory.TraceFunctional.Radical
+public import TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite trace radicals of Hecke traces

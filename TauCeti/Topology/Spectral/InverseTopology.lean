@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.PatchCriterion
 public import TauCeti.Topology.Spectral.ProConstructible
+import TauCeti.Topology.Spectral.ConstructibleTopology
 
 /-!
 # The inverse topology of a spectral space

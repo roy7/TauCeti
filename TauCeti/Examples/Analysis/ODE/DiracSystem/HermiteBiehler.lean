@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
-public import TauCeti.Analysis.ODE.DiracSystem.RealPotential
+import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
+import TauCeti.Analysis.ODE.DiracSystem.RealPotential
+public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the Hermite–Biehler functions of a Dirac system

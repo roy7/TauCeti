@@ -8,12 +8,13 @@ module
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.SimpleModules
 public import TauCeti.RingTheory.CompositionSeries.Multiplicity
-public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 import Mathlib.RingTheory.Localization.FractionRing
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RingTheory.CompositionSeries.Annihilator
 import TauCeti.RingTheory.Idempotents.Module
 import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The block of an indecomposable module

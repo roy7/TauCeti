@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
-public import TauCeti.NumberTheory.Cyclotomic.OddLevel
+import TauCeti.NumberTheory.Cyclotomic.OddLevel
 import TauCeti.Data.Nat.GCD
 import TauCeti.Data.Nat.ModEq
 import TauCeti.Data.Nat.Totient

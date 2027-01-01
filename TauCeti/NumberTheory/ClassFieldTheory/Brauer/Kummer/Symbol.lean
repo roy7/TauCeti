@@ -7,9 +7,11 @@ module
 
 public import Mathlib.RingTheory.QuotSMulTop
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Contraction
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Contraction
 public import TauCeti.RingTheory.MilnorK.SteinbergPairing
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
 
 /-!
 # The Brauer symbol on `K₂` of a field

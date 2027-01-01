@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.Analysis.Normed.Affine.Generic
 public import TauCeti.Geometry.ScatteringDiagram.SingularSupport
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
 
 /-!
 # Transverse segments from allowed wall endpoints

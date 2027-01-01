@@ -7,8 +7,15 @@ module
 
 public import TauCeti.RingTheory.AdicCompletion.UniformCompletion
 public import TauCeti.RingTheory.Huber.Adic
-public import TauCeti.RingTheory.Huber.ModuleTopology.Completion
+import TauCeti.RingTheory.Huber.ModuleTopology.Completion
 public import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
+import TauCeti.Topology.Algebra.UniformRing
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Uniform and adic completions of finite modules

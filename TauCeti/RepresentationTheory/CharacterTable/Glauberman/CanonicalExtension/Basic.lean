@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Automorphism
-public import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Determined
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.NormalizedExtension
+import TauCeti.RepresentationTheory.CharacterTable.Automorphism
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.NormalizedExtension
 public import TauCeti.RepresentationTheory.CharacterTable.Table
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Charpoly
+public import Mathlib.GroupTheory.SemidirectProduct
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Glauberman's canonical extension

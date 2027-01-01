@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Hyperbolic.AbelTransform.Basic
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Geometry.Euclidean.Volume.Sphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Inversion of the Abel transform of real hyperbolic space

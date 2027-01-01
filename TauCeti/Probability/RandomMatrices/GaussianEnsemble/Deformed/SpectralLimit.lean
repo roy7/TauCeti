@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
 public import TauCeti.Analysis.Matrix.SpectralMeasure.TraceMoments
-public import TauCeti.Probability.FreeProbability.Law.Pastur
+import TauCeti.Probability.FreeProbability.Law.Pastur
 public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
 import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.AlmostSure
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Deformed.MeanResolvent
+public import TauCeti.Probability.Distributions.Semicircle.Pastur
+public import TauCeti.Probability.FreeProbability.Law.AdditiveConvolution
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The limiting spectral law of deformed Gaussian ensembles

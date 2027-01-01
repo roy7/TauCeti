@@ -8,9 +8,11 @@ module
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 public import Mathlib.RingTheory.Kaehler.Polynomial
 public import Mathlib.RingTheory.PolynomialAlgebra
-public import TauCeti.RingTheory.Kaehler.BaseChange
+import TauCeti.RingTheory.Kaehler.BaseChange
 import TauCeti.FieldTheory.RatFunc.Kaehler
 import TauCeti.RingTheory.Kaehler.UnramifiedBase
+public import Mathlib.RingTheory.Kaehler.TensorProduct
+import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 
 /-!
 # Examples of the base-change map of relative differentials

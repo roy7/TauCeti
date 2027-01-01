@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation of a nondegenerate critical point

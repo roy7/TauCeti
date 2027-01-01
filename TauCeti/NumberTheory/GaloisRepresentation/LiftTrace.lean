@@ -21,6 +21,9 @@ import TauCeti.RepresentationTheory.Intertwining.Cancellation
 import TauCeti.RepresentationTheory.Semisimple.CharacterTwist
 import TauCeti.RepresentationTheory.Semisimple.SemiprimeSpan
 import TauCeti.RepresentationTheory.Semisimple.TraceForm
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lift traces and block-diagonal lattices

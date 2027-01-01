@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.SmoothLowerTruncation
-public import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
+import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
 public import TauCeti.Geometry.Symplectic.Liouville.Graph.Level
 public import TauCeti.Geometry.Symplectic.Liouville.Graph.Region
 import TauCeti.Geometry.Manifold.ContMDiff.Log
+import TauCeti.Geometry.Symplectic.Liouville.Flow.Out
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A smooth defining function of a Liouville graph

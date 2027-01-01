@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 public import TauCeti.Algebra.Lie.GeneralLinear.HighestWeight
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Algebra.Lie.Weights.Central
 import TauCeti.Data.Fintype.Fin
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Restricting representations between `gl n` and `sl n`

@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Ring.Periodic
 public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Logic.Equiv.Fin.Basic
-public import TauCeti.Data.Int.Range
+import TauCeti.Data.Int.Range
 import TauCeti.Data.Int.DivMod
+public import Mathlib.Data.Int.Range
 
 /-!
 # Periodic functions on `ℤ`

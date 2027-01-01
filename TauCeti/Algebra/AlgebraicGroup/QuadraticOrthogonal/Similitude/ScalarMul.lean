@@ -10,6 +10,7 @@ public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.RingTheory.AdjoinRoot.FaithfullyFlat
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Similitudes of a quadratic form as scalar multiples of isometries

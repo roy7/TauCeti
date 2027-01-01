@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.PrimeKern
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.FieldTheory.Finite.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
 
 /-!
 # The `ℓ`-torsion is a two-dimensional `ZMod ℓ`-vector space

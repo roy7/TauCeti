@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.ArtinSchreier.Basic
+import TauCeti.FieldTheory.ArtinSchreier.Basic
 import TauCeti.Algebra.CharP.ArtinSchreier
 import TauCeti.FieldTheory.Galois.Cyclic
 import TauCeti.FieldTheory.Galois.Hilbert90
@@ -15,6 +15,8 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.Separable.Comp
 import TauCeti.RingTheory.AdjoinRoot.Automorphism
 import TauCeti.RingTheory.Trace.CharP
+public import Mathlib.FieldTheory.Galois.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Cyclic extensions of `p`-power degree in characteristic `p`

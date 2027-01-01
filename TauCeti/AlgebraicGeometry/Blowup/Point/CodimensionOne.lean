@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
 public import TauCeti.AlgebraicGeometry.Blowup.Pullback
-public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 import TauCeti.AlgebraicGeometry.Blowup.Modification
 import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Reduced
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
@@ -19,6 +19,11 @@ import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.ResidueDegree
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Codimension-one points of a point blowup

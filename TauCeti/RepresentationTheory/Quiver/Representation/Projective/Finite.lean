@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Module
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.RepresentationTheory.Quiver.Representation.AsModule
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Finiteness of vertex projectives

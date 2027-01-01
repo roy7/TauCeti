@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.RealCoordinates
 import TauCeti.Analysis.Sobolev.Conformal.Regularity
 import TauCeti.Analysis.Sobolev.Conformal.WeakDeriv
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Weak solutions of the Floer equation for a conformal metric are classical

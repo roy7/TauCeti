@@ -16,6 +16,8 @@ import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Complete
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.ClosedGraph
 import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Splitting
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+import TauCeti.Analysis.LocallyConvex.Separation
 
 /-!
 # The topology of pseudodifferential operators on a manifold, and continuous quantization

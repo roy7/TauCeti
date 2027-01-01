@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Injective
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.OrbitSeparation
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Surjective
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Injective
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.OrbitSeparation
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Surjective
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Harish-Chandra isomorphism

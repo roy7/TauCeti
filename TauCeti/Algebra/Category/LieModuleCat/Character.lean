@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.LieModuleCat.Finrank
 public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The formal character of virtual finite-dimensional Lie modules

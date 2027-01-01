@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.PowersetCard
-public import TauCeti.Combinatorics.SimpleGraph.IncMatrix.Minor
+import TauCeti.Combinatorics.SimpleGraph.IncMatrix.Minor
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Weighted
 import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.Order.Hom.PowersetCard
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
 
 /-!
 # The rooted-forest theorem

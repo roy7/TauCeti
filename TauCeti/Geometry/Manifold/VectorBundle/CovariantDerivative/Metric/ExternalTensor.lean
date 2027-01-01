@@ -8,9 +8,11 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExternalTensor
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
+public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The external tensor product of metric connections is metric

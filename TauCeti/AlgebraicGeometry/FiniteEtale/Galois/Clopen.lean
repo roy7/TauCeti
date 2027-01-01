@@ -7,8 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Functoriality
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Map
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 public import TauCeti.CategoryTheory.Adjunction.MapAut
+import TauCeti.CategoryTheory.Galois.Topology
+import TauCeti.CategoryTheory.Aut.Basic
 
 /-!
 # Étale fundamental groups of clopen subschemes

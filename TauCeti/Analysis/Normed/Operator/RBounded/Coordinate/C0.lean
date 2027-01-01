@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RBounded.Coordinate.Basic
+import TauCeti.Analysis.Normed.Operator.RBounded.Coordinate.Basic
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 import TauCeti.Analysis.Normed.Lp.PiLp.FiniteRestriction
 import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.ExtendByZero
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Coordinate functionals on c₀

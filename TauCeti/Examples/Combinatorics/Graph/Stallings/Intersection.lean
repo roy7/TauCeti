@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Intersection
+import TauCeti.Combinatorics.Graph.Stallings.Intersection
 public import TauCeti.Combinatorics.Graph.Stallings.OfDigraph
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.Data.Fin.VecNotation
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Graph.Stallings.Product
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Intersections of subgroups of free groups through product graphs

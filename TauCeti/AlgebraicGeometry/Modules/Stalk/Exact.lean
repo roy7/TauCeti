@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Abelian.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.BicartesianSq
 public import Mathlib.Topology.Sheaves.Abelian
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
-public import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.CategoryTheory.Abelian.ShortExact
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Exact
@@ -19,6 +19,9 @@ import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.Algebra.Homology.CommSq
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Category.Grp.Abelian
 
 /-!
 # Stalks of kernels, cokernels and exact sequences of scheme modules

@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.StandardSubspace
 public import TauCeti.Analysis.VonNeumannAlgebra.Cyclic
 public import TauCeti.Analysis.VonNeumannAlgebra.SelfAdjointOrbit
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The self-adjoint orbit of a cyclic separating vector

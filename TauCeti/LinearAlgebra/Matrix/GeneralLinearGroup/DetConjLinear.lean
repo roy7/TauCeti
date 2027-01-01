@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.Algebra.Algebra.Unipotent
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Scaled adjoint action of the general linear group

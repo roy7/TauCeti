@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.Algebra.MonoidAlgebra.Eigenvector
-public import TauCeti.Algebra.MonoidAlgebra.Exactness
+import TauCeti.Algebra.MonoidAlgebra.Eigenvector
+import TauCeti.Algebra.MonoidAlgebra.Exactness
 public import TauCeti.Algebra.Module.Presentation.Basic
 public import TauCeti.NumberTheory.LocalField.TameFrameModule.Basic
-public import TauCeti.RingTheory.Flat.FractionRing
-public import TauCeti.RingTheory.SimpleModule.RegularCancellation
-public import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
+import TauCeti.RingTheory.Flat.FractionRing
+import TauCeti.RingTheory.SimpleModule.RegularCancellation
+import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Rational structure of the tame-frame module

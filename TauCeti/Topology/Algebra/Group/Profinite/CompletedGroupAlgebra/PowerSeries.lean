@@ -12,18 +12,23 @@ public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.RingTheory.Filtration
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import Mathlib.RingTheory.PowerSeries.Trunc
-public import TauCeti.Algebra.MonoidAlgebra.Cyclic
-public import TauCeti.NumberTheory.Padics.BinomialSeries
-public import TauCeti.NumberTheory.Padics.PowerSeries.Basic
-public import TauCeti.NumberTheory.Padics.MonoidAlgebra
-public import TauCeti.RingTheory.MvPowerSeries.Substitution
-public import TauCeti.RingTheory.PowerSeries.Evaluation
-public import TauCeti.RingTheory.PowerSeries.Substitution
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Algebra.MonoidAlgebra.Cyclic
+import TauCeti.NumberTheory.Padics.BinomialSeries
+import TauCeti.NumberTheory.Padics.PowerSeries.Basic
+import TauCeti.NumberTheory.Padics.MonoidAlgebra
+import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Evaluation
+import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
-public import TauCeti.Topology.Algebra.Module.Compact
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+import TauCeti.Topology.Algebra.Module.Compact
+public import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.Algebra.Ring.SubOnePow
+public import Mathlib.RingTheory.PowerSeries.Binomial
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Power series in the completed group algebra of a pro-`p` group

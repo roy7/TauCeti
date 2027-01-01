@@ -7,9 +7,15 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Subscheme
-public import TauCeti.Algebra.Category.Ring.Pullback
+import TauCeti.Algebra.Category.Ring.Pullback
 
 import TauCeti.RingTheory.Ideal.Quotient.Pullback
+public import Mathlib.RingTheory.LocalRing.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Sections of the conductor square

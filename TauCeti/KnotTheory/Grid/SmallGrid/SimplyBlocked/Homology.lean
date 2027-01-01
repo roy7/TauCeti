@@ -9,6 +9,8 @@ public import TauCeti.KnotTheory.Grid.SmallGrid.SimplyBlocked.Differential
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.Polynomial.Div
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Simply blocked homology of the two-by-two unknot

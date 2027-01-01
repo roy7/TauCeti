@@ -5,15 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.CanonicalSection
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.CanonicalSection
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
-public import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
-public import TauCeti.AlgebraicGeometry.Modules.FiniteType
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
@@ -23,6 +23,8 @@ import TauCeti.RingTheory.Artinian.Module
 import TauCeti.Topology.KrullDimension.Irreducible
 import TauCeti.Topology.NoetherianSpace.ClosedPoints
 import TauCeti.Topology.Sober
+public import Mathlib.AlgebraicGeometry.Noetherian
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Full-rank trivial subsheaves of twisted vector bundles on curves

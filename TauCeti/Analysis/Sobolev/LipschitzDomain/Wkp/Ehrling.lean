@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Compactness
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.RellichKondrachov
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Interpolation inequalities on bounded Lipschitz domains

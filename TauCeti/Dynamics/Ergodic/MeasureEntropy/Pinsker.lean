@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Data.Set.BoolIndicator
 public import Mathlib.MeasureTheory.Measure.Trim
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Factor
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Factor
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Join
 import TauCeti.InformationTheory.PartitionEntropy.Mismatch
 import TauCeti.MeasureTheory.MeasurableSpace.BoolIndicator
 import TauCeti.MeasureTheory.Measure.Continuity
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+public import TauCeti.Dynamics.Ergodic.Factor
+import TauCeti.Data.Set.BoolIndicator
 
 /-!
 # The Pinsker σ-algebra

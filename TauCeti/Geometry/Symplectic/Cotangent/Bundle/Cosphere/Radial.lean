@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Contactomorphism
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ContactType
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ContactType
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+import TauCeti.Geometry.Contact.Pullback
+public import TauCeti.Geometry.Manifold.Diffeomorph.Cotangent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Radial identification of unit cosphere bundles

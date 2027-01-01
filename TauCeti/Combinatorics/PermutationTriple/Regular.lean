@@ -9,6 +9,10 @@ public import TauCeti.Combinatorics.PermutationTriple.Basic
 public import Mathlib.GroupTheory.Index
 public import Mathlib.Algebra.Group.Subgroup.Finite
 public import Mathlib.GroupTheory.Perm.Support.Finset.Card
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Regular permutation triples

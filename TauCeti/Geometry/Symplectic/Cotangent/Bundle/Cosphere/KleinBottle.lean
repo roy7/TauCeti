@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.KleinBottle
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.AlmostExistence
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.AlmostExistence
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cogeodesic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # No contractible closed characteristics on the flat Klein bottle

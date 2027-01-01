@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Quotient.Lift
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Projective
 import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.RingTheory.GradedAlgebra.Degree.Filtration
+import TauCeti.LinearAlgebra.SymmetricPower.Lift
 
 /-!
 # Symmetric powers as homogeneous symmetric polynomials

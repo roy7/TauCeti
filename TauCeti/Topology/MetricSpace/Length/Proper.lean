@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GeodesicPath
+import TauCeti.Topology.MetricSpace.GeodesicPath
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.MetricSpace.Length.Lipschitz
 import TauCeti.Topology.MetricSpace.Lipschitz.Limit
+public import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Proper length spaces are geodesic

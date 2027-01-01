@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Legendrian.Mostly
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Check: mostly Legendrian subsets of a contact line

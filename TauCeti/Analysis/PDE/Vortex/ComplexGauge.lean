@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.Asymptotics
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Liouville
 import TauCeti.Analysis.PDE.Vortex.Zeros
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Complexified gauge directions and the kernel of the gauge-fixed vortex operator

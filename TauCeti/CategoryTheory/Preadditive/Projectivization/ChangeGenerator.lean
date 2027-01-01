@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.CategoryTheory.Preadditive.Endomorphism
-public import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
 import TauCeti.CategoryTheory.Linear.Endomorphism
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 
 /-!
 # Changing the generator in projectivization

@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
-public import TauCeti.AlgebraicGeometry.Curves.Node.Smooth.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
-public import TauCeti.RingTheory.Node.LocalNormalForm
+import TauCeti.AlgebraicGeometry.Curves.Node.Smooth.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.RingTheory.Node.LocalNormalForm
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.RingTheory.Syntomic.FittingIdeal
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The étale local normal form of a nodal relative curve

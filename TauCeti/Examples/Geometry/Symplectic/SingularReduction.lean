@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Circle
+import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Circle
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OppositeWeights
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.CharacterAction
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.DistribMulAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.CharacterAction
+import TauCeti.GroupTheory.GroupAction.Stabilizer.DistribMulAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: singular reduction of `ℂ²` by a circle

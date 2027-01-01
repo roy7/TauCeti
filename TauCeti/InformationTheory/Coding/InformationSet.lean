@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Puncture.Coherence
+import TauCeti.InformationTheory.Coding.Puncture.Coherence
 
 import TauCeti.LinearAlgebra.Dual.EvaluationBasis
+public import TauCeti.InformationTheory.Coding.Puncture.Basic
+public import TauCeti.InformationTheory.Coding.Reindex
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.LinearAlgebra.Dual.Basis
 
 /-!
 # Information sets of linear codes

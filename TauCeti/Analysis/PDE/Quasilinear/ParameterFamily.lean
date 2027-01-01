@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Semicontinuity.Hemicontinuity
-public import TauCeti.Analysis.PDE.Quasilinear.ContinuousFrozenSolution
+import TauCeti.Analysis.PDE.Quasilinear.ContinuousFrozenSolution
 import TauCeti.Analysis.PDE.Quasilinear.Stability
 import TauCeti.Topology.Semicontinuity.Hemicontinuity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Parameter families of quasilinear problems

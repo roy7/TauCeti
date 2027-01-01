@@ -11,8 +11,10 @@ public import Mathlib.Probability.Moments.IntegrableExpMul
 public import Mathlib.Probability.Moments.Variance
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 public import TauCeti.MeasureTheory.Measure.AtomMixture
-public import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Dirac
 import TauCeti.Analysis.Bochner.CharFun.Basic
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
 
 /-!
 # Mixtures with one atom

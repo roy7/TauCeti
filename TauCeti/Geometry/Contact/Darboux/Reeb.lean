@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Contactomorphism
+import TauCeti.Geometry.Contact.Contactomorphism
 public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
+public import TauCeti.Geometry.Contact.Standard
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Darboux charts straighten the Reeb field

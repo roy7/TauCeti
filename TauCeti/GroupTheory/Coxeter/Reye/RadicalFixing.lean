@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.GroupExtension.Basic
 public import TauCeti.GroupTheory.Coxeter.Reye.ModTwo
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Polar.Quotient
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Polar.Quotient
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Module.Projective
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Finite
@@ -18,6 +18,8 @@ import TauCeti.GroupTheory.Coxeter.Graph
 import TauCeti.GroupTheory.GroupExtension.Splitting
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Transvection
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The isometries of the Reye quadratic form fixing its polar radical

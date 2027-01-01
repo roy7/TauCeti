@@ -5,11 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Big.OpenRepresentability
+import TauCeti.AlgebraicGeometry.Sites.Big.OpenRepresentability
 import TauCeti.AlgebraicGeometry.Over
 import TauCeti.CategoryTheory.Limits.Shapes.IsTerminal
 import TauCeti.CategoryTheory.Sites.Shrink
 import TauCeti.CategoryTheory.Yoneda
+public import Mathlib.AlgebraicGeometry.Sites.BigZariski
+public import Mathlib.CategoryTheory.Sites.Over
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!
 # Representability by translates of an open chart

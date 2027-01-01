@@ -10,6 +10,8 @@ import TauCeti.Data.ZMod.OrderOf
 import TauCeti.GroupTheory.OrderOfElement.NegOne
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import Mathlib.Tactic.NormNum.Prime
+import TauCeti.NumberTheory.PrimitivePrimeDivisors.Order
+import TauCeti.Data.Nat.Prime.Basic
 
 /-!
 # Checks for primes of prescribed multiplicative order

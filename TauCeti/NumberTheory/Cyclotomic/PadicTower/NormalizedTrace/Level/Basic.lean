@@ -15,6 +15,8 @@ import TauCeti.FieldTheory.Trace
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
 import TauCeti.NumberTheory.Padics.NormedAlgebra
 import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Basic
+import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Tate's normalized traces at every level of the cyclotomic tower over `ℚ_p`

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Types.Filtered
-public import TauCeti.Topology.Spectral.StoneDuality
+import TauCeti.Topology.Spectral.StoneDuality
 import Mathlib.Data.SetLike.Fintype
 import TauCeti.Order.Sublattice
 import TauCeti.Topology.Spectral.Limits.Descent
 import TauCeti.Topology.Spectral.Limits.Detection
 import TauCeti.Topology.Category.SpectralSpaceCat.Limits
+public import TauCeti.Topology.Category.SpectralSpaceCat
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Maps from a cofiltered limit of spectral spaces to a finite spectral space

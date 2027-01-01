@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RootRelations.DoubleBond
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Weyl
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RootRelations.MiddleNodesWeyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The twisted root group of the Ree F₄ fixed-point group at the middle nodes

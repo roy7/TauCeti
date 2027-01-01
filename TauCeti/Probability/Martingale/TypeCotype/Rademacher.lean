@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.PaleyWalsh.TypeCotype
-public import TauCeti.Probability.Distributions.Rademacher.Moment
+import TauCeti.Probability.Martingale.PaleyWalsh.TypeCotype
+import TauCeti.Probability.Distributions.Rademacher.Moment
 public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
+public import TauCeti.Probability.Martingale.TypeCotype
+import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Rademacher bounds from martingale type and cotype

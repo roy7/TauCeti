@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
-public import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DoubleDual
 import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
+public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 
 /-!
 # Duality for sheaves of modules on a scheme

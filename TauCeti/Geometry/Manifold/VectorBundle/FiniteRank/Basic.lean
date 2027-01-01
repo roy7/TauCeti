@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CoordinateHom
-public import TauCeti.Geometry.Manifold.VectorBundle.Core.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.VectorBundle.Core.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import Mathlib.Geometry.Manifold.ContMDiff.Constructions
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Smooth local fibre coordinates and intertwining maps of finite-rank bundle cores

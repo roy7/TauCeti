@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.Algebra.Algebra.NatCast
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Descent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
-public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Tower
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Kummer map of multiplication by two is `x - e`

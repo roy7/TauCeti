@@ -9,6 +9,9 @@ public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 import TauCeti.Algebra.Polynomial.Laurent.Injective
 import TauCeti.RingTheory.Polynomial.Chebyshev.Basis
 import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Quantum binomials in the loop parameter

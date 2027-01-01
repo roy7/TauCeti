@@ -24,6 +24,7 @@ import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Irreducible
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
 import TauCeti.Analysis.Matrix.MulVecNorm
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Bipartite graphs and symmetric spectra

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
+public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Generators of the cohomology of complex projective space under a change of coefficients

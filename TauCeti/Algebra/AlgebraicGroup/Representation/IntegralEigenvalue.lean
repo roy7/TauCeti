@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
-public import TauCeti.Algebra.Coalgebra.Subcomodule.PointsAction
+import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
+import TauCeti.Algebra.Coalgebra.Subcomodule.PointsAction
 import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Eigenvalue
 import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Image
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
@@ -18,6 +18,8 @@ import TauCeti.Algebra.Coalgebra.Comodule.Transport
 import TauCeti.LinearAlgebra.Eigenspace.AlgHom
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.RingTheory.TensorProduct.IsIntegral
+public import TauCeti.NumberTheory.WeilNumber.Pure
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 
 /-!
 # Eigenvalues of points along integral homomorphisms

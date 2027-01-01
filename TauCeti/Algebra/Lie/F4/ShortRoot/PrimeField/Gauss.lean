@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
 import TauCeti.Algebra.Lie.F4.ShortRoot.Gauss
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Opposite short-root multiplication over the prime field

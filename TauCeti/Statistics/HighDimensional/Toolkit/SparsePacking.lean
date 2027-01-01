@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.Hamming
-public import TauCeti.InformationTheory.Hamming
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Hamming
+import TauCeti.InformationTheory.Hamming
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Combinatorics.SetFamily.ConstantWeight
@@ -16,6 +16,8 @@ import Mathlib.Algebra.GroupWithZero.Indicator
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
+public import Mathlib.InformationTheory.Hamming
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Sparse Varshamov–Gilbert packing

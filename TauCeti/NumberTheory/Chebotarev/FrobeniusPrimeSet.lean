@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
 public import TauCeti.NumberTheory.NumberField.ArtinSymbol
 import TauCeti.RingTheory.Unramified.AlgEquiv
+import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+public import Mathlib.FieldTheory.Galois.Abelian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The unramified primes carrying a prescribed Artin class

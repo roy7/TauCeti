@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Basic
 import Mathlib.Algebra.CharP.Two
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Involutive Weyl representatives in the short-root F₄ carrier over 𝔽₂

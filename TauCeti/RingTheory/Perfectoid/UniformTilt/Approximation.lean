@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Quotient
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Gauge
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Approximation by sharps in the spectral gauge

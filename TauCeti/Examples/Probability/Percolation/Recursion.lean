@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Percolation.Tree.Recursion
+import TauCeti.Probability.Percolation.Tree.Recursion
+public import TauCeti.Probability.Percolation.Tree.Basic
 
 /-!
 # The percolation recursion on the `b`-ary tree

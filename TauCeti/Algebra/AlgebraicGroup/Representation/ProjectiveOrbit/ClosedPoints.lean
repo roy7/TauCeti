@@ -5,14 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FiniteType
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
-public import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
-public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
+import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedPoints
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
+public import Mathlib.Topology.JacobsonSpace
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Closed points of a projective orbit image

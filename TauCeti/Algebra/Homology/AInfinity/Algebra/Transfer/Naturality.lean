@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Basic
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.BarDifferential
-public import TauCeti.Algebra.Homology.Contraction.Naturality
-public import TauCeti.Algebra.Homology.Contraction.TensorTrick.Naturality
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.BarDifferential
+import TauCeti.Algebra.Homology.Contraction.Naturality
+import TauCeti.Algebra.Homology.Contraction.TensorTrick.Naturality
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Naturality of homological transfer

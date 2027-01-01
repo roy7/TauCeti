@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Flag.Basic
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Hom
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Hom
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
+public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Disjoint labels for standard and proper costandard flags

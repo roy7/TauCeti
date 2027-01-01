@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorField.Transverse
 public import TauCeti.Geometry.Symplectic.Liouville.VectorField.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hypersurfaces of contact type

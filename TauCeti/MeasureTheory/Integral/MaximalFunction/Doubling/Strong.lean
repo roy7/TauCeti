@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.Doubling.Basic
+import TauCeti.MeasureTheory.Integral.MaximalFunction.Doubling.Basic
 import TauCeti.MeasureTheory.Integral.MaximalFunction.Uncentered.StrongType
+public import TauCeti.MeasureTheory.Integral.UncenteredMaximalFunction
+public import TauCeti.MeasureTheory.Measure.Doubling
 
 /-!
 # The strong type bound of the maximal function for doubling measures

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BrauerCharacter.Multiplicity
+import TauCeti.RepresentationTheory.BrauerCharacter.Multiplicity
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Basic
 import TauCeti.RepresentationTheory.OfModule
+public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projective characters

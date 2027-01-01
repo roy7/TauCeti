@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 /- Copyright (c) 2026 The QPainleve contributors. All rights reserved. -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Ample
+import TauCeti.AlgebraicGeometry.Cohomology.Ample
 import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Tensor
 import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Product
@@ -15,6 +15,19 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.Topology.Irreducible
 import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import Mathlib.Algebra.Category.Grp.Zero
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Ampleness on a closed cover

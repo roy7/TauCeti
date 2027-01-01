@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Count
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.UniformIntegrable
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.UniformIntegrable
+public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
+public import Mathlib.MeasureTheory.Function.UnifTight
 
 /-!
 # Conditional expectations need not concentrate on a common set

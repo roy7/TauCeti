@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nondegeneracy of a return branch

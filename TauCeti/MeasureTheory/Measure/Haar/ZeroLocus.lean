@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Algebra.MvPolynomial.Complex
-public import TauCeti.Analysis.Matrix.MeasurableSpace
-public import TauCeti.MeasureTheory.Measure.Haar.CompactRing
-public import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
-public import TauCeti.RingTheory.MvPolynomial.FractionRing
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Algebra.MvPolynomial.Complex
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.MeasureTheory.Measure.Haar.CompactRing
+import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
+import TauCeti.RingTheory.MvPolynomial.FractionRing
+import TauCeti.Topology.Instances.Matrix
+public import TauCeti.RepresentationTheory.Compact.Haar
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Haar-null zero loci of polynomials on open matrix groups

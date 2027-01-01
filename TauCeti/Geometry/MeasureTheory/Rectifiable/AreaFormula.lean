@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
 import Mathlib.Analysis.Calculus.Rademacher
 import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
 import TauCeti.MeasureTheory.Function.LusinN.Hausdorff
 import TauCeti.MeasureTheory.Integral.FiberCardinality
 import TauCeti.Topology.Algebra.InfiniteSum.Extend
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialFDeriv
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The tangential area formula on countably rectifiable sets

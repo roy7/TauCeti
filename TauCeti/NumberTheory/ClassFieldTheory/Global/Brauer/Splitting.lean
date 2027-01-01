@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalInvariant
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Period
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalInvariant
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.Period
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Splitting Brauer classes over number fields

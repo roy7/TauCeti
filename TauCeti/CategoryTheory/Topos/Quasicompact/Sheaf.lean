@@ -7,10 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Sites.DenseSubsite.Basic
 public import Mathlib.CategoryTheory.Sites.RegularEpi
-public import TauCeti.CategoryTheory.EffectiveEpi.Extensive
-public import TauCeti.CategoryTheory.EffectiveEpi.Sheaf
-public import TauCeti.CategoryTheory.Sites.SheafifyYoneda
+import TauCeti.CategoryTheory.EffectiveEpi.Extensive
+import TauCeti.CategoryTheory.EffectiveEpi.Sheaf
+import TauCeti.CategoryTheory.Sites.SheafifyYoneda
 public import TauCeti.CategoryTheory.Topos.Quasicompact
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+public import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Quasicompact sheaves of sets on a site

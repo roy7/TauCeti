@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ModularLattice
+import TauCeti.Algebra.Lie.F4.ModularLattice
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.DividedAction
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
 public import TauCeti.Algebra.Lie.BaseChange.Cancel
-public import TauCeti.Algebra.Lie.BaseChange.Module
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.Lie.BaseChange.Module
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.Algebra.Field.ZMod
+import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Matrix
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Action
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Integral root exponentials on the modular F₄ short-root ideal

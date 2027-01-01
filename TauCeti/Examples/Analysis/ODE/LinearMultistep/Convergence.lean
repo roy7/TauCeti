@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LinearMultistep.Convergence
+import TauCeti.Analysis.ODE.LinearMultistep.Convergence
 
 /-!
 # Checks for the rate of convergence of linear multistep methods

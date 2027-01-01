@@ -7,13 +7,14 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 public import Mathlib.GroupTheory.Rank
-public import TauCeti.LowDimTopology.Handlebody.HomotopyType
+import TauCeti.LowDimTopology.Handlebody.HomotopyType
 
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.FrontierProduct
 import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
 import TauCeti.AlgebraicTopology.FundamentalGroup.PlaneMinusPoints
 import TauCeti.GroupTheory.FreeGroup.Rank
+public import TauCeti.LowDimTopology.Handlebody.Basic
 
 /-!
 # The fundamental group of a handlebody

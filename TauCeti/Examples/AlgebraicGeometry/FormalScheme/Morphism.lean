@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Morphism
 public import TauCeti.RingTheory.AdicRing.Padic
+import TauCeti.RingTheory.Huber.Padic.Basic
 
 /-!
 # Examples and counterexamples for morphisms into `Spf A`

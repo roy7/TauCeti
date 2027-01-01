@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Primrec.Basic
-public import TauCeti.Logic.Encodable.Basic
+import TauCeti.Computability.Primrec.Basic
+import TauCeti.Logic.Encodable.Basic
 public import TauCeti.ModelTheory.Encoding.Term
+import TauCeti.Logic.Equiv.List
+import TauCeti.ModelTheory.Term.Substitution
 
 /-!
 # Primitive-recursive codes of terms with bound-variable slots

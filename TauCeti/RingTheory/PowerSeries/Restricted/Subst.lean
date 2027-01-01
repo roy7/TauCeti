@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.GaussNorm
 import TauCeti.Analysis.Normed.Group.NullFamily
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Evaluating a substitution of restricted series in an ultrametric algebra

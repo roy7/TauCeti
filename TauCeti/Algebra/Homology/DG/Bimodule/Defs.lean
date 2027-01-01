@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.DG.Module.Right.Defs
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.DG.Module.Defs
 
 /-!
 # Differential graded bimodules

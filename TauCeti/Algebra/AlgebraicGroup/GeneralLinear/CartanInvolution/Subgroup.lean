@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CartanInvolution.Quotient
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CartanInvolution
+import TauCeti.Algebra.AlgebraicGroup.CartanInvolution.Quotient
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CartanInvolution
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.InverseTranspose
+public import TauCeti.Algebra.AlgebraicGroup.CartanInvolution
 
 /-!
 # The Cartan involution of a transpose-stable subgroup of `GLₙ`

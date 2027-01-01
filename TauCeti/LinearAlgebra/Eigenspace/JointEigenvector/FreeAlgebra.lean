@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.FreeAlgebra
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import Mathlib.Data.Rat.Floor
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Separating a system of eigenvalues by an element of the free algebra

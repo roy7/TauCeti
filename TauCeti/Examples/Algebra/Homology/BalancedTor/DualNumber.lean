@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Homology.BalancedTor.LongExact
+import TauCeti.Algebra.Homology.BalancedTor.LongExact
 public import TauCeti.Algebra.Homology.Ext.DualNumbers
 public import TauCeti.Algebra.TrivSqZeroExt.BaseModule
-public import TauCeti.RingTheory.Flat.Balanced.Tor
+import TauCeti.RingTheory.Flat.Balanced.Tor
 
 import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.Commutative
+public import TauCeti.Algebra.Homology.BalancedTor.Basic
+public import TauCeti.RingTheory.Flat.Balanced.Basic
 
 /-!
 # Tests: `Tor` over the dual numbers

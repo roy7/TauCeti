@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import TauCeti.AlgebraicTopology.Singular.BettiNumber
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.SpectralSequence
-public import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.Coinvariants
-public import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.Coinvariants
+import TauCeti.AlgebraicTopology.Singular.Sphere
 public import TauCeti.Geometry.Sphere.Connected
 public import TauCeti.Topology.Circle.PowerCover
 
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Coinvariants
+import TauCeti.Analysis.Complex.RootsOfUnity.Circle
+public import TauCeti.AlgebraicTopology.Singular.Fibration.ZeroColumn.LocalCoefficients
+import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Topology.PathComponent
 
 /-!
 # The Serre spectral sequence of the power maps of the circle

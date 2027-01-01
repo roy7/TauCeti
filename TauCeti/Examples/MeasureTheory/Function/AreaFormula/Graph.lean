@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AreaFormula.Graph
+import TauCeti.MeasureTheory.Function.AreaFormula.Graph
 public import Mathlib.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Checks for the area of graphs in every codimension

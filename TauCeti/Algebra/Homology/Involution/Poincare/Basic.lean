@@ -8,16 +8,17 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 public import TauCeti.Algebra.Homology.Involution.DualityMap
 import Mathlib.Algebra.Category.ModuleCat.Projective
-import TauCeti.Algebra.Category.ModuleCat.Finrank
+public import TauCeti.Algebra.Category.ModuleCat.Finrank
 import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 import TauCeti.Algebra.Homology.DerivedCategory.KProjective
 import TauCeti.Algebra.Homology.Embedding.Restriction.Homotopy
 import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 import TauCeti.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
-import TauCeti.Algebra.Homology.ModuleCat.Biprod
+public import TauCeti.Algebra.Homology.ModuleCat.Biprod
 import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
 import TauCeti.CategoryTheory.Preadditive.IsIso
+import TauCeti.Algebra.Homology.Embedding.Regrade
 
 /-!
 # Symmetric Poincaré complexes

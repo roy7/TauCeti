@@ -12,6 +12,8 @@ import TauCeti.Analysis.Sobolev.Cylinder.Morrey
 import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling
 import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Derivative bounds for Floer solutions from `L^q` bounds

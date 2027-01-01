@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Neuromanifold.MLP.Polynomial
-public import TauCeti.Geometry.Neuromanifold.Polynomial.Map
+import TauCeti.Geometry.Neuromanifold.Polynomial.Map
 public import Mathlib.Basic.Complex.Basic
 -- The coefficient calculations inspect layer polynomials and the zero-bias substitution.
 import all TauCeti.Geometry.Neuromanifold.MLP.Polynomial

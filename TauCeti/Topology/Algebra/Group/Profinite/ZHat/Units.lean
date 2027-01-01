@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.Data.Nat.Prime.Basic
+import TauCeti.Data.ZMod.ChineseRemainder
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Component
+import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # Units of the profinite integers

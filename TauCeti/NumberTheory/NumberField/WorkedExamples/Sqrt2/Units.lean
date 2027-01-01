@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Units.Elimination.Basic
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.RealPlace
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.RealPlace
 import TauCeti.NumberTheory.NumberField.Units.Regulator.Height
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Ramification
+import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # The fundamental unit, the regulator and the height of `1 + √2`

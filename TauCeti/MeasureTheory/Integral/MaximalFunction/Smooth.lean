@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.RadialKernel
+import TauCeti.MeasureTheory.Integral.MaximalFunction.RadialKernel
 import TauCeti.Analysis.Convolution.Dilation
 import TauCeti.Analysis.Convolution.RightArgument
 import TauCeti.Topology.Instances.RealVectorSpace
 -- Proof-only: the nontangential bound for dilated kernels with a radially decreasing majorant.
 import TauCeti.MeasureTheory.Integral.MaximalFunction.Nontangential
+public import TauCeti.MeasureTheory.Integral.MaximalFunction
+public import Mathlib.Analysis.Convolution
 
 /-!
 # The smooth maximal function

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.Fredholm
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Sphere
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Capped
 
 /-!
 # Hamiltonian variations along the capped comparison family detect the cokernel

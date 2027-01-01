@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.ForgetGrading
 import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 
 /-!
 # The graded projective/simple multiplicity pairing

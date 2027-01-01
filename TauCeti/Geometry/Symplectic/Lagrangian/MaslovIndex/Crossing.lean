@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.RegularCrossing
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.RegularCrossing
 public import TauCeti.Geometry.Symplectic.Lagrangian.Crossing
 public import TauCeti.Geometry.Symplectic.Lagrangian.MaslovIndex
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.TotallyReal.RealCoord
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The crossing form formula for the Robbin–Salamon index

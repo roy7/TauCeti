@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Pseudoreflection
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
-public import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.RingTheory.MvPolynomial.RegularSequence
 public import Mathlib.RingTheory.Regular.Flat
 import Mathlib.Data.List.FinRange
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Basic invariants as a regular sequence

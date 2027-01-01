@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Quaternion.Basic
-public import TauCeti.Analysis.Normed.Operator.Mul
+import TauCeti.Analysis.Normed.Operator.Mul
 public import TauCeti.Analysis.Quaternion.Forms
-public import TauCeti.MeasureTheory.Integral.Bochner.Star
+import TauCeti.MeasureTheory.Integral.Bochner.Star
 public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Affine
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
+import TauCeti.Analysis.BoxIntegral.Integrability
+public import TauCeti.Topology.Algebra.Module.Equiv.Pi
 
 /-!
 # Affine face integrals of the quaternionic surface element

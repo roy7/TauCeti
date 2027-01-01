@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.Sobolev.Cylinder
 public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm
-public import TauCeti.Geometry.Symplectic.Floer.SpectralGap
+import TauCeti.Geometry.Symplectic.Floer.SpectralGap
 import Mathlib.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.Normed.Operator.Restrict
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
+public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The linearized Floer operator on the Sobolev spaces of the cylinder

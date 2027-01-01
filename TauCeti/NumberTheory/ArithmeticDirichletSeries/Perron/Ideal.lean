@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Basic
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # The Perron formula for sums over ideals

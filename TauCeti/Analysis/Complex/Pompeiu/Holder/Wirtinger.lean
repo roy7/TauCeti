@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Holder.Gain
-public import TauCeti.Analysis.Complex.Wirtinger.Holder
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Gain
+import TauCeti.Analysis.Complex.Wirtinger.Holder
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Hölder bounds for the complex derivative of the Cauchy transform

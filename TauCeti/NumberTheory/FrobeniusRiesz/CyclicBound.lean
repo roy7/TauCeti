@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.FrobeniusRiesz.ErrorBracket
+import TauCeti.NumberTheory.FrobeniusRiesz.ErrorBracket
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Restoring discarded characters in the Frobenius Riesz bound

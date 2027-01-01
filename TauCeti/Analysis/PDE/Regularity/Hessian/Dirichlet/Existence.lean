@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Basic
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Regularity
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Regularity
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Analysis.InnerProductSpace.Positive.Definite
 import TauCeti.Analysis.PDE.DirichletProblem.Poincare
@@ -16,6 +16,15 @@ import TauCeti.Analysis.PDE.WeakLaplacian
 import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Analysis.Sobolev.Wkp.Laplacian
 import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
+import TauCeti.Analysis.Sobolev.Wkp.FirstOrderZero
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Solvability of the `W^{2,p}` Dirichlet problem

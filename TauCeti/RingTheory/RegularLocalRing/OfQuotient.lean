@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.KrullDimension.Regular
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 
 import TauCeti.RingTheory.Localization.AtPrime.Quotient
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.Algebra.Module.SpanRank
 
 /-!
 # Regularity lifts along a regular quotient

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Ising.PlusState
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Uniqueness of the Ising Gibbs measure and the magnetization

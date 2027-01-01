@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Theta.Coordinates
 import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar.CyclotomicCharacter
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Weil pairing of a polarized period map, through the adelic character

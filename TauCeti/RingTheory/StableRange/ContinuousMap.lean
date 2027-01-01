@@ -6,15 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.StableRange
-public import TauCeti.Topology.ContinuousMap.Basic
-public import TauCeti.Topology.Dimension.PartitionOfUnity
-public import TauCeti.Topology.Dimension.SphereExtension
+import TauCeti.Topology.ContinuousMap.Basic
+import TauCeti.Topology.Dimension.PartitionOfUnity
+import TauCeti.Topology.Dimension.SphereExtension
 public import Mathlib.Analysis.Complex.Tietze
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.Topology.ContinuousMap.Compact
 public import Mathlib.Topology.ContinuousMap.Star
 public import Mathlib.Topology.ContinuousMap.Units
 public import Mathlib.Topology.ContinuousMap.Weierstrass
+public import TauCeti.Topology.Dimension.Covering
+public import TauCeti.Analysis.Normed.Module.Normalize
+import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Stable range of rings of continuous functions

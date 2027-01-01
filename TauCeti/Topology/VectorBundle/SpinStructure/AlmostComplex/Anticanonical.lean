@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 public import TauCeti.Topology.VectorBundle.Complex.Structure
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Determinant
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Determinant
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Basic
+public import TauCeti.Topology.VectorBundle.SpinStructure.ExtendDeterminant
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The determinant line of the canonical `Spinᶜ` structure is the anticanonical line

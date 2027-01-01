@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Discriminant
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Clifford
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Discriminant
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Clifford
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Clifford.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
 
 /-!
 # The Clifford invariant on the Witt ring and the homomorphism `I² → Br(K)`

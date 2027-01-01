@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.BlockSum
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.DirectSum
-public import TauCeti.Topology.VectorBundle.SpinStructure.ExtendDeterminant
-public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Topology.VectorBundle.SpinStructure.ExtendDeterminant
+import TauCeti.Topology.VectorBundle.TensorProduct.Basic
 import TauCeti.Topology.VectorBundle.Associated.Tensor
 import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension.Pullback
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Direct sums of `Spinᶜ` structures

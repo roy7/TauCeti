@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
 public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Constant
-public import TauCeti.CategoryTheory.Sites.Representable.Basic
+import TauCeti.CategoryTheory.Sites.Representable.Basic
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Sites.Big.DisjointCover
 import TauCeti.CategoryTheory.Limits.Types.Products
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Picard classes on a coproduct of schemes over the base

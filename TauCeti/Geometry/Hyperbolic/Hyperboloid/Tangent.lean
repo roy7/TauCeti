@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Basic
 public import Mathlib.Analysis.InnerProductSpace.Calculus
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Lorentz form on hyperboloid tangent hyperplanes

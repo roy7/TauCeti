@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.Degree.Global
 public import TauCeti.Topology.ConnectedComponents
 import TauCeti.Geometry.Manifold.RegularValue.Fibre
 import TauCeti.Geometry.Manifold.Sard.EqualDimension
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.Geometry.Manifold.Degree.Basic
 
 /-!
 # Degree over the connected components of the source

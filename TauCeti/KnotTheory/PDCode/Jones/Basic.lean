@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.KnotTheory.PDCode.Circle
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.KnotTheory.PDCode.Circle
 public import TauCeti.KnotTheory.PDCode.Oriented.ClaspInsertion
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Basic
@@ -15,6 +15,10 @@ public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic
 public import TauCeti.KnotTheory.PDCode.RotateCrossing
 public import TauCeti.KnotTheory.PDCode.Trefoil
+public import Mathlib.Algebra.Polynomial.Laurent
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Jones polynomial of an oriented PD-code

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.VectorField
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow
+import TauCeti.Geometry.Contact.VectorField
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow
 public import TauCeti.Geometry.Manifold.Flow.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.Distribution.Preserving
+public import TauCeti.Geometry.Contact.Hamiltonian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contact vector fields are the fields whose local flows preserve the contact structure

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Basic
-public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Suspension
+import TauCeti.Algebra.Homology.AInfinity.Bimodule.Suspension
 
 /-!
 # Components of A-infinity bimodule morphisms

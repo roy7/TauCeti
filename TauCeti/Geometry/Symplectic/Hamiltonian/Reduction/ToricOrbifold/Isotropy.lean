@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Basic
-public import TauCeti.Geometry.Symplectic.WeightDecomposition
+import TauCeti.Geometry.Symplectic.WeightDecomposition
 
 import TauCeti.Geometry.Lie.Subgroup.FiniteIndex
 import TauCeti.Geometry.Lie.Subgroup.IdentityComponent
@@ -20,6 +20,17 @@ import TauCeti.Geometry.Symplectic.WeightDecomposition.Torus
 import TauCeti.LinearAlgebra.Dimension.Intersection
 import TauCeti.LinearAlgebra.Submodule.Transversality
 import TauCeti.Topology.Algebra.Group.Preconnected
+import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isotropy groups of symplectic toric orbifolds

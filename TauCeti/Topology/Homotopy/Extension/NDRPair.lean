@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Algebra
-public import TauCeti.Topology.ContinuousMap.ApplyProdMk
+import TauCeti.Topology.ContinuousMap.ApplyProdMk
 public import TauCeti.Topology.Homotopy.Extension.Basic
 
 /-!

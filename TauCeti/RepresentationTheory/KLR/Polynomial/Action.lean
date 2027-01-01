@@ -8,7 +8,8 @@ module
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Filtration
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Representation
 public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Basic
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Graded.LinearMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The filtered polynomial representation

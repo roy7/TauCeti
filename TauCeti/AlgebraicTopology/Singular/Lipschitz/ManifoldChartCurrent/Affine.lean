@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Affine
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Affine restrictions of chart-local simplices

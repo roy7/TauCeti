@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.ConstantCurvature
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.ConstantCurvature
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Geodesic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Comparison
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The injectivity radius of the round sphere

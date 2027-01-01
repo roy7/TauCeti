@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.IndexTwo
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Evens graph class of a restricted class

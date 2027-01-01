@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
+import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
 import TauCeti.GroupTheory.GroupAction.Orbit.Invariant
 import TauCeti.ModelTheory.RelationalConfiguration.LanguageMap
 import TauCeti.SetTheory.Descriptive.InvariantSeparation
+public import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.GroupTheory.GroupAction.Blocks
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Invariant analytic separation for the logic action

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
 public import TauCeti.LinearAlgebra.SymplecticGroup.Cayley
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Analysis.Matrix.Cayley
+public import TauCeti.LinearAlgebra.Matrix.Signature
+import TauCeti.LinearAlgebra.Matrix.OfReal
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Conley–Zehnder index through the symplectic Cayley transform

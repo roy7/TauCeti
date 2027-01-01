@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
-public import TauCeti.MeasureTheory.Function.AreaFormula.Basic
+import TauCeti.MeasureTheory.Function.AreaFormula.Basic
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Polish
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Chart.EuclideanCoordinates
+import TauCeti.MeasureTheory.Measure.Glue
 
 /-!
 # Riemannian volume of an isometrically immersed manifold

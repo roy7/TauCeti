@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Group.Hom.Defs
 
 /-!
 # Checks for operations on raw Weil–Deligne parameters

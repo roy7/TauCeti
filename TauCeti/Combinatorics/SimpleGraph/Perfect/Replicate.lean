@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Perfect.Basic
 
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Constructions
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # The replication lemma

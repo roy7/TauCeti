@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.DividedPowers.Associative
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Ring.Parity
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Iterated commutators and divided powers of inner derivations

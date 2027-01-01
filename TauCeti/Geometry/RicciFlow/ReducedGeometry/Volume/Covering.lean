@@ -5,10 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Pullback
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import Mathlib.Topology.Covering.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reduced volume across a finite quotient covering

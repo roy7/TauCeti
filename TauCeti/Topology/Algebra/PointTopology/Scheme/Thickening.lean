@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Reduction
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Reduction
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 
 /-!
 # Thickenings on scheme-valued points

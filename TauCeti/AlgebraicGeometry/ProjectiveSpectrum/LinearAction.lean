@@ -5,13 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
 public import Mathlib.CategoryTheory.Endomorphism
 public import Mathlib.Topology.Algebra.ConstMulAction
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Rescaling
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 
 /-!
 # Linear actions on the projective spectrum of a symmetric algebra

@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.RingTheory.Huber.LocalizationTopology.Noetherian
 import TauCeti.RingTheory.Huber.LocalizationTopology.Trivial
 import TauCeti.RingTheory.Huber.NoetherianType.ModuleTopology
+import TauCeti.Topology.Algebra.Group.FirstCountable
 
 /-!
 # Strictly and stably pseudocoherent modules

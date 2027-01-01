@@ -6,12 +6,16 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
-public import TauCeti.Probability.Distributions.Stable.LevyMeasure.LevyKhintchine
+import TauCeti.Probability.Distributions.Stable.LevyMeasure.LevyKhintchine
 public import Mathlib.Probability.Moments.IntegrableExpMul
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.CompoundPoisson.Transforms
 import TauCeti.Probability.Distributions.CompoundPoisson.Intensity
+import TauCeti.Probability.Distributions.Stable.CompensatedIntegral
+public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
+public import TauCeti.Probability.Distributions.Stable.Exponent
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compensated compound-Poisson approximations to stable laws

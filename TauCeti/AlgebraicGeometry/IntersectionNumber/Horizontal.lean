@@ -8,9 +8,15 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import TauCeti.AlgebraicGeometry.Fibers
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Horizontal
+import TauCeti.AlgebraicGeometry.SpecialFiber.Horizontal
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degrees of horizontal prime divisors on the fibres

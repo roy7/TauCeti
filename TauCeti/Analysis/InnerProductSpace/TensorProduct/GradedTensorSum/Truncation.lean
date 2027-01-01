@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Basic
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
 import TauCeti.Order.Northcott.Prod
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Spectral truncation of the graded tensor sum

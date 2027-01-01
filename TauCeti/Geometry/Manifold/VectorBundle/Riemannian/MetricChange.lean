@@ -11,6 +11,10 @@ public import TauCeti.Topology.VectorBundle.Riemannian.MetricChange.Between
 import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Naturality
+import TauCeti.Analysis.InnerProductSpace.Dual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth canonical transport between bundle metrics

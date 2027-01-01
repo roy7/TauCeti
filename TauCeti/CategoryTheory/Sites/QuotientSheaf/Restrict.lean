@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.PreservesLimits
-public import TauCeti.CategoryTheory.EquivalenceRelation
-public import TauCeti.CategoryTheory.Sites.Canonical
-public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+import TauCeti.CategoryTheory.EquivalenceRelation
+import TauCeti.CategoryTheory.Sites.Canonical
+import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+public import TauCeti.CategoryTheory.Sites.QuotientSheaf
 
 /-!
 # Restricting an equivalence relation along a covering

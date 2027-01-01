@@ -10,6 +10,7 @@ import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.CStarAlgebra.State.Spectrum
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 /-!
 # Norming sets of states

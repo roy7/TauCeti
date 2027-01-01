@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Alexander
 public import TauCeti.LinearAlgebra.Matrix.Signature
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The signature of a Seifert matrix

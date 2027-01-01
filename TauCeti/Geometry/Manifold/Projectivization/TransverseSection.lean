@@ -12,6 +12,11 @@ import TauCeti.Geometry.Manifold.Complex.Immersion
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
 import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Tubular neighbourhoods of transverse sections of projective zero loci

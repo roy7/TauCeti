@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Sweep
 import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Sweep
+public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.DiscreteSubspace
+public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Barraud–Cornea entry of the sphere is a unit multiple of the attaching cycle

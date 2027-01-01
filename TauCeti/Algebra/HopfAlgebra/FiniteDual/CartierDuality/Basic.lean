@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Functoriality
 public import TauCeti.CategoryTheory.InvolutiveDual
+public import Mathlib.Algebra.Category.CommHopfAlgCat
 
 /-!
 # Cartier duality for finite locally free Hopf algebras

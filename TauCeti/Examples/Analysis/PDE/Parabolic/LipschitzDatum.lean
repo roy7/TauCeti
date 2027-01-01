@@ -11,6 +11,9 @@ import TauCeti.Analysis.PDE.HeatKernel.HolderSmoothing
 import TauCeti.Analysis.PDE.HeatKernel.TraceExamples
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The heat flow of the Lipschitz datum `min ‖x‖ 1` at positive times

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.SemiFredholm
+import TauCeti.Analysis.Fredholm.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 import TauCeti.Analysis.Calculus.BumpFunction.Punctured.Plane
@@ -18,6 +18,7 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Cokernel
 import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Integral
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.SemiFredholm
 
 /-!
 # The linearized Floer operator on spheres with moving input ends is Fredholm

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.RiemannEquation
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.RiemannEquation
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import TauCeti.Analysis.Normed.Field.AtInfinity
 import TauCeti.Analysis.ODE.Complex.Fuchsian
 import TauCeti.Analysis.ODE.Complex.Wronskian
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Fuchsian equations with at most three singular points

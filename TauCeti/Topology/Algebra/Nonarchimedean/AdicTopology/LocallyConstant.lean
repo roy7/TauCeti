@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.RingTheory.AdicCompletion.Pi
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Adic continuity as local constancy modulo the powers of the ideal

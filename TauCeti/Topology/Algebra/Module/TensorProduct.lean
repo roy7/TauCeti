@@ -10,7 +10,7 @@ public import Mathlib.Topology.Algebra.Module.ModuleTopology
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
-import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Continuity of change of coefficients on tensor products

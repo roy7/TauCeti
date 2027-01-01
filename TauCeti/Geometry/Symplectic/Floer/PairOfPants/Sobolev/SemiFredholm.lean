@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.SemiFredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Operator
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Operator
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 
 /-!
 # Linearized Floer operators on the pair of pants are semi-Fredholm on `W^{1,2}`

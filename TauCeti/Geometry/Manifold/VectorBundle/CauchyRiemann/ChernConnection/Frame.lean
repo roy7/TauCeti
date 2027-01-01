@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ChernConnecti
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Distance
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hermitian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Chern connection in a holomorphic frame

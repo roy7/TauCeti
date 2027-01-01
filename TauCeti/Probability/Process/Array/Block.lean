@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Array
-public import TauCeti.Probability.Independence.Map
+import TauCeti.Probability.Independence.Map
+public import Mathlib.Probability.Independence.Basic
 
 /-!
 # Rectangular blocks of array processes

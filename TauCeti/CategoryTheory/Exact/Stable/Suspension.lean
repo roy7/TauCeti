@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Stable.Presentation
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
+public import TauCeti.CategoryTheory.Exact.Stable.Basic
 
 /-!
 # Suspension on a Frobenius stable category

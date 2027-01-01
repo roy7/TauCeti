@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Group.Action.Pretransitive
 public import Mathlib.GroupTheory.Complement
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Algebra.Group.Action.Basic
+import TauCeti.Algebra.Group.Action.Basic
 
 /-!
 # Regular actions

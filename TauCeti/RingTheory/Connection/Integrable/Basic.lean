@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Connection.DeRham
 public import TauCeti.RingTheory.Connection.Flat
-public import TauCeti.RingTheory.Kaehler.DeRham.Basic
+import TauCeti.RingTheory.Kaehler.DeRham.Basic
 public import TauCeti.RingTheory.Kaehler.DeRham.LieDerivative.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
 

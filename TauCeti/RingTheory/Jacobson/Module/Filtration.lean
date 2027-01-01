@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Jacobson.Radical
-public import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Algebra.Module.Submodule.Map
 
 /-!
 # The descending radical filtration of a module

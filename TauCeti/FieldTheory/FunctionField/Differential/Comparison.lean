@@ -9,6 +9,12 @@ public import TauCeti.FieldTheory.FunctionField.Differential.Cotrace
 public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
 public import TauCeti.FieldTheory.FunctionField.Differential.RatFunc.Basic
 import TauCeti.FieldTheory.FunctionField.Different.Tame
+import TauCeti.FieldTheory.FunctionField.Differential.Dimension
+import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Comparing Kähler and Weil differentials

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.Identities
+import TauCeti.Algebra.Vertex.Module.Identities
 public import TauCeti.Algebra.Vertex.Module.Hom
 public import TauCeti.Algebra.Vertex.Subalgebra
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak-module morphisms out of generating states

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.LinearPMap
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Projection
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Projection
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AuxiliaryOperator.Basic
+public import TauCeti.LinearAlgebra.LinearPMap.Comap
 
 /-!
 # Entropy dissipation for hypocoercive operators

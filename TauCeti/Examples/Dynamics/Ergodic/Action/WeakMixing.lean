@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
-public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Diagonal
+import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Diagonal
 public import Mathlib.Probability.UniformOn
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for weak mixing of actions of `ℝ`

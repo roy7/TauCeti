@@ -11,6 +11,8 @@ import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.Tactic.FinCases
 import TauCeti.Data.ZMod.Two
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Normal forms, Arf's classification theorem, and quadratic Lagrangians over `𝔽₂`

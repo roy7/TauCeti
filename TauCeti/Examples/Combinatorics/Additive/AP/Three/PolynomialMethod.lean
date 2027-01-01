@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Additive.AP.Three.PolynomialMethod
+import TauCeti.Combinatorics.Additive.AP.Three.PolynomialMethod
 import Mathlib.Algebra.Order.Floor.Semifield
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.Data.ZMod.Defs
 
 /-!
 # Examples for the polynomial method bounds on progression-free sets

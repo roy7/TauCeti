@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.EffectiveEpi.Coproduct
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import TauCeti.CategoryTheory.Topos.Quasicompact
+import TauCeti.CategoryTheory.EffectiveEpi.Types
 
 /-!
 # Locally weakly contractible topoi

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.VectorBundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Collar
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Collar
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global sections with prescribed collar values

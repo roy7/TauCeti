@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Chart
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Chart
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.PL.Ball
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.Simplex
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
 
 /-!
 # PL half-space charts on open vertex stars

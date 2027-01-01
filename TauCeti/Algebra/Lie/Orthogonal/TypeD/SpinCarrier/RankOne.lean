@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.IntegralMatrix
-public import TauCeti.Algebra.Lie.Sl2.Integration
+import TauCeti.Algebra.Lie.Sl2.Integration
 import TauCeti.Algebra.Lie.Sl2.SquareZero
 import Mathlib.LinearAlgebra.Matrix.Integer
 import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 
 /-!
 # Rank-one integration in the type-D spin carrier

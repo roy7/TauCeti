@@ -9,6 +9,8 @@ import TauCeti.NumberTheory.Padics.Factorial
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.Dagger.OneVariable.Basic
 import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples separating entire, overconvergent, restricted, and open-disc power series

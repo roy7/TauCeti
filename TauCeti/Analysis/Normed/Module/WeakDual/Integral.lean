@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.WeakDual.Basic
+import TauCeti.Analysis.Normed.Module.WeakDual.Basic
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Integrability on weak-star dual balls

@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Convex.Hull
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.LinearAlgebra.AffineSpace.Triangle.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Triangle.Basic
 import TauCeti.Analysis.Normed.Affine.Generic
 import Mathlib.Analysis.Normed.Module.Convex
+public import Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid
 
 /-!
 # Centered triangles avoiding linear arrangements

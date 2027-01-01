@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.IndProjective
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.IndProjective
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Basic
 
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Lattice
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.FunctorOfLattices
 
 /-!
 # The loop Grassmannian of the general linear group as a lattice functor

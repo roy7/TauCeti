@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Multiplicity
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Multiplicity
 public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Riesz projections on modules with property (Pr)

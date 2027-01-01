@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.ComposableArrows.Basic
 public import Mathlib.CategoryTheory.Sums.Basic
 public import Mathlib.Data.ZMod.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Restriction
+import TauCeti.CategoryTheory.Sites.Descent.IsStack
 
 /-!
 # Checks for the central sections of a varying one-object diagram

@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.RandomSums.GaussianC0
-public import TauCeti.Probability.RandomSums.BoundedSeries
+import TauCeti.Probability.RandomSums.GaussianC0
+import TauCeti.Probability.RandomSums.BoundedSeries
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Gaussian truncations and copies of c₀

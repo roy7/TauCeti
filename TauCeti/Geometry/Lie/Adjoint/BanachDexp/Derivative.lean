@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Exponential
-public import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Integral
+import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Integral
 import TauCeti.Analysis.Normed.Algebra.Basic
+public import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The closed form of the Banach-algebra exponential derivative

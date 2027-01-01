@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Graded.Subalgebra
+import TauCeti.Algebra.Lie.Graded.Subalgebra
 public import TauCeti.Algebra.Lie.TropicalVertex.Basic
 import TauCeti.Algebra.Lie.Basic
 

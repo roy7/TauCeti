@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.ModularInvariant
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.ModularInvariant
 import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
 import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
+public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The modular invariant on a modular curve

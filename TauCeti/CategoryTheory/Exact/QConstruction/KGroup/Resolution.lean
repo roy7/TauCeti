@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.Exact.Resolving.Dimension
 public import TauCeti.CategoryTheory.ObjectProperty.Small
 import TauCeti.CategoryTheory.EssentialImage
 import TauCeti.CategoryTheory.Exact.QConstruction.Resolution
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Resolution theorem for K-groups

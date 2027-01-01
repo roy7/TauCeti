@@ -13,6 +13,8 @@ import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
 import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
 import TauCeti.Examples.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.ThreeCells
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Analysis.InnerProductSpace.HalfSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks: simplicial clusters on the standard basis and on two points

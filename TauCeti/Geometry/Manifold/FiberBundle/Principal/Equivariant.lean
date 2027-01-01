@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
 public import Mathlib.Geometry.Manifold.Diffeomorph
 import Mathlib.Logic.Function.Conjugate
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.SmoothOfComp
+public import TauCeti.Topology.FiberBundle.Principal.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Equivariant equivalences of principal bundles

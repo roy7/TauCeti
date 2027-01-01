@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Singular cycles with first homology class in a subgroup

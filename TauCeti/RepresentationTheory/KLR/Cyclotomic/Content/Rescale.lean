@@ -7,8 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Restrict
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Grading
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Restrict
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rescaling fixed-content cyclotomic quiver Hecke algebras

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomPolynomial.ShubSmale
+import TauCeti.Probability.RandomPolynomial.ShubSmale
 import TauCeti.MeasureTheory.MeasurableSpace.Projection
+public import TauCeti.Probability.RandomPolynomial.Kostlan
 
 /-!
 # Random affine systems and random conics

@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Category.Basic
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.Adjunction
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Pullbacks of group objects in slice categories

@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.Current.Sugawara.Basic
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Lie.Current.Sugawara.Degree
 import TauCeti.LinearAlgebra.TensorProduct.Map
+import TauCeti.Algebra.Lie.Current.NormalOrder.Degree
 
 /-!
 # The Segal--Sugawara Virasoro relations

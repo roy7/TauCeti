@@ -12,6 +12,10 @@ import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Borel
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.GroupTheory.DoubleCoset.Generation
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Parabolic subgroups of `SL₂`

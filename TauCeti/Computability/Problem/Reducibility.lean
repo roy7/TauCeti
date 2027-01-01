@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Problem.Basic
+import TauCeti.Computability.Problem.Basic
 public import TauCeti.Computability.SingleOracle.Characteristic
 public import TauCeti.SecondOrderArithmetic.OmegaModels.TuringIdeal
 

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Graph
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Graph
 import TauCeti.Geometry.Manifold.Complex.CoveringLift
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Model
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TwistedKernel
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Topology.Covering.Quotient
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curves covering a nondegenerate torus lie on its zero section

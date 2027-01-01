@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Equation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.TwoTorsion
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.TwoTorsion
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
 import TauCeti.GroupTheory.Index.NSmul
 import TauCeti.RingTheory.Polynomial.Vieta
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.XSubT
 
 /-!
 # Normalization to a scaled Legendre equation

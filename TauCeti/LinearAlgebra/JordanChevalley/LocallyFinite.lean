@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.LinearAlgebra.End.LocallyNilpotent
 import TauCeti.LinearAlgebra.Semisimple
 import TauCeti.LinearAlgebra.Submodule.DirectedUnion
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # Jordan–Chevalley decomposition of locally finite endomorphisms

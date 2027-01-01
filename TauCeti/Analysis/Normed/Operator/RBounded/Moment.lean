@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Changing the coefficient law and the moments in a family bound

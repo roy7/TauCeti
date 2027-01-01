@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Amenable.Basic
 public import TauCeti.Topology.Algebra.Group.UCB.Discrete
+import TauCeti.Algebra.Order.Module.PositiveLinearMap
 
 /-!
 # Discrete invariant means

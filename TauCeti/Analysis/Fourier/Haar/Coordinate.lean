@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Convolution
-public import TauCeti.Analysis.Fourier.Haar.Grid.PhaseBound
+import TauCeti.Analysis.Fourier.Convolution
+import TauCeti.Analysis.Fourier.Haar.Grid.PhaseBound
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Directional
 import TauCeti.MeasureTheory.Integral.Dilation
+public import TauCeti.Analysis.Normed.Module.UMD.Steinhaus.Cube
+public import TauCeti.Analysis.Fourier.Haar.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Randomized Haar filters in one coordinate

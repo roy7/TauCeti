@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
 public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
-public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+import TauCeti.Combinatorics.SimpleGraph.RootedForest
 public import TauCeti.Combinatorics.Tiling.Rectangle.Grid.Basic
 public import TauCeti.Combinatorics.Tiling.Rectangle.Multigraph
-public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
+import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
 import TauCeti.Combinatorics.Tiling.Rectangle.Poles
 import TauCeti.Combinatorics.Tiling.Rectangle.Resistance
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Smith network of a grid

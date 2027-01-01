@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Torus.OuterAction
+import TauCeti.AlgebraicTopology.UniversalCover.Torus.OuterAction
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.IntProdAut
+public import TauCeti.Topology.Circle.MatrixAction
+public import TauCeti.AlgebraicTopology.FundamentalGroup.OuterAction
+public import TauCeti.AlgebraicTopology.UniversalCover.Torus.FundamentalGroup
 
 /-!
 # Every outer automorphism of `π₁` of the torus comes from a matrix

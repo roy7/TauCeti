@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Type
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.FieldTheory.IntermediateField.Map
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 /-!
 # A non-primitive CM type on `ℚ(ζ₈)`

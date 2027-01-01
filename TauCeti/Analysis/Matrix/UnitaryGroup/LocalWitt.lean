@@ -11,6 +11,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Matrix.Hermitian.FrameProjector
 import TauCeti.Analysis.Normed.Algebra.IdempotentIntertwiner
+import TauCeti.Analysis.Matrix.ContDiff
 
 /-!
 # Smooth local Witt extension for nondegenerate frames

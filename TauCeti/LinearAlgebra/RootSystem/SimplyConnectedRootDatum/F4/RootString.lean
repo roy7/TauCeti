@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Length
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NonSimplyLaced
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.RootString
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NonSimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.RootString
 
 /-!
 # Root strings in the pinned F₄ root system

@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.CommonFactor
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.CommonFactor
 import TauCeti.Algebra.Category.ModuleCat.EssentialQuotient
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Extending maps across quotients supported on a lower set

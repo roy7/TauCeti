@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Diameter
+import TauCeti.Combinatorics.SimpleGraph.Isoperimetric.Diameter
+public import TauCeti.Combinatorics.SimpleGraph.Isoperimetric
+public import Mathlib.Combinatorics.SimpleGraph.Diam
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Expander families

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.RegularDomain
+import TauCeti.Geometry.Manifold.Boundary.RegularDomain
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Pullback.Inverse
 import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Topology.VectorBundle.Bilinear
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extending bilinear forms and metrics from a regular domain

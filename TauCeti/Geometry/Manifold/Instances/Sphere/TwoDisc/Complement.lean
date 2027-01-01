@@ -5,8 +5,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OpenBall.Diffeomorph
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.OpenBall.Diffeomorph
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Stereographic
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.DiscComplement
 public import TauCeti.Topology.Sets.Opens.Prod
@@ -20,6 +20,7 @@ import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Instances.Cylinder
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 import TauCeti.Topology.Order.IntermediateValue
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 
 /-!
 # Disc complements in spheres and standard cylinder coordinates

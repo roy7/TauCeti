@@ -9,7 +9,7 @@ public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.Data.Matrix.Composition
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Matrix.Block
-public import TauCeti.RepresentationTheory.GroupAlgebra.TieIdeal
+import TauCeti.RepresentationTheory.GroupAlgebra.TieIdeal
 public import TauCeti.RepresentationTheory.GroupAlgebra.TraceIdeal
 import Mathlib.Tactic.NoncommRing
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Family
@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.FromBlocks
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Ideal
 import TauCeti.RepresentationTheory.GroupAlgebra.MatrixCoordinates
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Amitsur
 
 /-!
 # Ribet's element for a matrix of tied rows

@@ -5,9 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedAction.Rescaling
+import TauCeti.Geometry.RicciFlow.ReducedAction.Rescaling
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Distance
 import TauCeti.Algebra.Order.Group.Pointwise.Interval
+public import TauCeti.Geometry.RicciFlow.ParabolicRescale
 
 /-!
 # Parabolic invariance of reduced distance

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.LambdaTree.ZeroHyperbolic
+import TauCeti.GroupTheory.LambdaTree.ZeroHyperbolic
+public import TauCeti.GroupTheory.LambdaTree.Basic
+import Mathlib.Algebra.Order.Group.Defs
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
 
 /-!
 # Branch points and Gromov products in `Λ`-trees

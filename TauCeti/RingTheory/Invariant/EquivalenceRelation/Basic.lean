@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 public import Mathlib.RingTheory.QuasiFinite.Basic
 public import TauCeti.LinearAlgebra.Charpoly.Projective
 public import TauCeti.RingTheory.Norm.Projective
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Invariants of a finite locally free equivalence relation

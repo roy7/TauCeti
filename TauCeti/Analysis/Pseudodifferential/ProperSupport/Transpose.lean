@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The transpose of a properly supported operator on distributions

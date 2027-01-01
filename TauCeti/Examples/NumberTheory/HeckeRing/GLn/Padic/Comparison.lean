@@ -10,6 +10,53 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Conjugation
 public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Generator
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.DiscreteValuationRing
+public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Cartan
+public import TauCeti.NumberTheory.HeckeRing.GLn.PrimeDecomposition
+import TauCeti.NumberTheory.HeckeRing.Map.Injective
+import TauCeti.NumberTheory.HeckeRing.Map.SubgroupExtension
+import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.ScalarMul
+import TauCeti.NumberTheory.HeckeRing.GLn.Degree
+import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Action
+import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+import TauCeti.NumberTheory.HeckeRing.Normalizer
+import TauCeti.GroupTheory.DoubleCoset.Normalizer
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Unit
+import TauCeti.GroupTheory.DoubleCoset.RightCoset
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.LocalField.FractionalIdeal
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Analysis.Normed.Monoid.MulUnit
+import TauCeti.Data.Int.WithZero
+import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.Algebra.CharP.LocalRing
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.RingTheory.Valuation.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Checks: the `p`-adic comparison of the `p`-local integral Hecke ring

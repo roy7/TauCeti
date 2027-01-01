@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Flat.Homology
-public import TauCeti.Algebra.Homology.Semisimple
-public import TauCeti.Algebra.Homology.SpectralObject.Finrank
+import TauCeti.Algebra.Category.ModuleCat.Flat.Homology
+import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.SpectralObject.Finrank
 public import TauCeti.AlgebraicTopology.Singular.Fibration.BaseRow
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.PermanentCycle
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Relative
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.PermanentCycle
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Relative
+import TauCeti.AlgebraicTopology.Cellular.Homology
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import TauCeti.Algebra.Homology.PrincipalIdealRing
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # The Serre spectral sequence of a product

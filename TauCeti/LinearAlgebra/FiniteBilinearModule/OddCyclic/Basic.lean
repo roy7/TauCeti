@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.AddCircle
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Cyclic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Tactic.Bound
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The odd cyclic generators `q_θ^{(p)}(p^k)`

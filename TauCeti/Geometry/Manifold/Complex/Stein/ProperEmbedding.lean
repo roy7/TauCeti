@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.ProperEmbedding
-public import TauCeti.Geometry.Manifold.Complex.Stein.Biholomorph
+import TauCeti.Geometry.Manifold.Complex.ProperEmbedding
+import TauCeti.Geometry.Manifold.Complex.Stein.Biholomorph
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+public import TauCeti.Geometry.Manifold.Complex.Stein.Basic
+import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
+public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic
+import TauCeti.Geometry.Manifold.Complex.Analytic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # Proper holomorphic embeddings of and into Stein manifolds

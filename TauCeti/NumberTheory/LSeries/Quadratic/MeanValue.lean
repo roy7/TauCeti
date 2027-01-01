@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LSeries.Quadratic.KroneckerLFunction
-public import TauCeti.NumberTheory.LSeries.Quadratic.Truncation
+import TauCeti.NumberTheory.LSeries.Quadratic.Truncation
 import Mathlib.Algebra.Order.Floor.Semifield
 import Mathlib.NumberTheory.Harmonic.Bounds
 import TauCeti.Algebra.Ring.Parity

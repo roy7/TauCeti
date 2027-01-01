@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
-public import TauCeti.NumberTheory.ArithmeticFunction.Moebius
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.NumberTheory.ArithmeticFunction.Moebius
 public import TauCeti.NumberTheory.Divisors
-public import TauCeti.NumberTheory.ModularForms.Newforms.DirectSum
-public import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
+import TauCeti.NumberTheory.ModularForms.Newforms.DirectSum
+import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
 
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
 
 /-!
 # Dimensions of newspaces by divisor-count Möbius inversion

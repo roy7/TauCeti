@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.LaurentSeries.Puiseux.Valuation
 
 import TauCeti.RingTheory.HahnSeries.Inverse
 import TauCeti.RingTheory.Valuation.Integral.Basic
+import TauCeti.RingTheory.LaurentSeries.Convergence
 
 /-!
 # Valuation scaling and continuity of homomorphisms between Puiseux fields

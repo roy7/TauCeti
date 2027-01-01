@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import Mathlib.Topology.Maps.Strict.Group
 
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The topological first isomorphism theorem

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.FreeCancellation.Basic
-public import TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic
+import TauCeti.KnotTheory.BraidWord.FreeCancellation.Basic
+import TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic
+public import TauCeti.KnotTheory.BraidWord.PDCode
 
 /-!
 # Crossing data for free cancellation in braid closures

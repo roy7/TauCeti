@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Basis
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.TestFunction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.TestFunction
 import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
 import TauCeti.Geometry.Manifold.ContMDiff.Chart.Cutoff
+public import Mathlib.Analysis.Distribution.TestFunction
+public import Mathlib.Geometry.Manifold.ContMDiffMap
+public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
 
 /-!
 # Basis-adapted Euclidean coordinates for extended charts

@@ -11,8 +11,9 @@ public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 public import TauCeti.Algebra.AddCircle
 public import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
-public import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Algebra.Group.AddChar.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Complex values of characters of finite fields and residue rings

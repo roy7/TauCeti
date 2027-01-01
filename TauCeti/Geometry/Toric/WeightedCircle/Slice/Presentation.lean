@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
 public import TauCeti.Geometry.Toric.WeightedCircle.Hamiltonian
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # The slice presentation of a weighted circle reduced space

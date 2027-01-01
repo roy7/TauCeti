@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Manifold.VectorField.Constant
 public import TauCeti.LinearAlgebra.Complex.Conjugation
 import Mathlib.Analysis.Complex.RealDeriv
 import TauCeti.RingTheory.Derivation.Comp
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Complex derivations of complex-valued smooth functions

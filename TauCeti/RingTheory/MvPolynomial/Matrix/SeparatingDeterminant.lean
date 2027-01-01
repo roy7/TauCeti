@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Matrix.Translations
+import TauCeti.RingTheory.MvPolynomial.Matrix.Translations
 import TauCeti.LinearAlgebra.Dual.Interpolation
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
 
 /-!
 # A polynomial that separates a point from an algebraic subgroup

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Fredholm
+import TauCeti.Analysis.Calculus.Morse.Fredholm
 public import TauCeti.Analysis.Calculus.Morse.Fredholm.Moduli
 public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+public import TauCeti.Analysis.Calculus.Morse.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.OpenPartialHomeomorph.Composition
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of the comparison of the two models of the transverse moduli of trajectories

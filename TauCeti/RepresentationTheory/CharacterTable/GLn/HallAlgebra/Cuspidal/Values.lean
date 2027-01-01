@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
 import TauCeti.Algebra.Polynomial.Module.AEval
 import TauCeti.Algebra.Polynomial.Module.Torsion
 import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.LinearAlgebra.End.Nilpotent.Basic
 import TauCeti.LinearAlgebra.Lagrange
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Semisimple
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Values of Green's cuspidal functions at primary classes

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Homotopy
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Module
-public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
-public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
+import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
+import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint of a DG local system preserves and reflects quasi-isomorphisms

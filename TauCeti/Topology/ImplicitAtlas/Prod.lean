@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Pi.Finset
+import TauCeti.Algebra.Group.Pi.Finset
 public import TauCeti.Algebra.Group.Sum
 public import TauCeti.Analysis.Normed.Module.Sum
 public import TauCeti.Data.Sum.Basic
-public import TauCeti.RepresentationTheory.Pi.External
+import TauCeti.RepresentationTheory.Pi.External
 public import TauCeti.Topology.Homeomorph.Pi
 public import TauCeti.Topology.ImplicitAtlas.Basic
 public import Mathlib.Topology.Homeomorph.Lemmas

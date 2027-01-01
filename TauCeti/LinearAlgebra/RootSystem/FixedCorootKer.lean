@@ -13,6 +13,7 @@ import Mathlib.Algebra.Module.Torsion.Free
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Barycenter
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Extending additive maps from the fixed part of the coroot kernel

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Hypergeometric.Pochhammer
+import TauCeti.NumberTheory.Hypergeometric.Pochhammer
 public import TauCeti.NumberTheory.Hypergeometric.WildPrimes
 
 /-!

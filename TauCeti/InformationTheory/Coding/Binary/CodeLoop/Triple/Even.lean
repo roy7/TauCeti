@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Closure
+import TauCeti.Algebra.Group.Subgroup.Closure
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.Triple.Group
 import Mathlib.Tactic.IntervalCases
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Conway's group `N` of the triple maps of a code loop

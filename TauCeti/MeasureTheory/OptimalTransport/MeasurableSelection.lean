@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Disintegration
+import TauCeti.MeasureTheory.OptimalTransport.Disintegration
 public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
-public import TauCeti.Probability.Kernel.DiracSelection
+import TauCeti.Probability.Kernel.DiracSelection
+public import Mathlib.Probability.Kernel.Disintegration.StandardBorel
 
 /-!
 # Recovering a transport map from Dirac conditional laws

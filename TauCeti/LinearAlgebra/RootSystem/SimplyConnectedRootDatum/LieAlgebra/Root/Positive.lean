@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Subgroup
 import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simple Weyl elements and positive root subgroups

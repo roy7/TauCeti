@@ -12,6 +12,7 @@ import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.Complex.C
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.MeasureTheory.Measure.HermitianPlace.SphereFibres
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gauge at the complex place

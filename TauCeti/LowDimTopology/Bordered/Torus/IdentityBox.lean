@@ -7,8 +7,10 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.Torus.TypeA
 public import TauCeti.LowDimTopology.Bordered.Torus.TypeDD
-public import TauCeti.LowDimTopology.Bordered.TypeA.OneStrand.LTensor
+import TauCeti.LowDimTopology.Bordered.TypeA.OneStrand.LTensor
 public import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The solid-torus type `A` modules tensored with the identity type `DD` bimodule

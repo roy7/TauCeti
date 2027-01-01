@@ -7,7 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Bar.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.TensorPositivePiece
-import TauCeti.Algebra.Algebra.Hom
+public import TauCeti.Algebra.Algebra.Hom
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Bar.Half
 
 /-!

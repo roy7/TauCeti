@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Tower.Principalization
+import TauCeti.AlgebraicGeometry.Blowup.Tower.Principalization
 import TauCeti.AlgebraicGeometry.Birational.Irreducible
 import TauCeti.AlgebraicGeometry.Blowup.Modification
 import TauCeti.AlgebraicGeometry.Blowup.Point.Factorization
@@ -18,6 +18,15 @@ import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
+import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Factoring surface modifications through a centre point blowup

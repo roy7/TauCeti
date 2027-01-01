@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Kernel
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
 
 import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Nilpotent.Basic
 

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ModulusDerivative
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Real.Sqrt
 
 /-!
 # Landen's transformation of the complete integral of the second kind

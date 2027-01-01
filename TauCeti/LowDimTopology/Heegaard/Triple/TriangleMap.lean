@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.Polynomial.Coeff.Finsum
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Algebra.Polynomial.Coeff.Finsum
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.LowDimTopology.Heegaard.Triple.Grading
 import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.Polynomial.Coeff
 
 /-!
 # The combinatorial triangle maps of a Heegaard triple

@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Foam.ClosedWeb.Basic
-public import TauCeti.Combinatorics.RibbonGraph.EulerCharacteristic
-public import TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Invariants
-public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
+import TauCeti.Combinatorics.RibbonGraph.EulerCharacteristic
+import TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Invariants
+import TauCeti.GroupTheory.Perm.OrbitCount.Basic
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.GroupTheory.GroupAction.Closure
 import TauCeti.GroupTheory.Perm.SumCongr
+public import TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Basic
+public import TauCeti.Combinatorics.RibbonGraph.ToPermutationTriple
+public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Compatible planarity of closed webs

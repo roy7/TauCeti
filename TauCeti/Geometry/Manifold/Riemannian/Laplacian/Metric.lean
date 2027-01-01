@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Analysis.InnerProductSpace.Trace.Inverse
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # The Laplacian of a bundled metric

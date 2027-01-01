@@ -9,6 +9,8 @@ public import TauCeti.LowDimTopology.Heegaard.HandleSlide.NewGenerator
 public import TauCeti.LowDimTopology.Heegaard.Twisted.HandleSlide
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Transport.Cancellation
 import TauCeti.LowDimTopology.Heegaard.HandleSlide.Invariance
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.HatDifferential
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Handle slides through basepoint regions do not change the twisted homology

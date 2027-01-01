@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Distribution
+import TauCeti.Analysis.Holder.Distribution
 public import TauCeti.Analysis.Holder.Little.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LittleBesov
 import TauCeti.Analysis.Holder.Little.Distribution
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Besov and Hölder–Zygmund regularity of distributional sections, read in a chart

@@ -7,11 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.Isometry
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
-public import TauCeti.Algebra.Lie.Heisenberg.Representation
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.OfEnd
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
-public import TauCeti.RingTheory.Derivation.FirstOrder
+import TauCeti.Algebra.Lie.Heisenberg.Representation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.OfEnd
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
+import TauCeti.RingTheory.Derivation.FirstOrder
 import TauCeti.Data.Finsupp.Nat
+public import TauCeti.Algebra.Lie.Heisenberg.Affine
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # The Fock module of the Heisenberg Lie algebra

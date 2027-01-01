@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Decomposition
-public import TauCeti.Dynamics.Ergodic.Action.Mautner.Event
-public import TauCeti.Dynamics.Ergodic.Action.TimeMap
+import TauCeti.Dynamics.Ergodic.Action.Decomposition
+import TauCeti.Dynamics.Ergodic.Action.Mautner.Event
+import TauCeti.Dynamics.Ergodic.Action.TimeMap
 import TauCeti.MeasureTheory.Group.TranslationStabilizer
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Mautner phenomenon for ergodic components

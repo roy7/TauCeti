@@ -8,9 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Bott.Filtration
 public import TauCeti.Algebra.Homology.ModuleCat.SpectralInvariant
 import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
-import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Algebra.Homology.Subobject
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.TopColumn
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 
 /-!
 # The critical-value filtration of the homology of the Bott complex

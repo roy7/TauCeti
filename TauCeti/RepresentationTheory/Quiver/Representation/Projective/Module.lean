@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
-public import TauCeti.CategoryTheory.Linear.FullyFaithful
-public import TauCeti.RepresentationTheory.Quiver.Representation.AsModule
+import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Representation.AsModule
 public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.OfModule
 
 /-!
 # The vertex projective as a module over the path algebra

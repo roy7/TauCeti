@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Multiplication
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.SingleBlock
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.SingleBlock
 import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
 import TauCeti.Analysis.PositiveDefinite.FourierAtom
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.One
+import TauCeti.Analysis.Distribution.TemperedDistribution.PlaneWave
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Modulation by plane waves on the Besov spaces `B^s_{∞,q}`

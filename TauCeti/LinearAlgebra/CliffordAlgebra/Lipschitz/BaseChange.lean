@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Map
+public import Mathlib.LinearAlgebra.CliffordAlgebra.BaseChange
+public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 
 /-!
 # Extension of scalars for the Lipschitz group

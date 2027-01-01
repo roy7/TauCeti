@@ -10,6 +10,8 @@ public import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
+public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The augmentation of zeroth singular homology on elements

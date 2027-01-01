@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
-public import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
+import TauCeti.Topology.Algebra.Polynomial.Basic
 public import Mathlib.Analysis.Normed.Field.Basic
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Limits of roots along Lazard monomial curves

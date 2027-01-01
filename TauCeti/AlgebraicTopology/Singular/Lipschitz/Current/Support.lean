@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Current.Basic
-public import TauCeti.Geometry.Manifold.Current.Boundary
+import TauCeti.Geometry.Manifold.Current.Boundary
 import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Support
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Support of the current of a Lipschitz chain

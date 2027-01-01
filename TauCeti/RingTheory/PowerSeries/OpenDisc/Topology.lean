@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
 public import TauCeti.RingTheory.PowerSeries.Entire.Topology
-public import TauCeti.RingTheory.PowerSeries.GaussFamily
+import TauCeti.RingTheory.PowerSeries.GaussFamily
 
 /-!
 # The Gauss topology on series on an open disc

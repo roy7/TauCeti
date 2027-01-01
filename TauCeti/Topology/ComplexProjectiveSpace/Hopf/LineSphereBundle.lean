@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Principal
-public import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Topology.FiberBundle.Separation
 public import TauCeti.Topology.VectorBundle.Associated.Metric
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 

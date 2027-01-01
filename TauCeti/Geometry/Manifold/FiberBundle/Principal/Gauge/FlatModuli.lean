@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Evaluation
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Evaluation
 
 /-!
 # The moduli spaces of flat connections, based and unbased

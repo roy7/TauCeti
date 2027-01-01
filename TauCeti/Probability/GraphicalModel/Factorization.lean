@@ -8,6 +8,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Clique
 public import TauCeti.Probability.GraphicalModel.UndirectedMarkov
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
+import TauCeti.Probability.GraphicalModel.ChainRule
 
 /-!
 # Factorization of a law according to an undirected graph

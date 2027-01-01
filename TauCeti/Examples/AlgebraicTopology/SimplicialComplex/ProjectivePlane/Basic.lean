@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Boundary
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homology
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homology
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.ChainComplex
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The six-vertex projective plane is a combinatorial surface but not a combinatorial sphere

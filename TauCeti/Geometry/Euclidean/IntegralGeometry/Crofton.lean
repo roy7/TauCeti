@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Analysis.Convex.MeanWidth
 public import TauCeti.Probability.Distributions.Uniform.Sphere.AbsInner
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Data.Finset.Sort
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.DirectedConvergence
 import TauCeti.Topology.EMetricSpace.BoundedVariation.Diameter
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Crofton's formula for curves

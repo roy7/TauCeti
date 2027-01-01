@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Seamed
+import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Seamed
+import TauCeti.Geometry.Symplectic.Hamiltonian.LoopVariation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The first variation of the action relative to a reference loop and its critical loops

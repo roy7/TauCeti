@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.CharacterTwist
+import TauCeti.Algebra.Lie.UniversalEnveloping.CharacterTwist
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Complexification
 import TauCeti.Algebra.Lie.OfAssociative
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic

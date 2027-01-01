@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Completion
-public import TauCeti.RingTheory.DividedPowers.AdicCompletion
-public import TauCeti.RingTheory.DividedPowers.Topology
+import TauCeti.RingTheory.DividedPowers.AdicCompletion
+import TauCeti.RingTheory.DividedPowers.Topology
 import Mathlib.Topology.Algebra.OpenSubgroup
+import TauCeti.RingTheory.Ideal.Maps
+public import Mathlib.Topology.Algebra.Ring.Ideal
 
 /-!
 # Divided powers on the completed principal Fontaine envelope

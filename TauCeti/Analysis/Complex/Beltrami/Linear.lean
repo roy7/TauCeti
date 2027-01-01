@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cayley.Smooth
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
 public import TauCeti.Geometry.Symplectic.Complex.Line
 public import TauCeti.Analysis.Complex.Wirtinger.Coefficients
-public import TauCeti.LinearAlgebra.Complex.LinearPart
+import TauCeti.LinearAlgebra.Complex.LinearPart
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import Mathlib.Analysis.Complex.UnitDisc.Basic
@@ -16,6 +16,7 @@ import Mathlib.LinearAlgebra.Complex.Determinant
 import TauCeti.Analysis.Complex.Wirtinger.LinearDistortion
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
+public import TauCeti.Geometry.Symplectic.Cayley.Basic
 
 /-!
 # Scalar Beltrami coordinates and the affine normalizer

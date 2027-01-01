@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Normalizing a quadratic exponential

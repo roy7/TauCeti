@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
-public import TauCeti.LinearAlgebra.Basis.Flag
+import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
+import TauCeti.LinearAlgebra.Basis.Flag
 public import TauCeti.RingTheory.Grassmannian.RankLocus
 
 import TauCeti.Data.Fin.StrictMono
+public import TauCeti.AlgebraicGeometry.Grassmannian.Points
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+public import Mathlib.LinearAlgebra.Basis.Flag
 
 /-!
 # Determinantal rank-condition subschemes of the Grassmannian

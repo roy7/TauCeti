@@ -15,6 +15,7 @@ import TauCeti.Probability.GaltonWatson.HeightProcess
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.RandomWalk.Modulus
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # The maximal distance between the height process and the walk of a critical forest

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Chart.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FrameChange
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FrameChange
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 
 /-!
 # Charts of a Lyapunov–Schmidt reduction: the count of overlapping charts and the total count

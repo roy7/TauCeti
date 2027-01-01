@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Integral.Pi
-public import TauCeti.MeasureTheory.Integral.PiSystem
+import TauCeti.MeasureTheory.Integral.PiSystem
 
 /-!
 # Pointwise products of `L²` functions on a finite product measure

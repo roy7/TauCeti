@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
-public import TauCeti.Algebra.AlgebraicGroup.NormTorus.Complex
-public import TauCeti.Topology.Algebra.PointTopology.WeilRestriction
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
+import TauCeti.Algebra.AlgebraicGroup.NormTorus.Complex
+import TauCeti.Topology.Algebra.PointTopology.WeilRestriction
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Algebra.AlgebraicGroup.NormTorus.Basic
 
 /-!
 # The Deligne torus

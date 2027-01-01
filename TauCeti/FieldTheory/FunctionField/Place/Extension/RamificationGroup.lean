@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
 public import TauCeti.FieldTheory.FunctionField.Place.Filtration
-public import TauCeti.Algebra.Group.Subgroup.FiniteFiltration
+import TauCeti.Algebra.Group.Subgroup.FiniteFiltration
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
 import TauCeti.RingTheory.LocalRing.RamificationGroup.Graded
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The higher ramification groups of a place

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Basic
 import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.LinearMap
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.DirectSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The uncut external product of bundle-valued symbols and its homotopy to the cut-off one

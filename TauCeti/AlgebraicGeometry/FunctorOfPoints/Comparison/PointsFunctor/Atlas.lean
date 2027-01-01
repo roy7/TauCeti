@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Smooth
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Smooth
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.OpenSubfunctor
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Étale atlases characterize smoothness of fixed relative dimension

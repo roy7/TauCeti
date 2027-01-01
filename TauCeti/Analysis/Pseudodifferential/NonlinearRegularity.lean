@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
-public import TauCeti.Analysis.Sobolev.BesselPotential.SupercriticalMultiplication
+import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
+import TauCeti.Analysis.Sobolev.BesselPotential.SupercriticalMultiplication
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Holder.Iterated
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Sobolev.BesselPotential.MatrixMultiplier
 import TauCeti.Analysis.Sobolev.BesselPotential.SobolevEmbedding
 import TauCeti.Data.ENNReal.Holder
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
 
 /-!
 # Regularity of solutions of quadratic elliptic systems in dimension four

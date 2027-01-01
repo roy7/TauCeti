@@ -11,6 +11,7 @@ import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Data.Int.PascalRecurrence
 import TauCeti.RingTheory.Binomial.Convolution
 import TauCeti.RingTheory.Binomial.PascalSum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Field-level Borcherds identity

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.KoszulComplex.Basic
+import TauCeti.AlgebraicGeometry.Modules.KoszulComplex.Basic
 public import TauCeti.RingTheory.CohenMacaulay.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.AlgebraicGeometry.IdealSheaf.CohenMacaulay
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk.Dimension
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.KoszulComplex.Augmentation
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Koszul resolutions from local dimension at the zeros

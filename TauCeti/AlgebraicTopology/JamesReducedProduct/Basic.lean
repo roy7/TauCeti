@@ -10,8 +10,9 @@ public import Mathlib.Data.Fintype.Fin
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
 public import Mathlib.Topology.Connected.PathConnected
-public import TauCeti.Topology.Compactness.CompactlyGeneratedSpace
+import TauCeti.Topology.Compactness.CompactlyGeneratedSpace
 public import TauCeti.Topology.Convenient.KContinuousMul
+import TauCeti.Topology.Convenient.CompactlyGenerated
 
 /-!
 # The James reduced product

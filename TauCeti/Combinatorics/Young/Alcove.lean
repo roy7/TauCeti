@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.StandardTableau.Initial
+import TauCeti.Combinatorics.Young.StandardTableau.Initial
+public import TauCeti.Combinatorics.Young.StandardTableau.Order
+public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Admissible Young paths in a Hecke alcove

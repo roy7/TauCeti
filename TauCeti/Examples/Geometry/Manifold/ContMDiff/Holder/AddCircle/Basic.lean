@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Holder.AddCircle
+import TauCeti.Geometry.Manifold.ContMDiff.Holder.AddCircle
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import TauCeti.Analysis.Normed.Group.AddCircle
+public import TauCeti.Geometry.Manifold.ContMDiff.Holder
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
 /-!
 # The Hölder class of `|x|` on the circle

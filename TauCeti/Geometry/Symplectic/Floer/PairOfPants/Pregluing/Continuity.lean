@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Constraint
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Exhaustion
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Continuity.BandChart
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Continuity
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
 
 /-!
 # Continuity of glued pairs of pants in the gluing parameter

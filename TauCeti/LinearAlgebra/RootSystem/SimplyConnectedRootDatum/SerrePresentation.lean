@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Presentation.Serre.Automorphism
-public import TauCeti.Algebra.Lie.Presentation.Serre.Basis
+import TauCeti.Algebra.Lie.Presentation.Serre.Basis
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
-public import TauCeti.Algebra.Lie.Presentation.Serre.Injective
+import TauCeti.Algebra.Lie.Presentation.Serre.Injective
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Dimension
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Killing
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The Serre presentation of the pinned split Lie algebra of a Dynkin type

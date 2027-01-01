@@ -7,11 +7,20 @@ module
 
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Specialization
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Grassmannian.Basic
-public import TauCeti.Combinatorics.Young.Rect.Partitions
+import TauCeti.Combinatorics.Young.Rect.Partitions
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 import Mathlib.RingTheory.PowerSeries.Inverse
 import Mathlib.RingTheory.MvPolynomial.Tower
 import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Chern
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Nonequivariant circle algebras

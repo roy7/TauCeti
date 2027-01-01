@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.PrincipalPartPow
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.UnitLog
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The arithmetic coordinate on p-adic units

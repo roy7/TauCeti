@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Growth
+import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Growth
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
 import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
+import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Sphere
+public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Basic
+public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Positive definiteness of the zonal Bessel kernel

@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart.Triangular
 import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
+import TauCeti.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Homogeneous bases of images of graded idempotents

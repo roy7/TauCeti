@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TorusLabel
 import TauCeti.Geometry.Manifold.Diffeomorph.Regularity
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence.AmbientMap
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.AmbientMap
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedded pseudoholomorphic curves under pseudoholomorphic diffeomorphisms

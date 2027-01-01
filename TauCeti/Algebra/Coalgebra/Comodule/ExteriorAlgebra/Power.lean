@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.OfSubmodule
+import TauCeti.Algebra.Coalgebra.Comodule.OfSubmodule
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Multiplication
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Multiplication
 import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 
 /-!
 # Exterior powers as comodules

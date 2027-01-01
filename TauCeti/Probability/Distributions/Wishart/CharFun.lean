@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.Transforms
-public import TauCeti.Probability.Moments.ComplexMGF
+import TauCeti.Probability.Distributions.Wishart.Transforms
+import TauCeti.Probability.Moments.ComplexMGF
 
 import Mathlib.MeasureTheory.Group.Convolution
 import TauCeti.Probability.Distributions.Wishart.Congruence
+public import TauCeti.Probability.Distributions.Wishart.Basic
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+public import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The characteristic functions of the Wishart families

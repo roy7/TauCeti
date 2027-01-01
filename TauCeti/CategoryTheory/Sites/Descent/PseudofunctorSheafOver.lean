@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Descent.IsStack
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
-public import TauCeti.CategoryTheory.Sites.Over.Basic
-public import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
+public import Mathlib.CategoryTheory.Sites.PseudofunctorSheafOver
+public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mon
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Sheaves on slices form a stack

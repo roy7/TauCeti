@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Basic
-public import TauCeti.Analysis.BoundedVariation.Weighted.ReducedBoundary
+import TauCeti.Analysis.BoundedVariation.Weighted.ReducedBoundary
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Analysis.BoundedVariation.Interface
 import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Support
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # The interface decomposition of a cluster

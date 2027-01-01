@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.NumberTheory.NumberField.Ideal.Norm
 import TauCeti.NumberTheory.RamificationInertia.NumberField
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 
 /-!
 # Completions above an inert prime

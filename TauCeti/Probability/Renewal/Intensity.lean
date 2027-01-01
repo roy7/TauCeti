@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Measure.NNReal
 public import TauCeti.Probability.Renewal.ArrivalMeasure
+import TauCeti.Probability.Renewal.Exponential.Basic
 
 /-!
 # Intensity of exponential renewal arrivals

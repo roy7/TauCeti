@@ -8,9 +8,13 @@ module
 public import Mathlib.GroupTheory.IndexNormal
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct.WreathProduct
 public import TauCeti.GroupTheory.Perm.WreathProduct.ChangeTransversal
-public import TauCeti.Topology.Algebra.Group.WreathProduct.Monomial
+import TauCeti.Topology.Algebra.Group.WreathProduct.Monomial
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 import TauCeti.GroupTheory.Index.Two
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Algebra.OpenSubgroup
+public import Mathlib.Topology.Algebra.Monoid.Defs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Induced actions on powers of an affine group

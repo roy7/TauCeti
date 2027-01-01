@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Lift
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
 import TauCeti.Analysis.SpecialFunctions.SmoothLowerTruncation
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Based holonomy of a principal connection

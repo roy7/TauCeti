@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Defs.LinearOrder
-import Mathlib.Data.List.MinMax
+public import Mathlib.Data.List.MinMax
 import TauCeti.Data.List.AppendCons
 
 /-!

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.BranchTuple.BraidOrbitMonoid
 public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Fiber
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Braid orbits of the marked Hurwitz fibre

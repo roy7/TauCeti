@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Logic.Small.Set
 import Mathlib.Basic.Countable.Small
-public import TauCeti.Topology.Constructions.Pi
+import TauCeti.Topology.Constructions.Pi
+public import Mathlib.Topology.Separation.Basic
 
 /-!
 # Small support in products

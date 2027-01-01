@@ -12,6 +12,7 @@ import TauCeti.Analysis.CStarAlgebra.Khintchine.Matrix.SquareFunction
 import TauCeti.Analysis.CStarAlgebra.Matrix.LinearMap
 import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Duality
 import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 
 /-!
 # The `p = 1` noncommutative Khintchine inequality for matrices

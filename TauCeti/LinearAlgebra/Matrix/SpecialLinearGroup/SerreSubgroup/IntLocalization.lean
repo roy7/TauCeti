@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.Central
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.Central
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.LSeries.PrimesInAP
 import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import TauCeti.RingTheory.Localization.Defs
 import TauCeti.RingTheory.Localization.Int
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.Basic
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Centrality of the rank-two congruence defect over localizations of `ℤ`

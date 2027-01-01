@@ -11,6 +11,7 @@ import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.G
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.RootString
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.StructureConstants
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Short–long root collection and element commutators in type G₂

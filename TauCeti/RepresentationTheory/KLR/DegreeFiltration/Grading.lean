@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
 import TauCeti.Algebra.DirectSum.Supported
 import TauCeti.Algebra.DirectSum.DegreeTail
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Coloured word spans and the degree filtration

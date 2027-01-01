@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 import TauCeti.Data.ENNReal.Weights
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 
 /-!
 # Approximation of a finite-moment law by a finitely supported one

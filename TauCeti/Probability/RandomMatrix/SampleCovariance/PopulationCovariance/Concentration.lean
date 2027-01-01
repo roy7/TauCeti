@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Resolvent.PopulationCovariance
-public import TauCeti.Probability.Moments.HansonWright
+import TauCeti.Probability.Moments.HansonWright
 import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.Analysis.Matrix.SampleCovariance.Measurable
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.Independence.Matrix
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Probability.Moments.SubGaussian.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Column errors of a sample covariance with a population covariance

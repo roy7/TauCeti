@@ -7,10 +7,17 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Differential
 public import TauCeti.RepresentationTheory.SU2.StandardBasis
-public import TauCeti.Topology.Algebra.Quaternion.Unitary
+import TauCeti.Topology.Algebra.Quaternion.Unitary
 public import TauCeti.Topology.Algebra.UnitaryGroup
 import TauCeti.Algebra.Lie.Orthogonal.Killing
 import TauCeti.RepresentationTheory.SU2.NormalSubgroup
+public import TauCeti.Algebra.Quaternion.ComplexMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # `SU(2)` as a compact simply connected Lie group

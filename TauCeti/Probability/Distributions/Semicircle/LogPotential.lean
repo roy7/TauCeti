@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
 import TauCeti.Analysis.Calculus.Deriv.Quadratic
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
@@ -15,6 +15,12 @@ import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Real
 import TauCeti.Probability.Distributions.Semicircle.Moments
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The logarithmic potential of the semicircle law

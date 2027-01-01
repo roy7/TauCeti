@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 public import TauCeti.Geometry.Variational.PolynomialJet.Euler
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Derivation
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Derivation
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 

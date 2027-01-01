@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
-public import TauCeti.Geometry.Manifold.Morse.Lojasiewicz.Retraction
+import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
+import TauCeti.Geometry.Manifold.Morse.Lojasiewicz.Retraction
 -- Public: the product metric enters the statement of the product of stable strata.
-public import TauCeti.Geometry.Manifold.Morse.GradientFlow.StableSet
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Lojasiewicz
+import TauCeti.Geometry.Manifold.Morse.GradientFlow.StableSet
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Lojasiewicz
 -- Public: the smoothness of `‖T ∘ μ‖²` enters the statement of the retraction of a stable stratum.
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Basic
 -- Private: a `C¹` metric is continuous, which is used only inside proofs.
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Geometry.Manifold.Morse.GradientFlow
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The negative gradient flow of the norm square of a torus moment map

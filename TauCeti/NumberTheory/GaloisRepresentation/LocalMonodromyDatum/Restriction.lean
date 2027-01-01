@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.LocalMonodromyDatum
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Restriction of local monodromy data

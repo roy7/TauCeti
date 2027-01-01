@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
+import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
 public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
-public import TauCeti.Analysis.InnerProductSpace.Polar.Frobenius
-public import TauCeti.Analysis.InnerProductSpace.Polar.FunctionOfModulus
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
+import TauCeti.Analysis.InnerProductSpace.Polar.Frobenius
+import TauCeti.Analysis.InnerProductSpace.Polar.FunctionOfModulus
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
 public import TauCeti.Analysis.SpecialFunctions.NewtonSchulz
+import TauCeti.Analysis.InnerProductSpace.Polar.Norm
+public import TauCeti.Analysis.InnerProductSpace.Operator.TraceInner
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.OpNorm
 
 /-!
 # Odd polynomial iterations of Newton–Schulz type on linear maps

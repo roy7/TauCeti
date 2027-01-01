@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Markov.Chain
-public import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 
 /-!
 # The state process of a chain driven by a stationary randomized control

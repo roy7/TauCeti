@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.Measure.Differentiable
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
 import TauCeti.Geometry.Manifold.Sard.EqualDimension
 import TauCeti.MeasureTheory.Integral.FiberCardinality
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The area formula with multiplicity for a top form

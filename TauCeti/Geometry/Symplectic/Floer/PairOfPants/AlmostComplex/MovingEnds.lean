@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Capping
 import Mathlib.Geometry.Manifold.Algebra.SMul
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Basic
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
+public import TauCeti.Geometry.Symplectic.Cayley.Basic
 
 /-!
 # Almost complex structures on spheres with moving input ends

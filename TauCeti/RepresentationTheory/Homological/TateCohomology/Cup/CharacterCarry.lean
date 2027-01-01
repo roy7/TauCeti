@@ -11,6 +11,8 @@ public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Produc
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.ZeroLeft
 import TauCeti.RepresentationTheory.Rep.TensorInvariant
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cup product with the connecting class of a character, on cocycles

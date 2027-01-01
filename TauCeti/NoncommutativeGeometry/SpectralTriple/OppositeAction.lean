@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NoncommutativeGeometry.SpectralTriple.RealStructure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The opposite action of a real structure, order zero and first order

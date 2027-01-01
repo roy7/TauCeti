@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 public import TauCeti.RepresentationTheory.OfGL.UpperUnipotent
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Log
 
 /-!
 # Odd cohomology of a cyclic transvection group on the trace-zero adjoint

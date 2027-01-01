@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.UniquelyDivisible
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.ULift
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+import TauCeti.AlgebraicTopology.ClassifyingSpace.UniquelyDivisible
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.ULift
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The singular homology of `K(G, 1)` spaces

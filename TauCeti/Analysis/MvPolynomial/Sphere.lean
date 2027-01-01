@@ -18,11 +18,12 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import Mathlib.Topology.Algebra.Algebra
 public import TauCeti.Analysis.MvPolynomial.InnerProductSpace
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 public import Mathlib.RingTheory.MvPolynomial.Basic
 import TauCeti.Algebra.MvPolynomial.Eval
-import TauCeti.Topology.Sphere.Coord
+public import TauCeti.Topology.Sphere.Coord
 import Mathlib.Analysis.Normed.Module.RCLike.Real
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
 
 /-!
 # Polynomial restriction to the Euclidean unit sphere and spherical-harmonic density

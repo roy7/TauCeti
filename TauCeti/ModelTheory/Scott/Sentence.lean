@@ -8,7 +8,7 @@ module
 public import TauCeti.ModelTheory.Scott.Formula
 public import TauCeti.ModelTheory.Scott.Stabilization
 public import TauCeti.ModelTheory.BackAndForth.TupleSystem
-public import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Infinitary.Equiv
 
 /-!
 # Scott sentences at stabilizing levels

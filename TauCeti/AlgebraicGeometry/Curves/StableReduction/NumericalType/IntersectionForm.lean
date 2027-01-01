@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Basic
-public import TauCeti.LinearAlgebra.Matrix.NegSemidef
+import TauCeti.LinearAlgebra.Matrix.NegSemidef
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 

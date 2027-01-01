@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 public import TauCeti.Topology.Algebra.GroupAction.TorsionOnStabilizers
 import TauCeti.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Geometry.Lie.FundamentalVectorField
 
 /-!
 # Characters of locally free actions are torsion on the stabilizers

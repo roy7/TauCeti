@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Centered
+import TauCeti.Probability.Independence.Centered
 import TauCeti.Analysis.Normed.Operator.RangeClosure.Synthesis
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Existence of independent coefficient expansions

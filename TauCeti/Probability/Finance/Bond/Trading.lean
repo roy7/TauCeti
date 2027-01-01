@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Probability.Finance.Bond.Basic
 public import TauCeti.MeasureTheory.VectorMeasure.FiniteHorizon
-public import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 import TauCeti.MeasureTheory.VectorMeasure.Primitive
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Pathwise integration against the money-market account

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compact
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compact
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 import Mathlib.Topology.ContinuousMap.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.One
 
 /-!
 # The logarithmic unit quotient from idele classes

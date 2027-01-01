@@ -8,10 +8,15 @@ module
 public import Mathlib.Algebra.FiveLemma
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
-public import TauCeti.Algebra.Category.GradedModuleCat.Projective
-public import TauCeti.Algebra.DirectSum.Exact
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.DirectSum.Exact
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ForgetGrading.Basic
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ForgetGrading.ExtZero
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The natural comparison of graded and ungraded Ext

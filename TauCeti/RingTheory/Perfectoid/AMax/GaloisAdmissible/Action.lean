@@ -7,10 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.CoeffRing
 public import TauCeti.RepresentationTheory.PeriodRing.Admissible
-public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod
+import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod
 public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod.Action
 public import TauCeti.RingTheory.Perfectoid.AMax.Galois
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
 public import TauCeti.RingTheory.WittVector.Tensor.Map
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Flat.Stability

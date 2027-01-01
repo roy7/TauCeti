@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Dimension
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.ExtDuality
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.ExtDuality
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
 
 /-!
 # Flat dimension through injective duals

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder
+import TauCeti.Analysis.Sobolev.Cylinder
 public import TauCeti.Analysis.Sobolev.Circle.Basic
 import TauCeti.Analysis.Fourier.Uniqueness
 import TauCeti.Analysis.Sobolev.Strip.ProductSection
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+public import TauCeti.Analysis.Sobolev.Strip.Jet
 
 /-!
 # Slice pairings of sections of the cylinder with loops

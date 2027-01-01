@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SquaredDistance
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.OutwardUnitNormal
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Weingarten
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Weingarten
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.OutwardUnitNormal
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Weingarten
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Weingarten
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformal changes of the Euclidean metric on the closed unit ball

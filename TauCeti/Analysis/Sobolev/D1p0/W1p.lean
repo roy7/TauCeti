@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.D1p0.Basic
-public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Sobolev.W1p.Zero
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.Data.ENNReal.Holder
 
 /-!
 # `W^{1,p}_0(Ω)` inside `D^{1,p}_0(Ω)`

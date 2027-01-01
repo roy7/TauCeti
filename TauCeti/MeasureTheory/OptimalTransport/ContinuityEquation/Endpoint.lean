@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.TestFunction
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.TestFunction
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 public import Mathlib.MeasureTheory.Measure.FiniteMeasure
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.Basic
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # The continuity equation with boundary-time terms

@@ -8,6 +8,7 @@ module
 import TauCeti.Examples.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.Examples.Probability.Process.SkorokhodSpace.Unit.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Unit.Extrema
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: extrema and the largest jump on the unit interval

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.DistinctColours
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.DistinctColours
 import TauCeti.LinearAlgebra.LinearMap.Ker
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
+public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # The cyclotomic quotient of a mixed last-colour corner

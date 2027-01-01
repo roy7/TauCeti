@@ -7,14 +7,20 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.AnalyticLocus
-public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Cancel
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Cancel
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FiniteType.Chart
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Chart
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Discreteness
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
 import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Chart
+public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Discrete
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Discrete
+import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Analytic, noetherian, and discrete affinoid comparisons for `LocallyOfFinitePresentation`

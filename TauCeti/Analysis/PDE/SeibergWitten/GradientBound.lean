@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Taubes's gradient bounds for large-parameter Seiberg–Witten solutions

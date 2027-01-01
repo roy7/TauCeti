@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.Abelianization.Defs
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import Mathlib.GroupTheory.Transfer
-public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 public import TauCeti.GroupTheory.GroupExtension.Restriction
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.GroupTheory.Transfer.Basic

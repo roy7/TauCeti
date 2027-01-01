@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
-public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Basic
+public import Mathlib.Algebra.Module.Injective
+public import Mathlib.RingTheory.LocalRing.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
+public import Mathlib.RingTheory.Ideal.Maximal
 
 /-!
 # Linear forms on the top of a local endomorphism ring

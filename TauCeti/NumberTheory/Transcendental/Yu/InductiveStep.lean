@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Yu.Liouville
-public import TauCeti.NumberTheory.Transcendental.Yu.Refinement
+import TauCeti.NumberTheory.Transcendental.Yu.Liouville
+import TauCeti.NumberTheory.Transcendental.Yu.Refinement
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Algebra.Logarithm.Ultrametric
 import TauCeti.NumberTheory.Height.FiniteOrder
 import TauCeti.NumberTheory.Transcendental.Yu.AnalyticBound
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Yu's inductive step: the vanishing at `s / k` and the next stage

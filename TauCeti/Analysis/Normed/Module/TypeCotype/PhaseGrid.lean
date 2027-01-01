@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.PiLp.PhaseGrid
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Sum
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
-public import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.Analysis.Normed.Lp.PiLp.PhaseGrid
+import TauCeti.Analysis.Normed.Module.TypeCotype.Sum
+import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
+import TauCeti.Probability.RandomSums.CoefficientLaw
 import Mathlib.Data.Nat.Log
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Phase-grid lower bounds for type of finite supremum spaces

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Inserter.Basic
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Range
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Range
 import TauCeti.LinearAlgebra.Span.Range
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # F-crystals over a prism

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.RingTheory.Semisimple.PositiveInvolution.Real
+import TauCeti.RingTheory.Semisimple.PositiveInvolution.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Positive involutions after extension to `ℝ`: examples

@@ -6,9 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.RepresentableQuotient
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CentralIsogeny
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CentralIsogeny
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Isomorphism
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Coinvariants
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The represented center quotient of the special linear group

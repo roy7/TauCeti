@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Exponential
-public import TauCeti.Combinatorics.Enumerative.Stirling.Bell
+import TauCeti.Combinatorics.Enumerative.Stirling.Bell
 import TauCeti.Analysis.SpecialFunctions.Exp.FallingFactorial
+public import Mathlib.Combinatorics.Enumerative.Bell
+public import Mathlib.Combinatorics.Enumerative.Stirling
 
 /-!
 # Dobiński's formula

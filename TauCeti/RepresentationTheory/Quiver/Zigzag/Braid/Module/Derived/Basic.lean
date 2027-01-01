@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Action
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.QuasiIso
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Module.QuasiIso
 
 /-!
 # The derived vertex autoequivalences

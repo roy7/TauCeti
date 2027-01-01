@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.Subalgebra
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Ray
-public import TauCeti.Algebra.DirectSum.Component
-public import TauCeti.Algebra.DirectSum.Supported
+import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Supported
 import Mathlib.LinearAlgebra.DFinsupp
 import TauCeti.Algebra.Lie.Basic
 

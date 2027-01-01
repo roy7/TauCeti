@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.OpenMapping
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.OpenMapping
 
 import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.Analysis.Normed.Operator.RingOpNorm
+public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Topology.Baire.CompleteMetrizable
 
 /-!
 # Bounds on maps from finite Banach modules

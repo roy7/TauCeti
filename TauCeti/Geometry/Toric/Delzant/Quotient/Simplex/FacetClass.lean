@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.HopfLine
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.HopfLine
 public import TauCeti.Geometry.Toric.Delzant.Quotient.FacetLine
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Simplex.Symplectic
+import TauCeti.Geometry.Toric.Delzant.Quotient.Simplex.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The facet classes of the simplex

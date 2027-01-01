@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.Vortex.Dilation.Coupled.GaugeFixedOperator
 import TauCeti.Analysis.Sobolev.BesselPotential.LineDeriv
+import TauCeti.Analysis.PDE.Vortex.Dilation.Coupled.GaugeAdjoint
+public import TauCeti.Analysis.PDE.Vortex.Dilation.GaugeAdjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The formal adjoint of the coupled gauge-fixed vortex operator on the Sobolev scale

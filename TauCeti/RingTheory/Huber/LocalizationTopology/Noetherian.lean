@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Completion.Noetherian
+import TauCeti.RingTheory.Huber.Completion.Noetherian
 public import TauCeti.RingTheory.Huber.LocalizationTopology.CompleteSeparated.Basic
 
 import Mathlib.RingTheory.Adjoin.FG
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import TauCeti.RingTheory.Huber.LocalizationTopology.WeightedEvaluation
 import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
+public import TauCeti.RingTheory.Huber.NoetherianType.HuberStandard
 
 /-!
 # Rational localisations of a Huber ring with a noetherian ring of definition

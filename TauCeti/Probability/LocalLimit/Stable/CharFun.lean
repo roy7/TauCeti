@@ -17,6 +17,7 @@ import TauCeti.Probability.Independence.CharacteristicFunction
 import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Norming
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.MetricSpace.Annulus
+import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
 
 /-!
 # The characteristic function at the scale of the norming constants in a stable domain

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.DiscreteSeries.GL2.GKModule
-public import TauCeti.RepresentationTheory.GL2.CompactWeight.Admissible
+import TauCeti.RepresentationTheory.GL2.CompactWeight.Admissible
 
 /-!
 # Admissibility of the discrete series of `GL₂(ℝ)`

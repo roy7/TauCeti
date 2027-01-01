@@ -8,6 +8,9 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Defs
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sections of a complex bundle over a compact manifold form a finite projective module

@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
+import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # The first positive eigenvalue of a nonnegative operator with compact resolvent

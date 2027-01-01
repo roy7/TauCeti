@@ -5,9 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.Ramp.Length
+import TauCeti.Geometry.Manifold.Riemannian.Curve.Ramp.Length
 import Mathlib.Topology.Instances.Real.Lemmas
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.Ramp.Graph
 
 /-!
 # Positive slope of degree-one ramp graphs

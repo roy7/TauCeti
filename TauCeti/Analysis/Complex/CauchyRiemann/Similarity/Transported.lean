@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Complex.Wirtinger.Similarity.Transported
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Complex.Conformal
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A Sobolev family of frames transports the complex structure

@@ -6,7 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
-public import TauCeti.Probability.MarkovChain.Mixing
+import TauCeti.Probability.MarkovChain.Mixing
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Exact mixing times for two-state chains

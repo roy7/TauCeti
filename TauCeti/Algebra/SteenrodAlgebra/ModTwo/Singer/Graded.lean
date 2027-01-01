@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 public import TauCeti.Algebra.DirectSum.RestrictScalars
 public import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Grading
 public import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
 
 /-!
 # The Singer construction on graded modules at the prime 2

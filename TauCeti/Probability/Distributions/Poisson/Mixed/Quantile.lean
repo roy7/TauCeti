@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Mixed.Support
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.Poisson.Mixed.Support
+import TauCeti.Probability.Quantile.Discrete
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.Poisson.Mixed.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of mixed Poisson laws

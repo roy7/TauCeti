@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Center.Basic
+import TauCeti.RepresentationTheory.Smooth.Center.Basic
 public import TauCeti.RepresentationTheory.Smooth.CompletedGroupAlgebra
-import TauCeti.RepresentationTheory.Smooth.Center.Level
+public import TauCeti.RepresentationTheory.Smooth.Center.Level
+import TauCeti.RepresentationTheory.Intertwining.Center
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The smooth centre of an abelian group

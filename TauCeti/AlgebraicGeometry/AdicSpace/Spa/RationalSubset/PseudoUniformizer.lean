@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Normalising rational subsets with a pseudouniformiser

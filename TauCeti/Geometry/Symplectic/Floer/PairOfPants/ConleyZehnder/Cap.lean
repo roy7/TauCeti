@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere.FrameIndex
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere.FrameIndex
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.PropagatorIndex
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.AsymptoticLoop
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a pair of pants in a symplectic manifold in terms of capped ends

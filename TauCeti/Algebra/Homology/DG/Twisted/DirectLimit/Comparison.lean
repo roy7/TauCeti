@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Hom
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Convergence
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 
 /-!
 # The comparison theorem for morphisms of continuation systems

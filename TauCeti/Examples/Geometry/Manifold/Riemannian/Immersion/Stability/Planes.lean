@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.HalfSpace
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Hyperplane
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.HalfSpace
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Hyperplane
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.TotallyGeodesic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Planes and half-planes in `ℝ³`

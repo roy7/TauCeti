@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.NumberTheory.LSeries.Linearity
-public import TauCeti.NumberTheory.LSeries.EulerProduct
-public import TauCeti.NumberTheory.ModularForms.LFunction.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import TauCeti.NumberTheory.LSeries.EulerProduct
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+public import Mathlib.NumberTheory.ModularForms.LFunction
+public import TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
+public import Mathlib.NumberTheory.LSeries.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+public import Mathlib.NumberTheory.PrimeCounting
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Euler products of full Hecke eigenforms and newforms

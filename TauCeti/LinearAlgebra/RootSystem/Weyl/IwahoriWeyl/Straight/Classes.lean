@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.BasicClass
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Levi
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Straight.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.BasicClass
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Levi
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Straight.Basic
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Face
 import TauCeti.LinearAlgebra.RootSystem.Weyl.MinimalCosetRep
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.FixedWeylGroup
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+public import TauCeti.GroupTheory.TwistedConjClasses.Straight
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Levi.Pairing
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.AlcoveShift
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.NewtonPoint
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.NewtonPoint
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Straight classes are determined by the Newton point and the Kottwitz class

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.RingTheory.Huber.Completion.Basic
 public import TauCeti.RingTheory.Huber.FiniteEtaleTorsorTower.Colimit
 public import TauCeti.RingTheory.Huber.TateGauge.Spectral.Uniformization
-public import TauCeti.Topology.Algebra.UniformMulAction
+import TauCeti.Topology.Algebra.UniformMulAction
 
 import TauCeti.Topology.Algebra.GroupAction.InvariantBasis
+import TauCeti.RingTheory.Huber.Completion.Uniform
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The completed Huber pair of a finite étale torsor tower

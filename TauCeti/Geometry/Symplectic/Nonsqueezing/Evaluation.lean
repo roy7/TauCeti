@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Nonsqueezing.MarkedModuli
-public import TauCeti.Geometry.Symplectic.Nonsqueezing.StandardBall
-public import TauCeti.Geometry.Symplectic.Nonsqueezing.StandardStructure
+import TauCeti.Geometry.Symplectic.Nonsqueezing.StandardBall
+import TauCeti.Geometry.Symplectic.Nonsqueezing.StandardStructure
 import TauCeti.Topology.PartialHomeomorph.Contractible
+import TauCeti.Geometry.Symplectic.Nonsqueezing.ProductCurve
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+import Mathlib.Analysis.Normed.Module.Connected
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A squeezing embedding misses the evaluation map of the class-`A` spheres

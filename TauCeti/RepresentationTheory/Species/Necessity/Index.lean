@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Species.Reconstruction
-public import TauCeti.RepresentationTheory.Species.Necessity.Reflection
+import TauCeti.RepresentationTheory.Species.Necessity.Reflection
+public import TauCeti.RepresentationTheory.Species.Necessity.Order
+public import TauCeti.RepresentationTheory.Species.Necessity.Vectors
 
 /-!
 # The position of an indecomposable under successive reflections

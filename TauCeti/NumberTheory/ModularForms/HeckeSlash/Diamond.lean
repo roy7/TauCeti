@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.DiamondCosets
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
-public import TauCeti.NumberTheory.ModularForms.DiamondOperators
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
+import TauCeti.NumberTheory.ModularForms.DiamondOperators
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.CuspRing
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Ring
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Trace
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Trace
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+public import Mathlib.NumberTheory.ModularForms.NormTrace
 
 /-!
 # The diamond operators are the Hecke operators of the `Γ₀(N)`-cosets

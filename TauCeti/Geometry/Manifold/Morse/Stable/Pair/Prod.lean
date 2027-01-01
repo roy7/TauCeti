@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Prod
 public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
 import TauCeti.Geometry.Manifold.TangentCone.Prod
+public import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Morse–Smale condition for a product of pairs

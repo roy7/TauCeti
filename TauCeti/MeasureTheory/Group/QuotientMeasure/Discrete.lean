@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Quotient
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Quotient.Measure
-public import TauCeti.MeasureTheory.Group.QuotientMeasure.Proper
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Quotient.Measure
+import TauCeti.MeasureTheory.Group.QuotientMeasure.Proper
 public import TauCeti.Topology.Algebra.Group.Quotient.RightRel
-public import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
+import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 import TauCeti.MeasureTheory.Group.Lattice
@@ -18,6 +18,17 @@ import TauCeti.MeasureTheory.Group.QuotientMeasure.Subgroup
 import TauCeti.MeasureTheory.Group.Subgroup
 import TauCeti.MeasureTheory.Integral.Bochner.SumMeasure
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+public import TauCeti.MeasureTheory.Group.QuotientMeasure.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.OrbitQuotient
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quotient measures by discrete subgroups, and inversion

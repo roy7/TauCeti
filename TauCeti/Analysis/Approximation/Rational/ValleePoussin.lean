@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Approximation.Rational.Basic
 public import TauCeti.FieldTheory.RatFunc.Defect
 import TauCeti.Analysis.Approximation.ValleePoussin
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Nat.Totient
 
 /-!
 # de la Vallée Poussin's lower bound for rational approximation

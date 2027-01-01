@@ -7,11 +7,15 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.Cusps
 public import Mathlib.NumberTheory.ModularForms.ProperlyDiscontinuous
-public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Integral
+import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Integral
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Metrizable.Urysohn
 
 /-!
 # The `GL₂` component groups are arithmetic

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Division
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Preparation
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Division
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Preparation
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+public import TauCeti.RingTheory.PowerSeries.MulDistinguished
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weierstrass theory in a specified variable

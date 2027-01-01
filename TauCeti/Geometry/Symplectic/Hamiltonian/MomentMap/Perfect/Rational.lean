@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
 import TauCeti.Algebra.Order.BigOperators.Sum.Range.Shift
 import TauCeti.Geometry.Lie.Subgroup.Torus
 import TauCeti.Geometry.Manifold.GroupAction.FixedPointsBettiNumber
 import TauCeti.Geometry.Manifold.Morse.Bott.CriticalSet
+public import TauCeti.Geometry.Manifold.Morse.Bott.Count
+import TauCeti.Geometry.Manifold.Morse.Bott.Inequalities
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment map components are perfect over the rational numbers

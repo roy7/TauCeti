@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Classification
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.OneDimensional
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Classification
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.OneDimensional
 
 import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Irreducible
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.IrreducibleDimension
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Character
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Basic
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The irreducible continuous representations of `W_ℝ`

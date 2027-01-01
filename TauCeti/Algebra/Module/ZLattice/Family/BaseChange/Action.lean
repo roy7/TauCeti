@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.Action
+import TauCeti.Algebra.Module.ZLattice.Family.Action
 public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.AffineAction
-public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.ContMDiff
-public import TauCeti.Geometry.Manifold.Quotient.Descent
+import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.ContMDiff
+import TauCeti.Geometry.Manifold.Quotient.Descent
+public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Smooth equivariant base change of actions on families of tori

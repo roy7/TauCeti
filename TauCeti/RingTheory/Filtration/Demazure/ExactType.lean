@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.TensorProduct.Subquotient
 import TauCeti.RingTheory.Filtration.BaseChange
 import TauCeti.RingTheory.Filtration.Demazure.BaseChange
 import TauCeti.RingTheory.Flat.Reduced.Basic
+import TauCeti.RingTheory.Spectrum.Prime.FiberDimension
 
 /-!
 # The exact type can be checked after base change

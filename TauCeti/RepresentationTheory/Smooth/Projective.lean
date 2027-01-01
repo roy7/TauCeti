@@ -7,13 +7,17 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 public import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
-public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
-public import TauCeti.RepresentationTheory.Smooth.Invariants.Representable
+import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
+import TauCeti.RepresentationTheory.Smooth.Invariants.Representable
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import TauCeti.RepresentationTheory.Smooth.Averaging
 import TauCeti.RepresentationTheory.Smooth.CompactInduction.Trivial
 import TauCeti.RepresentationTheory.Smooth.Invariants.Exact
+public import TauCeti.RepresentationTheory.Smooth.Invariants
+public import TauCeti.RepresentationTheory.Smooth.CompactInduction
+public import TauCeti.RepresentationTheory.Smooth.Res
+import TauCeti.RepresentationTheory.Smooth.Abelian
 
 /-!
 # Projective and injective smooth representations

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.NearIsometry.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # From residual Gram blocks to near isometry

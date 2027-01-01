@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Elementary
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Stabilizer
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # Transitivity of the elementary orthogonal group on vectors of equal norm

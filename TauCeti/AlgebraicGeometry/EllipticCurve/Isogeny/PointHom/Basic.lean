@@ -7,10 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.ToClass
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PushClass
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.PointIdeal
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.PointIdeal
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Basic
 -- Proof-only: the pole of `x₂` at the place at infinity of the target.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
 
 /-!
 # A class-group map on points associated to an isogeny

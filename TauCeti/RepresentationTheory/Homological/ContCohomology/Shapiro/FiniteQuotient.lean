@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.FiniteIndex
 public import TauCeti.RepresentationTheory.Continuous.TopRep.Discrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
 import TauCeti.RepresentationTheory.Coinduced.Precomp
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Shapiro's lemma for inflated induced representations

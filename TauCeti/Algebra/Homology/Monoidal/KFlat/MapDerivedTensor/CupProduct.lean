@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.CupProduct
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Shift
+import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Shift
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.ShiftedHom
 
 /-!

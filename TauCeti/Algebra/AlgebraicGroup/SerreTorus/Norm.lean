@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SerreTorus.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 
-import TauCeti.Algebra.MonoidAlgebra.ComapDomain
+public import TauCeti.Algebra.MonoidAlgebra.ComapDomain
 
 /-!
 # The norm maps between Serre tori

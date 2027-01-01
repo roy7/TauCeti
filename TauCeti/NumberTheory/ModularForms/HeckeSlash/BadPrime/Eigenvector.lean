@@ -7,8 +7,11 @@ module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Basic
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Eigenvectors of Hecke operators at bad primes

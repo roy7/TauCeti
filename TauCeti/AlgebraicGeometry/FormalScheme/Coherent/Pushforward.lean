@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.GrothendieckGroup
 public import TauCeti.AlgebraicGeometry.FormalScheme.Morphisms.ClosedImmersion
 import TauCeti.CategoryTheory.Adjunction.Restrict
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Direct images of coherent modules along closed immersions

@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Supersingular
 -- Proof-only: multiplicativity of the coefficient of `X ^ (q - 1)` in `g ^ ((q - 1) / 2)`.
 import TauCeti.Algebra.Polynomial.PowChar
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Supersingularity from the coefficients of `Ψ₂Sq ^ ((p - 1) / 2)`

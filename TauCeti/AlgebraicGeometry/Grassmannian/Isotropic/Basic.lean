@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
 public import TauCeti.RingTheory.Grassmannian.Isotropic
 import TauCeti.RingTheory.Grassmannian.Chart.Isotropic.Basic
+import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.SymplecticGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The isotropic Grassmannian

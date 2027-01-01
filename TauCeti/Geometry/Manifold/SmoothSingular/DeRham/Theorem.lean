@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import TauCeti.Geometry.Manifold.DeRham.DegreeZero
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
 import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.AlgebraicTopology.Cohomology.Additivity.Basic
 import TauCeti.AlgebraicTopology.Cohomology.Point
@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.ContMDiff.Contraction
 import TauCeti.Geometry.Manifold.DeRham.DisjointUnion
 import TauCeti.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.Topology
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The de Rham theorem: the base cases and disjoint unions

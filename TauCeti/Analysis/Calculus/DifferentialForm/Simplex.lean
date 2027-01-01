@@ -13,6 +13,8 @@ import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.LinearAlgebra.Alternating.Translate
 import TauCeti.MeasureTheory.Integral.FullSimplex
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stokes' theorem on the standard simplex

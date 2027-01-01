@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.Analysis.Sobolev.BesselPotential.ImaginaryOrder
+import TauCeti.Analysis.Sobolev.BesselPotential.ImaginaryOrder
 import TauCeti.Analysis.Fourier.Multiplier.TemperedDistribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Cpow
+public import Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 
 /-!
 # Bessel potentials from bounded imaginary powers

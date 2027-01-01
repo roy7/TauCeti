@@ -7,10 +7,12 @@ module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.Liouville
 public import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
 import TauCeti.NumberTheory.DirichletCharacter.ArithmeticFunction
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
 
 /-!
 # Small split primes in imaginary quadratic fields

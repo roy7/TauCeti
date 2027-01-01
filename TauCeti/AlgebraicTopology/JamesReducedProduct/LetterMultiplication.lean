@@ -5,8 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.JamesReducedProduct.Homology.Basic
+import TauCeti.AlgebraicTopology.JamesReducedProduct.Homology.Basic
 import TauCeti.AlgebraicTopology.JamesReducedProduct.Colimit
+public import TauCeti.AlgebraicTopology.JamesReducedProduct.Filtration
+import TauCeti.AlgebraicTopology.Singular.RelativeHomeomorphism
+public import TauCeti.Topology.Homotopy.Extension.NeighborhoodDeformation
+import TauCeti.AlgebraicTopology.Singular.HomologyPretheory
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.AlgebraicTopology.Singular.Contractible
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import TauCeti.Topology.Convenient.GeneratedBy
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The homology of the James reduced product and multiplication by a letter

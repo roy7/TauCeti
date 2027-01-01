@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing.Gluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.GluedSolution
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.GluedSolution
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 
 /-!
 # The glued pairs of pants with a continuation neck are transversal and locally unique

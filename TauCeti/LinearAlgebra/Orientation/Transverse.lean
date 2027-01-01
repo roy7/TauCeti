@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Basis.Fin
-public import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.Basis.Fin
+import TauCeti.LinearAlgebra.Orientation.Basis
 public import TauCeti.LinearAlgebra.Orientation.ShortExact
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.LinearAlgebra.Basis.Exact
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The orientation of a hyperplane transverse to a vector

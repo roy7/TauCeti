@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.BigOperators.Finprod
 public import TauCeti.Geometry.Toric.Algebraic.Boundary
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.AlgHom
 import TauCeti.Algebra.Group.Submonoid.Membership
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.Localization.Away.Basic
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Completions of regular toric charts along the boundary

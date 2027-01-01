@@ -14,6 +14,7 @@ import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Geometry.Manifold.Riemannian.Basic
 import Mathlib.Topology.Compactness.Paracompact
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Smooth good covers of smooth manifolds

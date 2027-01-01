@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
-public import TauCeti.FieldTheory.RatFunc.PowerTower
-public import TauCeti.NumberTheory.Zsqrtd.GaloisCovering
-public import TauCeti.NumberTheory.Zsqrtd.GaussianInt
+import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.NumberTheory.Zsqrtd.GaloisCovering
+import TauCeti.NumberTheory.Zsqrtd.GaussianInt
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
+import TauCeti.NumberTheory.Zsqrtd.Basic
+public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Examples of purity of the branch locus

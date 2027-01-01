@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.Algebra.Module.ZLattice.LiftBaseChange
+import TauCeti.Algebra.Module.ZLattice.LiftBaseChange
 import Mathlib.Data.Finset.Finsupp
 import Mathlib.Data.Set.Finite.Lemmas
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Lift
+public import Mathlib.GroupTheory.Finiteness
 
 /-!
 # Finitely many curve classes below an area bound

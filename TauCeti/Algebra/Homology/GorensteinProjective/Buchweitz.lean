@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.IwanagaGorenstein
+import TauCeti.Algebra.Homology.GorensteinProjective.IwanagaGorenstein
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Singularity
+public import TauCeti.RingTheory.IwanagaGorenstein
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Buchweitz's theorem: the stable category of Gorenstein-projective modules is `D_sg`

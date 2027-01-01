@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
-public import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
-public import TauCeti.CategoryTheory.Adjunction.Additive
-public import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
+import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.FullSubcategory
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # The Krull-Schmidt theorem for quiver representations

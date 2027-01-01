@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Order.BigOperators.Majorization
-public import TauCeti.Combinatorics.Young.BetaNumbers.Dominance
+import TauCeti.Combinatorics.Young.BetaNumbers.Dominance
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
 import TauCeti.Combinatorics.Young.Kostka
 import TauCeti.Data.Fin.StrictAnti
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+public import TauCeti.Combinatorics.Young.BetaNumbers
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Alternant quotients of rearranged partitions

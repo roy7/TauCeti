@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 public import TauCeti.Topology.VectorBundle.Pullback
-public import TauCeti.Topology.VectorBundle.Subbundle.Map
+import TauCeti.Topology.VectorBundle.Subbundle.Map
 import Mathlib.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Order.CompleteLattice.Basic
+public import TauCeti.Topology.VectorBundle.Subbundle
 
 /-!
 # Orthogonal splittings of vector bundles into line subbundles

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Algebra.QuadraticAlgebra.LocalMaximality
+import TauCeti.Algebra.QuadraticAlgebra.LocalMaximality
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Algebra
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.Field.ZMod
@@ -16,6 +16,7 @@ import TauCeti.Data.Int.DivMod
 import TauCeti.Data.ZMod.Count
 import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.Data.ZMod.LocalRing
+public import TauCeti.RingTheory.IntegralOrder.LocalMaximality
 
 /-!
 # Maximality of the ring of a binary quadratic form at a prime

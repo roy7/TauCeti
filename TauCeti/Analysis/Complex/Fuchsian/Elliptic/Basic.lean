@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RootsOfUnity.Descent
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
+import TauCeti.Analysis.Complex.RootsOfUnity.Descent
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
+public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscCoordinate
+public import TauCeti.Topology.MetricSpace.Orbit.StabilizerBall.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 
 /-!
 # Local charts at elliptic orbits

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 import TauCeti.LinearAlgebra.Complex.RealForm
-import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Real and imaginary parts of complex-valued continuous alternating maps

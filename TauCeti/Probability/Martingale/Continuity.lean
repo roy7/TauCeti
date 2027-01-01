@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.UniformIntegrable
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.UniformIntegrable
 import Mathlib.Topology.Sequences
 
 /-!

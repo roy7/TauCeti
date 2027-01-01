@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Icc
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
 public import TauCeti.Geometry.Polygon.Inscribed
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Inscribed polygons of a smooth knot

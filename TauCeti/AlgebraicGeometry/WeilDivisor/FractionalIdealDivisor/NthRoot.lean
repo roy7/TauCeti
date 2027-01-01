@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.ClassGroup.ExtendedHom
 public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic
-public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.ClassGroup.Basic
 import Mathlib.Algebra.GroupWithZero.Torsion
 import TauCeti.NumberTheory.ClassGroup.Equiv
 import TauCeti.RingTheory.FractionalIdeal.Operations

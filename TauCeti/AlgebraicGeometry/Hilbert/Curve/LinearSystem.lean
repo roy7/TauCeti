@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.Relative
 public import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.Field
 public import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.SectionBundle
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Hilbert.Curve.Basic
 
 /-!
 # Complete linear systems in the Hilbert scheme of a curve

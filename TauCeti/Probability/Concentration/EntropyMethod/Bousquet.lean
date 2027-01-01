@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Order.MinCoord
-public import TauCeti.Probability.Concentration.EntropyMethod.ModifiedLogSobolev
-public import TauCeti.Probability.Moments.Poisson.Chernoff
+import TauCeti.Probability.Concentration.EntropyMethod.ModifiedLogSobolev
+import TauCeti.Probability.Moments.Poisson.Chernoff
 import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
@@ -20,6 +20,9 @@ import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.Convex
 import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Topology.Order.MinCoord
+public import TauCeti.Analysis.SpecialFunctions.Log.Bennett
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Bousquet's inequality

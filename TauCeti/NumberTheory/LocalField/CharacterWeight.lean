@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.DeepUnits.Coordinates
+import TauCeti.NumberTheory.LocalField.DeepUnits.Coordinates
 public import TauCeti.NumberTheory.Padics.NormUnitPartCharacter
 public import TauCeti.RingTheory.AlgebraicCharacter
 import Mathlib.FieldTheory.Fixed
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.NumberTheory.Padics.Module
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.NumberTheory.LocalField.Logarithm
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import TauCeti.NumberTheory.Padics.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weights of continuous characters of a `p`-adic field

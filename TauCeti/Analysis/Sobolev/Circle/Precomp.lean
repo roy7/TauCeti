@@ -13,6 +13,7 @@ public import TauCeti.Topology.Instances.AddCircle.Coe
 
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Fourier.Monomial
+import TauCeti.Topology.Instances.AddCircle.Lift
 
 /-!
 # Precomposition with circle diffeomorphisms on `H⁰`

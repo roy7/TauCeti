@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.Theta
-public import TauCeti.RingTheory.Perfectoid.BDeRham.CompletionEquiv
+import TauCeti.RingTheory.Perfectoid.AMax.Theta
+import TauCeti.RingTheory.Perfectoid.BDeRham.CompletionEquiv
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Map
 
 import TauCeti.Algebra.Divisibility.Hom
@@ -14,6 +14,9 @@ import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.RingHom
 import TauCeti.RingTheory.Perfectoid.AMax.Reduction
+public import TauCeti.RingTheory.Perfectoid.AMax
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The map from `B⁺_max` to `B_dR⁺`

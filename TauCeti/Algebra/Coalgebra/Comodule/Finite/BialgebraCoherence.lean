@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.OfMulCoalgHom
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+public import Mathlib.RingTheory.HopfAlgebra.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bialgebra laws detected by finite comodules

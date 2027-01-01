@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.Algebra.MvPolynomial.Eval
 import TauCeti.Probability.Distributions.Beta.Symmetric
 import TauCeti.Analysis.MvPolynomial.Sqrt
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Polynomial moments of centered Beta coordinates and their residuals

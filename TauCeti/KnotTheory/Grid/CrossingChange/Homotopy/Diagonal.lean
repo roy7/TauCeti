@@ -9,6 +9,9 @@ public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Annulus
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Annulus
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Pentagon.Pair
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The diagonal of the crossing change homotopy equation

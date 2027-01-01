@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.ConjAct.HomStabilizer
+import TauCeti.GroupTheory.GroupAction.ConjAct.HomStabilizer
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
 import Mathlib.GroupTheory.GroupAction.Basic
 import TauCeti.GroupTheory.GroupAction.Effective
+public import TauCeti.GroupTheory.GroupAction.ConjAct
 
 /-!
 # Homomorphisms whose centralizer is the centre

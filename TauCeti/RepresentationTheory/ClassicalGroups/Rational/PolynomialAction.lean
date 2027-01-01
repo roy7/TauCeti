@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
-public import TauCeti.RingTheory.MvPolynomial.LinearSubst
+import TauCeti.RingTheory.MvPolynomial.LinearSubst
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Action
 import TauCeti.RingTheory.MvPolynomial.Finrank
 -- Non-public: the `Fintype` instance `Finsupp.fintypeDegreeEq` is used only inside a proof.

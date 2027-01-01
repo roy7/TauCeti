@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BumpFunction.SquarePartition
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Energy
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Localization
+import TauCeti.Analysis.Calculus.BumpFunction.SquarePartition
+import TauCeti.Analysis.Calculus.WittenLaplacian.Energy
+import TauCeti.Analysis.Calculus.WittenLaplacian.Localization
+public import TauCeti.Analysis.Calculus.WittenLaplacian.Quadratic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The gap of the Witten Laplacian away from the ground states

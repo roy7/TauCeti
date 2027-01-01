@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.DeltaRing.Log.Basic
 public import TauCeti.RingTheory.Prismatic.Hom
-public import TauCeti.RingTheory.Prismatic.Rigidity
+import TauCeti.RingTheory.Prismatic.Rigidity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Prelog prisms

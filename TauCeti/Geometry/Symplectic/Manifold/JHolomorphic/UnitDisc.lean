@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.UnitDisc.Manifold
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic discs as maps of the Riemann surface `𝔻`

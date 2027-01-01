@@ -11,6 +11,7 @@ public import Mathlib.Basic.ENNReal.Real
 public import Mathlib.Basic.PEquiv
 import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.Order.Interval.Set.OrdConnected
+public import Mathlib.CategoryTheory.EffectiveEpi.Basic
 
 /-!
 # Interleavings of persistence modules and the interleaving distance

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.ProperlyDiscontinuous
 public import Mathlib.Topology.Algebra.Group.DiscontinuousSubgroup
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # `SL(2, ℤ)` acts properly discontinuously on the upper half-plane

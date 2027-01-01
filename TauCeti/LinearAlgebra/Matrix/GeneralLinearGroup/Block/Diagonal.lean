@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.Block
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.Prod
 import TauCeti.LinearAlgebra.Pi.Sum
 

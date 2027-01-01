@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ButcherTree.Finite
+import TauCeti.Combinatorics.ButcherTree.Finite
 public import Mathlib.MeasureTheory.MeasurableSpace.Defs
+public import TauCeti.Combinatorics.ButcherTree.Basic
 
 /-!
 # The discrete measurable structure on rooted trees

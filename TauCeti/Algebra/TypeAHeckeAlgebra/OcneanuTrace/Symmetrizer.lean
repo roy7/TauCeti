@@ -14,6 +14,7 @@ import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Algebra.Ring.Units
 import TauCeti.Analysis.StarAlgebra.GNS.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.CosetBasis
 
 /-!
 # Markov traces of the q-symmetrizers and the necessity of Wenzl's positivity condition

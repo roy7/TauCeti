@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Field-isomorphism functoriality in Green's Hall algebra

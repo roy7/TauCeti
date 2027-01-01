@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.InnerProductSpace.Dual
-public import TauCeti.MeasureTheory.OptimalTransport.Disintegration
+import TauCeti.MeasureTheory.OptimalTransport.Disintegration
 public import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
 import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.InnerProductSpace.Dual
+public import Mathlib.Probability.Kernel.Disintegration.StandardBorel
 
 /-!
 # The twist condition and uniqueness of contact partners

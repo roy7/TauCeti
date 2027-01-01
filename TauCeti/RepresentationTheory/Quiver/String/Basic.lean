@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
 public import TauCeti.Combinatorics.Quiver.Path.Factor
 import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # Finite strings of a bound quiver

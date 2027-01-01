@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
-public import TauCeti.Algebra.Module.Primitive.TensorProduct
+import TauCeti.Algebra.Module.Primitive.TensorProduct
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Subgroup
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Primitive
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Primitive
+public import TauCeti.Algebra.Module.Primitive.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Primitive images of root operators on a Chevalley datum

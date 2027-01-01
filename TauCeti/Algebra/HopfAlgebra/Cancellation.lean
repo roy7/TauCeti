@@ -6,6 +6,11 @@ Authors: pi
 module
 
 public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Algebraic cancellation in Hopf algebras

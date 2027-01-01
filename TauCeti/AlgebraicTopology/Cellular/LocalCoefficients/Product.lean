@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.Boundary
-public import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
+import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Cochains
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Additivity.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Additivity.Relative
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Contractible
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
 
 /-!
 # The cellular cochain group with values in a local system is a product, one factor per cell

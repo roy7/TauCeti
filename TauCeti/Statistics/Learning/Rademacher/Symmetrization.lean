@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Statistics.Learning.Rademacher.Bounded
-public import TauCeti.Statistics.Samples.EmpiricalMean
+import TauCeti.Statistics.Learning.Rademacher.Bounded
+import TauCeti.Statistics.Samples.EmpiricalMean
 import Mathlib.Algebra.Order.BigOperators.Expect
 import TauCeti.Data.Real.Supremum
 import TauCeti.MeasureTheory.Constructions.Pi.SwapCoords
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Probability.McDiarmid.Basic
+public import TauCeti.Statistics.Learning.Rademacher.Basic
 
 /-!
 # The Rademacher bound for countable classes

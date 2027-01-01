@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Convex
+import TauCeti.Analysis.Normed.Module.Convex
 public import TauCeti.Topology.FilledHull
-public import TauCeti.Analysis.Normed.Module.Ball.Exterior
+import TauCeti.Analysis.Normed.Module.Ball.Exterior
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Analysis.Normed.Operator.NNNorm
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Topology.Bornology.Basic
 import TauCeti.Topology.Frontier
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.Dimension.Basic
 
 /-!
 # Boundedness and diameter of filled hulls

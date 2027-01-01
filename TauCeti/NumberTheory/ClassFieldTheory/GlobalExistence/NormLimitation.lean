@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbelianLayer
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbelianLayer
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
 public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormSubgroup
 
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.Reciprocity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Norm limitation and uniqueness for global norm subgroups

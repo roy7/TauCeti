@@ -5,11 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength.SpeedBound
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Length
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 
 /-!
 # Intrinsic distance in a Riemannian product

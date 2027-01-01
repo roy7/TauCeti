@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.ExponentialMartingale
-public import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
 import TauCeti.Probability.BrownianMotion.Integral.Exponential
+public import TauCeti.Probability.BrownianMotion.Integral.Ito.Basic
 
 /-!
 # The exponential martingale as an Itô integral

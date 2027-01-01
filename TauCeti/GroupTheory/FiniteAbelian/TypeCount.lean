@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
-public import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
 public import TauCeti.GroupTheory.FiniteAbelian.PGroupClass.Basic
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 
 import TauCeti.Algebra.Group.Hom.InjectionCount
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.GroupTheory.FiniteAbelian.SurjectionCount
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The number of subgroups of a given type in a finite abelian `p`-group

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.CompletedTensorPower
-public import TauCeti.Analysis.InnerProductSpace.DirectLimit
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
-public import TauCeti.Analysis.Normed.Operator.LinearIsometry.DirectedSystem
+import TauCeti.Analysis.InnerProductSpace.CompletedTensorPower
+import TauCeti.Analysis.InnerProductSpace.DirectLimit
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
+import TauCeti.Analysis.Normed.Operator.LinearIsometry.DirectedSystem
+public import Mathlib.Analysis.InnerProductSpace.TensorProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Group.Completion
+public import Mathlib.Order.DirectedInverseSystem
 
 /-!
 # Reference-vector incomplete Hilbert tensor products

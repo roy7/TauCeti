@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Potential
+import TauCeti.Analysis.Complex.Wirtinger.Potential
 public import Mathlib.Analysis.Calculus.DSlope
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
 
 /-!
 # Smooth division under the conjugate Wirtinger derivative

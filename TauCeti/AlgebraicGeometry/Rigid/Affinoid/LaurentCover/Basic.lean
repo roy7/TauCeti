@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Subdomain.Laurent
+import TauCeti.RingTheory.Affinoid.Subdomain.Laurent
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Laurent.Cover
 import TauCeti.RingTheory.Affinoid.Subdomain.Flat
+public import TauCeti.RingTheory.Affinoid.LaurentFraction.Basic
+public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The classical two-piece Laurent cover

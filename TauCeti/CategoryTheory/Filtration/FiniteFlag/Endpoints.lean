@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
-public import TauCeti.CategoryTheory.ObjectProperty.OfObjOn
+import TauCeti.CategoryTheory.ObjectProperty.OfObjOn
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Functor
 
 /-!

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.Approximation.Tails
-public import TauCeti.Probability.Distributions.Stable.Operations
+import TauCeti.Probability.Distributions.Stable.Approximation.Tails
+import TauCeti.Probability.Distributions.Stable.Operations
 import TauCeti.Probability.Distributions.Stable.SmallJump.Limit
 import TauCeti.Probability.Moments.Tail.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+public import TauCeti.Probability.Distributions.Stable.Tails
+import TauCeti.Probability.Distributions.Stable.Decomposition
+public import TauCeti.Probability.Distributions.Stable.Basic
+import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Power-law tails of scalar stable laws

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.HeckeAlgebra.Level
+import TauCeti.RepresentationTheory.HeckeAlgebra.Level
 public import TauCeti.RepresentationTheory.Tensor.Restricted.Cyclic
-public import TauCeti.RepresentationTheory.Tensor.Restricted.Irreducible
+import TauCeti.RepresentationTheory.Tensor.Restricted.Irreducible
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Smooth.Hecke.Spherical.Basic
@@ -16,6 +16,7 @@ import TauCeti.RepresentationTheory.Smooth.UOperator.Algebra
 import TauCeti.RingTheory.Artinian.CommutingSubalgebra
 import TauCeti.Topology.Algebra.RestrictedProduct.Commute
 import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
 
 /-!
 # Flath's theorem for a restricted product of locally profinite groups

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Central
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Central bimodules over one-object categories

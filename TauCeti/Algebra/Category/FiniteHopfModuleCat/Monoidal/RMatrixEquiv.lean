@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Braided
-public import TauCeti.Algebra.Category.HopfModuleCat.RMatrixEquiv
+import TauCeti.Algebra.Category.HopfModuleCat.RMatrixEquiv
 
 import TauCeti.CategoryTheory.Monoidal.Ext
 import TauCeti.CategoryTheory.Monoidal.Subcategory.Braided

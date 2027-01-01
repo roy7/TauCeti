@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Pi.Basic
+import TauCeti.Analysis.Convex.Polyhedron.Pi.Basic
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
 
 /-!
 # Polyhedral neighbourhoods in real coordinate products

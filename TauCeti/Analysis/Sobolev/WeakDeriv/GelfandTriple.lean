@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Basic
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
-public import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import TauCeti.MeasureTheory.Function.Holder
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Topology.ExtendFrom
 import TauCeti.Analysis.Normed.Group.Lipschitz
 import TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule
 import TauCeti.MeasureTheory.Integral.Bochner.Oscillation
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.MeasureTheory.Integral.Average
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Time-dependent functions in a Gelfand triple are continuous into the pivot space

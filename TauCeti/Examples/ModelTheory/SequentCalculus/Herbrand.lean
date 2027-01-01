@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SequentCalculus.Herbrand
+import TauCeti.ModelTheory.SequentCalculus.Herbrand
+public import Mathlib.ModelTheory.Syntax
 
 /-!
 # Examples: Herbrand's theorem

@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ClassModule
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.Strict
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Sylow
-public import TauCeti.Topology.Algebra.GroupExtension.RelabelQuotient
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.Strict
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Sylow
+import TauCeti.Topology.Algebra.GroupExtension.RelabelQuotient
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.ClassIdentification
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ContinuousMulEquiv
+public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The pro-`p` class module of a local absolute Galois group

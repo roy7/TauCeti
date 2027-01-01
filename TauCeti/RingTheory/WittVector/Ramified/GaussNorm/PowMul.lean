@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.Interval
 public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 
 import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Smoothing
+public import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 
 /-!
 # Multiplicativity and power-multiplicativity of Gauss norms on ramified Witt vectors

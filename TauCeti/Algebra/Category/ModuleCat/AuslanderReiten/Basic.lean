@@ -8,9 +8,13 @@ module
 public import TauCeti.Algebra.Module.AuslanderReiten.CocyclePairing
 public import TauCeti.Algebra.Category.ModuleCat.HomCocycle
 public import TauCeti.CategoryTheory.Exact.Stable.Injective
-public import TauCeti.LinearAlgebra.LinearMap.Ker
+import TauCeti.LinearAlgebra.LinearMap.Ker
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
+import TauCeti.Algebra.Module.AuslanderReiten.InjectivelyTrivial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The injectively trivial part of the Auslander–Reiten pairing

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Examples.Lists
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.GaloisGroup
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.GaloisGroup
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Basic.Complex.Basic
 import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Algebra.Module.Rat
 
 /-!
 # The `ℚ(√-21)` genus-field worked example

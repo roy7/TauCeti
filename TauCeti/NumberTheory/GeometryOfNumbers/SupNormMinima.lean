@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GeometryOfNumbers.MinkowskiSecond
-public import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
+import TauCeti.NumberTheory.GeometryOfNumbers.MinkowskiSecond
+import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
 -- Proof-only: Vaaler's lower bound for the volume of a central slice of the cube.
 import TauCeti.MeasureTheory.Measure.Lebesgue.CubeSlice
 -- Proof-only: the cube slice as a convex body whose gauge is the sup norm.
 import TauCeti.NumberTheory.GeometryOfNumbers.CubeSlice
+import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
+public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
+public import TauCeti.Algebra.Module.ZLattice.RationalSubspace
+public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
 
 /-!
 # Successive minima in the sup norm are bounded by the covolume

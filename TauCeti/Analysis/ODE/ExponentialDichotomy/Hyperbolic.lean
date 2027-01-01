@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.LinearAlgebra.Charpoly.Basic
-public import TauCeti.Analysis.Complex.Polynomial.ImaginaryAxis
+import TauCeti.Analysis.Complex.Polynomial.ImaginaryAxis
 public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
 import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 import TauCeti.Algebra.Polynomial.Semiconj

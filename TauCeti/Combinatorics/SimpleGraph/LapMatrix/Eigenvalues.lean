@@ -18,6 +18,7 @@ import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 import TauCeti.Data.Fintype.Fin
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The sorted Laplacian eigenvalues of a finite simple graph

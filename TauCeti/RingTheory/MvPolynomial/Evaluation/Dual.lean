@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.Evaluation.Homogeneous
 import Mathlib.LinearAlgebra.Dual.Basis
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.Finrank
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Evaluation spans the dual of a homogeneous component

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+import TauCeti.GroupTheory.GroupExtension.Of.Surjective
 public import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Kernel
+import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Kernel
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # The Pin double cover as a group extension

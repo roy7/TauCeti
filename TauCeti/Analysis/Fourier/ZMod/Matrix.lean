@@ -12,11 +12,12 @@ public import Mathlib.LinearAlgebra.Matrix.Circulant
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.UnitaryGroup
 import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Circulant
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.RingTheory.RootsOfUnity.Chebotarev
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
 
 /-!
 # The discrete Fourier matrix and circulant matrices

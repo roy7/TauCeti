@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Compact
 import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import TauCeti.Probability.Process.SkorokhodSpace.Tight
+public import Mathlib.MeasureTheory.Measure.Tight
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: tight sets of laws of càdlàg paths

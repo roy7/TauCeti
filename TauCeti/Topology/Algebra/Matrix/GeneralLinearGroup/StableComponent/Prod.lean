@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.AlgebraicK1
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.AlgebraicK1
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
 public import TauCeti.Topology.Algebra.Ring.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Stable
+import TauCeti.Topology.Algebra.Group.Connected
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The stable component group of a product of topological rings

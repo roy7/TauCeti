@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Cyclotomic.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Realization
+import TauCeti.RepresentationTheory.Induction.Cyclotomic.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Realization
 public import TauCeti.RepresentationTheory.Induction.Ideal
 import Mathlib.Algebra.Group.Shrink
 import Mathlib.Data.Fintype.Shrink
@@ -18,6 +18,10 @@ import TauCeti.RepresentationTheory.Induction.Brauer.Induction
 import TauCeti.RepresentationTheory.Induction.Monomial
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.Simple.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Cyclotomic splitting fields for finite groups

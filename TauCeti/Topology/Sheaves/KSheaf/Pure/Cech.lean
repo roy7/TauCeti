@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Concentrated
-public import TauCeti.Topology.Sheaves.KSheaf.Cech.GlobalSections
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Concentrated
+import TauCeti.Topology.Sheaves.KSheaf.Cech.GlobalSections
 public import TauCeti.Topology.Sheaves.KSheaf.Pure.Basic
 public import TauCeti.Algebra.Homology.TotalComplex.Functor
 import Mathlib.Algebra.Category.ModuleCat.AB
@@ -23,6 +23,7 @@ import TauCeti.Topology.Sheaves.KSheaf.Total
 import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
 import TauCeti.Algebra.Homology.TotalComplex.Basic
 import TauCeti.Algebra.Homology.TotalComplex.MappingCone
+public import TauCeti.Topology.Sheaves.KSheaf.Cech.Basic
 
 /-!
 # The cohomology of a pure homotopy K-sheaf is Čech cohomology

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.QuadraticExtension
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Basic
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.StiefelWhitney.LocalHasse
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.QuadraticExtension
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.StiefelWhitney.LocalHasse
 
 import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Value
 import TauCeti.FieldTheory.Separable.PrimeDegree
+public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+public import TauCeti.Data.ZMod.IntUnitsPower
 
 /-!
 # The relative Stiefel–Whitney formula over a local field

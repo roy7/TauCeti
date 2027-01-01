@@ -13,6 +13,11 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.CharP
 import TauCeti.Algebra.WithConv
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.RingTheory.FiniteType.AlgHom
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dynamic unipotent subgroup in characteristic `p` is a `p`-group

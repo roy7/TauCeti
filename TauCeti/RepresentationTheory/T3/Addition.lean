@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.T3.Basic
+import TauCeti.RepresentationTheory.T3.Basic
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 
 /-!
 # The addition formula for `₀F₁` from Miller's group `T₃`

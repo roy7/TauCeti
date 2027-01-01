@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Etale.Discriminant
 import TauCeti.RingTheory.Etale.Trace
 import TauCeti.RingTheory.LocalProperties.Fiber
 import TauCeti.RingTheory.Unramified.Fiber
+import TauCeti.LinearAlgebra.Contraction
 
 /-!
 # The trace of a finite projective algebra

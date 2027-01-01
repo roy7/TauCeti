@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Data.Fin.Tuple.Spacing
 public import Mathlib.MeasureTheory.Group.Arithmetic
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Measurability of tuple spacings

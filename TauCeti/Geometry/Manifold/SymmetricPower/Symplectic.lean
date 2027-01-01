@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Symplectic.Manifold.Opens
 import TauCeti.Geometry.Symplectic.Manifold.Quotient
+public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
 
 /-!
 # The product form on the reduced symmetric power, and Lagrangian Heegaard tori

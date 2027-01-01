@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.ConvergenceInMeasure
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.ConvergenceInMeasure
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak convergence in probability from resolvent transforms

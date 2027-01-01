@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Herbrand.CyclicReduction
-public import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.CyclicPGroup
-public import TauCeti.NumberTheory.LocalField.Herbrand.PPrimary
+import TauCeti.NumberTheory.LocalField.Herbrand.CyclicReduction
+import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.CyclicPGroup
+import TauCeti.NumberTheory.LocalField.Herbrand.PPrimary
+public import TauCeti.NumberTheory.LocalField.Herbrand.Jump
+public import Mathlib.FieldTheory.Galois.Abelian
 
 /-!
 # The Hasse--Arf theorem

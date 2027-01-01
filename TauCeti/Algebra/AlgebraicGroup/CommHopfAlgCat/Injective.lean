@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Flat
 import TauCeti.Algebra.AlgebraicGroup.Frobenius.Image
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
@@ -15,6 +15,18 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Nilpotent
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.RingTheory.FinitePresentation
 
 /-!
 # Faithful flatness of injective morphisms of commutative Hopf algebras

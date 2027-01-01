@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
 public import TauCeti.Geometry.Manifold.Orientation.Sign
-public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
 import TauCeti.Geometry.Manifold.Instances.Comap.MDifferentiable
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Orientation-true maps and their local signs

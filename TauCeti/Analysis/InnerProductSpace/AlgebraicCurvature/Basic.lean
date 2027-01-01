@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.Topology.Algebra.Module.Multilinear.Topology
 public import TauCeti.Analysis.InnerProductSpace.BilinearForm.End
-public import TauCeti.Analysis.InnerProductSpace.KulkarniNomizu
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Analysis.InnerProductSpace.KulkarniNomizu
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Module.Multilinear.Basic
 import Mathlib.Data.Fin.Tuple.Reflection
 import Mathlib.LinearAlgebra.Multilinear.Basis
@@ -18,6 +18,9 @@ import TauCeti.Analysis.InnerProductSpace.Gram.Pair
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
 import TauCeti.Analysis.InnerProductSpace.Parseval
 import TauCeti.Data.Fin.VecNotation
+public import TauCeti.LinearAlgebra.BilinearForm.KulkarniNomizu
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Algebraic curvature tensors

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.EllipticCurve
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Local invariant sets of elliptic families

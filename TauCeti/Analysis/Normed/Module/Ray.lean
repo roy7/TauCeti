@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Group.Basic
 public import Mathlib.Analysis.Convex.Segment
 public import Mathlib.Analysis.Normed.Module.Ray
-public import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Ray
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.Topology.Algebra.Module.AddSMul

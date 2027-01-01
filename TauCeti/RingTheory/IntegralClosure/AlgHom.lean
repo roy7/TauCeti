@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.IsIntegral
-public import TauCeti.FieldTheory.Minpoly.AlgHom
+import TauCeti.FieldTheory.Minpoly.AlgHom
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Testing integrality on characters

@@ -17,6 +17,8 @@ import TauCeti.Probability.Process.Predictable.L2
 import TauCeti.Probability.Process.TimeIntegral
 import TauCeti.Probability.Process.TimeMeasure.Weight
 import Mathlib.Topology.MetricSpace.Contracting
+import TauCeti.Probability.BrownianMotion.Integral.Ito.Isometry
+import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 
 /-!
 # Existence of strong solutions for Lipschitz coefficients

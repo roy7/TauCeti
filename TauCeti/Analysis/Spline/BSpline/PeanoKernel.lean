@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Spline.BSpline.Basic
-public import TauCeti.MeasureTheory.Integral.TruncatedPower
+import TauCeti.MeasureTheory.Integral.TruncatedPower
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.Spline.BSpline.DividedDifference
 import TauCeti.Order.Fin.Basic
+public import TauCeti.Analysis.Calculus.DividedDifference.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The B-spline as a Peano kernel

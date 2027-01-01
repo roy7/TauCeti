@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.Analysis.InnerProductSpace.StarOrder
-public import TauCeti.Analysis.CStarAlgebra.Category.Basic
+import TauCeti.Analysis.CStarAlgebra.Category.Basic
 public import TauCeti.Analysis.CStarAlgebra.Category.Subcategory
-public import TauCeti.CategoryTheory.Dagger.Functor
+import TauCeti.CategoryTheory.Dagger.Functor
 import Mathlib.Analysis.CStarAlgebra.Hom
 import TauCeti.Analysis.Normed.Module.Basic
+public import Mathlib.CategoryTheory.Linear.LinearFunctor
 
 /-!
 # The dagger and C*-category of Hilbert spaces

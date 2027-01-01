@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.Digraph.Ear
+import TauCeti.Combinatorics.Network.Ear.StrongConnectivity
+import TauCeti.Combinatorics.Network.DirectedCycle
+import TauCeti.Combinatorics.Quiver.Reachable
+import TauCeti.Combinatorics.Quiver.Vertices
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Directed ear decomposition examples

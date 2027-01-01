@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Determinant.Pi.Triangular
 import TauCeti.LinearAlgebra.Determinant.Projective.Basic
 import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.End.Split
 
 /-!
 # Determinants from contracting homotopies

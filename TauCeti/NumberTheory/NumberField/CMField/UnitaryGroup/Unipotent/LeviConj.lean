@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Haar
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Haar
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.ConjTranspose
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.Haar
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Splitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Conjugation by Levi elements and the Haar measure of the unipotent radical

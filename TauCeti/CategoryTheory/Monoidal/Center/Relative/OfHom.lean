@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Relative half-braidings along a functor from a rigid category are automatically invertible

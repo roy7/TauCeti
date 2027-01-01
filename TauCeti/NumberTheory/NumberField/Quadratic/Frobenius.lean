@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Basic
-public import TauCeti.NumberTheory.NumberField.Frobenius
-public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
-public import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.NumberTheory.Multiquadratic.Frobenius
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.Algebra.QuadraticAlgebra.Defs
+public import Mathlib.FieldTheory.Galois.IsGaloisGroup
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # Frobenius in a quadratic number field

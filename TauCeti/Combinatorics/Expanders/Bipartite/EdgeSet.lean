@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Expanders.Bipartite.Mixing
+import TauCeti.Combinatorics.Expanders.Bipartite.Mixing
+public import TauCeti.Combinatorics.Expanders.Bipartite.Basic
 
 /-!
 # The edge-set lemma for bipartite expanders

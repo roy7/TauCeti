@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.IdentDistrib.Conditional
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Indicator
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Indicator
 
 /-!
 # Conditional laws and conditional probabilities

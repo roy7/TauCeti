@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
+import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Basic
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
 
 /-!
 # The Haar scaling factor of an automorphism as an index ratio

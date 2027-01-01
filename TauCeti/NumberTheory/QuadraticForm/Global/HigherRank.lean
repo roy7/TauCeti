@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
-public import TauCeti.NumberTheory.QuadraticForm.Global.ApproximateValue
-public import TauCeti.NumberTheory.QuadraticForm.Global.LocalValues
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
+import TauCeti.NumberTheory.QuadraticForm.Global.ApproximateValue
+import TauCeti.NumberTheory.QuadraticForm.Global.LocalValues
 import TauCeti.NumberTheory.QuadraticForm.Global.AnisotropicPlaces
+public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 
 /-!
 # The Hasse–Minkowski induction step in rank at least five

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents.Cells
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.SkeletonPair
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents.Cells
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.SkeletonPair
+public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents
+public import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The row `t = 0` of the second page of the cohomological Serre spectral sequence

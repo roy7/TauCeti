@@ -8,13 +8,17 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
 public import TauCeti.Geometry.Symplectic.JHolomorphic.ChernNumber
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Kernel
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.FirstChernClass
-public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.FirstChernClass
+import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.RestrictScalars
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Kernel.Vanishing
+public import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Super-rigid pseudoholomorphic curves

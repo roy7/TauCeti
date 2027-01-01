@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.ModularForms.ThetaLift.ProjectionDenominator
 import TauCeti.Analysis.InnerProductSpace.Projection.FullLattice
 import TauCeti.LinearAlgebra.Projection.LeftInverse
 import TauCeti.RingTheory.Valuation.ValuationRing.Free
+import TauCeti.Algebra.Module.Lattice.ValuationRing
 
 /-!
 # Projection denominators and normalized lengths

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.BaseChange
+import TauCeti.NumberTheory.NumberField.HermitianBundle.BaseChange
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower
 
 import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # Base change of hermitian exterior powers and determinants

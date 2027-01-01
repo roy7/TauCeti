@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Tails
+import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Tails
 import TauCeti.Probability.Distributions.Stable.Operations
 import TauCeti.Probability.Moments.Tail.Basic
 

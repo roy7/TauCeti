@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.Borel
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Triangular
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Triangular
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 
 /-!
 # Triangular PBW decomposition for a Kac–Moody presentation

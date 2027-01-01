@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
 public import TauCeti.LowDimTopology.Bordered.InducedModule
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product as a balanced tensor product

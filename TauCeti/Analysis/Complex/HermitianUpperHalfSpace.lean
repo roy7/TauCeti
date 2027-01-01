@@ -9,9 +9,13 @@ public import Mathlib.Analysis.Complex.Order
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import TauCeti.Algebra.Group.AutomorphyFactor.Basic
-public import TauCeti.LinearAlgebra.Matrix.OfReal
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiSplit
+import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiSplit
 import Mathlib.Analysis.Complex.Basic
+public import TauCeti.LinearAlgebra.Matrix.Block.FractionalLinear
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.LinearAlgebra.SymplecticGroup
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The hermitian upper half space and the automorphy factors of `U(n, n)`

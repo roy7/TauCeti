@@ -8,7 +8,7 @@ module
 public import Mathlib.Order.Bounds.OrderIso
 public import Mathlib.Order.Completion
 public import Mathlib.Order.Interval.Set.OrderIso
-public import TauCeti.Order.Bounds.OrderEmbedding
+import TauCeti.Order.Bounds.OrderEmbedding
 
 /-!
 # Complete lattices as Dedekind completions of join- and meet-dense parts

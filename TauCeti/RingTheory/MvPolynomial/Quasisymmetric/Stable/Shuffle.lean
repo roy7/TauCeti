@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The product rule for the fundamental quasisymmetric functions

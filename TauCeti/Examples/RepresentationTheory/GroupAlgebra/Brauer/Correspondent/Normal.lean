@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Symmetric
-public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Correspondent
-public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.FirstMain
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split.NormalPSubgroup
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Correspondent
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.FirstMain
+import TauCeti.RepresentationTheory.GroupAlgebra.Split.NormalPSubgroup
 public import Mathlib.GroupTheory.SpecificGroups.Alternating.Centralizer
-public import TauCeti.GroupTheory.SpecificGroups.Alternating.Basic
+import TauCeti.GroupTheory.SpecificGroups.Alternating.Basic
+import TauCeti.GroupTheory.Perm.FinThree.Complement
+public import TauCeti.Algebra.Group.Subgroup.Normalizer
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples: the Brauer correspondent of `𝔽₃[S₃]` at `A₃`

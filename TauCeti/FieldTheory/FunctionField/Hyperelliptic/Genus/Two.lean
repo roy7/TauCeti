@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Different
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Involution
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.WeierstrassGaps
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Different
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Involution
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.WeierstrassGaps
 import TauCeti.FieldTheory.RatFunc.Polynomial.Separated
 -- Proof-only: an irreducible `Φ₅` forces `5 ≠ 0`, and the irreducible factors of `x⁵ - 1`.
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
@@ -20,6 +20,18 @@ import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.Count
 import TauCeti.FieldTheory.FunctionField.Hyperelliptic.RationalPoint
 -- Proof-only: the place at infinity of `y ^ n = f(x)` for `n` prime to `deg f`.
 import TauCeti.FieldTheory.FunctionField.Radical.Infinity
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.TotalWeight
+public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Basic
+public import TauCeti.FieldTheory.FunctionField.Different.Divisor
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.Separable.PrimeDegree
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus-two field `y² = x⁵ - 1`

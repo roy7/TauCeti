@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.TopologicalCombinatorics.LeastNonzeroLabel
-public import TauCeti.Combinatorics.TopologicalCombinatorics.Enumeration
+import TauCeti.Combinatorics.TopologicalCombinatorics.LeastNonzeroLabel
+import TauCeti.Combinatorics.TopologicalCombinatorics.Enumeration
 public import Mathlib.Data.Fin.VecNotation
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
 import TauCeti.Combinatorics.TopologicalCombinatorics.Sperner
+public import TauCeti.Combinatorics.TopologicalCombinatorics.Basic
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Examples of staircase subdivisions and Sperner labellings

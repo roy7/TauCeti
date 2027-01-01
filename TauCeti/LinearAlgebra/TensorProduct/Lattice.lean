@@ -5,11 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Image
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Image
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.LinearAlgebra.Dual.Lattice
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.Finiteness.Bilinear
+public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # Tensor products of full lattices

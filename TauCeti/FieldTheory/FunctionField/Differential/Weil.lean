@@ -9,6 +9,9 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.FieldTheory.FunctionField.Repartition.Basic
 -- Proof-only: the powers of a transcendental element are linearly independent.
 import TauCeti.RingTheory.Algebraic.LinearIndependent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil differentials of an algebraic function field

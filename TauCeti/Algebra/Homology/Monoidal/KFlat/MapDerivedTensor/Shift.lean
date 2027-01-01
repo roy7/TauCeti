@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Shift
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Shift
+import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Shift
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Basic
 
 /-!
 # The derived tensor comparison of an exact monoidal functor commutes with shifts

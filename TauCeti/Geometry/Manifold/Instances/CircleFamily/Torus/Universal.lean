@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Torus
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The universal family of tori and families with a single period

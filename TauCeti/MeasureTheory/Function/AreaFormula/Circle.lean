@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
-public import TauCeti.MeasureTheory.Function.AreaFormula.Curve
+import TauCeti.MeasureTheory.Function.AreaFormula.Curve
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.SpecialFunctions.NonIntegrable
@@ -14,6 +14,11 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.Topology.Circle.Metric
 import TauCeti.Topology.EMetricSpace.CurveLength
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The length of a circle traversed twice

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 -- Proof-only: of two coprime elements of a local ring, one is a unit.
 import TauCeti.RingTheory.LocalRing.Basic
 -- Proof-only: the integral model of an equation read over the fraction field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # Semistable elliptic curves over a Dedekind domain

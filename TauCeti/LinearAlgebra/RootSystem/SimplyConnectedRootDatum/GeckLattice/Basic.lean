@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CoordinateLattice
-public import TauCeti.LinearAlgebra.RootSystem.GeckConstruction.DividedPower
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CoordinateLattice
+import TauCeti.LinearAlgebra.RootSystem.GeckConstruction.DividedPower
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The coordinate lattice in the pinned Geck module

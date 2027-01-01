@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.SplittingCriterion
+import TauCeti.Algebra.Quaternion.SplittingCriterion
 public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.Hom
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.SquareClass
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import Mathlib.Algebra.Quaternion
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # The norm-equation Hilbert symbol

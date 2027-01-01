@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.Cube.Reindex
 public import TauCeti.KnotTheory.Khovanov.Resolution.Cube
-public import TauCeti.KnotTheory.Khovanov.Transport
+import TauCeti.KnotTheory.Khovanov.Transport
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Relabelling the Khovanov cube of resolutions

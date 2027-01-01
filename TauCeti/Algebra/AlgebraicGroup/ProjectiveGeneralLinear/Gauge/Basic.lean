@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Gauge
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Gauge
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
+public import TauCeti.RingTheory.Derivation.Matrix.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The gauge action of the projective general linear group on connection matrices

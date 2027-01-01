@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 public import TauCeti.Algebra.Module.Submodule.Saturation
 public import TauCeti.LinearAlgebra.Quotient.Subquotient
 import TauCeti.RingTheory.Localization.Annihilator
 import TauCeti.RingTheory.Localization.Finiteness
+public import Mathlib.Algebra.Module.LocalizedModule.Submodule
 
 /-!
 # Localizing a pair of submodules

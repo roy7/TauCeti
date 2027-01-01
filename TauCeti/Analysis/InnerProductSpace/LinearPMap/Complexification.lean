@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 public import TauCeti.Analysis.InnerProductSpace.Complexification.Submodule
 public import TauCeti.LinearAlgebra.LinearPMap.Shift
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complexification of partially defined operators

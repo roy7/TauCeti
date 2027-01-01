@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Category.BasedTopologicalSpace
 public import TauCeti.Topology.Constructions.ReducedSuspension
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The reduced suspension functor on based spaces

@@ -10,6 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.LinearAlgebra.FreeModule.Int
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Torsion of a cokernel with short relations

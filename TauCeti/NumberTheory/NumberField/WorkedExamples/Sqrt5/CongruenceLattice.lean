@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.CongruenceLattice.Basic
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.StretchedBall
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Invariants
 

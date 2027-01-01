@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Comap
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
-public import TauCeti.Analysis.CStarAlgebra.Representation.GNS
+import TauCeti.Analysis.CStarAlgebra.Representation.GNS
 import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Intertwiner
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.PeakFunction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Multiplier-valued covariant homomorphisms and their integrated forms

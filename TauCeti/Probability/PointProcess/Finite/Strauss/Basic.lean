@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Finite.Normalisability
+import TauCeti.Probability.PointProcess.Finite.Normalisability
 public import TauCeti.Probability.PointProcess.Finite.PairCounts
+public import TauCeti.Probability.PointProcess.Finite.Stability
+public import TauCeti.Probability.PointProcess.Finite.Poisson.ConfigLaw
 
 /-!
 # The Strauss and hard-core processes

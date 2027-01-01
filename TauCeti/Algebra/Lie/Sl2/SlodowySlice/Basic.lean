@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.AdjointAction.GradingAut
-public import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
+import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
 public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.Algebra.Lie.Weights.Eigenvector
+import TauCeti.Algebra.Lie.Sl2.RangeKer
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+public import Mathlib.Algebra.Lie.Sl2
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The Slodowy slice of an `sl₂` triple: contracting action and transversality

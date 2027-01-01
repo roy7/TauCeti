@@ -15,6 +15,9 @@ import TauCeti.Analysis.Fourier.Multiplier.L2
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
 import TauCeti.Analysis.Normed.Operator.HomogeneousBound
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Extension
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Fourier multipliers on Schatten-valued `Lᵖ`

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Projective.RestrictScalars
+import TauCeti.Algebra.Module.Projective.RestrictScalars
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Projectivity over central idempotent corners

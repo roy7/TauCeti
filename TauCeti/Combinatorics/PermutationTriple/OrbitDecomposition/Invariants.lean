@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Basic
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Additivity over the connected components of a permutation triple

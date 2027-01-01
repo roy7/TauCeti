@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.FirstOrder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Covariant derivatives on Sobolev sections

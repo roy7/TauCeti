@@ -10,11 +10,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 public import Mathlib.RingTheory.Regular.Category
-public import TauCeti.Algebra.Module.Torsion.LTensor
+import TauCeti.Algebra.Module.Torsion.LTensor
 public import TauCeti.Algebra.Module.Torsion.Map
 public import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
 public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
-public import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.RingTheory.QuotSMulTop
 public import TauCeti.Algebra.Homology.SquareZero.Cone
 public import Mathlib.RingTheory.Regular.RegularSequence
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic

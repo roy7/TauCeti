@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import Mathlib.Analysis.Calculus.FDeriv.WithLp
 public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Coordinatewise exponential and logarithmic Jacobians

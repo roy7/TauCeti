@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Cotangent
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Cotangent
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Classification
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # Small bounded families of Dirichlet L-functions

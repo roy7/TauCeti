@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Subtraction
+import TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Subtraction
+public import TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Addition
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 
 /-!
 # Common parts of fixed-degree effective Weil divisors

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.XSubT
-public import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
+import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The `2`-torsion of the group of points of a Weierstrass curve

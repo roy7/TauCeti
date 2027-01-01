@@ -15,6 +15,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Analysis.ODE.Regularity
 import TauCeti.Data.SignType.Basic
 import TauCeti.Topology.Instances.Real.TwistedExtension
+import TauCeti.Analysis.ODE.Caratheodory
 
 /-!
 # Linear equations on sections of a flat bundle over the circle

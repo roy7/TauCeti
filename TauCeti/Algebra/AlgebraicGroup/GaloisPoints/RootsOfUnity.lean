@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Basic
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
-public import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Algebra.Group.Subgroup.Ker
 public import TauCeti.RingTheory.RootsOfUnity.Action
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Galois action on the points of `μ_n`

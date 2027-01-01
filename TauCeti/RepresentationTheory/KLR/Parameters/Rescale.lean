@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.MvPolynomial.Rescale
 
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Group.OffDiagonal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rescaling quiver Hecke parameters

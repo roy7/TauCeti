@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Homology.Periodic.Exact.Acyclic
 public import TauCeti.Algebra.Homology.Periodic.Triangulated
 public import Mathlib.CategoryTheory.Localization.Triangulated
-public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+public import Mathlib.CategoryTheory.Triangulated.Subcategory
 
 /-!
 # The periodic derived category of an exact category

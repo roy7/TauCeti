@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Quiver.Path.Position
 public import TauCeti.RepresentationTheory.Quiver.String.Basic
-public import TauCeti.RepresentationTheory.Quiver.Symmetrify
+import TauCeti.RepresentationTheory.Quiver.Symmetrify
 
 /-!
 # Arrow steps between positions of a string

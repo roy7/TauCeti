@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Partition.Multiplicity
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.AlgHom
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.AlgHom
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Multiplicity
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.AlgHom
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.AlgHom
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.DirectSum.Basis
 import TauCeti.RingTheory.MvPolynomial.Symmetric.GradedAlgebra
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Multiplicative bases in a finite alphabet

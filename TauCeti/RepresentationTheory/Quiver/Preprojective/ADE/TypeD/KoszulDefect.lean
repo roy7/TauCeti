@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.TopDegree
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Defect
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.TopDegree
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Defect
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.ForkTopPower
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.ForkCorner
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
 
 /-!
 # The type-`D` Koszul defect at the fork

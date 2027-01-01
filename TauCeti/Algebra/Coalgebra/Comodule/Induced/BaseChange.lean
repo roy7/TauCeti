@@ -5,9 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.Cofree.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Basic
 public import Mathlib.RingTheory.Flat.Equalizer
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Flat base change of cotensor induction

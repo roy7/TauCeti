@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 public import TauCeti.Geometry.Manifold.Morse.CWModel
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Manifold
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # De Rham Betti numbers of closed oriented manifolds

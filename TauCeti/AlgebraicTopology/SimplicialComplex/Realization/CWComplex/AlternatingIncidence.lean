@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EdgeIncidence
-public import TauCeti.AlgebraicTopology.Cellular.Permutation
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Incidence
+import TauCeti.AlgebraicTopology.Cellular.EdgeIncidence
+import TauCeti.AlgebraicTopology.Cellular.Permutation
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Incidence
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Map
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedMap
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedMap
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
+public import TauCeti.AlgebraicTopology.Cellular.Map
 
 /-!
 # The cellular boundary of a simplicial realization alternates

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import Mathlib.RingTheory.Length
-public import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
-public import TauCeti.LinearAlgebra.Pi.Orthogonal
-import Mathlib.LinearAlgebra.Matrix.Adjugate
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import TauCeti.LinearAlgebra.Pi.Orthogonal
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
 import TauCeti.Algebra.Module.Torsion.Coprime
+public import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
 
 /-!
 # Row lattices, maximal minors, and matrix kernels

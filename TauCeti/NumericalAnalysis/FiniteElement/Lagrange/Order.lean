@@ -8,6 +8,10 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 public import TauCeti.NumericalAnalysis.Parabolic.RitzError
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Approximation
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The approximation order of Lagrange finite element spaces

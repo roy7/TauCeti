@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Completion
 public import TauCeti.Analysis.Normed.Algebra.Completion
-public import TauCeti.Analysis.StarAlgebra.GNS.AutomaticContinuity
+import TauCeti.Analysis.StarAlgebra.GNS.AutomaticContinuity
 public import TauCeti.Analysis.StarAlgebra.GNS.Bounded
 import TauCeti.Analysis.StarAlgebra.GNS.Uniqueness
 

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.InvariantQuotient
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Normal
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Normal
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Normal
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Geometry
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Normality of the coarse cyclic moduli scheme

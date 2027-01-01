@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Seam.Family
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback.Topology
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback.Topology
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Continuity of the seam data in the initial almost complex structure

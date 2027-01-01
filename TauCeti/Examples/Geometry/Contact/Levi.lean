@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Contact.Standard
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Examples: the sign and the nondegeneracy of the Levi form on `ℝ³`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Bounded
-public import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.HahnSeries.Map
 public import Mathlib.Algebra.DualNumber
 
 /-!

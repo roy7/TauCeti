@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Algebraic.Basic
-public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import TauCeti.Combinatorics.Enumerative.Partition.Dominance
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Eigenvalue
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
@@ -17,6 +17,10 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.BaseChange
 import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Eigenpolynomial
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Macdonald polynomials at `t = q` and at `t = 1`

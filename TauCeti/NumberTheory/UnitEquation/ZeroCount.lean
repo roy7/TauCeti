@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.NumberTheory.UnitEquation.RecurrenceZeros
-public import TauCeti.NumberTheory.UnitEquation.SolutionCount
+import TauCeti.NumberTheory.UnitEquation.RecurrenceZeros
+import TauCeti.NumberTheory.UnitEquation.SolutionCount
 
 import TauCeti.GroupTheory.Subgroup.AdditiveRank
+public import TauCeti.NumberTheory.UnitEquation.SubspaceCover
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Uniform bounds for zeros of simple exponential sums

@@ -11,6 +11,7 @@ public import TauCeti.Topology.Compactness.SigmaCompact
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.SpecificLimits.HalfPowSucc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # An explicit metric for compact convergence

@@ -16,6 +16,9 @@ import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
 import TauCeti.LinearAlgebra.Matrix.NegSemidef
 import TauCeti.LinearAlgebra.Span.Primitive
 import TauCeti.Topology.Connected.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The boundary lattice of a divisor on a surface

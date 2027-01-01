@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 public import TauCeti.Analysis.InnerProductSpace.Projection.ExtendByZero
 public import TauCeti.Analysis.OperatorIdeal.Family.Lorentz
 import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 import TauCeti.Analysis.OperatorIdeal.Family.Compression
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Voiculescu's quasicentral modulus

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Difference.Conditional
+import TauCeti.Probability.Martingale.Difference.Conditional
 import TauCeti.Algebra.BigOperators.Intervals
+public import TauCeti.Probability.Martingale.Difference.Basic
+public import TauCeti.Probability.Process.Filtration.Comp
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Scalar martingale transforms

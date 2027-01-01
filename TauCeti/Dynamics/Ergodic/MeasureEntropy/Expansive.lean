@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.TwoSidedGenerator
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.TwoSidedGenerator
 public import TauCeti.Dynamics.Expansive
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Iterate
 import TauCeti.MeasureTheory.Constructions.Polish.SeparatesPoints
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Small generating partitions for expansive dynamics

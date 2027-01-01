@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.LocalToGlobal.Chamber
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Face
+import TauCeti.Analysis.Convex.LocalToGlobal.Chamber
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Face
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Kirwan convexity on the closed Weyl chamber, by closure from the principal face

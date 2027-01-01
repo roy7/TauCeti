@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Birational.Iterate
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.ReducedForms
-public import TauCeti.CategoryTheory.Comma.Over.OverClass.End
+import TauCeti.CategoryTheory.Comma.Over.OverClass.End
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.RationalMap.Composition.Degree
 
 /-!

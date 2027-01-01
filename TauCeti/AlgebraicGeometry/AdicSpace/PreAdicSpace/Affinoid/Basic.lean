@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.PresentationLimit
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Hom
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Affinoid pre-adic spaces

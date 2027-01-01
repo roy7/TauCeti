@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.WeakHomotopyEquivalence
 public import TauCeti.Topology.Category.TopCat.Pullback
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
 import TauCeti.Topology.Homotopy.SerreFibration.MooreReplacement
 
 /-!

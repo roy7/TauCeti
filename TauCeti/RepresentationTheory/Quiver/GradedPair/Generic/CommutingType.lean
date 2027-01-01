@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Generic.Locus
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.IntervalType
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The generic commuting type and multisegment duality

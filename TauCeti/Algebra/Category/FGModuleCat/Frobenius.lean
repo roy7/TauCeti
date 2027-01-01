@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.SelfInjective
-public import TauCeti.Algebra.Module.Injective.FiniteDimensional
-public import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.Algebra.Category.FGModuleCat.SelfInjective
+import TauCeti.Algebra.Module.Injective.FiniteDimensional
+import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Exact.Frobenius
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # Finite-dimensional modules over a self-injective algebra form a Frobenius category

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Module.Metric
+import TauCeti.LinearAlgebra.CliffordAlgebra.Module.Metric
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 import Mathlib.Algebra.Quaternion
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Classification
 import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Four
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.LinearAlgebra.CliffordAlgebra.Module.Basic
+import TauCeti.LinearAlgebra.Matrix.TensorProduct
 
 /-!
 # Skew-adjoint negative Clifford modules on real inner product spaces

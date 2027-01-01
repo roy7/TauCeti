@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Predictable.Time
-public import TauCeti.Topology.Order.Announces
+import TauCeti.Topology.Order.Announces
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Order.MonotoneConvergence
 import TauCeti.Probability.Process.Predictable.Basic

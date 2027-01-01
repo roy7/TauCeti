@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.NegativeRotations
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.NegativeRotations
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact.FrameStabilizer
 import TauCeti.Analysis.HeisenbergModel.Fock.CompactAction
 import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
 import TauCeti.RepresentationTheory.Compact.InvariantFunctional
+public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Basic
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Invariant functionals under compact frame stabilizers in matrix Fock space

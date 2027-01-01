@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Wave.Sobolev.EnergyGroup
-public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Conjugation
+import TauCeti.Analysis.Sobolev.Homogeneous.H1.Conjugation
+public import TauCeti.Analysis.InnerProductSpace.Complexification.Conj
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real waves as complex half-waves

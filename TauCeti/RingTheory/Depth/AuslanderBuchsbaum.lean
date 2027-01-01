@@ -7,13 +7,15 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.KrullDimension.Regular
 import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 import TauCeti.Data.ENat.Basic
 import TauCeti.RingTheory.Depth.WeaklyRegular
 import TauCeti.RingTheory.LocalRing.Module
+public import Mathlib.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.KrullDimension.Basic
 
 /-!
 # The Auslander–Buchsbaum formula

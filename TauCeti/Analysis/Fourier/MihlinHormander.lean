@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
-public import TauCeti.Analysis.Distribution.SchwartzSpace.LittlewoodPaley
+import TauCeti.Analysis.Distribution.SchwartzSpace.LittlewoodPaley
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Order.Filter.AtTopBot.Interval
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Fourier.L2Multiplier.DilationLimit
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.InnerProductSpace
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!
 # The Mihlin–Hörmander multiplier theorem

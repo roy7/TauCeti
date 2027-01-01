@@ -7,11 +7,16 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Trace.CyclicQuotient
 public import TauCeti.RingTheory.CyclicCohomology.PrecyclicBar.HomologyZero
-public import TauCeti.RingTheory.HochschildCohomology.Matrix.Basic
+import TauCeti.RingTheory.HochschildCohomology.Matrix.Basic
 public import TauCeti.AlgebraicTopology.CyclicObject.MixedCone
-public import TauCeti.Algebra.Homology.MixedComplex.Cyclic.QuasiIso
+import TauCeti.Algebra.Homology.MixedComplex.Cyclic.QuasiIso
 public import TauCeti.Algebra.Homology.MixedComplex.DerivedCategory.Basic
-public import TauCeti.Algebra.Homology.MixedComplex.Periodic.QuasiIso
+import TauCeti.Algebra.Homology.MixedComplex.Periodic.QuasiIso
+public import TauCeti.RingTheory.CyclicCohomology.Matrix
+import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.QuasiIso
+public import TauCeti.Algebra.Homology.MixedComplex.Periodic.Basic
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Matrix Morita invariance of Hochschild and cyclic homology

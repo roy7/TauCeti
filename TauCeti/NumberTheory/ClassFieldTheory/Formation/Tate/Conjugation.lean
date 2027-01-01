@@ -6,8 +6,12 @@ Authors: Claude
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Theorem
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Abelianization
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Abelianization
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugation and the Tate isomorphism of a class formation

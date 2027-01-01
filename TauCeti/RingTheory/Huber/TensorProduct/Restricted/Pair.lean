@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Basic
 public import TauCeti.RingTheory.Huber.TensorProduct.Pair
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Completion
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Completion
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Basic
 
 /-!
 # Completed base change of weighted restricted Huber pairs

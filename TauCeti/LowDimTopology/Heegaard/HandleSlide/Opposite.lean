@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
+import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
 public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Summand
 public import TauCeti.LowDimTopology.Heegaard.Reverse.Summand
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.Nice
 
 /-!
 # Handle slides over a curve oriented oppositely along the region of the slide

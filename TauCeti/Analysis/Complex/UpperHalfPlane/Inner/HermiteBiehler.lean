@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.HermiteBiehler
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Inner.Meromorphic
 import TauCeti.Analysis.Complex.IsolatedZero
 import TauCeti.Analysis.Meromorphic.Conj
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Meromorphic inner functions and Hermite–Biehler functions

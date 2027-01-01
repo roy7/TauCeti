@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Rectangle
+import TauCeti.Analysis.Complex.Conformal.Jordan.Rectangle
 public import TauCeti.Data.Sym.Pi
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Fiber
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Polynomial
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Fiber
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Polynomial
 import TauCeti.Analysis.Complex.AbsMax
 import TauCeti.Analysis.Complex.StripEnd
 import TauCeti.Data.Sym.Pair
@@ -16,6 +16,12 @@ import TauCeti.Geometry.Manifold.SymmetricPower.ConstantCoordinates
 import TauCeti.Geometry.Manifold.SymmetricPower.Strip
 import TauCeti.Topology.JordanCurve.Separation
 import TauCeti.Topology.Maps.Proper.Frontier
+public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Number
+import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The holomorphic disc in the symmetric square of `ℂ` with a Jordan rectangle as domain

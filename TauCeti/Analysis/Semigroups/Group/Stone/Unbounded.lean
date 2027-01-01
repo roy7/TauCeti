@@ -11,6 +11,8 @@ import TauCeti.Analysis.Semigroups.Dissipative.SkewSelfAdjoint
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stone's theorem for unbounded self-adjoint operators

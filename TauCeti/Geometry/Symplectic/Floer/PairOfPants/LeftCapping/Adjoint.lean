@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Patching
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Patching
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.SemiFredholm
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 import TauCeti.Topology.Instances.Real.TSupport
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.SemiFredholm
 
 /-!
 # The semi-Fredholm estimate of the formal adjoint along the input-exchange family capped at `0`

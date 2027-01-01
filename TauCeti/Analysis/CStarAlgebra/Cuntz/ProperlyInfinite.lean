@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Analysis.CStarAlgebra.Cuntz.Projection
+import TauCeti.Analysis.CStarAlgebra.Cuntz.Projection
 public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
 public import TauCeti.Analysis.CStarAlgebra.Projection.Infinite
 import TauCeti.Algebra.Order.Star.Basic
+public import TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence
+import TauCeti.Algebra.Star.PartialIsometry
 
 /-!
 # The matrix form `p ⊕ p ≼ p` of proper infiniteness

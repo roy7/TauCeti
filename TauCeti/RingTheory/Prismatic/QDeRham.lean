@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.RingTheory.DeltaRing.QDeRham
 public import TauCeti.RingTheory.Prismatic.Orientation
-public import TauCeti.RingTheory.PowerSeries.DerivedComplete
-public import TauCeti.RingTheory.PowerSeries.QInteger
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.DistinguishedQuotient
+import TauCeti.RingTheory.PowerSeries.DerivedComplete
+import TauCeti.RingTheory.PowerSeries.QInteger
+import TauCeti.RingTheory.PowerSeries.Weierstrass.DistinguishedQuotient
 import TauCeti.RingTheory.Polynomial.QInteger
 
 /-!

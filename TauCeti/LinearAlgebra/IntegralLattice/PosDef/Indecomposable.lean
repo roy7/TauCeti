@@ -9,7 +9,9 @@ public import Mathlib.GroupTheory.Index
 public import TauCeti.LinearAlgebra.BilinearForm.Indecomposable
 public import TauCeti.LinearAlgebra.IntegralLattice.CoordinatePower
 public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Indecomposable positive definite lattices and the isometries of `L ⊕ M`, `L ⊕ L` and `L^ι`

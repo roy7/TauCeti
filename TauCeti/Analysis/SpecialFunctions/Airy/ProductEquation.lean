@@ -11,6 +11,7 @@ import Mathlib.Analysis.Complex.TaylorSeries
 import TauCeti.Analysis.Calculus.IteratedDeriv.SymmetricSquare
 import TauCeti.Analysis.ODE.Complex.OrdinaryPoint
 import TauCeti.Analysis.SpecialFunctions.Airy.Equation
+public import TauCeti.Analysis.Complex.HolomorphicFunctions.Basic
 
 /-!
 # The product equation of Airy's equation

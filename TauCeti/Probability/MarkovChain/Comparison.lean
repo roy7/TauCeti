@@ -6,9 +6,9 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.Probability.MarkovChain.DirichletForm
-public import TauCeti.Algebra.Order.BigOperators.Ring.List
-public import TauCeti.Data.List.Chain
-public import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.Order.BigOperators.Ring.List
+import TauCeti.Data.List.Chain
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Comparison of Dirichlet forms by paths

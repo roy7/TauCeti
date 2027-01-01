@@ -9,11 +9,12 @@ public import Mathlib.RingTheory.MvPowerSeries.Derivative
 public import Mathlib.RingTheory.MvPowerSeries.Restricted
 public import Mathlib.RingTheory.MvPowerSeries.Substitution
 public import Mathlib.RingTheory.PowerSeries.Substitution
-public import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.Analysis.Normed.Ring.MulUnit
 import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.Analysis.Normed.Ring.Basic
+public import TauCeti.Analysis.Normed.Monoid.MulUnit
 
 /-!
 # Rescaling multivariate power series

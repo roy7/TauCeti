@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 public import TauCeti.AlgebraicGeometry.Quotient.Affine
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.ResidueField
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyInjective
 import TauCeti.AlgebraicGeometry.GroupAction.GlobalSections
 

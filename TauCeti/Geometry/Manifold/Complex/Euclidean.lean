@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
-public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
 public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Real Euclidean models for complex manifolds

@@ -9,7 +9,7 @@ public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.ThreeSpinor
 public import TauCeti.Topology.FiberBundle.Associated.Section
 public import TauCeti.Topology.VectorBundle.Associated.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Turaev
-public import TauCeti.Topology.VectorBundle.Section.Homotopy
+import TauCeti.Topology.VectorBundle.Section.Homotopy
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Nonvanishing.Extension
 import TauCeti.Topology.VectorBundle.Smul

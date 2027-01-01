@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 public import Mathlib.Analysis.Convex.Integral
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
 
 /-!
 # A function of mean zero over a cocompact quotient is small where it is nearly constant

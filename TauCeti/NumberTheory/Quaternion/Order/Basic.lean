@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Discriminant
-public import TauCeti.Algebra.Quaternion.Integral
+import TauCeti.Algebra.Quaternion.Integral
 public import TauCeti.Algebra.Quaternion.ReducedTrace
 public import TauCeti.RingTheory.IntegralOrder.Maximal
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice

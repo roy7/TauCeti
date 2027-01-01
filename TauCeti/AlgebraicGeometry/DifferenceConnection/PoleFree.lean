@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.TopComplement
-public import TauCeti.AlgebraicGeometry.DifferenceConnection.Functoriality
+import TauCeti.AlgebraicGeometry.IdealSheaf.TopComplement
+import TauCeti.AlgebraicGeometry.DifferenceConnection.Functoriality
+public import TauCeti.AlgebraicGeometry.DifferenceConnection.Relative.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pole-free relative difference connections

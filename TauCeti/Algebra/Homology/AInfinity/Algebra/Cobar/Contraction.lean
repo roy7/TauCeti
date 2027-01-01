@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar.TwistingCochain
 public import TauCeti.Algebra.Homology.Contraction.Perturbation
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar.TensorCoalgebra
 import TauCeti.LinearAlgebra.TensorAlgebra.Basic
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 
 /-!
 # Contracting the cobar augmentation ideal of the bar construction

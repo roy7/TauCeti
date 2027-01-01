@@ -8,8 +8,8 @@ module
 public import Mathlib.AlgebraicTopology.ModelCategory.Over
 public import Mathlib.CategoryTheory.Adjunction.Opposites
 public import Mathlib.CategoryTheory.Comma.Over.Pullback
-public import TauCeti.CategoryTheory.MorphismProperty.InverseImage
-public import TauCeti.CategoryTheory.MorphismProperty.WeakFactorizationSystem
+import TauCeti.CategoryTheory.MorphismProperty.InverseImage
+import TauCeti.CategoryTheory.MorphismProperty.WeakFactorizationSystem
 
 /-!
 # Quillen functors and Quillen adjunctions

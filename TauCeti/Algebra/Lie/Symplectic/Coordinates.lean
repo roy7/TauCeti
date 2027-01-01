@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Algebra.Lie.Symplectic.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Lie
 public import Mathlib.Data.Sym.Sym2
 import Mathlib.Data.Sym.Card
 import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Matrix root coordinates for the symplectic Lie algebra

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.HermiteBiehler
-public import TauCeti.Analysis.ODE.DiracSystem.ChristoffelDarboux
+import TauCeti.Analysis.ODE.DiracSystem.ChristoffelDarboux
 public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
-public import TauCeti.Analysis.ODE.DiracSystem.Symmetry
+import TauCeti.Analysis.ODE.DiracSystem.Symmetry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Hermite–Biehler property of the Dirac system

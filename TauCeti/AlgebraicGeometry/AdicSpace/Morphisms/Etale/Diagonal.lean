@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FiniteType.Chart
 import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Etale
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Equalizer
 import TauCeti.CategoryTheory.MorphismProperty.Over
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.FiniteEtale
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
 
 /-!
 # The diagonal of an étale morphism of adic spaces

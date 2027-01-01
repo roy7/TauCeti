@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
+import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Smith normal form over a discrete valuation ring

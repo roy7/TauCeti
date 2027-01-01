@@ -6,14 +6,16 @@ Authors: Codex
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Face
-public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Rational
+import TauCeti.Analysis.Convex.Polyhedron.SignCell.Face
+import TauCeti.Analysis.Convex.Polyhedron.SignCell.Rational
 import TauCeti.Analysis.Convex.Polyhedron.SignCell.Interior
 import TauCeti.Analysis.Normed.Affine.Generic
 import TauCeti.Geometry.Convex.PolyhedralComplex.OfPolyhedron
 import TauCeti.Geometry.Convex.PolyhedralComplex.Subcomplex
 import TauCeti.Geometry.Convex.PolyhedralComplex.Subdivision
 import TauCeti.LinearAlgebra.AffineSpace.Codimension
+import TauCeti.Analysis.Convex.Polyhedron.Face
+public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
 
 /-!
 # Ambient subdivisions by affine arrangements

@@ -8,6 +8,10 @@ module
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Galois action on torsion under a change of variables

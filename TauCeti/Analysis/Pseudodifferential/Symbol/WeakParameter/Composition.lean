@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
+import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.CompactSupport
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.FormalComposition
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.Pseudodifferential.Composition.Continuity
 import TauCeti.Analysis.Pseudodifferential.Sobolev
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
+public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+public import TauCeti.Analysis.Pseudodifferential.Quantization
 
 /-!
 # The composition of weakly parameter-dependent symbols

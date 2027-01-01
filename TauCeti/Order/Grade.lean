@@ -11,7 +11,7 @@ public import Mathlib.Order.Grade
 public import Mathlib.Order.RelSeries
 public import Mathlib.Order.Fin.Tuple
 public import Mathlib.Data.Finset.Basic
-public import TauCeti.Order.Atoms.Finite
+import TauCeti.Order.Atoms.Finite
 public import TauCeti.Order.Pi
 
 import Mathlib.Data.Finset.Grade

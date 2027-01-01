@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Calculus
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Chart.Basic
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Chart.Basic
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Basic
 
 /-!
 # Radial potentials in isometric Euclidean cone charts

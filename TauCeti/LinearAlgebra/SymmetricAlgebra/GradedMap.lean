@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import Mathlib.RingTheory.GradedAlgebra.RingHom
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Graded functoriality of symmetric algebras

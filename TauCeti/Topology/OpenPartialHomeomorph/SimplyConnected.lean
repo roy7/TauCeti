@@ -13,6 +13,11 @@ public import Mathlib.Topology.PartialHomeomorph.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
 import TauCeti.Analysis.Convex.SimplyConnected
 import TauCeti.Analysis.Normed.Module.Connected
+import Mathlib.Analysis.Normed.Module.Convex
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Simply connected neighbourhoods in the source of a chart

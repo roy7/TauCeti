@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # The loop group of a diagonalizable group

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 /-!
 # Borel codes

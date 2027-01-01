@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.KrullDimension.Connectedness
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
 import TauCeti.AlgebraicGeometry.Scheme.Connected.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Connectedness of the punctured spectrum

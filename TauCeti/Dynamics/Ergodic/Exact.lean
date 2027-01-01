@@ -9,6 +9,11 @@ public import TauCeti.Dynamics.Ergodic.MixingOfOrder
 public import Mathlib.Dynamics.Ergodic.Ergodic
 import TauCeti.Dynamics.Ergodic.MixingOfOrder.TrivialTail
 import TauCeti.MeasureTheory.MeasurableSpace.Iterate
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Exact endomorphisms

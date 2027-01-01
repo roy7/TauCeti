@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Quaternion.Matching.Basic
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Discriminant
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Discriminant
 import TauCeti.Algebra.Quaternion.CentralSimple
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matching conjugacy classes over a real closed field

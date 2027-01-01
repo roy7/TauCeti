@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.HilbertSamuel.SupportDim
+import TauCeti.RingTheory.Ideal.HilbertSamuel.SupportDim
 public import TauCeti.RingTheory.Ideal.Reduction
 import TauCeti.RingTheory.Length.SMulTop
 import TauCeti.Topology.Algebra.Order.Polynomial
+public import TauCeti.RingTheory.Ideal.HilbertSamuel
+public import Mathlib.RingTheory.KrullDimension.Module
 
 /-!
 # Multiplicities of reductions and of ideals with the same integral closure

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.Distributions.Beta
+public import Mathlib.Probability.Moments.IntegrableExpMul
+public import Mathlib.Probability.HasLaw
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # The arcsine distribution

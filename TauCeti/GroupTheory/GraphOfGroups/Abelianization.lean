@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Cycle.PathGroup
-public import TauCeti.GroupTheory.GraphOfGroups.PathGroup
+import TauCeti.GroupTheory.GraphOfGroups.PathGroup
 public import Mathlib.Algebra.FreeAbelianGroup.Finsupp
+public import TauCeti.Combinatorics.Graph.Serre.Path.Functoriality
 
 /-!
 # The abelianization of the path group of a graph

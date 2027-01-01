@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.Algebra.Lie.Chevalley.BaseChange
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.CartanLattice
 import TauCeti.LinearAlgebra.Basis.Basic
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # The Kostant form over the full cocharacter lattice

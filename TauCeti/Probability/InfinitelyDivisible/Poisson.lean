@@ -8,10 +8,11 @@ module
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 public import Mathlib.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Distributions.CompoundPoisson.Intensity
-public import TauCeti.Probability.InfinitelyDivisible.Exponent
+import TauCeti.Probability.Distributions.CompoundPoisson.Intensity
+import TauCeti.Probability.InfinitelyDivisible.Exponent
 public import TauCeti.Probability.InfinitelyDivisible.Gaussian
 public import TauCeti.Probability.InfinitelyDivisible.LaplaceExponent
+public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
 
 /-!
 # The Lévy–Khintchine triplets of Poisson and compound Poisson laws

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Basic
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Matrix
+import TauCeti.Analysis.CStarAlgebra.Basic
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Matrix
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear
 
 /-!

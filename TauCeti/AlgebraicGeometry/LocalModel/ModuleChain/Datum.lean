@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import Mathlib.RingTheory.Valuation.ValuationRing
 public import TauCeti.Algebra.Group.Units.Conjugation
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.RingTheory.IntegralOrder.Maximal
 public import TauCeti.RingTheory.PruferDomain.Basic
 import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 import TauCeti.Algebra.Module.Lattice.Prufer
 import TauCeti.Algebra.Module.Submodule.Pointwise
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # EL data

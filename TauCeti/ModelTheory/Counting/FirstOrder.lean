@@ -7,8 +7,16 @@ module
 
 public import TauCeti.ModelTheory.Counting.Vaught
 public import TauCeti.ModelTheory.RelationalConfiguration.Theory
-public import TauCeti.ModelTheory.Satisfiability
+import TauCeti.ModelTheory.Satisfiability
 import Mathlib.ModelTheory.Encoding
+import TauCeti.ModelTheory.Infinitary.SmallPresentation
+import TauCeti.ModelTheory.Counting.Infinite
+import TauCeti.ModelTheory.LanguageMap
+public import Mathlib.ModelTheory.Satisfiability
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Vaught's conjecture and counting dichotomies for first-order theories

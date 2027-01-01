@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Components
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Class
-public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Class
+import TauCeti.LinearAlgebra.RootSystem.DynkinType
 import TauCeti.Algebra.Cluster.ExchangeMatrix.DynkinType.Realization
 import TauCeti.Algebra.Cluster.ExchangeMatrix.DynkinType.RootLength
 import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.FiniteType

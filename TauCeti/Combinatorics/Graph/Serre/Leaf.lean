@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Degree
-public import TauCeti.Combinatorics.Graph.Serre.Dist
+import TauCeti.Combinatorics.Graph.Serre.Dist
+public import TauCeti.Combinatorics.Graph.Serre.Tree
 
 /-!
 # Leaves of finite trees

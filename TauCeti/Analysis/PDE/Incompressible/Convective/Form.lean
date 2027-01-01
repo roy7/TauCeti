@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
+import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
 public import TauCeti.Analysis.PDE.Incompressible.Sobolev
-public import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
+import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convective form on `H¹`

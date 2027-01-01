@@ -11,6 +11,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 import TauCeti.LinearAlgebra.Basis.SumExtend
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Archimedean bounds for completed Gram determinants and basis completion

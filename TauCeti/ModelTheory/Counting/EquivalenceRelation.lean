@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
-public import TauCeti.ModelTheory.BackAndForth.Graph
+import TauCeti.ModelTheory.BackAndForth.Graph
 public import TauCeti.ModelTheory.Counting.Classes
 public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
-public import TauCeti.ModelTheory.Scott.EquivalenceRelation
+import TauCeti.ModelTheory.Scott.EquivalenceRelation
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # A perfect set of countable equivalence relations

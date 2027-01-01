@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Visits
-public import TauCeti.Probability.Process.Occupation
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.Process.Occupation
 public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import TauCeti.Probability.Process.SuccessorArray
+public import TauCeti.Combinatorics.Enumerative.SuccessorArray
+public import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Transferring occupation limits through first entrance

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.GradientFlow.MoreauYosida.Derivative
+import TauCeti.Analysis.GradientFlow.MoreauYosida.Derivative
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Analysis.GradientFlow.MoreauYosida.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # De Giorgi's variational interpolation

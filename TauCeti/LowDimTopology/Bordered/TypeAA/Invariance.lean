@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.StrictUnit
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Restrict
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Restrict
 public import TauCeti.LowDimTopology.Bordered.TypeAA.BoxTypeD
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of the type `AA` box tensor product in the bimodule

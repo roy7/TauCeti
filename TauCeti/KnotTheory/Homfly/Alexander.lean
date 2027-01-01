@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Burau.Skein
+import TauCeti.KnotTheory.Burau.Skein
 public import TauCeti.KnotTheory.Homfly.Reduced
 import TauCeti.KnotTheory.Markov.Skein
+public import TauCeti.KnotTheory.Burau.Normalization
 
 /-!
 # The Alexander specialization of HOMFLY

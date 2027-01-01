@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.RibbonGraph.Action
 public import TauCeti.Combinatorics.RibbonGraph.CycleData
 public import TauCeti.Combinatorics.RibbonGraph.OfPermutationTriple
 public import TauCeti.Combinatorics.RibbonGraph.ToPermutationTriple
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ribbon graphs and permutation triples classify each other

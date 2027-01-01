@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.DerivedHom
-public import TauCeti.AlgebraicTopology.DGNerve.Equivalence
+import TauCeti.AlgebraicTopology.DGNerve.Equivalence
 public import TauCeti.AlgebraicTopology.DGNerve.HomotopyGroups
-public import TauCeti.AlgebraicTopology.DGNerve.Zero
+import TauCeti.AlgebraicTopology.DGNerve.Zero
 public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
-public import TauCeti.CategoryTheory.DG.QuasiEquivalence
+import TauCeti.CategoryTheory.DG.QuasiEquivalence
 import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
+public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
+import TauCeti.AlgebraicTopology.DGNerve.TerminalVertex
+import TauCeti.AlgebraicTopology.DGNerve.InitialVertex
+public import TauCeti.AlgebraicTopology.DGNerve.HomotopyCategory
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Cohomology
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The K-injective DG model of the derived category

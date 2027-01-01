@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CoefficientLattice
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.ExtendedSemiModule
+import TauCeti.NumberTheory.HeckeStacks.ADLV.ExtendedSemiModule
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Algebra.Order.Floor.Div
 import TauCeti.NumberTheory.HeckeStacks.ADLV.StratumNonempty
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.FrobeniusDivisibility
+public import TauCeti.NumberTheory.NumericalSemigroup.ExtendedSemiModule
+public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
+import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # Points of the superbasic affine Deligne–Lusztig locus and extended semi-modules

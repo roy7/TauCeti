@@ -10,6 +10,7 @@ public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 import TauCeti.NumberTheory.ClassNumberOne.HeegnerNumbers
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusDivisibility
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.SplitPrimeBound
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # Imaginary quadratic fields of odd class number

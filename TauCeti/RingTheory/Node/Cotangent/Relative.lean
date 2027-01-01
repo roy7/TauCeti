@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.Cotangent.Basic
+import TauCeti.RingTheory.Node.Cotangent.Basic
 import Mathlib.RingTheory.TensorProduct.Quotient
 import TauCeti.RingTheory.Spectrum.Prime.Point
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.Unramified.Basic
 
 /-!
 # Relative differentials along an unramified singular locus

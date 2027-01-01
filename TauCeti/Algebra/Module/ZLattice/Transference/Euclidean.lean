@@ -12,6 +12,7 @@ import TauCeti.Algebra.Module.ZLattice.Transference.NonSpanning
 import TauCeti.Algebra.Module.ZLattice.Transference.ShortDual
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
 import TauCeti.NumberTheory.GeometryOfNumbers.Transference
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # Transference for additive subgroups of a Euclidean space

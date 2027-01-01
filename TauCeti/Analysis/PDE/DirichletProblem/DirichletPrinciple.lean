@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.DirichletProblem.Lifting
 import TauCeti.Analysis.Variational.QuadraticEnergy
+import TauCeti.Analysis.Normed.Operator.Coercive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Dirichlet's principle for the Dirichlet problem with boundary data

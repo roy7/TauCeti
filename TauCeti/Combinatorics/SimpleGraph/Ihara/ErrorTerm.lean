@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
-public import TauCeti.Combinatorics.SimpleGraph.Ihara.Regular
+import TauCeti.Combinatorics.SimpleGraph.Ihara.Regular
 public import TauCeti.NumberTheory.LucasSequence.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
@@ -17,6 +17,7 @@ import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Basic
 import TauCeti.NumberTheory.LucasSequence.Real
 import TauCeti.NumberTheory.LucasSequence.Specializations
+public import TauCeti.Combinatorics.SimpleGraph.Hashimoto
 
 /-!
 # Closed non-backtracking walks and the Ramanujan property

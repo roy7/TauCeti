@@ -22,6 +22,8 @@ import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.Ring.Ideal
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Congruence and continuity properties of the truncations of a `p`-adic integer

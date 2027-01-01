@@ -12,12 +12,13 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.LinearAlgebra.Basis.Prod
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Finiteness.Prod
 import TauCeti.LinearAlgebra.Dimension.Prod
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # Biproducts of complexes of modules

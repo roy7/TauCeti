@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Chain.Basic
-public import TauCeti.KnotTheory.Grid.Differential.Square.Annulus
+import TauCeti.KnotTheory.Grid.Chain.Basic
+import TauCeti.KnotTheory.Grid.Differential.Square.Annulus
 import TauCeti.KnotTheory.Grid.StateCardinality
+public import TauCeti.KnotTheory.Grid.Unblocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The grid differentials on grids of size at most two

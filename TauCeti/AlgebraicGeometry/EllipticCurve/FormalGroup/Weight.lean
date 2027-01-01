@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.VariableChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm
 public import TauCeti.RingTheory.FormalGroup.LazardRing.Basic
 public import TauCeti.RingTheory.FormalGroup.Rescale.Basic
+import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weights of the formal group of a Weierstrass curve

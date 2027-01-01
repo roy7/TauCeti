@@ -13,6 +13,10 @@ import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Discret
 import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.PL
 import TauCeti.Geometry.Manifold.Boundary.Invariance.Homeomorph
 import TauCeti.Geometry.Manifold.Boundary.ProductHalfSpace.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.HalfSpace
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homotopy
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Topological boundary at vertices of a combinatorial manifold

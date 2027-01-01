@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Representation
+import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Representation
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.RepresentationTheory.Continuous.Transport
+public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full
+import TauCeti.Analysis.CStarAlgebra.Hom
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 
 /-!
 # Weak containment and strong limits of covariant representations

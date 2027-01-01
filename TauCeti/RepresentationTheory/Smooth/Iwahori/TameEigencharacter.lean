@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.TorusChar
-public import TauCeti.RepresentationTheory.Smooth.UOperator.Iwahori
+import TauCeti.RepresentationTheory.Smooth.UOperator.Iwahori
 
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.RingTheory.Valuation.ValuationSubring
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Tame ramification of pro-`p` Iwahori `U`-eigencharacters

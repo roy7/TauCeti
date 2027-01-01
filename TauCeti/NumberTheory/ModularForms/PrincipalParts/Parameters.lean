@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.PrincipalParts.Basic
 public import Mathlib.Algebra.Exact.Basic
 import TauCeti.LinearAlgebra.Basis.Exact
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Parameters for vector-valued weak forms with bounded poles

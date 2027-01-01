@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.MellinGrowth
+import TauCeti.NumberTheory.LSeries.MellinGrowth
 public import Mathlib.NumberTheory.LSeries.ZMod
 public import TauCeti.Analysis.Complex.VerticalStrip.Growth
 import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
+import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
+public import TauCeti.Analysis.Complex.GrowthOrder
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 
 /-!
 # Growth of the entire completed Hurwitz and periodic zeta functions

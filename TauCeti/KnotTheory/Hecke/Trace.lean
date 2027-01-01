@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.MarkovTrace
 public import TauCeti.KnotTheory.Markov.Basic
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.Algebra.Group.Units.Basic
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The braid invariant of a Hecke Markov trace

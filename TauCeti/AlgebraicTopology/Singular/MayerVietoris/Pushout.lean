@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
-public import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # When singular homology sends an open cover to a pushout

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 public import TauCeti.Analysis.Sobolev.DifferentialForm.ClosedOperator
-public import TauCeti.Analysis.Sobolev.DifferentialForm.Duality
+import TauCeti.Analysis.Sobolev.DifferentialForm.Duality
 public import TauCeti.Analysis.Sobolev.DifferentialForm.HodgeStar
 public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import TauCeti.MeasureTheory.Function.LocallyIntegrable

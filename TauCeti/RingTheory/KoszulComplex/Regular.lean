@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.RingTheory.KoszulComplex.Basic
+import TauCeti.RingTheory.KoszulComplex.Basic
 public import TauCeti.RingTheory.KoszulComplex.Presentation
 import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # Koszul complexes of weakly regular sequences

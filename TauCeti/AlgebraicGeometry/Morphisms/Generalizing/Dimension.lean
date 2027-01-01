@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Fibers.Dimension.Basic
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.KrullDimension.Fiber
 import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # The dimension formula for generalizing morphisms

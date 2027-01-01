@@ -10,6 +10,9 @@ public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
 public import TauCeti.GroupTheory.Index.Sup.Disjoint
 import TauCeti.GroupTheory.Index.Map
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Central lattices in the idele class group of a function field

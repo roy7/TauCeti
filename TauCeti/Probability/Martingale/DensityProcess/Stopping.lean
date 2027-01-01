@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.ContinuousStopping
+import TauCeti.Probability.Martingale.ContinuousStopping
 
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.MeasureTheory.Measure.WithDensity.Trim.Bochner
@@ -13,6 +13,11 @@ import TauCeti.Probability.Martingale.WithDensity
 import TauCeti.Probability.Process.LocalProperty
 import TauCeti.Probability.Process.MonotoneAE
 import TauCeti.Probability.Process.Predictable.StrictPast
+import TauCeti.Probability.Process.Progressive
+public import TauCeti.Probability.Process.StopIndicator
+import TauCeti.Probability.Process.StoppedValue.Basic
+public import Mathlib.Probability.Martingale.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Stopped martingales under a change of measure

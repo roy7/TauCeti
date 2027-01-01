@@ -7,8 +7,8 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.CompStruct
 public import TauCeti.CategoryTheory.DG.Transport
-import TauCeti.Data.Fin.Basic
-import TauCeti.Data.Finset.Basic
+public import TauCeti.Data.Fin.Basic
+public import TauCeti.Data.Finset.Basic
 import TauCeti.Order.Interval.Finset.Fin
 
 /-!

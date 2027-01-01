@@ -7,9 +7,16 @@ module
 
 public import Mathlib.RingTheory.Jacobson.Ideal
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell.OpenImmersion
 import TauCeti.AlgebraicGeometry.AffineScheme.OpenImmersion
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Points that reduce into the dynamic big cell

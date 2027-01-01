@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Basic
 
 /-!

@@ -7,9 +7,15 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
-public import TauCeti.CategoryTheory.Monoidal.Tor.Coproduct
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
+import TauCeti.CategoryTheory.Monoidal.Tor.Coproduct
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+public import Mathlib.CategoryTheory.Monoidal.Tor
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `Tor` of modules commutes with direct sums in either variable

@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Homotopy.IteratedLoopSpace.Homeomorph
 public import TauCeti.Topology.MappingSpace.Based
 public import TauCeti.Topology.Sphere.StandardCircle
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Based maps out of the circle are loops

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.OrbitSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.MeasureTheory.Group.OrbitCutoff.OrbitSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.RationalParabolic
 import TauCeti.Data.Matrix.Countable
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.WittOrbit
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Unfolding sums over the isotropic frames of a hermitian space

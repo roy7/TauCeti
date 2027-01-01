@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.BalancedProduct
 public import TauCeti.LowDimTopology.Bordered.BalancedTensor
 public import TauCeti.LowDimTopology.Bordered.Grading.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The induced module of a graded type `D` structure and its tensor products

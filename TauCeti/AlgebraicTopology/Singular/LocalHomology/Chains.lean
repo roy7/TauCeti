@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
 
 /-!
 # Relative singular chains supported along closed sets

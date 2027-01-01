@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.RepresentationTheory.OfMulAction
 import TauCeti.GroupTheory.GroupAction.Burnside
 import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Permutation representations of products

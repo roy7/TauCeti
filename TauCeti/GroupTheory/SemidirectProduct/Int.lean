@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.SemidirectProduct
 import TauCeti.Algebra.Group.Hom.Conj
 import TauCeti.GroupTheory.GroupExtension.Int
 import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.GroupExtension.Basic
 
 /-!
 # Homomorphisms from a semidirect product with the integers

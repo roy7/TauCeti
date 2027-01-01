@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Quotient
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Spanning
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spanning sets of the modules `U_R 1_μ`

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.Averaging
+import TauCeti.RepresentationTheory.Compact.Averaging
 public import Mathlib.MeasureTheory.Function.ContinuousMapDense
 public import Mathlib.Analysis.InnerProductSpace.Spectrum
 public import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
 public import TauCeti.RepresentationTheory.Compact.Integrated
 public import TauCeti.RepresentationTheory.Compact.RegularRepresentation
-public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.Basic
+import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.Basic
 import TauCeti.MeasureTheory.Group.Convolution.Basic
 import TauCeti.RepresentationTheory.Continuous.Integrated.Basic
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Convolution operators on `L²` of a compact group

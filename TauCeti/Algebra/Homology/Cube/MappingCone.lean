@@ -9,10 +9,11 @@ public import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 public import Mathlib.Data.Fintype.WithTopBot
 public import Mathlib.Order.Hom.WithTopBot
-public import TauCeti.Algebra.Homology.Cube.Reindex
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
-public import TauCeti.CategoryTheory.EqToHom
+import TauCeti.Algebra.Homology.Cube.Reindex
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.CategoryTheory.EqToHom
 public import TauCeti.Data.Finset.WithBot
+public import TauCeti.Algebra.Homology.Cube.Basic
 
 /-!
 # The cube complex as a mapping cone

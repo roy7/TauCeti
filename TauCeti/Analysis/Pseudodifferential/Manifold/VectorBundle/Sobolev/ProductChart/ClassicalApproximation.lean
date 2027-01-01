@@ -5,8 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.SmoothingApproximation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.SmoothingApproximation
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.Amplification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart
+public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.ConicLift
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical approximations of the amplifications `P ⊗ 1` and `1 ⊗ Q`

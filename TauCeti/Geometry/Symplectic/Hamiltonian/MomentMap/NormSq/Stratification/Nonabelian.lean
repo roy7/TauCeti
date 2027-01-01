@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.GradientFlow.StableSet
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Lojasiewicz
+import TauCeti.Geometry.Manifold.Morse.GradientFlow.StableSet
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Lojasiewicz
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Invariant
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Nonabelian
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.Geometry.Manifold.Morse.GradientFlow
+public import TauCeti.RepresentationTheory.OrbitSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The norm-square stratification of a nonabelian moment map

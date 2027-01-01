@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Homology.TotalComplex
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 public import TauCeti.Topology.Category.TopCat.Cech.Nerve
-public import TauCeti.AlgebraicTopology.Singular.Basic
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
 
 /-!
 # The Čech double complex of a family of open sets

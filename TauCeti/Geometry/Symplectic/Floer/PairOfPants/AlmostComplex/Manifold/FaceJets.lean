@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.FaceJets
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Coordinate
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost complex data on the pair of pants with prescribed corner jets

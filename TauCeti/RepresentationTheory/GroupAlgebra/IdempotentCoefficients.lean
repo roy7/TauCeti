@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Norm
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.Algebra.MonoidAlgebra.Center
+import TauCeti.Algebra.MonoidAlgebra.Center
 
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.LocalRing.Module
@@ -22,6 +22,8 @@ import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
 import TauCeti.RepresentationTheory.QuasiIdempotent
 import TauCeti.RingTheory.Idempotents.Projective
 import TauCeti.RingTheory.WittVector.PadicInt
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coefficients of central idempotents in finite group algebras

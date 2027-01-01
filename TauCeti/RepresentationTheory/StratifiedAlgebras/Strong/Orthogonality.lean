@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Dimension
+import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Dimension
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Strong.Basic
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.ProjectiveDimension
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Left strong stratification and quotient closure

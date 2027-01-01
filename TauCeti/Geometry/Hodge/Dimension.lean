@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Decomposition
-public import TauCeti.LinearAlgebra.Dimension.BaseChange
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.Geometry.Hodge.Decomposition
+import TauCeti.LinearAlgebra.Dimension.BaseChange
+import TauCeti.LinearAlgebra.Dimension.DirectSum
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+public import TauCeti.Geometry.Hodge.Structure
 
 /-!
 # Hodge numbers

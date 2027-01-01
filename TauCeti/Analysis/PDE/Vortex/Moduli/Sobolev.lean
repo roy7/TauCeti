@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.OrderInclusion
 public import TauCeti.Analysis.PDE.Vortex.Moduli.Topology
 import TauCeti.Analysis.PDE.Vortex.Dilation.Basic
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Moduli
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth and the Sobolev moduli spaces of framed plane vortices

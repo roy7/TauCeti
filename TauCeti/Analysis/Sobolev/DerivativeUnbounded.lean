@@ -8,7 +8,7 @@ module
 -- The dilation laws and `Mathlib.Analysis.Calculus.ContDiff.Defs` are imported publicly: between
 -- them they supply every notion appearing in the statements below (`eLpNorm`, `fderiv`, `deriv`,
 -- the Haar measure API and `ContDiff`).
-public import TauCeti.Analysis.Sobolev.Dilation
+import TauCeti.Analysis.Sobolev.Dilation
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 -- The remaining imports are private: they are used only to build the counterexample.
@@ -16,6 +16,11 @@ import TauCeti.Analysis.Calculus.FDeriv.ConstantDirection
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 import Mathlib.MeasureTheory.Measure.OpenPos
+import TauCeti.MeasureTheory.Function.Lp.Dilation
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Differentiation is unbounded in every `Lᵖ` seminorm

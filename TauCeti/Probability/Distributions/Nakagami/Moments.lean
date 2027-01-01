@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Nakagami.Basic
-public import TauCeti.Probability.Distributions.Chi.Moments
+import TauCeti.Probability.Distributions.Chi.Moments
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Nakagami moments

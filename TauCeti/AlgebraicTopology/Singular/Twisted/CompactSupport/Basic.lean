@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
-public import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.Topology.Category.TopCat.Subspace
 import Mathlib.Topology.Sets.Compacts
 import TauCeti.Topology.CWComplex.Classical.CompactSupport
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Singular homology with local coefficients has compact supports

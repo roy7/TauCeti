@@ -12,6 +12,7 @@ import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Analysis.Asymptotics.ExpGrowth
 import TauCeti.Data.EReal.Quantale
 import TauCeti.Dynamics.TopologicalEntropy.DynamicalEntourage
+import TauCeti.Data.EReal.Operations
 
 /-!
 # Lower exponential growth of topological pressure sums

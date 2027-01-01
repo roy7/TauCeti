@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.EulerTrans
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.SolutionPairs.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.Basic
+import Mathlib.Analysis.Analytic.Uniqueness
 
 /-!
 # Connection at one for the regularized Gauss series

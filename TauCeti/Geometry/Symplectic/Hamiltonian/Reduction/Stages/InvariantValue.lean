@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Normal
 
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Transport
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reduction in stages at a coadjoint-invariant value

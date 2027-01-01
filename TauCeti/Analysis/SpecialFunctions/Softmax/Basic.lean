@@ -11,12 +11,13 @@ public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import TauCeti.Algebra.BigOperators.Finset.NormalizeWeights
-public import TauCeti.Analysis.SpecialFunctions.Log.SumExp.Basic
+import TauCeti.Analysis.SpecialFunctions.Log.SumExp.Basic
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The softmax map and its Jacobian

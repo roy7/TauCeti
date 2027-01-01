@@ -8,11 +8,12 @@ module
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.ChebyshevMap
-public import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
+import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
 public import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
 public import TauCeti.Combinatorics.PermutationTriple.IsoClass
 
 import TauCeti.AlgebraicTopology.ThricePuncturedSphere.RestrictOver
+import TauCeti.Geometry.Manifold.Complex.Chart
 
 /-!
 # Analytic Belyi pairs

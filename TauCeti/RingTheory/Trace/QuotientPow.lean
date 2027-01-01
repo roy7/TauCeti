@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 public import Mathlib.RingTheory.Trace.Basic
-public import TauCeti.LinearAlgebra.Trace.Exact
+import TauCeti.LinearAlgebra.Trace.Exact
 import TauCeti.RingTheory.DedekindDomain.Ideal.QuotientPow
 
 /-!

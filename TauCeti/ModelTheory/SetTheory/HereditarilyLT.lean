@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Class.Axioms
+import TauCeti.ModelTheory.SetTheory.Class.Axioms
 public import TauCeti.ModelTheory.SetTheory.Function
 public import TauCeti.SetTheory.ZFC.HereditarilyLT
+import TauCeti.SetTheory.ZFC.Ordinal
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The axioms of ZFC in the sets `H_ κ`

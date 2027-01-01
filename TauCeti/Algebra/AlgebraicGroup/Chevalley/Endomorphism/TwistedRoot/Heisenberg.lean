@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Heisenberg
 public import TauCeti.GroupTheory.FixedSubgroup
 public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Unitary.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Hom
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Twisted root groups of two exchanged roots whose sum is a root

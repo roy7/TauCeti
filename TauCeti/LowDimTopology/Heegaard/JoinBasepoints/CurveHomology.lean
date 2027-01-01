@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.AlphaComponent
+import TauCeti.LowDimTopology.Heegaard.AlphaComponent
 public import TauCeti.LowDimTopology.Heegaard.JoinBasepoints
 public import TauCeti.LowDimTopology.Heegaard.MapRegion.CurveHomology
 

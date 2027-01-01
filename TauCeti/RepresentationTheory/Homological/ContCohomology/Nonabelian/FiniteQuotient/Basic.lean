@@ -8,6 +8,8 @@ module
 public import Mathlib.CategoryTheory.Limits.Types.Colimits
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Inflation
 import Mathlib.CategoryTheory.Limits.Types.Filtered
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The finite-quotient colimit of continuous nonabelian first cohomology

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Units
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Boost
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Projective
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # The unit ball as a homogeneous space of `U(1, q)` and `PU(1, q)`

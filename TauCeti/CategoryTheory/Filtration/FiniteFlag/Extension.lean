@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Snoc
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Snoc
 public import TauCeti.CategoryTheory.Subobject.InverseImage
 public import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.CategoryTheory.Exact.BaseChange
 import TauCeti.Data.List.OfFn
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Basic
+public import Mathlib.Algebra.Group.End
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Concatenating finite flags along a conflation

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convolution
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
-public import TauCeti.Analysis.Sobolev.BesselPotential.Kernel
+import TauCeti.Analysis.Sobolev.BesselPotential.Kernel
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TemperedDistribution.Convolution

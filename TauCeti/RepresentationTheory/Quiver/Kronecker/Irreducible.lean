@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.AlmostSplit
+import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
+import TauCeti.RepresentationTheory.Quiver.Kronecker.AlmostSplit
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.A2.Sequence
+public import TauCeti.CategoryTheory.IrreducibleMorphism
 
 /-!
 # The irreducible maps of the `A₂` Auslander--Reiten sequence

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Kummer
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Sha.Classical
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Descent
 
 /-!

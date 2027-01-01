@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecialFunctions.Hermite.Orthogonality
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import TauCeti.RingTheory.Polynomial.Hermite.Derivative
 
 /-!
 # Hermite coefficients and Hermite rank

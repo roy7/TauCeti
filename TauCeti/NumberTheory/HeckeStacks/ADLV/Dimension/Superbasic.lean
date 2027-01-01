@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.Dimension.Basic
+import TauCeti.NumberTheory.HeckeStacks.ADLV.Dimension.Basic
 import TauCeti.Algebra.BigOperators.Fin.IncreasingPairs
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.Dimension.Affine
 import TauCeti.NumberTheory.HeckeStacks.ADLV.Chart.Morphism
 import TauCeti.NumberTheory.NumericalSemigroup.ChartIndices
 import TauCeti.NumberTheory.NumericalSemigroup.DimensionBound
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.LatticeStratification
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.Dimension.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The dimension formula for superbasic affine Deligne–Lusztig varieties of `GL_h`

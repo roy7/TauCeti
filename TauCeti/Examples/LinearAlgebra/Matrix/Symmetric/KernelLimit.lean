@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.LinearAlgebra.Matrix.Symmetric.KernelLimit
+import TauCeti.LinearAlgebra.Matrix.Symmetric.KernelLimit
 import Mathlib.Tactic.NormNum
 
 /-!

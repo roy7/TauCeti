@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.PadicDivisible
+import TauCeti.RepresentationTheory.Homological.ContCohomology.PadicDivisible
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TateModule.Kummer
 import TauCeti.GroupTheory.GroupAction.FixedPoints
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Transitivity
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Restriction
 import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Tate's transfer argument for cup products of Kummer classes

@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Functor
-public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Fullness of the stable transpose

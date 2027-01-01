@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Plumbing.Covector.Cube
+import TauCeti.LowDimTopology.Plumbing.Covector.Cube
 import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+public import TauCeti.LowDimTopology.Plumbing.SpinC
+import TauCeti.LowDimTopology.Plumbing.Cube.Weight.Recursion
+public import TauCeti.LowDimTopology.Plumbing.Cube.Face.Basic
 
 /-!
 # The lattice complex of the two-vertex plumbing

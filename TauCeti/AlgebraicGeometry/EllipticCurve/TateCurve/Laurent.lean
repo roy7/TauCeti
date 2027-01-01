@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Homomorphism
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Homomorphism
 public import TauCeti.RingTheory.LaurentSeries.Norm
 public import TauCeti.RingTheory.LaurentSeries.PeriodQuotient
 import TauCeti.RingTheory.LaurentSeries.Convergence
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Uniformization
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Coordinates.Evaluation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalPoint
+import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
 
 /-!
 # The points of the Tate curve over `K⸨q⸩` with constant parameter

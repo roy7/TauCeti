@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.BlochGroup.InversionSymbol
+import TauCeti.RingTheory.BlochGroup.InversionSymbol
 import TauCeti.Algebra.Ring.Card
+public import TauCeti.RingTheory.BlochGroup.Basic
 
 /-!
 # The full-tensor lecture kernel

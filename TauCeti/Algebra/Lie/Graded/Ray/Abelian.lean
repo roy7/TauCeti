@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Graded.Ray.Basic
 public import TauCeti.Algebra.Lie.Graded.RestrictScalars
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Gradings with abelian rays

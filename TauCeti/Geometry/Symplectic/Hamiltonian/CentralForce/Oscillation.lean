@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.TurningPoint
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.TurningPoint
 
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.Calculus.Deriv.TurningPoint
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.RadialAction
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
 
 /-!
 # Periodicity of the radial motion in a potential well

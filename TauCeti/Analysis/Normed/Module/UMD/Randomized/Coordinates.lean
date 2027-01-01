@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Stein
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Stein
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
 public import TauCeti.Analysis.Normed.Module.SteinConstant
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
+public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
 
 /-!
 # Coordinate Stein estimates for sign-invariant families

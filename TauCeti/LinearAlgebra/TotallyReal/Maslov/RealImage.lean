@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Loops of images of `ℝⁿ` under paths of invertible matrices

@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Category.AlgCat.Basic
 public import TauCeti.Algebra.TensorProduct.ScalarConj.Topology
 public import TauCeti.FieldTheory.Galois.Algebra.Descent
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import TauCeti.Algebra.TensorProduct.Galois
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Forms of an algebra and nonabelian Galois cohomology

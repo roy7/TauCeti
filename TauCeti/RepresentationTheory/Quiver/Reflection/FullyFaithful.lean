@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
 import Mathlib.Algebra.Module.Projective
 import Mathlib.CategoryTheory.PathCategory.MorphismProperty
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Representation
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.EqToHom
 
 /-!
 # The reflection functor is fully faithful where the incoming sum is onto

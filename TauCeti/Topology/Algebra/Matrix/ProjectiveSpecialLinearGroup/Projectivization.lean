@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Projectivization
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+public import Mathlib.Topology.Algebra.Projectivization
 
 /-!
 # `PSL(n, ℂ)` as an open subset of the projective space of matrices

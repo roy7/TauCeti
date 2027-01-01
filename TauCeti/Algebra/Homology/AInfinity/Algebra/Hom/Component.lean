@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Basic
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 
 /-!
 # Components of morphisms of A-infinity algebras

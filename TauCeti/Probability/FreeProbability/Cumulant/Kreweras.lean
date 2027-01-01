@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.Interlace
-public import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Combinatorics.NoncrossingPartition.Interlace
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Cumulant.Product
+public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+public import TauCeti.Probability.FreeProbability.Independence
+public import TauCeti.Combinatorics.NoncrossingPartition.Kreweras
+import TauCeti.Data.Finset.Sort
 
 /-!
 # Moments and free cumulants of products of free families

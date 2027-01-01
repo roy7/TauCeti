@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Predecessor
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Predecessor
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
 public import TauCeti.Probability.Process.Tail.Basic
 import TauCeti.InformationTheory.CondExpPartitionEntropy.Kernel
 import TauCeti.Probability.Independence.InfinitePi
+public import TauCeti.InformationTheory.CondExpPartitionEntropy.Countable
 
 /-!
 # Worked examples: conditional laws of predecessors

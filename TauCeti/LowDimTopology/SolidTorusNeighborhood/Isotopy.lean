@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Basic
-public import TauCeti.Topology.Homotopy.AmbientIsotopyConj
+import TauCeti.Topology.Homotopy.AmbientIsotopyConj
 public import TauCeti.Topology.Homotopy.Isotopy.Basic
-public import TauCeti.Topology.Homotopy.Isotopy.Radial
+import TauCeti.Topology.Homotopy.Isotopy.Radial
 
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import TauCeti.Geometry.Manifold.Instances.Torus
 import TauCeti.Topology.Homotopy.Isotopy.Compact
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Isotopies of the boundary torus extend over the solid torus

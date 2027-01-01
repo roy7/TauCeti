@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.TateTwist
+import TauCeti.NumberTheory.Padics.Complex.TateTwist
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.UnitLog
 
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.Padics.Exp.Disc
 import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
+public import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The logarithm of the cyclotomic character

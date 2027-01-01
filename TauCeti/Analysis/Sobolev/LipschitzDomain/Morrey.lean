@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Inclusion
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
+import TauCeti.Analysis.Holder.Inclusion
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
-public import TauCeti.Analysis.Sobolev.W1p.SupercriticalMultiplication
-public import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.Sobolev.W1p.SupercriticalMultiplication
+import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Analysis.Sobolev.LipschitzDomain.SobolevEmbedding
 import TauCeti.Analysis.Sobolev.W1p.BoundedContinuous
 import TauCeti.Analysis.Sobolev.W1p.Holder.Compactness
 import TauCeti.Analysis.Sobolev.W1p.Exponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Analysis.Holder.Normed
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Morrey's embedding on bounded Lipschitz domains

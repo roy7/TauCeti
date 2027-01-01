@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticFunction.HeckeEigensequence
+import TauCeti.NumberTheory.ArithmeticFunction.HeckeEigensequence
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.A2
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.RealModel
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Raising weight one to weight two modulo three

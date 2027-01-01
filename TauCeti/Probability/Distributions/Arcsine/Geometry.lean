@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Arcsine.Basic
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Circle
+import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
+import TauCeti.Probability.Distributions.Uniform.Sphere.Circle
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Arcsine.Basic
+public import TauCeti.Geometry.Euclidean.Circle
+public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+public import Mathlib.Analysis.Fourier.AddCircle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The arcsine law from uniform circle coordinates

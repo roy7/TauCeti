@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Complex
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # Composition in differential graded right-module Hom complexes

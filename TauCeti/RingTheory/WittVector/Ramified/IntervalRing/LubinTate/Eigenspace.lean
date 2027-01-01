@@ -16,6 +16,7 @@ import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Boundary
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Injective
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Teichmüller series and the eigenspace of the Frobenius for the eigenvalue `π`

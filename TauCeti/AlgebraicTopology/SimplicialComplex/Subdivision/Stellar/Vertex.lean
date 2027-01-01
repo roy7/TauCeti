@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Homeomorph
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Homeomorph
 public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Boundary
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Map
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.FacePoints
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.OpenSimplex.Homogeneous
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.OpenSimplex.Homogeneous
 import Mathlib.Tactic.TypeStar
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Making finitely many points of a polyhedron vertices

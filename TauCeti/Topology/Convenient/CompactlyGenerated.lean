@@ -8,9 +8,9 @@ module
 public import Mathlib.Logic.Small.Basic
 public import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
 public import Mathlib.Topology.Instances.Shrink
-public import TauCeti.Topology.Convenient.GeneratedBy
+import TauCeti.Topology.Convenient.GeneratedBy
 public import TauCeti.Topology.Convenient.HomSpace
-public import TauCeti.Topology.Instances.Shrink
+import TauCeti.Topology.Instances.Shrink
 
 /-!
 # Compact Hausdorff generators, products, and mapping spaces

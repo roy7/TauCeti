@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.CentralSimple
+import TauCeti.Algebra.Quaternion.CentralSimple
 public import TauCeti.Algebra.Quaternion.SquareSplit
 public import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.Algebra.CentralSimple.TensorProduct
@@ -15,6 +15,7 @@ import Mathlib.RingTheory.SimpleRing.Matrix
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Tensor products of quaternion algebras with a common slot

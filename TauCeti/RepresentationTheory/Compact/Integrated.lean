@@ -7,8 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Compact.Averaging
 public import TauCeti.RepresentationTheory.Continuous.Character
-public import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Schur
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.Topology.Algebra.Module.Trace
+import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # A class function acts on an irreducible representation by a scalar

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.RingTheory.TensorProduct.Free
-public import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.RingTheory.FittingIdeal.Determinant
 public import TauCeti.LinearAlgebra.Exact
-public import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 
 import Mathlib.RingTheory.LocalProperties.ProjectiveDimension
 import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
@@ -18,6 +18,9 @@ import TauCeti.RingTheory.FittingIdeal.BaseChange
 import TauCeti.RingTheory.Ideal.RegularPrincipal
 import TauCeti.RingTheory.Spectrum.Prime.Rank.Decomposition
 import TauCeti.RingTheory.Spectrum.Prime.Rank.Fiber
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 
 /-!
 # Quadratic presentations

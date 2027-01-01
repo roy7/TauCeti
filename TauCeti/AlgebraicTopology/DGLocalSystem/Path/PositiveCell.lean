@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Cell
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Excision
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Excision
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.RankOne
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Free
+import TauCeti.Topology.Homotopy.Cube.Radius
 
 /-!
 # The chains on the based path space over the cells of positive dimension

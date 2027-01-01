@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
 import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import TauCeti.CategoryTheory.Injective.Envelope
+import TauCeti.Algebra.Module.Submodule.Essential
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Realizing a subquotient as an essential submodule of a quotient

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Coherent.Basic
-public import TauCeti.RingTheory.WittVector.Truncated.Basic
+import TauCeti.RingTheory.WittVector.Truncated.Basic
+public import Mathlib.RingTheory.WittVector.Truncated
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Coherence of truncated Witt vectors of a perfect ring

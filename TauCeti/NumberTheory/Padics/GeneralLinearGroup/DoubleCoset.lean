@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Reduction
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Kernel
+import TauCeti.GroupTheory.DoubleCoset.Reduction
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Kernel
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+public import Mathlib.NumberTheory.Padics.RingHoms
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Double-coset stabilizers at a split prime

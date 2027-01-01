@@ -8,8 +8,8 @@ module
 public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Scaling
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.DensityExponent.JordanSplitting
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.DensityExponent.Scaling
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Operations
-public import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+import TauCeti.NumberTheory.IntegralLattice.Localization.Operations
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
 
 /-!
 # Dyadic density exponents under a form twist by two

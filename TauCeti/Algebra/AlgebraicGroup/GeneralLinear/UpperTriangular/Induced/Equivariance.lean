@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Induced
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Translation
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Translation
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LinearDual
 
 /-!

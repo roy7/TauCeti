@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.Basic
 public import TauCeti.NumberTheory.BinaryQuartic.Eligible
 public import TauCeti.NumberTheory.BinaryQuartic.Height
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # Elliptic curves over `ℚ` ordered by height

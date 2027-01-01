@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Integral.NormRpow.ScaleKernel
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Instances.RealVectorSpace
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel.PairingTail
 
 /-!
 # Almost orthogonality for standard kernels

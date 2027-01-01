@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WordSeries.Filtration
+import TauCeti.RingTheory.WordSeries.Filtration
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.RingTheory.WordSeries.LeftQuotient
+public import TauCeti.RingTheory.WordSeries.Basic
 
 /-!
 # Units and inverses of word series

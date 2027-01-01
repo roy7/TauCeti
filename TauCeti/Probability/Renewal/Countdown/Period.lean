@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Probability.Renewal.Countdown.Basic
 public import TauCeti.Probability.MarkovChain.Period
-public import TauCeti.Probability.Renewal.Lattice.Gap
+import TauCeti.Probability.Renewal.Lattice.Gap
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+public import TauCeti.Probability.Renewal.Lattice.Basic
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # Period of the renewal countdown chain

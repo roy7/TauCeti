@@ -7,7 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Sites.MorphismProperty
 public import TauCeti.Algebra.Category.CommAlgCat.MorphismProperty
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Subcanonical
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Subcanonical
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
+public import Mathlib.CategoryTheory.Sites.Canonical
 
 /-!
 # The algebraic fppf topology on affine test objects

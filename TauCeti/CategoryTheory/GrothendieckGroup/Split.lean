@@ -7,9 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.GrothendieckGroup.IsoClassModel
 public import TauCeti.CategoryTheory.GrothendieckGroup.ObjectCodeMonoid
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Split `K₀` from biproduct relations

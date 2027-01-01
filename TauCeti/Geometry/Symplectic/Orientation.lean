@@ -7,11 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Orientation
 public import TauCeti.Geometry.Symplectic.Darboux.Basis
-public import TauCeti.Geometry.Symplectic.Rescale
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Rescale
+import TauCeti.Geometry.Symplectic.Standard.Compatible
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
-public import TauCeti.LinearAlgebra.Complex.Orientation
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Complex.Orientation
+import TauCeti.LinearAlgebra.Orientation.Prod
 
 import TauCeti.Geometry.Symplectic.Darboux.EuclideanBasis
 import TauCeti.Geometry.Symplectic.ExistsCompatible
@@ -19,6 +19,10 @@ import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 import TauCeti.LinearAlgebra.Basis.Fin
 import TauCeti.LinearAlgebra.Basis.Triangular
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The symplectic orientation

@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.DenseRange
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.SpectralTop
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The adic spectrum is unchanged by uniformization

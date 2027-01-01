@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
 import TauCeti.RingTheory.PowerSeries.HasseDeriv.Eval
 import TauCeti.RingTheory.PowerSeries.Weierstrass.EvalAt
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Data.Multiset.Replicate
 

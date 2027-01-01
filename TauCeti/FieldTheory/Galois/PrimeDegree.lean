@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Solvable
-public import TauCeti.FieldTheory.Galois.FixedField
-public import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Normal.Closure
 import TauCeti.GroupTheory.Solvable.Basic
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
 
 /-!
 # Automorphisms of extensions of prime degree

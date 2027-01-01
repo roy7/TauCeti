@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Uniqueness
+import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Uniqueness
 import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Equivalence
 import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Composition
 import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Cancellation
+import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.HornFilling
+public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
+public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Comparing coCartesian edges along composites and base changes

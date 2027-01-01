@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-public import TauCeti.Analysis.Calculus.ContDiff.Matrix
-public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Analysis.Calculus.ContDiff.Matrix
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
 public import TauCeti.Topology.Grassmannian.Graph
 
 /-!

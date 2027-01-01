@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.TraceForm
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.TraceForm
 import TauCeti.Algebra.Ring.Prod
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Dual
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.LinearFirst
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.Coordinates
 import Mathlib.Algebra.Star.Rat
 import Mathlib.Basic.Complex.Basic
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.SkewHermitian
+public import TauCeti.Algebra.Algebra.Prod
 
 /-!
 # Regression examples: signed hermitian spaces

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.UniqueFactorization
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.UniqueFactorization
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.Polynomial.GaussLemma
 import Mathlib.RingTheory.Polynomial.RationalRoot
@@ -14,6 +14,7 @@ import Mathlib.RingTheory.Polynomial.Resultant.Basic
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Approximation
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Rueckert
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
 
 /-!
 # The Nullstellensatz for holomorphic hypersurface germs

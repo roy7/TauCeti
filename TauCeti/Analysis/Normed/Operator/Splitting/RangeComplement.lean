@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
-public import TauCeti.Analysis.Normed.Operator.Banach
-public import TauCeti.LinearAlgebra.LinearMap.Comp
+import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.LinearAlgebra.LinearMap.Comp
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
 
 /-!

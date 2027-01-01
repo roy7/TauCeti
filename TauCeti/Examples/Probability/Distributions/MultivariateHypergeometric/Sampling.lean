@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Sampling
+import TauCeti.Probability.Distributions.MultivariateHypergeometric.Sampling
 import Mathlib.Tactic.NormNum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Probability.UniformOn
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A uniform two-item sample from two categories of sizes two and three

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Section
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Section
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDual
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
 
 /-!
 # The self-dual exterior derivative of a `Spinᶜ` structure with the Coulomb gauge condition

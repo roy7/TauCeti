@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.NewtonVariance
-public import TauCeti.Analysis.PDE.Vortex.Flux.Variance
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.NewtonVariance
+import TauCeti.Analysis.PDE.Vortex.Flux.Variance
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Analysis.Polynomial.Monic.RootBound
 import TauCeti.Analysis.Polynomial.PrescribedPowerSums
+import TauCeti.Analysis.PDE.Vortex.Flux.Moment
+import TauCeti.Analysis.PDE.Vortex.Flux.Basic
+import TauCeti.Analysis.PDE.Vortex.ModulusBound
+import TauCeti.Analysis.PDE.Vortex.Decay
+public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+public import TauCeti.Analysis.PDE.Vortex.Deformation
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.MeasureTheory.Measure.NewtonMoments
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dilated plane vortices as model slices

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Monoidal
 public import Mathlib.RingTheory.Flat.CategoryTheory
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.FreeYoneda
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.FreeYoneda
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
 
 /-!

@@ -8,9 +8,11 @@ module
 public import Mathlib.RingTheory.Smooth.Fiber
 public import Mathlib.RingTheory.Unramified.LocalRing
 public import TauCeti.NumberTheory.LocalField.InertiaDegree
-public import TauCeti.RingTheory.Unramified.LocalRing
+import TauCeti.RingTheory.Unramified.LocalRing
 
 import TauCeti.RingTheory.Etale.FlatUnramified
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Unramified extensions of local fields

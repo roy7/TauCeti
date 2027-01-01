@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
-public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 public import TauCeti.Geometry.Manifold.PontryaginThom.FundamentalClass
-public import TauCeti.Geometry.Manifold.PontryaginThom.ZeroClass
-public import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
+import TauCeti.Geometry.Manifold.PontryaginThom.ZeroClass
+import TauCeti.Topology.VectorBundle.Orientation.ZeroMultiplicity
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Euler class of a plane bundle is the sum of the Thom classes of the zero components

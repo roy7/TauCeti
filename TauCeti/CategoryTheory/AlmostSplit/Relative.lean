@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.AlmostSplit.Endpoints
-public import TauCeti.CategoryTheory.AlmostSplit.Kernel.Cokernel
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Minimal
+import TauCeti.CategoryTheory.AlmostSplit.Endpoints
+import TauCeti.CategoryTheory.AlmostSplit.Kernel.Cokernel
+import TauCeti.CategoryTheory.Exact.YonedaExt.Minimal
 import TauCeti.CategoryTheory.AlmostSplit.Kernel.Basic
-public import TauCeti.Algebra.Homology.Ext.Realization
+import TauCeti.Algebra.Homology.Ext.Realization
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+public import TauCeti.CategoryTheory.Exact.Injective
+public import TauCeti.CategoryTheory.Minimal
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 
 /-!
 # Relative almost split sequences

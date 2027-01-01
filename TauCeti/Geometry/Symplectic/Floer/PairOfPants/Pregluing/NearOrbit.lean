@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.NearOrbit
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Restriction
 
 /-!
 # Linearized operators on an end of the pair of pants along maps close to an orbit

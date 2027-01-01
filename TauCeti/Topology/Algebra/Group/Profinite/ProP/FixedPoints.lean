@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Group.Action.Pow
-public import TauCeti.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Algebra.GroupAction.QuotientAddGroup
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
-public import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.GroupTheory.GroupAction.Effective
 
 /-!
 # Fixed points of pro-`p` groups on finite `p`-primary modules

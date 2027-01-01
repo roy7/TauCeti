@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.CoefficientChange
+import TauCeti.AlgebraicGeometry.Sites.Etale.CoefficientChange
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible
+import TauCeti.CategoryTheory.Sites.ComposeAndSheafify
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 
 /-!
 # Change of coefficients for constructible étale sheaves

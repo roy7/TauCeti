@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.DerivedCategory.Basic
-public import TauCeti.CategoryTheory.Exact.DerivedCategory.Injective
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Truncation
-public import TauCeti.Algebra.Homology.HomotopyCategory.LowDegreeIso
+import TauCeti.CategoryTheory.Exact.DerivedCategory.Basic
+import TauCeti.CategoryTheory.Exact.DerivedCategory.Injective
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Truncation
+import TauCeti.Algebra.Homology.HomotopyCategory.LowDegreeIso
+public import TauCeti.CategoryTheory.Exact.DerivedCategory.Plus
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Resolution
+public import TauCeti.CategoryTheory.Exact.Injective
+import Mathlib.CategoryTheory.Triangulated.Orthogonal
 
 /-!
 # The bounded derived category inside the bounded below derived category

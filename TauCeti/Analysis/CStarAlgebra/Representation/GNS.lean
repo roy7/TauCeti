@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.GNS.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.GNS.Nondegenerate
 import TauCeti.Analysis.CStarAlgebra.GNS.Universal
 import TauCeti.Analysis.CStarAlgebra.State.Spectrum
+public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
+public import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
 
 /-!
 # Norm recovery, point separation and the Gelfand–Naimark theorem

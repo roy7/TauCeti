@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Center
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Center
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.Center.Connected
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import Mathlib.RingTheory.Coalgebra.Primitive
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The centre of the unipotent radical

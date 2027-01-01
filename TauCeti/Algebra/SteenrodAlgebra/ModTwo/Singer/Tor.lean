@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
-public import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Coinvariants
+import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Coinvariants
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Algebra.Homology.BalancedTor.LongExact
 import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Flat
 import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Functor
 import TauCeti.RingTheory.Flat.Balanced.Projective
+public import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Basic
+public import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Augmentation
 
 /-!
 # The Singer augmentation is a `Tor`-equivalence

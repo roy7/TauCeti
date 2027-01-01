@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.CategoryTheory.DoubleCategory.Quintet.Comparison
-public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Coherence
+import TauCeti.Examples.CategoryTheory.DoubleCategory.Quintet.Comparison
+import TauCeti.CategoryTheory.DoubleCategory.Expansion.Coherence
+public import TauCeti.Examples.CategoryTheory.DoubleCategory.Quintet.Basic
+public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Comparison
+public import TauCeti.CategoryTheory.DoubleCategory.Expansion.RepresentedFunctor
+public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Extraction
 
 /-!
 # Empty and length-three boundary comparisons on quintet squares

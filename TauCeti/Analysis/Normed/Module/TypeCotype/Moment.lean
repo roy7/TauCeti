@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Data.ENNReal.Mul
+public import TauCeti.Probability.Distributions.Rademacher.Basic
 
 /-!
 # Changing the random moment of real-sign type and cotype constants

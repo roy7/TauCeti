@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.ComplexContraction.Basic
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # Commutators of the Lefschetz operators with wedge and contraction

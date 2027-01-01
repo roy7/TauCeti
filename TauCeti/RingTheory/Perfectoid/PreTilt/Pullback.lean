@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
-public import TauCeti.RingTheory.WittVector.MapEquiv
+import TauCeti.RingTheory.WittVector.MapEquiv
 public import TauCeti.RingTheory.WittVector.Primitive.Basic
-public import TauCeti.RingTheory.WittVector.Pullback
+import TauCeti.RingTheory.WittVector.Pullback
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.LocalRing.Pullback
+public import Mathlib.RingTheory.LocalRing.Pullback
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tilts and `A_inf` of pullbacks

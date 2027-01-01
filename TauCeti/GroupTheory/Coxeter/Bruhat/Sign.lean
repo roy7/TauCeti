@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
 import TauCeti.GroupTheory.Coxeter.ChainProperty
 import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Balanced signs on the covers of the Bruhat order

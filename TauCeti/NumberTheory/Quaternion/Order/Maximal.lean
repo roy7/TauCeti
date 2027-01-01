@@ -8,12 +8,15 @@ module
 public import TauCeti.LinearAlgebra.BilinearMap.Gram.DiscriminantIdeal
 public import TauCeti.NumberTheory.Quaternion.Order.Discriminant
 public import TauCeti.NumberTheory.Quaternion.Order.TraceDual
-public import TauCeti.RingTheory.IntegralOrder.Matrix
+import TauCeti.RingTheory.IntegralOrder.Matrix
 import TauCeti.Algebra.Algebra.Subalgebra.Matrix
 import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 import TauCeti.Algebra.Quaternion.MatrixSplitting
 -- `TauCeti.QuaternionAlgebra.oneEquivMatrix`, for the example of a split algebra.
 import TauCeti.Algebra.Quaternion.Split
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Maximal orders and the trace discriminant

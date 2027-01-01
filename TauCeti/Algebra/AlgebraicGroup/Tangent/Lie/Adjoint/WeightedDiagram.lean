@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.GradeTwoOrbit
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Exponential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.GradeTwoOrbit
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Exponential
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.Basic
 public import TauCeti.Algebra.Lie.AdjointAction.Regular
-public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Uniqueness
+import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Uniqueness
 import Mathlib.Data.Set.Card
 import Mathlib.SetTheory.Cardinal.NatCard
 import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.ClosureOrder
@@ -17,8 +17,15 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.Sl2.Principal
 import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
-import TauCeti.Algebra.Lie.Sl2.RangeKer
+public import TauCeti.Algebra.Lie.Sl2.RangeKer
 import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Dominant
+public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Finite
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.LieAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.Connected.Comultiplication
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Classification and finiteness of nilpotent orbits via weighted Dynkin diagrams

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Basic
-public import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
-public import TauCeti.Geometry.Toric.Delzant.Quotient.ResidualTorus
+import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
+import TauCeti.Geometry.Toric.Delzant.Quotient.ResidualTorus
 
 import TauCeti.Algebra.GroupAction.TypeTags
 import TauCeti.Geometry.Toric.Delzant.Isotropy
+import TauCeti.Geometry.Toric.Delzant.Quotient.Hamiltonian
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Labeled polytopes are moment data of toric orbifolds

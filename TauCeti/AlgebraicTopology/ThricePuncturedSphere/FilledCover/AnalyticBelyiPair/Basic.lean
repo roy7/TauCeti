@@ -10,6 +10,12 @@ public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Automorphism
 
 import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.FiberCount
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.CycleType
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Basic
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.ChartedSpace
+public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Conjugation
+public import TauCeti.Topology.Covering.Clopen
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The filled cover as an analytic Belyi pair

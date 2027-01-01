@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Pullback
 public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 public import TauCeti.AlgebraicGeometry.Modules.SectionEvaluation
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.BasicOpen
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.UniversalProperty
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.UniversalProperty
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Classifying
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Points of projective space given by sections of a line bundle

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GTree.Basic
-public import TauCeti.Combinatorics.Graph.Serre.Helly
+import TauCeti.Combinatorics.Graph.Serre.Helly
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.GroupTheory.GroupAction.FixingSubgroup
 

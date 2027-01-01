@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+import TauCeti.RepresentationTheory.Symmetric.Dominance
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dominance triangularity for maps out of a Specht module

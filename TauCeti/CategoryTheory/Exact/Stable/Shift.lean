@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Stable.Autoequivalence
-public import TauCeti.CategoryTheory.Shift.Intertwining
+import TauCeti.CategoryTheory.Shift.Intertwining
+public import TauCeti.CategoryTheory.Shift.Autoequivalence
 
 /-!
 # The shift on the stable category of a Frobenius exact category

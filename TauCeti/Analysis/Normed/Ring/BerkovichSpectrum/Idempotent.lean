@@ -14,6 +14,7 @@ import TauCeti.Analysis.Normed.Algebra.GelfandRadius
 import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
 import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Idempotent
 import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Idempotents and clopen subsets of the Berkovich spectrum

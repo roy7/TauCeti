@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Power
+import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Power
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.Frobenius.Iterate
-public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Pullback
 public import TauCeti.CategoryTheory.Sites.Descent.PullHomMapObj
 import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
+public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct
 
 /-!
 # Pulling back line bundles along the absolute Frobenius

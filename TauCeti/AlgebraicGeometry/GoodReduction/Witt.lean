@@ -12,7 +12,8 @@ public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 public import Mathlib.RingTheory.WittVector.Domain
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
-public import TauCeti.RingTheory.WittVector.PadicInt
+import TauCeti.RingTheory.WittVector.PadicInt
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Good reduction over the unramified Witt ring

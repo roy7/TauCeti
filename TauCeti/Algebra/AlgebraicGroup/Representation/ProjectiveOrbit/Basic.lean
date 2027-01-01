@@ -5,9 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Unimodular
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Unimodular
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+public import Mathlib.LinearAlgebra.Unimodular
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Projective orbit morphisms of Hopf comodules

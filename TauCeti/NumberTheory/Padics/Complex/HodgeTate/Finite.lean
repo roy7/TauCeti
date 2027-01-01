@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Finiteness, total-multiplicity bounds, and jump multisets for Hodge–Tate maps

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.GroupTheory.GroupAction.ConjAct.NormalSubgroup
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.SpecialIsometry
+import TauCeti.GroupTheory.GroupAction.ConjAct.NormalSubgroup
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.SpecialIsometry
 import TauCeti.GroupTheory.GroupAction.ConjugacyClassHom
 import TauCeti.LinearAlgebra.BilinearForm.Classification
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Intertwiner
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+public import TauCeti.GroupTheory.GroupAction.ConjAct
 
 /-!
 # Conjugacy classes of homomorphisms into isometry groups

@@ -9,7 +9,8 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Data.Int.Interval
 public import Mathlib.Topology.MetricSpace.Thickening
-public import TauCeti.Topology.Algebra.Order.Floor
+import TauCeti.Topology.Algebra.Order.Floor
+import TauCeti.Algebra.Order.Floor.Ring
 
 /-!
 # Grid squares around a compact set

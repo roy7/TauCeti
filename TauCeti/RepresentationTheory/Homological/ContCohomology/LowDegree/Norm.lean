@@ -6,6 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Analysis.Normed.Group.Defs
 
 /-!
 # Norm bounds for low-degree cochain differentials

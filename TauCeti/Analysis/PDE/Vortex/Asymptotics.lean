@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Vortex.Background
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.InnerProductSpace.Laplacian.LpDecay
+import TauCeti.Analysis.Polynomial.AtInfinity
 
 /-!
 # Decay of solutions of the reduced vortex equation

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.SecondCohomology.Basic
-public import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
+import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing.Nondegenerate
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
 
 /-!
 # The pairing of `H²_A` with the parallel sections

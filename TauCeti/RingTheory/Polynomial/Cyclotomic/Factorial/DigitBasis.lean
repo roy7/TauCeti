@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.RingTheory.Polynomial.DegreeLT
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Factorial
+public import Mathlib.RingTheory.Polynomial.DegreeLT
 
 /-!
 # The truncated digit space

@@ -13,6 +13,8 @@ import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Finite
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Exact
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Short exact sequences of tori and their cocharacters

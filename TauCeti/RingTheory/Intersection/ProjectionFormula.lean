@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Length.Endomorphism
-public import TauCeti.RingTheory.OrderOfVanishing.Basic
+import TauCeti.RingTheory.Length.Endomorphism
+import TauCeti.RingTheory.OrderOfVanishing.Basic
 import Mathlib.Data.ENat.BigOperators
 import TauCeti.RingTheory.QuasiFinite.Basic
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-!
 # The local projection formula for finite maps of curves

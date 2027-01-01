@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Kernel.Composition.Power
 public import Mathlib.Probability.Process.HittingTime
 public import Mathlib.Data.Fintype.Lattice
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Entrance into accessible sets on finite state spaces

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Lp.PiLp.QiuIterate.Basic
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Bochner
+import TauCeti.Analysis.Normed.Module.RademacherSum.Bochner
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.DirectSum
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Function.Lp.PiLp
+import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Uniform type and cotype of iterated mixed norms

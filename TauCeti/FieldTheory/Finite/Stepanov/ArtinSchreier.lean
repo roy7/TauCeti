@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.FieldTheory.Finite.Stepanov.Trace.PointCount
+import TauCeti.FieldTheory.Finite.Stepanov.Trace.PointCount
 import TauCeti.FieldTheory.Finite.ArtinSchreier
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # Stepanov's bound for the Artin–Schreier equation `y ^ q - y = f(x)`

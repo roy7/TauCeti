@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Gauss
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Congruence and relative elementary subgroups of a Chevalley datum

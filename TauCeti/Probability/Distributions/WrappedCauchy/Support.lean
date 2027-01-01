@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.WrappedCauchy.Basic
 public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.Probability.Distributions.Cauchy.Support
 import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Dirac
 
 /-!
 # Topological support of wrapped Cauchy laws

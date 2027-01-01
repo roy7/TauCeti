@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BrauerGroup.TwoTorsionBaseChange
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Congr
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Congr
 import TauCeti.Algebra.CrossedProduct.Congr
 import TauCeti.Algebra.CrossedProduct.FieldCongr
 import TauCeti.Algebra.CrossedProduct.ULift
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.MapDegreeTwo
+public import TauCeti.FieldTheory.GaloisCohomology.Congr
 
 /-!
 # The Brauer–cohomology comparison and universe lifting

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.RingTheory.HahnSeries.Multiplication
+public import Mathlib.RingTheory.HahnSeries.Multiplication
 
 /-!
 # Coefficientwise extension of bilinear maps to Hahn series

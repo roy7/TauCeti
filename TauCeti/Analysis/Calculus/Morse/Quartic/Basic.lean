@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
-public import TauCeti.Analysis.Calculus.Morse.Pi
-public import TauCeti.Data.SignType.Basic
+import TauCeti.Analysis.Calculus.Morse.Pi
+import TauCeti.Data.SignType.Basic
 import Mathlib.Analysis.Calculus.Deriv.Prod
+import TauCeti.Analysis.Calculus.Morse.OneDimensional
+import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
 
 /-!
 # The negative gradient flow of the Euclidean quartic

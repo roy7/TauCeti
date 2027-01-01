@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants.Semisimple
+import TauCeti.RepresentationTheory.Coinvariants.Semisimple
 public import TauCeti.RepresentationTheory.InvariantForm
 import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # Fixed vectors of a semisimple representation with an invariant form

@@ -9,6 +9,10 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Lagrangian of a nonlinear program and its Hessian

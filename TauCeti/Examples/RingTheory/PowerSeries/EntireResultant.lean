@@ -7,6 +7,7 @@ module
 
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.RingTheory.PowerSeries.Entire.Resultant
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Examples of entire division and entire resultants

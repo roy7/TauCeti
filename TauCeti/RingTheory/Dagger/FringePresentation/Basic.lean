@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra
-public import TauCeti.RingTheory.Dagger.Noetherian
+import TauCeti.RingTheory.Dagger.Noetherian
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fringe presentations of dagger algebras

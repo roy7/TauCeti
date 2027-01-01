@@ -13,6 +13,8 @@ import Mathlib.Topology.Algebra.GroupWithZero
 import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 import Mathlib.Topology.Order.UpperLowerSetTopology
 import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Homeomorph.Semiconj
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Checks for quotients by contracting homeomorphisms

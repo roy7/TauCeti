@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
-public import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
 
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import TauCeti.Algebra.Module.PseudoCoherent.Basic
 
 /-!
 # Pseudocoherence from resolutions by finitely generated projective modules

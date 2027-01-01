@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Cauchy
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
-public import TauCeti.Probability.Distributions.Rademacher.Basic
+import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
+import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Cauchy
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Gaussian.Real
 import TauCeti.Probability.Cdf

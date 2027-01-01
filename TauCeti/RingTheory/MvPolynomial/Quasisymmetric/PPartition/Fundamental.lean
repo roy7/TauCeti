@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Fundamental
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition
-public import TauCeti.Combinatorics.Enumerative.PPartition.Chain
+import TauCeti.Combinatorics.Enumerative.PPartition.Chain
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # P-partition enumerators in the fundamental quasisymmetric polynomials

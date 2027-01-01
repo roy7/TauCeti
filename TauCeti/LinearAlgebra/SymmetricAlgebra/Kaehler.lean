@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Kaehler.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Kähler differentials of symmetric algebras

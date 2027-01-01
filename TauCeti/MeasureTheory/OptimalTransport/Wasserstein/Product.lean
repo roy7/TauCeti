@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Product
+import TauCeti.Analysis.Normed.Lp.MeasurableSpace
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Product
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Tensorization of the Wasserstein distance

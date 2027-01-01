@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.ExponentialIntegrators.PropagatorFamily
+import TauCeti.Analysis.ODE.ExponentialIntegrators.PropagatorFamily
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import TauCeti.Analysis.Normed.Algebra.Exponential
+public import TauCeti.Analysis.ODE.ExponentialIntegrators.EvolutionFamily
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for evolution families

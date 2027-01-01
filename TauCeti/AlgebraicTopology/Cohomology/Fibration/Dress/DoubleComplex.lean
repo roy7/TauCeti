@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.TotalComplex.Product
+import TauCeti.Algebra.Homology.TotalComplex.Product
 public import TauCeti.AlgebraicTopology.Cohomology.SimplicialSpace.Bicomplex
-public import TauCeti.AlgebraicTopology.SimplicialObject.TotalComplex
+import TauCeti.AlgebraicTopology.SimplicialObject.TotalComplex
 public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberwiseSimplices
+public import TauCeti.Algebra.Homology.TotalComplex.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dress's double complex of a continuous map

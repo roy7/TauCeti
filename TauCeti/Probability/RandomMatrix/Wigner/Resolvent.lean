@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomMatrix.Wigner.Basic
-public import TauCeti.Probability.RandomMatrix.QuadraticForm
-public import TauCeti.Analysis.Matrix.Resolvent.Semicircle
+import TauCeti.Probability.RandomMatrix.QuadraticForm
+import TauCeti.Analysis.Matrix.Resolvent.Semicircle
 import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Wigner resolvent equation

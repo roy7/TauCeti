@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
 public import TauCeti.Analysis.Calculus.DifferentialForm.Plane
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Constant coordinate one-forms on the manifold real plane

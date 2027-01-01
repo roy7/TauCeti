@@ -14,6 +14,7 @@ import TauCeti.RepresentationTheory.CharacterTable.FixedPointCount
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Invariants of almost-conjugate subgroups

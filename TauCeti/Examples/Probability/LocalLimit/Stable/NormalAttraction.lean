@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.Operations
+import TauCeti.Probability.Distributions.Stable.Operations
 public import TauCeti.Probability.LocalLimit.MaximalSpan.One
-public import TauCeti.Probability.LocalLimit.Stable.NormalAttraction
+import TauCeti.Probability.LocalLimit.Stable.NormalAttraction
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.Fourier.AbsSin
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Sinc

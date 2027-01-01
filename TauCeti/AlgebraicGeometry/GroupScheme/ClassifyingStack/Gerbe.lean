@@ -7,8 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClassifyingStack
 public import TauCeti.AlgebraicGeometry.Stack.Gerbe
-public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.FiberTransport
-public import TauCeti.CategoryTheory.Sites.Descent.SigmaOver.Gerbe
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.FiberTransport
+import TauCeti.CategoryTheory.Sites.Descent.SigmaOver.Gerbe
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The classifying stack of a group scheme is a gerbe over the base

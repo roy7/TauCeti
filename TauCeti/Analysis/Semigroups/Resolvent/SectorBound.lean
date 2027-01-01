@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Resolvent.HalfPlane
+import TauCeti.Analysis.Semigroups.Resolvent.HalfPlane
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Calculus.MeanValue.Exp
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Sectorial resolvent bounds from a gap estimate

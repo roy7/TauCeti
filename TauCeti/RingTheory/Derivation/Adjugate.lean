@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Derivation.Basic
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.RingTheory.Derivation.Determinant
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 
 /-!
 # Derivations of the adjugate and the Piola identity

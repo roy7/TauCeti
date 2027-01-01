@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.PointMeasure.Basic
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
 
 /-!
 # Finite configurations as point measures

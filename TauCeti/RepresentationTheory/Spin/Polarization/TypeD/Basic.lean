@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.DiagonalCartan
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Realization
 public import TauCeti.RepresentationTheory.Spin.Weight
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.RepresentationTheory.Spin.Polarization.EvenBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.CliffordExteriorSquare
 
 /-!
 # The type-D matrix model of a polarization

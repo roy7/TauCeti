@@ -12,6 +12,27 @@ public import TauCeti.NumberTheory.NumberField.Countable
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.BorelSpace
 public import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+public import Mathlib.NumberTheory.NumberField.AdeleRing
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
+import TauCeti.Topology.Algebra.RestrictedProduct.Finite
+import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+import TauCeti.Topology.Algebra.RestrictedProduct.Sum
+import TauCeti.Topology.Compactification.OnePoint.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.OpenEmbedding
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.Noetherian.Countable
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Topology.Algebra.Algebra.Subalgebra
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Homeomorph.Pi
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
 
 /-!
 # Second countability and the Borel structure of adele rings

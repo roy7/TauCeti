@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomWalk.Group.Basic
-public import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
+import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
 import TauCeti.Analysis.Convex.Sequence.LogConvex
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import TauCeti.Analysis.Normed.Lp.L2Norm
 
 /-!
 # The spectral radius of a walk as an operator norm

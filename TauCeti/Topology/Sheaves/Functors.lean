@@ -8,9 +8,14 @@ module
 public import Mathlib.CategoryTheory.Adjunction.Mates
 public import Mathlib.Topology.Sheaves.Functors
 public import Mathlib.Topology.Inseparable
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
 public import TauCeti.CategoryTheory.Sites.Pullback
 import TauCeti.CategoryTheory.Thin
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Filtered
+import Mathlib.Tactic.CategoryTheory.CancelIso
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Pushforward, pullback, and transport of sheaves on topological spaces

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.DecentPoint.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.Basic
 public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.RingTheory.Flat.Equalizer
 import TauCeti.RingTheory.TensorProduct.Injective
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
 
 /-!
 # The algebraic `σ`-centralizer of a decent point

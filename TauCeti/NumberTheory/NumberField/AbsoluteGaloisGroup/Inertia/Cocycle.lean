@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
 
 /-!
 # Cocycles of the absolute Galois group vanishing on conjugate inertia groups

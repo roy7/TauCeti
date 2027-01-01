@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.BlowUp
-public import TauCeti.Geometry.MeasureTheory.Varifold.Density
+import TauCeti.Geometry.MeasureTheory.Varifold.Density
 public import TauCeti.Geometry.MeasureTheory.VolumeGrowth
 import Mathlib.Topology.Order.MonotoneConvergence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Euclidean volume growth of varifolds

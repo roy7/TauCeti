@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RankOne.Product
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RankOne.Product
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Weyl
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RootDatum
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RankOne.Short
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RankOne.Long
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 
 /-!
 # The rank-one subgroup `SL₂(q)` of the Ree F₄ fixed-point group

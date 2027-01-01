@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
 public import TauCeti.Combinatorics.ElectricalNetwork.TransferCurrent
 public import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 import TauCeti.Order.Hom.PowersetCard
 import TauCeti.Probability.Determinantal.Kernel.Matrix
+import TauCeti.Combinatorics.SimpleGraph.IncMatrix.Minor
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+public import TauCeti.Combinatorics.SimpleGraph.IncMatrix.Oriented
 
 /-!
 # The weighted grounded incidence matrix of a network

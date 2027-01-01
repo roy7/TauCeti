@@ -5,9 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Fiber.Multiplicity
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLift
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Image.Multiplicity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Fiber.Multiplicity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLift
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Image.Multiplicity
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The volume bound from exponential fiber multiplicity

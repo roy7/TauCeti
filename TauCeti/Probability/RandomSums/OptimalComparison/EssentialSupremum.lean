@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Norm.EssentialSupremum
-public import TauCeti.Probability.RandomSums.Norm.Realification
-public import TauCeti.Probability.RandomSums.OptimalComparison.Upper
+import TauCeti.Probability.RandomSums.Norm.EssentialSupremum
+import TauCeti.Probability.RandomSums.Norm.Realification
+import TauCeti.Probability.RandomSums.OptimalComparison.Upper
 import TauCeti.Probability.RandomSums.Norm.Map
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.RandomSums.Symmetry
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Optimal supremum comparisons for circular coefficients

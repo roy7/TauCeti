@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.RegularSingular
-public import TauCeti.Analysis.Meromorphic.Shearing
+import TauCeti.Analysis.Meromorphic.Shearing
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
-public import TauCeti.Analysis.Analytic.DilationEquation.ConstantReduction.Stalk
+import TauCeti.Analysis.Analytic.DilationEquation.ConstantReduction.Stalk
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.Resonance
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.DiscreteValuationRing
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.InvariantLattice
 
 /-!
 # Constant reduction of regular singular q-difference systems

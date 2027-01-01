@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Frequency.Cutoff
+import TauCeti.Analysis.Pseudodifferential.Frequency.Cutoff
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Balakrishnan
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.BoundedSupport
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.BoundedSupport
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Differential
 import TauCeti.Analysis.Complex.Sector.Bounds
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft

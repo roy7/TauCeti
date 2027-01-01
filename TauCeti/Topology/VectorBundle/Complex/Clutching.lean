@@ -9,12 +9,13 @@ public import Mathlib.Analysis.Convex.Contractible
 public import TauCeti.Analysis.Complex.NormalizedDeterminant
 public import TauCeti.Topology.Circle.Degree.Square
 public import TauCeti.Topology.Homotopy.HomotopyGroup.FundamentalGroupAction
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
+import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
 public import TauCeti.Topology.VectorBundle.Complex.Structure
-public import TauCeti.Topology.VectorBundle.Contractible
+import TauCeti.Topology.VectorBundle.Contractible
 import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.Topology.Subpath
+public import Mathlib.Topology.VectorBundle.Constructions
 
 /-!
 # The clutching number of a complex vector bundle over the second homotopy group

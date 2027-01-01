@@ -8,15 +8,16 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import Mathlib.Analysis.Calculus.ContDiff.RCLike
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
-public import TauCeti.Algebra.Order.Floor.UniformMesh
-public import TauCeti.Analysis.Calculus.Deriv.ChordGraph
-public import TauCeti.Analysis.Calculus.MeanValue
-public import TauCeti.Analysis.Convex.CurveChord
+import TauCeti.Algebra.Order.Floor.UniformMesh
+import TauCeti.Analysis.Calculus.Deriv.ChordGraph
+import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.Convex.CurveChord
 public import TauCeti.Geometry.Polygon.DeltaMove
-public import TauCeti.Geometry.Polygon.Subdivision
+import TauCeti.Geometry.Polygon.Subdivision
 public import TauCeti.Topology.Homotopy.Isotopy.Basic
-public import TauCeti.Topology.Instances.Real.InjectiveModPeriod
+import TauCeti.Topology.Instances.Real.InjectiveModPeriod
 import TauCeti.Topology.Homotopy.Isotopy.StraightenGraph
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Inscribed polygons of a `C¹` loop

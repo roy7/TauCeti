@@ -13,6 +13,7 @@ import all TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Basic
 import TauCeti.LinearAlgebra.RootSystem.EquivComp
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Automorphism
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Lattice
 
 /-!
 # The order of the automorphism group of the `E₈` root system

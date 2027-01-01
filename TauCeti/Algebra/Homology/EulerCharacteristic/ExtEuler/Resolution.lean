@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
 public import TauCeti.CategoryTheory.Exact.Projective
-public import TauCeti.CategoryTheory.Exact.Resolution.HasFiniteResolution
+import TauCeti.CategoryTheory.Exact.Resolution.HasFiniteResolution
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Ext-Euler characteristic from a finite projective resolution

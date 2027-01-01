@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Quantization
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Quantization
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.OnePoint
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Chart
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The energy threshold for pseudoholomorphic spheres in a closed manifold

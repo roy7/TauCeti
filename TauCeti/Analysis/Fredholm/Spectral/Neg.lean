@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Fredholm.Spectral.Flow
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Topology.Algebra.Indicator
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectral.FiniteRank
+import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
 
 /-!
 # The spectral flow of the negated path

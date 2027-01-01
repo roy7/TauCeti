@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Homology.SingleHomology
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Coefficients.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Single
+import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
 
 /-!
 # The homology of a complex with coefficients as a cross product

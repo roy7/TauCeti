@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Extension.Topology
-public import TauCeti.Topology.Algebra.Module.LinearTopology.Splitting
+import TauCeti.Topology.Algebra.Module.LinearTopology.Splitting
+public import Mathlib.Topology.Algebra.LinearTopology
 
 /-!
 # Cocycle models of split topological extensions

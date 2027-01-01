@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.CosetSheaf.Action
-public import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Sites.CoverLifting
 
 /-!
 # Restriction of the quotient sheaf of a group presheaf by a subgroup presheaf

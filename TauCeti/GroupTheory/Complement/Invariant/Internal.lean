@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Complement.Invariant.Basic
+import TauCeti.GroupTheory.Complement.Invariant.Basic
+public import TauCeti.GroupTheory.Complement.Local
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.GroupTheory.Sylow
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Invariant complements inside a subgroup

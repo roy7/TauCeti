@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
-public import TauCeti.RingTheory.Derivation.Order.Basic
-public import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.Derivation.Order.Basic
+import TauCeti.RingTheory.Smooth.Regular
 import TauCeti.RingTheory.RegularLocalRing.Smooth
+public import TauCeti.RingTheory.Derivation.DerivationIdeal
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.Ideal.Order.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Zariski closedness of order-threshold loci

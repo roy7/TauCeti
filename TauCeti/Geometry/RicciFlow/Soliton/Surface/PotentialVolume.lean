@@ -5,10 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Potential
-public import TauCeti.Geometry.RicciFlow.Soliton.Surface.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Potential
+import TauCeti.Geometry.RicciFlow.Soliton.Surface.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.MeasureTheory.Integral.Bochner.SMulMeasure
+public import TauCeti.Geometry.RicciFlow.Soliton.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Volume and scalar curvature on regular slabs of a surface gradient soliton

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Scheme
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Scheme
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Constant
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Affine
 public import TauCeti.AlgebraicGeometry.GroupScheme.OfSpecZ
+public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 
 /-!
 # Constant finite group schemes over a base

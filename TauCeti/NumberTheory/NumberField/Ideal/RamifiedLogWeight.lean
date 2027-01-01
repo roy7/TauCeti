@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.ResidueDegree
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.RingTheory.RamificationInertia.Basic
 import TauCeti.NumberTheory.NumberField.Ideal.LogNorm
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Ramification-weighted logarithmic prime sums

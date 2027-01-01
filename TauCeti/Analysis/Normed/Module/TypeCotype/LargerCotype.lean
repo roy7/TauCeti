@@ -13,6 +13,7 @@ import TauCeti.Analysis.PSeries.Tail
 import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.Probability.RandomSums.Norm.Index
 import TauCeti.Probability.RandomSums.UnitRandomization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Unit cotype at a larger exponent from cotype of a symmetric law

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
+public import TauCeti.NumberTheory.Multiquadratic.Subfield.Lattice
+import TauCeti.NumberTheory.Multiquadratic.Degree
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Relative degrees in the multiquadratic subfield lattice

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoundedVariation.TotalVariation
-public import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
+import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
@@ -17,6 +17,16 @@ import TauCeti.Analysis.InnerProductSpace.Positive.Determinant
 import TauCeti.Analysis.InnerProductSpace.Positive.Trace
 import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Analysis.Convex.MongeAmpere.Section
+public import TauCeti.Analysis.Convex.Section.Basic
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import TauCeti.Analysis.Convex.Alexandrov
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Calculus.Morse.Linearization
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Lower bounds for the Hessian of a Monge–Ampère solution

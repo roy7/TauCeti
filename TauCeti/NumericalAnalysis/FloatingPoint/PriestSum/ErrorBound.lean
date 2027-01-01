@@ -10,6 +10,9 @@ import Mathlib.Algebra.Group.Subgroup.Order
 import TauCeti.Algebra.Order.BigOperators.Group.Multiset
 import TauCeti.Algebra.Order.Group.ZMultiples
 import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.StandardModel
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
+import TauCeti.NumericalAnalysis.FloatingPoint.Sterbenz
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 
 /-!
 # The error of Priest's doubly compensated summation

@@ -6,6 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Sextet
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.AntipodalPairs
+public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.NormShell
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Golay
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
+import TauCeti.Data.ZMod.Two
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # `Co₀` is transitive on the minimal vectors of the Leech lattice

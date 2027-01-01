@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.Irreducible.Period
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Critical
 import Mathlib.Algebra.Group.Fin.Basic
 import TauCeti.LinearAlgebra.Matrix.Communication
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
+import TauCeti.Algebra.Order.Group.Finset
+import TauCeti.Data.Matrix.Mul
 
 /-!
 # The critical cyclicity of a max-plus matrix

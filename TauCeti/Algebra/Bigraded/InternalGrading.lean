@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bigraded.Basic
-public import TauCeti.Algebra.Module.GradedModule.Finite.Rank
+import TauCeti.Algebra.Module.GradedModule.Finite.Rank
 import TauCeti.LinearAlgebra.Dimension.DirectSum
+public import TauCeti.Algebra.Module.GradedModule.Internal
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The Poincaré series of an internal bigrading

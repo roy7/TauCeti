@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Normal.Defs
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
-public import TauCeti.RingTheory.DedekindDomain.Different
+import TauCeti.RingTheory.DedekindDomain.Different
 import Mathlib.RingTheory.Finiteness.Quotient
 -- Non-public: `Algebra.HasSeparableResidueFieldsAt.isSeparable_quotient` supplies the separability
 -- half of tameness over a perfect residue field, in the proof below only.
@@ -16,6 +16,11 @@ import Mathlib.RingTheory.LocalRing.ResidueField.Separable
 -- indices and residue extensions in a tower, each in one proof below.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different exponent of a tame or wild place

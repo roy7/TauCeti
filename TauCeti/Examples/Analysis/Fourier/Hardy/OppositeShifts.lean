@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.Fourier.Hardy.Block.Toeplitz
 public import TauCeti.Analysis.Fourier.Hardy.Block.FiniteSection
-public import TauCeti.Analysis.Fourier.Hardy.Index
+import TauCeti.Analysis.Fourier.Hardy.Index
 public import TauCeti.Analysis.Fourier.Winding
 import TauCeti.Analysis.Fredholm.Prod
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # Opposite shifts: zero determinant winding does not imply block Toeplitz invertibility

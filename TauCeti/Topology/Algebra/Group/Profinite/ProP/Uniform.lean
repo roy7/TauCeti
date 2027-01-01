@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Powerful
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentral.Powerful
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.CohomFp
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentral.Powerful
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
 import TauCeti.Data.Nat.Pow
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Uniform pro-`p` groups

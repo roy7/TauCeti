@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.FieldTheory.Finiteness
 public import Mathlib.FieldTheory.KrullTopology
 public import TauCeti.NumberTheory.Multiquadratic.Subfield.Lattice
+import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Degrees in the multiquadratic subfield lattice

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.Plus
+import TauCeti.RingTheory.Huber.TensorProduct.Plus
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Flat.EquationalCriterion
+public import TauCeti.RingTheory.Huber.ModuleTopology.Pair
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Finite étale completed base change

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
 public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The Fricke operator preserves the old subspace

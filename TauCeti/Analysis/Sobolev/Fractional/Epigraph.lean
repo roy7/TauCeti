@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.GraphFlattening.Basic
-public import TauCeti.Analysis.Sobolev.Fractional.ChangeOfVariables
-public import TauCeti.Analysis.Sobolev.Fractional.Reflection
+import TauCeti.Analysis.Sobolev.Fractional.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Fractional.Reflection
+public import TauCeti.Analysis.Sobolev.Trace.Reflection.Lp
+public import TauCeti.Analysis.Sobolev.Fractional.Basic
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extension of fractional Sobolev functions from the region above a Lipschitz graph

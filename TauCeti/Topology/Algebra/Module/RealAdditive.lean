@@ -13,6 +13,8 @@ import Mathlib.Topology.Instances.RealVectorSpace
 import TauCeti.Analysis.LocallyConvex.Barrelled
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Automatic continuity of additive maps between real topological vector spaces

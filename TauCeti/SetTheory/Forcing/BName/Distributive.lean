@@ -9,6 +9,7 @@ public import Mathlib.SetTheory.ZFC.Ordinal
 public import TauCeti.SetTheory.Forcing.BName.Check
 public import TauCeti.SetTheory.Forcing.BName.Mixing
 public import TauCeti.SetTheory.Forcing.Distributive
+import TauCeti.Order.CompleteBooleanAlgebra
 
 /-!
 # Distributive laws decide ground-valued names

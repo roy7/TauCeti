@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Span.Defs
 public import TauCeti.GroupTheory.DoubleCoset.DeltaForm
 import TauCeti.LinearAlgebra.Span.Pi
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Pointwise conditions and spanning by delta forms

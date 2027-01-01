@@ -6,17 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Divergence
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExteriorDerivative
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExteriorDerivative
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Symbol
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Dual
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The codifferential through the Levi-Civita connection

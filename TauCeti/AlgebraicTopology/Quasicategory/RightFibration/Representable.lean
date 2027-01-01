@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.VertexContraction
+import TauCeti.AlgebraicTopology.Quasicategory.VertexContraction
 public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Span
+public import TauCeti.AlgebraicTopology.Quasicategory.InitialVertex
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
+public import TauCeti.AlgebraicTopology.SimplicialSet.Slice.Model
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 
 /-!
 # Representable right fibrations

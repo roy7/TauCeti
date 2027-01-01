@@ -8,6 +8,7 @@ module
 import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.PowerSeries
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the cyclotomic maps `ℤ_p⟦T⟧ → A_inf`

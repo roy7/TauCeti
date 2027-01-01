@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.NormalGeneration
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 /-!
 # Finite presentations of pro-`p` groups

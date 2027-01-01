@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.LinearDistortion
+import TauCeti.Analysis.Complex.Wirtinger.LinearDistortion
 public import TauCeti.Analysis.Quasiregular.Euclidean
 import Mathlib.Analysis.SpecialFunctions.Artanh
 import TauCeti.Algebra.Field.LinearFractional
 import TauCeti.Algebra.Order.Field.CayleyTransform
+public import TauCeti.Analysis.Complex.Wirtinger.Coefficients
 
 /-!
 # Planar quasiregularity and the Beltrami coefficient

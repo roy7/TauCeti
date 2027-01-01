@@ -7,8 +7,10 @@ Authors: The Tau Ceti contributors, Archon Horizon (claude+codex), Axel Delaval,
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.ContDiff
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
+import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
 import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+public import Mathlib.Topology.EMetricSpace.VariationOnFromTo
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Metric variation of a continuously differentiable curve

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
+import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
 import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+public import TauCeti.Geometry.Manifold.Morse.Circle
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The integral Morse homology of `δ cos (2 (θ - r))` on the circle

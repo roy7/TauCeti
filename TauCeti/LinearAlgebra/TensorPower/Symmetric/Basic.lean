@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.FixedSubmodule
 public import Mathlib.LinearAlgebra.TensorPower.Basic
-public import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
 public import TauCeti.LinearAlgebra.TensorPower.Basic
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
 
 /-!
 # Symmetric tensors

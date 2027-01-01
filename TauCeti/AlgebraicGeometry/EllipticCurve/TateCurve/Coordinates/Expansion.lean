@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Coordinates.Basic
 import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Expansions of the Tate coordinates of `ε q ^ (c / M)`

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Lattice.RationalFiltration
-public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Lattice
+import TauCeti.LinearAlgebra.TensorProduct.Filtration.Lattice
 import TauCeti.Algebra.Module.Lattice.GaloisStable.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois-stable lattices are determined by their filtrations

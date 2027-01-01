@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Dimension
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Dimension
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Genus
 public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 import TauCeti.NumberTheory.ModularForms.FiniteDimensional
 import TauCeti.NumberTheory.ModularForms.Parity
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The dimension of `S_k(Γ₀(N))` in closed form

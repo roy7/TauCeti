@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SkewAdjoint
-public import TauCeti.LinearAlgebra.BilinearForm.Restrict
+import TauCeti.LinearAlgebra.BilinearForm.Restrict
 public import TauCeti.LinearAlgebra.BilinearMap.Gram.Determinant
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Basic
 public import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.LinearAlgebra.Matrix.Permutation
 import TauCeti.GroupTheory.Perm.ProdCongr
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.Data.Matrix.PEquiv
 
 /-!
 # The trace form of `gl n R` and the anticommutation relations it induces

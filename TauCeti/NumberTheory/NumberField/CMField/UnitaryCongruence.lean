@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.NumberTheory.NumberField.UnitaryCongruence
+import TauCeti.NumberTheory.NumberField.UnitaryCongruence
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
 
 /-!
 # Unitary matrices over a CM field congruent to one modulo a large ideal

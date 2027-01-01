@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Serre
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
+import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
 
 /-!
 # Naturality of the first page of the cubical Serre spectral sequence

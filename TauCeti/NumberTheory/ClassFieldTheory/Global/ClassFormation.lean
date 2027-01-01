@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.DescendedInvariant
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SecondInequality
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftIndependence
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.DescendedInvariant
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SecondInequality
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftIndependence
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.InvariantKernel
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.PrimeDegree
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.SumFormula
 import TauCeti.NumberTheory.ClassFieldTheory.Global.PrescribedInvariant
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Lifting
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LayerInvariant
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.GaloisModule
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftingObstruction
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The global invariant and the idele-class formation

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Presheaf
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 import TauCeti.Algebra.Homology.HomologicalComplex.PresheafOfModules
 
 /-!

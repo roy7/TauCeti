@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Formal
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Component
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Component
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Loop.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gauge-trivial quartic loop deformations of a zigzag algebra

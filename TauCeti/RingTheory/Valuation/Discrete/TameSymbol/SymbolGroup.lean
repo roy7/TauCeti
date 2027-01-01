@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.MilnorK.SteinbergPairing
 public import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.Basic
-import TauCeti.Data.DFinsupp.Basic
+public import TauCeti.Data.DFinsupp.Basic
+import TauCeti.RingTheory.Valuation.UnitGroup
 
 /-!
 # The tame symbol on the degree-two symbol group

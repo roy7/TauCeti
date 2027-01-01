@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.LinearAlgebra.SymmetricPower.Basis
-public import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
 public import TauCeti.RepresentationTheory.SymmetricPower
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Symmetric powers of the standard representation

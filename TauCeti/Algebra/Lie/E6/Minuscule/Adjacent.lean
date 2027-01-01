@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.Minuscule.GroupScheme
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Basic
+import TauCeti.LinearAlgebra.Matrix.Cartan.Basic
 import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
 
 /-!

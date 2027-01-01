@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Augmentation
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.LeafExchange
+import TauCeti.Geometry.Manifold.Morse.Boundary.Augmentation
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.LeafExchange
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.LinearAlgebra.DirectSum.Finsupp
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CupProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The augmentation is a unit for the Morse diagonal

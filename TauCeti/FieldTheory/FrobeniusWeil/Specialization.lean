@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Normal.Defs
-public import TauCeti.FieldTheory.Finite.Frobenius
+import TauCeti.FieldTheory.Finite.Frobenius
 public import TauCeti.FieldTheory.FrobeniusWeil.Basic
 public import TauCeti.FieldTheory.WeilGroup
 import TauCeti.FieldTheory.Galois.Restriction

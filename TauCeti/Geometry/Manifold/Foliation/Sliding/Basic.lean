@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Foliation.LeafwisePath
+import TauCeti.Geometry.Manifold.Foliation.LeafwisePath
 public import Mathlib.Topology.UnitInterval
-public import TauCeti.Geometry.Manifold.Foliation.Transversal
+import TauCeti.Geometry.Manifold.Foliation.Transversal
+public import TauCeti.Geometry.Manifold.Foliation.Chart
 
 /-!
 # Slidings of leafwise paths between transversals

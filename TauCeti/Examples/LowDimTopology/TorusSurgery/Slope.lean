@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.TorusSurgery.Slope
+import TauCeti.LowDimTopology.TorusSurgery.Slope
 import Mathlib.Tactic.FinCases
 import TauCeti.Algebra.Module.Primitive.Pi
 

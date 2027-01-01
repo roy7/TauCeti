@@ -11,6 +11,7 @@ public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.Borromean.Basic
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
 import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.LinearAlgebra.Pi.Map
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The homology of the surgery cone of the Borromean knots, for positive framings

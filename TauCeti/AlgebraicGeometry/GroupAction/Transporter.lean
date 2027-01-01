@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.WeilRestriction.Cover
-public import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.IdealSheaf.WeilRestriction.Cover
+import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 public import Mathlib.AlgebraicGeometry.Pullbacks
+public import TauCeti.AlgebraicGeometry.IdealSheaf.WeilRestriction.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The closed transporter of a subscheme

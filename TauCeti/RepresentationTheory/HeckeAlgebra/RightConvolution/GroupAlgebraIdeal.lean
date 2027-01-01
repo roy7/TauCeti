@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.HeckeAlgebra.GroupAlgebraCorner
-public import TauCeti.RepresentationTheory.HeckeAlgebra.RightConvolution.Basic
+import TauCeti.RepresentationTheory.HeckeAlgebra.RightConvolution.Basic
 public import TauCeti.RepresentationTheory.OfMulAction.Coset.GroupAlgebraIdeal
 public import TauCeti.RingTheory.Idempotents.Hom
+public import TauCeti.RepresentationTheory.HeckeAlgebra.Level
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Right convolution on the subgroup-average left ideal

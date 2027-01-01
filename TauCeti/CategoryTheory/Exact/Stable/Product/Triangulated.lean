@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Stable.Product.Basic
-public import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
-public import TauCeti.CategoryTheory.Exact.Stable.Triangulated
+import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
+import TauCeti.CategoryTheory.Exact.Stable.Triangulated
 public import TauCeti.CategoryTheory.Triangulated.Prod
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
+public import TauCeti.CategoryTheory.Exact.Stable.Functor.Shift
+public import TauCeti.CategoryTheory.Exact.Stable.Pretriangulated
 
 /-!
 # Triangulated stable categories of products

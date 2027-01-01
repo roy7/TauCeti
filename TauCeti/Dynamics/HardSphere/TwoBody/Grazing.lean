@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
 public import TauCeti.Dynamics.HardSphere.TwoBody.Collision.Time
 import TauCeti.Dynamics.HardSphere.TwoBody.ExceptionalNull
+import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 
 /-!
 # Grazing collisions of two spheres within a time interval

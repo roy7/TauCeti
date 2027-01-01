@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Pinning.Basic
 import TauCeti.Algebra.AlgebraicGroup.Pinning.Existence
+public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Existence of pinnings for `SL₂` and for commutative groups

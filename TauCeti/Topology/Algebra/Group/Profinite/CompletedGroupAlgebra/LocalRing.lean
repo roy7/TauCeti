@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.LocalRing
+import TauCeti.Algebra.MonoidAlgebra.LocalRing
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # Local completed group algebras

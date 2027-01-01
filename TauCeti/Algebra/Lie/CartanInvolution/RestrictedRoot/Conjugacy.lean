@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.AdjointGroup
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Regular
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Regular
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
 
 /-!
 # Conjugacy of maximal abelian subspaces of `𝔭`

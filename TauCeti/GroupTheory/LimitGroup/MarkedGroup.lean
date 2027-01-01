@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Closure
-public import TauCeti.GroupTheory.FreeGroup.Centralizer
-public import TauCeti.GroupTheory.Finiteness
-public import TauCeti.Order.Filter.AtTopBot
+import TauCeti.Algebra.Group.Subgroup.Closure
+import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.Finiteness
+import TauCeti.Order.Filter.AtTopBot
 public import Mathlib.GroupTheory.FreeGroup.NielsenSchreier
 public import Mathlib.GroupTheory.Torsion
 public import Mathlib.Topology.Compactness.Compact

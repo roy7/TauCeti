@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.CATZero
-public import TauCeti.Topology.MetricSpace.Length.Product
+import TauCeti.Topology.MetricSpace.Length.Product
 import TauCeti.Analysis.Normed.Lp.ProdLp.Dist
 
 /-!

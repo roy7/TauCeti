@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Isotropic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
-public import TauCeti.Geometry.Symplectic.Lagrangian.SymplecticTangent
-public import TauCeti.Geometry.Symplectic.Prod.Basic
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Lagrangian.SymplecticTangent
+import TauCeti.Geometry.Symplectic.Prod.Basic
+import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Examples: symplectic, Lagrangian, isotropic and coisotropic submanifolds of `ℝ⁴`

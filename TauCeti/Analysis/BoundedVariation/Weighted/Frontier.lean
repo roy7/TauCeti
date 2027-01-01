@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
-public import TauCeti.Analysis.BoundedVariation.FrontierCriterion
+import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
+import TauCeti.Analysis.BoundedVariation.FrontierCriterion
 import Mathlib.MeasureTheory.Integral.Layercake
 import TauCeti.Analysis.BoundedVariation.Ball
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Lebesgue.PositiveDensity
 import TauCeti.MeasureTheory.Measure.Haar.Hausdorff.Frontier
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # The frontier bound for the weighted perimeter, and the Gaussian perimeter of a ball

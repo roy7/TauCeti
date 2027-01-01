@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Interpolation.Basic
 public import Mathlib.Analysis.Normed.Lp.lpSpace
+import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Interpolation
+import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Calculus
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Bounded order-one parabolic Hölder maps

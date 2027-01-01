@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Basic
 public import TauCeti.Combinatorics.SimpleGraph.MooreBound
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Moore graphs are distance-regular

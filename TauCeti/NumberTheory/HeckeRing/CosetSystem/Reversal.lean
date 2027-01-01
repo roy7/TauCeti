@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 import TauCeti.GroupTheory.DoubleCoset.Inv
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Reversal of Hecke edges on double coset classes

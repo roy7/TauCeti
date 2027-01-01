@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Kashiwara.WeightSpace
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Semilinear
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Semilinear
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Separation
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable
 
 /-!
 # Kashiwara's map from the half algebra to `V(λ)`

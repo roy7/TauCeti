@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Adjoint
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Adjoint
 import TauCeti.CategoryTheory.Monoidal.UnitRetract
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Decomposition
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.ExtensionProduct
 import TauCeti.CategoryTheory.Triangulated.Triangle.Tensor
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
+public import Mathlib.CategoryTheory.Triangulated.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Idempotent triangles

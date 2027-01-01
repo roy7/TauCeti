@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Compactification.Dynamical.Identity
-import TauCeti.AlgebraicGeometry.IdealSheaf.Span
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Span
 
 /-!
 # Composites and iterates of dynamical compactifications

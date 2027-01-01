@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Germ
-public import TauCeti.AlgebraicGeometry.Cohomology.Flasque
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Germ
+import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 public import TauCeti.Data.DFinsupp.Basic
 public import Mathlib.Topology.Sheaves.LocallySurjective
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 
 /-!
 # The sheaf of principal parts of a Weil divisor

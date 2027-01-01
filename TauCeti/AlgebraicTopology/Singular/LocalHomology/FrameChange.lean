@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 import TauCeti.Data.SignType.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 
 /-!
 # Local indices and local degrees under a change of frame of the target

@@ -15,6 +15,7 @@ import TauCeti.Analysis.PDE.Vortex.DerivativeDecay
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
 
 /-!
 # Derivative decay of plane vortices in an end trivialization

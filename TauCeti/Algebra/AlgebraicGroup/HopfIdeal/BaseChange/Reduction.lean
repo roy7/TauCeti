@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of the reduction

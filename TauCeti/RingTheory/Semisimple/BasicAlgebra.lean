@@ -19,6 +19,9 @@ public import TauCeti.RingTheory.Jacobson.Semilocal
 import Mathlib.LinearAlgebra.Matrix.Unique
 import TauCeti.RingTheory.Jacobson.Quotient
 import TauCeti.RingTheory.Nilpotent.Reduced
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Basic algebras

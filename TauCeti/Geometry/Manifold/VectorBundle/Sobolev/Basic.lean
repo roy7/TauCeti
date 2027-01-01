@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev spaces of sections of a vector bundle

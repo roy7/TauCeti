@@ -26,10 +26,16 @@ import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.GenusZero
 import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
 import TauCeti.AlgebraicGeometry.Pullback.FieldValued
 import TauCeti.AlgebraicGeometry.RationalPoint.PointSeparation
-public import TauCeti.AlgebraicGeometry.TangentSpace.SplitSquareZero
+import TauCeti.AlgebraicGeometry.TangentSpace.SplitSquareZero
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Abel–Jacobi embedding in positive genus

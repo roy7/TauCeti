@@ -10,6 +10,10 @@ public import TauCeti.GroupTheory.SurfaceGroup.Basic
 import TauCeti.GroupTheory.CSA
 import TauCeti.GroupTheory.FreeGroup.CSA
 import TauCeti.GroupTheory.SurfaceGroup.Boundary
+import TauCeti.GroupTheory.SurfaceGroup.Free
+import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The algebraic pure mapping class group of a surface group

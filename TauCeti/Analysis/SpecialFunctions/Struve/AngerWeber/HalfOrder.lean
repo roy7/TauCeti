@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Erf.Fresnel.Basic
 public import TauCeti.Analysis.SpecialFunctions.Struve.AngerWeber.Basic
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Anger and Weber functions of order `±½`

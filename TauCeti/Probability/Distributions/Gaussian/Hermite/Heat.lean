@@ -9,6 +9,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Real
 public import TauCeti.RingTheory.Polynomial.Hermite.Heat
 import TauCeti.Analysis.SpecialFunctions.Hermite.Orthogonality
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hermite polynomials with a variance parameter against a centred Gaussian

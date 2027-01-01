@@ -19,6 +19,8 @@ import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Topology.Algebra.PointTopology.Separation
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Neat levels from a congruence at one prime

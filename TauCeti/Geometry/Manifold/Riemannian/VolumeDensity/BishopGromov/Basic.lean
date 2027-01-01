@@ -5,15 +5,20 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Ricci.Comparison
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normal
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Ricci.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normal
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Volume
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.Geometry.Manifold.Riemannian.TangentSpace
 import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Relative volume comparison on normal balls

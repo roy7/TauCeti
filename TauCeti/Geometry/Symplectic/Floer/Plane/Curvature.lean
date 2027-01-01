@@ -18,6 +18,7 @@ import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
 
 /-!
 # The curvature and the energy identity of the perturbation on a PSS plane

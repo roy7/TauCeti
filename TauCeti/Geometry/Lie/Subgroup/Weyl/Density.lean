@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
-public import TauCeti.LinearAlgebra.Determinant.Quotient
+import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+import TauCeti.LinearAlgebra.Determinant.Quotient
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weyl density of a subgroup

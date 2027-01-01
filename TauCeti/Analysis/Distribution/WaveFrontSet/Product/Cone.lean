@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Product
 import TauCeti.Analysis.Normed.Module.Ray
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a product in a fixed cone

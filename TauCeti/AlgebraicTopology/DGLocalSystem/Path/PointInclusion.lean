@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
+import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Regular
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Point
 
 /-!

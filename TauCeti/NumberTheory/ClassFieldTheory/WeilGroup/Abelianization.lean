@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # The local Weil group inside the abelianized absolute Galois group

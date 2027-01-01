@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.SmoothOfComp
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Smoothness of the frame map of an extended lift

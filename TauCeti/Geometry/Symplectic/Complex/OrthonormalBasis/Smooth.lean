@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 public import TauCeti.Geometry.Manifold.Instances.Unitary
 import TauCeti.Analysis.InnerProductSpace.Normalize
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth dependence of adapted orthonormal bases on the complex structure

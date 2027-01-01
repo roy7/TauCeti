@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
+import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
 public import TauCeti.AlgebraicGeometry.Neron.BaseChange
 public import TauCeti.AlgebraicGeometry.Neron.Localization
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.Neron.AbelianScheme
 import TauCeti.AlgebraicGeometry.Neron.Gluing
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Basic
 
 /-!
 # Global Néron models from local ones over a Dedekind scheme

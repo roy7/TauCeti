@@ -12,6 +12,7 @@ public import Mathlib.CategoryTheory.Abelian.Exact
 public import TauCeti.Algebra.Homology.ShortComplex.Basic
 public import TauCeti.CategoryTheory.Abelian.SubquotientPresentation
 import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.CategoryTheory.Abelian.Subobject
 
 /-!
 # The homology of a short complex as a subquotient of its middle object

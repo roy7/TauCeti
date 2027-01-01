@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
-public import TauCeti.AlgebraicGeometry.Curves.Degree.LocallyConstant
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
+import TauCeti.AlgebraicGeometry.Curves.Degree.LocallyConstant
 import TauCeti.AlgebraicGeometry.Pullback.FirstProjection
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Local constancy of the fibre degree over a locally Noetherian scheme

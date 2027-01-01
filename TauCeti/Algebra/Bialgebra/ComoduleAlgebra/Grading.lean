@@ -9,7 +9,8 @@ public import Mathlib.Algebra.GradedMulAction
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Homogeneous
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Homogeneous
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Additive
 
 /-!
 # Comodule algebras over an additive monoid algebra are graded algebras

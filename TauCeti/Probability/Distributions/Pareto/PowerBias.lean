@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.PowerBias
-public import TauCeti.Probability.Distributions.Pareto.Basic
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.Pareto.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+public import Mathlib.Probability.Distributions.Pareto
 
 /-!
 # Power-biased Pareto laws

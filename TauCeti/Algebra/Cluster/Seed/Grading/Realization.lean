@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.Grading.Word
-public import TauCeti.RingTheory.GradedAlgebra.Basic
-public import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.RingTheory.GradedAlgebra.Generators
 
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
 

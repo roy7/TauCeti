@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.FormalCompletion
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.UniversalHomeomorphism
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Étale morphisms over adic thickening systems

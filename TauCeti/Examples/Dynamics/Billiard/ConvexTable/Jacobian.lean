@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.Jacobian
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The Jacobian of the billiard ball map on the circle: checks

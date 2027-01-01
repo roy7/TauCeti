@@ -10,6 +10,9 @@ import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.MeasureTheory.Integral.Rectangle
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The formal adjoint of the stationary cylinder operator

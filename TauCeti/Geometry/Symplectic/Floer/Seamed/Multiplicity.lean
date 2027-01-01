@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.Multiplicity
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.Multiplicity
 public import TauCeti.Dynamics.Flow.Translation
-public import TauCeti.Geometry.Symplectic.Floer.Seamed.Energy
+import TauCeti.Geometry.Symplectic.Floer.Seamed.Energy
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.PeriodCharacter
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The multiplicity of a closed formal flow

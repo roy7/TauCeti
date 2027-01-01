@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Basic
 public import Mathlib.GroupTheory.Commutator.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # A highest-root commutator in the short-root G₂ carrier

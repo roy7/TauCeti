@@ -12,6 +12,9 @@ public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.RingClassField
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
 import Mathlib.Algebra.Polynomial.RingDivision
 import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ComplexLattice
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Complex scalar multiplication of period lattices and singular moduli

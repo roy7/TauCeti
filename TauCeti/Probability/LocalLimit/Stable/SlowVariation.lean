@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
+import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
 public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Lattice.Law
 public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
@@ -17,6 +17,8 @@ import TauCeti.Probability.LocalLimit.Norming
 import TauCeti.Probability.LocalLimit.Stable.CharFun
 import TauCeti.Probability.LocalLimit.Stable.Nonlattice
 import TauCeti.Probability.Moments.Tail.Basic
+public import TauCeti.MeasureTheory.Integral.TruncatedMoment
+public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
 
 /-!
 # Local limit theorems under a slowly varying truncated second moment

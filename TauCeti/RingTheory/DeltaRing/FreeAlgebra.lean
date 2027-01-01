@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DeltaRing.Free
-public import TauCeti.RingTheory.DeltaRing.TensorProduct
+import TauCeti.RingTheory.DeltaRing.TensorProduct
 public import TauCeti.RingTheory.MvPolynomial.WeightFiltration
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Free `δ`-algebras over a `δ`-ring

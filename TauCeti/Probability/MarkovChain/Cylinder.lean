@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.MarkovProperty
 import TauCeti.Analysis.SpecialFunctions.Log.Summable
 import TauCeti.Probability.Process.Cylinder
 import TauCeti.Topology.MetricSpace.PiNat
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # Cylinder and path probabilities of a homogeneous chain

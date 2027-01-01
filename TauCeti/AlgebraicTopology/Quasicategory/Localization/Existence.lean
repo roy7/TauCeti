@@ -6,8 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Localization.Attachment
-public import TauCeti.AlgebraicTopology.Quasicategory.Localization.Uniqueness
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner
+import TauCeti.AlgebraicTopology.Quasicategory.Localization.Uniqueness
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner
+public import TauCeti.AlgebraicTopology.Quasicategory.Localization
+import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration.Core
+import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Existence of localizations

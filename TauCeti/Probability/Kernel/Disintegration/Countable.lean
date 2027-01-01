@@ -6,7 +6,7 @@ Authors: Claude
 module
 
 public import Mathlib.Probability.Kernel.Disintegration.Basic
-public import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Prod
 
 /-!
 # Disintegrating a measure over a countable coordinate

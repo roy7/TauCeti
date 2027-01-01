@@ -17,6 +17,8 @@ import TauCeti.Algebra.Category.FGModuleCat.Basic
 import TauCeti.Algebra.Category.ModuleCat.EssentialQuotient
 import TauCeti.CategoryTheory.Abelian.Injective.Basic
 import TauCeti.CategoryTheory.IrreducibleMorphism
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+import TauCeti.Algebra.Module.Submodule.Essential
 
 /-!
 # Injective finitely generated modules

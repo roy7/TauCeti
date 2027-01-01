@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Inclusion
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Proarrow.FromEquipment
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Proarrow.FromEquipment
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Flat
 
 /-!
 # Unit-purity in terms of companions and conjoints

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.AbsoluteValue.Equivalence
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import Mathlib.Topology.Algebra.Algebra.Equiv
 public import Mathlib.Topology.UniformSpace.AbsoluteValue
-public import TauCeti.Analysis.Normed.Field.WithAbs
+import TauCeti.Analysis.Normed.Field.WithAbs
 
 /-!
 # Completions at equivalent absolute values

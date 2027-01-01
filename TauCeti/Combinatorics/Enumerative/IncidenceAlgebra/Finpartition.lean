@@ -10,6 +10,9 @@ public import TauCeti.Order.Partition.Refinement
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Setoid
 import TauCeti.Order.Partition.Icc
 import TauCeti.Order.Partition.Setoid
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Pi
+import TauCeti.Data.Setoid.Finite
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 
 /-!
 # The Möbius function of the lattice of finite partitions

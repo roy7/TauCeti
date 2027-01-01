@@ -7,6 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Category
+import Mathlib.CategoryTheory.ExtremalEpi
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of pointed prestable families along an isomorphism is fully faithful

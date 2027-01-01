@@ -9,6 +9,7 @@ public import Mathlib.Computability.Primrec.List
 public import Mathlib.Basic.Countable.Defs
 public import Mathlib.Order.RelIso.Basic
 import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # A primitive recursive universal countable partial order

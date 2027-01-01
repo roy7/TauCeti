@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Calculus.Morse.LinearizedTransversality
 public import TauCeti.Analysis.ODE.TrajectoryOperator.DeterminantLine
 import TauCeti.Analysis.Calculus.Morse.RegularLevel
 import TauCeti.LinearAlgebra.LinearMap.DomRestrict
+import TauCeti.Analysis.Calculus.Morse.Transversality
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Module.LinearMap.DivisionRing
 
 /-!
 # The determinant line of the linearized operator along a gradient trajectory

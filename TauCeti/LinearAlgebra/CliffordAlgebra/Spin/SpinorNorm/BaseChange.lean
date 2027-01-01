@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
-public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.SpecialOrthogonal
 
 /-!

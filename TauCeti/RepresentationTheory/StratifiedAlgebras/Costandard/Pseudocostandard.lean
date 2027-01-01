@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.OfLT
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+import TauCeti.Order.OfLT
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Pseudocostandards

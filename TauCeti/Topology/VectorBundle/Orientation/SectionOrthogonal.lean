@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
-public import TauCeti.Topology.VectorBundle.Orientation.Transverse
-public import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
+import TauCeti.Topology.VectorBundle.Orientation.Transverse
+import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
 import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 
 /-!
 # The Euler class of the orthogonal complement of a section

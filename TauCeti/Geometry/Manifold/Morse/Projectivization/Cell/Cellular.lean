@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
-public import TauCeti.AlgebraicTopology.Cellular.Homology
-public import TauCeti.Geometry.Manifold.Morse.Projectivization.Cell.Homotopy
-public import TauCeti.Geometry.Manifold.Morse.Projectivization.Sublevel
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
+import TauCeti.AlgebraicTopology.Cellular.Homology
+import TauCeti.Geometry.Manifold.Morse.Projectivization.Cell.Homotopy
+import TauCeti.Geometry.Manifold.Morse.Projectivization.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.Projectivization
+public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
+public import TauCeti.Topology.Order.Sublevel
+import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cellular chains of `ℂℙⁿ` are the Morse relative homology of the moment function

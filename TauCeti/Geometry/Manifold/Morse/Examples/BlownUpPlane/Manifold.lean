@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
-public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
-public import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Geometry.Manifold.LinearSlice
 public import TauCeti.Geometry.Manifold.Morse.Examples.BlownUpPlane.FixedPoints
 import TauCeti.Geometry.Manifold.Complex.Immersion
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
 import TauCeti.Geometry.Manifold.Projectivization.Map
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.LinearAlgebra.Projectivization.AffineChart
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The blown-up plane is a compact complex surface

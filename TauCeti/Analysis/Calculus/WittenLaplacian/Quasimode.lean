@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Localization
+import TauCeti.Analysis.Calculus.WittenLaplacian.Localization
 public import TauCeti.Analysis.Calculus.WittenLaplacian.Quadratic
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.MeasureTheory.Integral.Bochner.Set
@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.MetricSpace.Pseudo.Pi
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Quasimodes of the Witten Laplacian at the critical points

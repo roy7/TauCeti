@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Basic
 public import Mathlib.RingTheory.Flat.Equalizer
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 
 /-!
 # Flat base change of regular class functions

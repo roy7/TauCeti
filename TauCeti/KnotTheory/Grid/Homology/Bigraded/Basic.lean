@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
 public import TauCeti.KnotTheory.Grid.Homology.Alexander
-public import TauCeti.KnotTheory.Grid.Homology.Unblocked
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.KnotTheory.Grid.Homology.Unblocked
+import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.Homology
 
 /-!
 # The bigrading of unblocked grid homology

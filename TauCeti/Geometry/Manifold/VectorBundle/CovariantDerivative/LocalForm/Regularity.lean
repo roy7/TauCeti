@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalForm.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.PointwiseRegularity
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Regularity of a covariant derivative and of its connection forms

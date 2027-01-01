@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.CrossedProduct.Cyclic.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
-public import TauCeti.NumberTheory.LocalField.Unramified.Existence
+import TauCeti.NumberTheory.LocalField.Unramified.Existence
 import TauCeti.Algebra.AddCircle
 
 /-!

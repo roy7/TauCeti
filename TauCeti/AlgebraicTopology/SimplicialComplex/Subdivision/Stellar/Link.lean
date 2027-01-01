@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Link
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Star
+public import TauCeti.Data.Finset.Partition
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
 
 /-!
 # Links of faces after stellar subdivision

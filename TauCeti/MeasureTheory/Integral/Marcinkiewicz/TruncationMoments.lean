@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Ball.Retraction
-public import TauCeti.Analysis.SpecialFunctions.Beta.Basic
-public import TauCeti.Analysis.SpecialFunctions.Beta.LIntegral
-public import TauCeti.Analysis.SpecialFunctions.Pow.Integral
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Beta.LIntegral
+import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 public import TauCeti.MeasureTheory.Function.Lorentz
 import TauCeti.Basic.ENNReal.Real
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Moments of the two parts of a truncation

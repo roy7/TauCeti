@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Huber.NoetherianType.Basic
 
 import TauCeti.RingTheory.Huber.NoetherianType.ModuleTopology
 import TauCeti.RingTheory.Huber.TensorProduct.Finite.Algebra
+import TauCeti.RingTheory.Huber.OpenMapping
+import Mathlib.Topology.Baire.CompleteMetrizable
 
 /-!
 # Continuous differentials of finite Huber algebras

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.PaleyWiener
+import TauCeti.Analysis.Fourier.PaleyWiener
 public import TauCeti.Analysis.Fourier.PaleyWiener.Space
 import TauCeti.Analysis.Complex.PhragmenLindelof.Basic
 import TauCeti.Analysis.Fourier.PaleyWiener.DecaySupport

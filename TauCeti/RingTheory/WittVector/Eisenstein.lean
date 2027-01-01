@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.WittVector.ResidueAlgebra
 import TauCeti.RingTheory.DiscreteValuationRing.TotallyRamified
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.WittVector.TotallyRamified
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Discrete valuation rings of mixed characteristic over the Witt vectors

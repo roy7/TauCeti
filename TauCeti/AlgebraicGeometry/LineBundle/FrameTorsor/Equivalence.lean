@@ -7,6 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.Core
 public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.CategoryTheory.Sites.Over.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The equivalence between line bundles and frame torsors

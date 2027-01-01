@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Derivative
+import TauCeti.Geometry.Manifold.Boundary.Derivative
 public import TauCeti.Geometry.Manifold.Boundary.Orientation
-public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Geometry.Manifold.Orientation.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
-public import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.Orientation.Basis
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+public import TauCeti.Geometry.Manifold.Boundary.LinearAlgebra
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The induced boundary orientation

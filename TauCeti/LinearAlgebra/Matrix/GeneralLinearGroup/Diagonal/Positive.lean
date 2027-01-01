@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 -- The units of an ordered field are infinite, hence nontrivial, which the diagonal-normalizer API
 -- used for the normalizer of the positive diagonal subgroup needs, in proofs only.
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # The positive diagonal subgroup of the general linear group

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Normal spaces of embeddings cut out by equations

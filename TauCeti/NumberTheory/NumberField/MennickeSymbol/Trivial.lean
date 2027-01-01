@@ -24,6 +24,10 @@ import TauCeti.RingTheory.Ideal.Quotient.ChineseRemainder
 import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import TauCeti.RingTheory.Localization.Defs
 import TauCeti.RingTheory.MennickeSymbol.PowerReduction
+import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Equiv
+import TauCeti.RingTheory.MennickeSymbol.Dedekind
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Triviality of the universal Mennicke group of an arithmetic ring

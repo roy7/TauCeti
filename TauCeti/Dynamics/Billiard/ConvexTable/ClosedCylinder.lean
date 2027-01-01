@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
-public import TauCeti.Topology.Order.CylinderInclusion
+import TauCeti.Topology.Order.CylinderInclusion
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard ball map of a convex table on the closed cylinder

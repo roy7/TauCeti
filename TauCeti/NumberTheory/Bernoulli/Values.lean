@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ZetaValues
-public import TauCeti.NumberTheory.Bernoulli.Basic
+import TauCeti.NumberTheory.Bernoulli.Basic
 
 /-!
 # Signs and values of the even Bernoulli numbers

@@ -11,6 +11,9 @@ import TauCeti.Analysis.Normed.Affine.Isometry.Basic
 import TauCeti.Dynamics.Billiard.PolygonalTable.Unfolding
 import TauCeti.Topology.Neighborhoods
 import Mathlib.Topology.Connected.Clopen
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The billiard flow is continuous on the regular states

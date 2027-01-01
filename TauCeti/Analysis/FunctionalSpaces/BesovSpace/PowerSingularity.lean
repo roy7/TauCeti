@@ -9,6 +9,7 @@ public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Embedding
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Kernel
 
 /-!
 # Power singularities in the Hölder–Zygmund spaces of negative order

@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Joint eigenvectors in the range of a commuting endomorphism

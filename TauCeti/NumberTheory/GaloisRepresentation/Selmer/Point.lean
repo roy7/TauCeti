@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.RestrictedRamification.UniformVanishing
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.System
+import TauCeti.NumberTheory.NumberField.RestrictedRamification.UniformVanishing
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.System
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Module
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
+public import Mathlib.FieldTheory.KrullTopology
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Selmer lengths at the points of a polynomial family of Galois twists

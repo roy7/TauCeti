@@ -8,8 +8,8 @@ module
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Prescription
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelatorFunctional
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.Free.RelatorFunctional
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicUnits
 

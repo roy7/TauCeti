@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.CategoryAlgebra
+import TauCeti.CategoryTheory.Preadditive.ModCat.CategoryAlgebra
 public import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Weak
 public import TauCeti.RingTheory.Flat.Balanced.Dimension
 public import TauCeti.RingTheory.GlobalDimension
@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.VonNeumannRegular
 
 import TauCeti.RingTheory.Flat.Balanced.Closure
 import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import TauCeti.CategoryTheory.Preadditive.CategoryAlgebra.Basic
 
 /-!
 # Weak global dimension of a ring

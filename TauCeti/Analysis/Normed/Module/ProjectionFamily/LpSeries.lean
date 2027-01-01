@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Unconditional
+import TauCeti.MeasureTheory.Function.Lp.Unconditional
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # Randomized projection series in Bochner spaces

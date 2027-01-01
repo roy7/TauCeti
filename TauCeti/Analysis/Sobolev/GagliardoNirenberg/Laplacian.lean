@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.Fourier.L2Multiplier.SquareIntegrableSymbol
 import TauCeti.Analysis.Fourier.Laplacian.Resolvent
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Lp
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Distribution.TemperedDistribution
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Gagliardo–Nirenberg inequality for the Laplacian in dimension less than four

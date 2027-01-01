@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Geometric.Cdf
+import TauCeti.Probability.Distributions.Geometric.Cdf
 public import TauCeti.Probability.Quantile
 public import Mathlib.Topology.Instances.EReal.Lemmas
 
 import TauCeti.Probability.Distributions.Dirac
 import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+import TauCeti.Probability.Distributions.Geometric.Basic
+public import Mathlib.Probability.Distributions.Geometric
+import TauCeti.Probability.Cdf
 
 /-!
 # Quantiles of geometric laws

@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Homology.ModuleCat.OrdinaryProjection
 public import TauCeti.LinearAlgebra.End.LocallyFiniteOrdinaryProjection
 import TauCeti.Algebra.Homology.ModuleCat.ArtinRees
+import TauCeti.CategoryTheory.Preadditive.IdempotentKernel
+import TauCeti.Algebra.Homology.ModuleCat.IdempotentRetract
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ordinary parts of complexes over adically complete rings

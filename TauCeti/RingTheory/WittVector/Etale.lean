@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.Basic
-public import TauCeti.RingTheory.WittVector.FiniteField
+import TauCeti.RingTheory.WittVector.FiniteField
 import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.RingTheory.Etale.FlatUnramified
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+public import Mathlib.RingTheory.WittVector.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # The Witt vectors of a finite perfect ring are étale over `ℤ_p`

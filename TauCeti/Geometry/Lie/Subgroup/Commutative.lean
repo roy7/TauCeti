@@ -14,6 +14,8 @@ import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.Subgroup.Image
 import TauCeti.Geometry.Lie.Subgroup.LieAlgebra.GroupLieAlgebra
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Centralizers and Lie algebras of commutative subgroups

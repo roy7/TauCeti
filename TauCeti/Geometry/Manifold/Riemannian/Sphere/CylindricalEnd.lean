@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Instances.Sphere.CylindricalEnd
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.LineQuotient
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The round cylindrical end of the projective cap

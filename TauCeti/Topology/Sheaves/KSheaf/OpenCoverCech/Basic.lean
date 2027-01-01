@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
-public import TauCeti.Topology.Separation.Regular
+import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.Topology.Separation.Regular
 public import TauCeti.Topology.Sets.Compacts
 public import TauCeti.Topology.Sheaves.Cech.Cofinal
 public import TauCeti.Topology.Sheaves.KSheaf.Cech.Basic

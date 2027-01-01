@@ -7,6 +7,11 @@ module
 
 import TauCeti.Topology.Order.Sierpinski
 import TauCeti.Topology.Spectral.InverseTopology
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Worked examples: the inverse topology of the Sierpiński space

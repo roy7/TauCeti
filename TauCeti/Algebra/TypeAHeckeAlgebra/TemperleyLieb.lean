@@ -12,6 +12,8 @@ public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 import Mathlib.RingTheory.Congruence.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Temperley-Lieb algebra as a quotient of the type-A Hecke algebra

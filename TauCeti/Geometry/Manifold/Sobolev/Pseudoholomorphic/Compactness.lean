@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Atlas
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Regularity
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Combinatorics.Matroid.Basic
 
 /-!
 # Compactness for weak pseudoholomorphic maps from a Riemann surface

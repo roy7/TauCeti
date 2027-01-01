@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.Analysis.InnerProductSpace.StarOrder
 public import Mathlib.Analysis.InnerProductSpace.Trace
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
 import Mathlib.LinearAlgebra.Center
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
 

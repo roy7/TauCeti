@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.Determinant.Pencil
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Rank bounds along a pencil

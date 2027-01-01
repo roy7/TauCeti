@@ -9,6 +9,7 @@ public import Mathlib.Topology.PartitionOfUnity
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Maps to a polyhedron from partitions of unity

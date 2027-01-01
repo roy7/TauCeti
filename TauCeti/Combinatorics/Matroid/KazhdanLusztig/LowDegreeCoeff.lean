@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Flats
 import TauCeti.Combinatorics.Matroid.KazhdanLusztig.ConstantCoeff
 import TauCeti.Combinatorics.Matroid.Minor.Rank
 import TauCeti.Combinatorics.Matroid.Rank.ENat
+import TauCeti.Combinatorics.Matroid.Flat.Interval
 
 /-!
 # The linear and quadratic coefficients of the Kazhdan–Lusztig polynomial of a matroid

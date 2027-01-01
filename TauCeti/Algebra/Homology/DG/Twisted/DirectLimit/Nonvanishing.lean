@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Grading
-public import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Vanishing
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.TopColumn
+import TauCeti.Algebra.Homology.DG.Twisted.DirectLimit.Vanishing
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.TopColumn
 
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import TauCeti.Algebra.MonoidAlgebra.Grading
+public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.DirectLimit
 
 /-!
 # Direct limits of continuation systems whose indices escape downwards

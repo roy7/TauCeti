@@ -9,6 +9,7 @@ import Mathlib.GroupTheory.Perm.Finite
 public import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
 public import TauCeti.Combinatorics.Enumerative.SuccessorArray
+public import TauCeti.Combinatorics.Enumerative.TransitionCount
 
 /-!
 # Last-exit reconstruction of a finite path

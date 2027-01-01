@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Numerics.Interval.Matrix
-public import TauCeti.Numerics.Interval.MeanValue.Basic
+import TauCeti.Numerics.Interval.MeanValue.Basic
 
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Interval mean value theorems for systems

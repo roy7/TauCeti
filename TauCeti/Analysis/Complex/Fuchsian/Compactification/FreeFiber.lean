@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Fiber
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import TauCeti.GroupTheory.DoubleCoset.Fiber
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior fibres with trivial source stabilizers

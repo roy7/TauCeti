@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Topology.Algebra.ContinuousAffineEquiv
-public import TauCeti.Analysis.Convex.Intrinsic
+import TauCeti.Analysis.Convex.Intrinsic
 public import TauCeti.Topology.Order.RegionBetween
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Graphs and bands of affine functions

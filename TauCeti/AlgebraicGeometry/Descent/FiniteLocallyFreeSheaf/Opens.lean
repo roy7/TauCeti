@@ -11,6 +11,10 @@ import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
 import TauCeti.AlgebraicGeometry.Sites.Zariski.Pair
 import TauCeti.CategoryTheory.Sites.Descent.Pair
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing finite locally free sheaves along two opens

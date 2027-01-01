@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.NegOne.Basic
-public import TauCeti.NumberTheory.LocalField.Different.Eisenstein
+import TauCeti.NumberTheory.LocalField.Different.Eisenstein
 public import TauCeti.NumberTheory.LocalField.Discriminant.Height
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The different of `ℚ₂(i)`

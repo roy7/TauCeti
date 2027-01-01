@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Support.Convergence
 
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.CommonSpace
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Gromov–Hausdorff–Prokhorov convergence and measures of full support

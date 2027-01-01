@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Dynamics.BirkhoffSum.Basic
 public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
-public import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
+import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
 import TauCeti.Dynamics.BirkhoffSum.Cyclic
 import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.LinearAlgebra.Dimension.RankNullity
 import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Functions with vanishing cycle sums

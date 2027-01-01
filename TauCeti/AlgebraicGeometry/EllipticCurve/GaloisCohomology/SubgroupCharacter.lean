@@ -9,9 +9,12 @@ public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 import TauCeti.Algebra.Group.Subgroup.Finite
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.DivisionField
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Restriction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Basic
-public import TauCeti.Topology.Algebra.GroupAction.Discrete
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Basic
+import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The characters of a Galois-stable subgroup of prime order

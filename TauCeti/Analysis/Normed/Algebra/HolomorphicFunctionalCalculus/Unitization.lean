@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic
 public import TauCeti.Analysis.Normed.Algebra.Unitization.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The holomorphic functional calculus in the `ℓ¹` unitization

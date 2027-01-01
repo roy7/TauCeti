@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
-public import TauCeti.RepresentationTheory.OfMulAction.CharEigenspace
+import TauCeti.RepresentationTheory.OfMulAction.CharEigenspace
+public import TauCeti.RepresentationTheory.OfMulAction.CharTwist
+public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 
 /-!
 # The multiplicity of a character in the permutation module of infinite places

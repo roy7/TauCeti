@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet
 import TauCeti.Analysis.Calculus.FDeriv.Indicator
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Normed.Group.Indicator
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Puncture
 import TauCeti.Topology.UniformSpace.Equicontinuity
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # Floer solutions near a solution on a punctured surface are zeros of a section

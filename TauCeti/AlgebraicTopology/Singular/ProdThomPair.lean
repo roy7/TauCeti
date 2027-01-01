@@ -9,17 +9,20 @@ public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Topology.Category.TopCat.Monoidal
 public import Mathlib.Topology.Category.TopCat.Sphere
-public import TauCeti.Analysis.Convex.Star
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Analysis.Convex.Star
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.SubspaceCompl
-public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Basic
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.Topology.Homotopy.Contractible
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.Algebra.Homology.Homotopy
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Relative homology of the Thom pair of a product bundle

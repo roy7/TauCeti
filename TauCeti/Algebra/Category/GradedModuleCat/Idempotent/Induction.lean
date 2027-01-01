@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Corner
-public import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
-public import TauCeti.Algebra.Module.GradedModule.ChangeScalars
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
+import TauCeti.Algebra.Module.GradedModule.ChangeScalars
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Basic
 public import TauCeti.RingTheory.Morita.Corner.Induction.Decomposition
 import TauCeti.Algebra.DirectSum.DecompositionPi
 import TauCeti.Algebra.DirectSum.Internal

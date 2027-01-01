@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FermatFiber.SkeletonJoin
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.AlgebraicTopology.FermatFiber.SkeletonJoin
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Connectivity
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+public import TauCeti.AlgebraicTopology.FermatFiber.PhamSkeleton
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Connectivity of Fermat fibres and of their loop spaces

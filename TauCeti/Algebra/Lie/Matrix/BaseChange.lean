@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.BaseChange
 public import Mathlib.Algebra.Lie.OfAssociative
-public import TauCeti.Algebra.Matrix.BaseChange
+import TauCeti.Algebra.Matrix.BaseChange
 
 /-!
 # Scalar extension of matrix Lie algebras

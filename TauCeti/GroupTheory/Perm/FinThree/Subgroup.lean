@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.GroupTheory.Perm.FinThree.Basic
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Data.SetLike.Fintype
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import Mathlib.GroupTheory.Complement
 
 /-!
 # The subgroup lattice of the symmetric group on three points

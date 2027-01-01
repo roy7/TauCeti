@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Example: a module supported at the origin of the plane

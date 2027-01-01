@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Cycle
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.PosDef
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Cycle
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.PosDef
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Gabriel equivalences

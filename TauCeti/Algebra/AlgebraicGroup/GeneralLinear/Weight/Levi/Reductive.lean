@@ -5,8 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.UnipotentRadical
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.UnipotentRadical
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Geometry
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weight Levi subgroups are reductive

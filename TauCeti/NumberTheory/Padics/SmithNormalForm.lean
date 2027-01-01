@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.DiscreteValuationRing.SmithNormalForm
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Algebra.Module.DiscreteValuationRing.SmithNormalForm
+import TauCeti.NumberTheory.Padics.RingHoms
 public import TauCeti.NumberTheory.Padics.Module
 import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 import Mathlib.Topology.Algebra.Module.Compact
 import Mathlib.NumberTheory.Padics.ProperSpace
-import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Smith coordinates and quotients over the p-adic integers

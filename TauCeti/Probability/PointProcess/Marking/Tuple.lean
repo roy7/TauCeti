@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.Marking.Optional
+import TauCeti.MeasureTheory.Measure.Measurability
 
 /-!
 # Independent marking of countable occurrence tuples

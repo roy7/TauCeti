@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RamificationInertia.Ramification
-public import TauCeti.RingTheory.RamificationInertia.Unramified
+import TauCeti.RingTheory.RamificationInertia.Unramified
 import TauCeti.RingTheory.Localization.AtPrime.Basic
 
 /-!

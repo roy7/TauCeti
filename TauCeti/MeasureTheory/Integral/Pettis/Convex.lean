@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Semicontinuity.Basic
 public import TauCeti.MeasureTheory.Integral.Pettis.Basic
-public import TauCeti.MeasureTheory.Integral.WeakIntegralConvex
+import TauCeti.MeasureTheory.Integral.WeakIntegralConvex
 import Mathlib.Analysis.Convex.Integral
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.MeasureTheory.Integral.StrongDual

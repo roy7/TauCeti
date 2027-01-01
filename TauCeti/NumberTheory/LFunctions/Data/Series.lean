@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
 public import TauCeti.NumberTheory.LFunctions.Data.Comparison
 public import TauCeti.Analysis.Meromorphic.Continuation
-public import TauCeti.NumberTheory.LSeries.Meromorphic
+import TauCeti.NumberTheory.LSeries.Meromorphic
 import TauCeti.Analysis.Meromorphic.Continuation.Conjugate
 
 /-!

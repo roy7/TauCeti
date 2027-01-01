@@ -10,15 +10,16 @@ public import Mathlib.RingTheory.AdicCompletion.Noetherian
 public import Mathlib.RingTheory.LocalProperties.Projective
 public import Mathlib.RingTheory.Localization.Finiteness
 public import TauCeti.NumberTheory.LocalField.RamificationIndex
-public import TauCeti.RingTheory.AdicCompletion.Pi
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.RingTheory.Subring.Torsion
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.Subring.Torsion
+import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 import TauCeti.RingTheory.Ideal.GoingUp
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The ring of integers of an extension of local fields is a finite free module

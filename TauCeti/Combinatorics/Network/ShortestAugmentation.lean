@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Prod.Lex.Basic
-public import TauCeti.Combinatorics.Network.AugmentingPath
+import TauCeti.Combinatorics.Network.AugmentingPath
 public import TauCeti.Combinatorics.Network.Distance
+public import TauCeti.Combinatorics.Network.Augmentation
 
 /-!
 # Shortest augmenting paths and the existence of maximum flows

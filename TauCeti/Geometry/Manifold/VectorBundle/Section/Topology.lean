@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
 public import Mathlib.Topology.ContinuousMap.LocallyConvex
 public import Mathlib.Topology.UniformSpace.CompactConvergence
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Seminorm
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The compact derivative topology on bundle sections

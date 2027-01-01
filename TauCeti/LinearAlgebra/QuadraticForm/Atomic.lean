@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.Submodule.Compl
 import TauCeti.RingTheory.Valuation.FinsetDvd
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Atomic normal forms of quadratic forms over a discrete valuation ring

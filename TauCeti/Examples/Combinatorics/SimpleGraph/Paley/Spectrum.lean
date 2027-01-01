@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Paley.Eigenvectors
-public import TauCeti.Combinatorics.SimpleGraph.Paley.Spectrum
-public import TauCeti.Examples.Combinatorics.SimpleGraph.Paley.Basic
+import TauCeti.Combinatorics.SimpleGraph.Paley.Eigenvectors
+import TauCeti.Combinatorics.SimpleGraph.Paley.Spectrum
+import TauCeti.Examples.Combinatorics.SimpleGraph.Paley.Basic
 import Mathlib.Tactic.NormNum.RealSqrt
 
 /-!

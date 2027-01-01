@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.FiniteEtaleSplit.Root
+import TauCeti.RingTheory.Huber.FiniteEtaleSplit.Root
 public import TauCeti.RingTheory.Huber.Basic
 public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
 import TauCeti.Analysis.Polynomial.Exp.Growth
 import TauCeti.RingTheory.Huber.UnitGroup
 import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.RingTheory.Huber.Henselian.Basic
+public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # A pseudouniformizer whose p-th power divides p

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.StandardTableau.Content
-public import TauCeti.Combinatorics.Young.StandardTableau.Separation
+import TauCeti.Combinatorics.Young.StandardTableau.Content
+import TauCeti.Combinatorics.Young.StandardTableau.Separation
+public import TauCeti.Combinatorics.Young.Addable
+public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Extending tableau paths at addable cells

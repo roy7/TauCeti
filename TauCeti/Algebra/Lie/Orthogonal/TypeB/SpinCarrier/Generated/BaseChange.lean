@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Arbitrary base change of the generated type-B spin group

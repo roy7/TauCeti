@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Continuous
-public import TauCeti.Probability.Process.SkorokhodSpace.SequenceStepPath
+import TauCeti.Probability.Process.SkorokhodSpace.Continuous
+import TauCeti.Probability.Process.SkorokhodSpace.SequenceStepPath
+public import TauCeti.Probability.Process.SkorokhodSpace.FirstPassage
 
 /-!
 # Examples: first-passage times of càdlàg paths

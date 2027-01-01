@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.Quotient
-public import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.Complex.Periodic.Basic
+public import Mathlib.NumberTheory.ModularForms.JacobiTheta.OneVariable
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
 
 /-!
 # Jacobi theta as a Dedekind eta quotient

@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Reflection
+import TauCeti.Probability.Distributions.Beta.Reflection
 import TauCeti.Probability.Distributions.Dirichlet.Marginal
 import TauCeti.Probability.Distributions.Dirichlet.StickBreaking.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.Distributions.Beta
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Products of independent Beta variables

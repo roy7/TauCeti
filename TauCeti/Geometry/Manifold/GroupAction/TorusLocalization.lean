@@ -5,7 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Localization
+import TauCeti.Geometry.Manifold.GroupAction.Localization
+public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
+public import TauCeti.Topology.FiberBundle.Associated.TrivialAction
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.GroupTheory.GroupAction.SubMulAction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The localization theorem for smooth torus actions

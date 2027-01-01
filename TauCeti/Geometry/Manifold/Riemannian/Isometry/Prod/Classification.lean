@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Ricci
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Factorization
-public import TauCeti.Geometry.Manifold.MFDeriv.Separation
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Ricci
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Factorization
+import TauCeti.Geometry.Manifold.MFDeriv.Separation
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 
 /-!
 # Isometry groups of products with distinct Ricci constants

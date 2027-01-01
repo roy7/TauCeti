@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
-public import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
+import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
 
 import TauCeti.NumberTheory.LFunctions.Theta.Mellin.Growth
+public import TauCeti.Analysis.Complex.GrowthOrder
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # Order of the completed Dedekind zeta function

@@ -5,12 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.LinearAlgebra.Matrix.Block.Spectrum
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The resolvent of a Hermitian dilation

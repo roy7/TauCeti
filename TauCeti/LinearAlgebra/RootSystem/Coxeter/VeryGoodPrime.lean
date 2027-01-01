@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.BadPrime
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Number
 import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Very good characteristic from the fundamental degrees

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Sets.Opens
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Gluing finite-rank bundle cores over two open sets

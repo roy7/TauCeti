@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ContinuousCoefficient.Regularity
+import TauCeti.Analysis.PDE.Regularity.Hessian.ContinuousCoefficient.Regularity
 public import TauCeti.MeasureTheory.Function.MemLpLoc
 import TauCeti.Analysis.PDE.Regularity.Hessian.Bootstrap
 import TauCeti.Analysis.Sobolev.Wkp.Restriction.Comparison
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Interior Sobolev regularity for strong solutions

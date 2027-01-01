@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Lie.RepresentationSpace.RegularLocus
 public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 public import TauCeti.GroupTheory.GroupAction.Effective
-public import TauCeti.Topology.Algebra.PointwiseTopology.ConjugacyClass
+import TauCeti.Topology.Algebra.PointwiseTopology.ConjugacyClass
 import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
 import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Lie.Subgroup.FiniteIndex
@@ -16,6 +16,8 @@ import TauCeti.GroupTheory.GroupAction.ConjAct.HomCentralizer
 import TauCeti.GroupTheory.GroupAction.ConjAct.HomStabilizer
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.GroupTheory.GroupAction.ConjAct.ToConjugacyClass
+import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Conjugation on the regular locus of a space of representations

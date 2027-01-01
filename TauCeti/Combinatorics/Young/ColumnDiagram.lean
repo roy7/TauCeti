@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.BetaNumbers.Free
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Young diagrams from column multiplicities

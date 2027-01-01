@@ -15,6 +15,12 @@ import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
 import TauCeti.AlgebraicGeometry.RationalPoint.AlgClosed
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.AlgebraicGeometry.Rigidity.Action
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected algebraic actions on curves: point displacement and triviality

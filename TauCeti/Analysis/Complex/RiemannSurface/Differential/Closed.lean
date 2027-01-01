@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.RealForm
 import Mathlib.Analysis.Complex.Conformal
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import Mathlib.Analysis.Complex.CauchyIntegral
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed complex-linear one-forms on Riemann surfaces

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.MapDomain
-public import TauCeti.LinearAlgebra.RootSystem.Chamber
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.LinearAlgebra.RootSystem.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Invariant
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction.Lattice
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Inversions
+import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
 
 /-!
 # The dot alternatization and the Weyl denominator identity for a root datum

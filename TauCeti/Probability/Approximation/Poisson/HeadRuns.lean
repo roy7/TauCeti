@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.Approximation.Poisson.LocalDependence
+import TauCeti.Probability.Approximation.Poisson.LocalDependence
 import TauCeti.Data.Fin.PrefixCount
 import TauCeti.MeasureTheory.Constructions.Pi.Real
 import TauCeti.Probability.Approximation.Poisson.Zero
 import TauCeti.MeasureTheory.Constructions.Cylinder.Events
 import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.Map
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Poisson approximation of the number of head runs

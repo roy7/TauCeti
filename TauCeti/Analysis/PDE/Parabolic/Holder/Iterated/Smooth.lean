@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CauchyProblem
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CompLeft
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.OfDeriv
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CauchyProblem
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CompLeft
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.OfDeriv
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Holder.Iterated
 import TauCeti.Analysis.Holder.MeanValue
 import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth maps with bounded derivatives in the parabolic Hölder spaces

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Direction
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Direction
 import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
 
 /-!

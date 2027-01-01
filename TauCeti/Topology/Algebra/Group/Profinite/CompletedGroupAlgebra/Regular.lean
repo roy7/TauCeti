@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.IntegralClosure.IsIntegral.Regular
-public import TauCeti.RingTheory.Iwasawa.CompletedCoordinate
-public import TauCeti.Topology.Algebra.Group.Profinite.CentralPadicInt
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CosetBasis
+import TauCeti.RingTheory.IntegralClosure.IsIntegral.Regular
+import TauCeti.RingTheory.Iwasawa.CompletedCoordinate
+import TauCeti.Topology.Algebra.Group.Profinite.CentralPadicInt
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CosetBasis
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import TauCeti.Algebra.Module.Torsion.Localization
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Regular elements of completed group algebras over a central open subgroup

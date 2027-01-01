@@ -12,6 +12,7 @@ import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Tactic.Linarith
 import TauCeti.Computability.AlgebraicCircuit.PermIndicator
 import TauCeti.Algebra.MvPolynomial.Degrees
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # The Hamiltonian cycle family is in VNP

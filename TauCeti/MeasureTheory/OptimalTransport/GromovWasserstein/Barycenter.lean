@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Entropic
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
 
 /-!
 # Finite scalar Gromov–Wasserstein barycenters

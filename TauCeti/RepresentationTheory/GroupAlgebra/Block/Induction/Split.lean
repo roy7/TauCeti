@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Induction.ScalarExtension
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Induction.ScalarExtension
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Induction
+public import TauCeti.Algebra.MonoidAlgebra.Center
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Block induction over a splitting field

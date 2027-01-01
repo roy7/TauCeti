@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Comp
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
+import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible

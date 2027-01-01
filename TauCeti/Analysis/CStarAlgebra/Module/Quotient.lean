@@ -11,6 +11,7 @@ public import TauCeti.Analysis.CStarAlgebra.Module.AdjointPair
 public import TauCeti.Analysis.CStarAlgebra.Quotient
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
 
 /-!
 # Quotient Hilbert C⋆-modules by closed two-sided ideals

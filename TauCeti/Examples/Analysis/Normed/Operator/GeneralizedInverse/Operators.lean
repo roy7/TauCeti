@@ -9,6 +9,14 @@ import Mathlib.Analysis.Normed.Lp.lpSpace
 import Mathlib.NumberTheory.Padics.PadicNumbers
 import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Operators
 import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
+import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.Normed.Lp.MapCLM
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.Equiv.SMul
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Checks for operators with a generalized inverse

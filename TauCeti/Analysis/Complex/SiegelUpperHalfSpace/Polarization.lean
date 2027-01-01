@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Complex.SiegelPeriodMatrix
 public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Hermitian
 public import TauCeti.Geometry.Hodge.WeightOne.Standard
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.Matrix.OfReal
 

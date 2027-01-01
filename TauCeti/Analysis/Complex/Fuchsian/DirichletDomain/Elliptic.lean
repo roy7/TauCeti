@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
 import TauCeti.Analysis.Complex.Fuchsian.ProperAction
 import TauCeti.Analysis.Complex.UpperHalfPlane.Displacement
 import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # The elliptic part of a Dirichlet domain

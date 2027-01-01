@@ -12,6 +12,7 @@ import TauCeti.FieldTheory.Galois.Abelian.Maximal
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.OpenSubgroup
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Restricting the abelianized absolute Galois group of an extension to a finite normal layer

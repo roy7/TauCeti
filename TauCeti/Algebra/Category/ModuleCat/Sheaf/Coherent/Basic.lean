@@ -13,6 +13,7 @@ import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination.Ker
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
 
 /-!
 # Coherent sheaves of rings and their modules

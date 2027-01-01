@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.IntegralLattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Circle holonomy of first de Rham classes and the torus `H¹_dR(M) / 2π H¹(M; ℤ)`

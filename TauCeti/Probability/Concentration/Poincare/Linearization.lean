@@ -8,6 +8,9 @@ module
 public import TauCeti.Probability.Concentration.Poincare.LogSobolev
 import TauCeti.MeasureTheory.Integral.Entropy.Perturbation
 import TauCeti.Probability.Concentration.Poincare.CompactSupport
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Linearizing the logarithmic Sobolev inequality

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Complement.Local
-public import TauCeti.GroupTheory.PGroup.Coset
+import TauCeti.GroupTheory.Complement.Local
+import TauCeti.GroupTheory.PGroup.Coset
+public import Mathlib.GroupTheory.Complement
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Complements containing a prescribed prime-power subgroup

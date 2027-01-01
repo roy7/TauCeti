@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Prod
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Prod
 public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Standard
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.DenseRange
 import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Desc
 import TauCeti.Topology.Algebra.Module.Span
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 
 /-!
 # Kasparov's stabilization theorem

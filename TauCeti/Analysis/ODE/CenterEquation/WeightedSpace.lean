@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import Mathlib.Analysis.Normed.Lp.PiLp
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 public import TauCeti.Analysis.Distribution.TestFunction.Lp
-public import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
-public import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Projection
+import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Projection
 import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
+public import TauCeti.Analysis.ODE.CenterEquation.TailWeight
 
 /-!
 # The weighted spaces of a degenerate end

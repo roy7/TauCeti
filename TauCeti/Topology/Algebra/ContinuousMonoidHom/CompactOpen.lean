@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.CompactOpen
-public import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.CompactOpen
 
 /-!
 # The compact-open topology on continuous homomorphisms

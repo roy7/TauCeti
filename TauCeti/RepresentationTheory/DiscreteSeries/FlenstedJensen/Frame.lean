@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.Analytic
+import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.Analytic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Involution
+public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Flensted-Jensen's function read in a frame

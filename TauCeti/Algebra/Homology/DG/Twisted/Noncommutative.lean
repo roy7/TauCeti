@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Complex
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Derivation
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Derivation
 public import Mathlib.Combinatorics.Quiver.SingleObj
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
 
 /-!
 # Twisted complexes: a noncommutative regression test

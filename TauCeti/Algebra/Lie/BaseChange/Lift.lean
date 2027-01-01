@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.BaseChange.Hom
+public import Mathlib.Algebra.Lie.Basic
+public import Mathlib.RingTheory.IsTensorProduct
 
 /-!
 # The universal property of a base change of Lie algebras

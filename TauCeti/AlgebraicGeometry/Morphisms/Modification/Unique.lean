@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.IrreducibleOfConnectedDomainStalk
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.Morphisms.Proper.Lift
+import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 
 /-!
 # Uniqueness of the modification by a regular curve

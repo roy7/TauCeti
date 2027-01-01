@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
 public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.TangentSpace.Map
 public import TauCeti.RingTheory.LocalRing.FormalCurve
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.AffineBase
+import TauCeti.RingTheory.PowerSeries.Ideal
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # The span of the derivatives of formal curves

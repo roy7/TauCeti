@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.ObjectProperty.ColimitsOfShape
 public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
 public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 public import Mathlib.CategoryTheory.Shift.Basic
-public import TauCeti.Algebra.Category.Grp.Products
+import TauCeti.Algebra.Category.Grp.Products
 public import TauCeti.CategoryTheory.Preadditive.Telescope
 
 import Mathlib.Algebra.Category.Grp.Colimits
@@ -20,6 +20,7 @@ import Mathlib.CategoryTheory.ObjectProperty.FunctorCategory.PreservesLimits
 import TauCeti.CategoryTheory.Adjunction.Additive
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Products
 import TauCeti.CategoryTheory.Limits.Shapes.Products
+public import Mathlib.Algebra.DirectSum.Basic
 
 /-!
 # Objects compact for coproducts

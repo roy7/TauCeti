@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SimpleProcess.IntegralLimit
+import TauCeti.Probability.Process.SimpleProcess.IntegralLimit
 import TauCeti.MeasureTheory.Function.LpSeminorm.WithDensity
 import TauCeti.Probability.Process.SimpleProcess.Density
+public import TauCeti.Probability.Process.SimpleProcess.Basic
 
 /-!
 # Examples: integrals against a process with one jump

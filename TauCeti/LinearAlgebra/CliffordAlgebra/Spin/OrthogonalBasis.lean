@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Action
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The vector action of signed even basis monomials

@@ -11,6 +11,13 @@ import TauCeti.NumberTheory.DirichletCharacter.Conrey
 import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Classification
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 public import TauCeti.NumberTheory.DirichletCharacter.OddPrimePower.Quadratic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.Data.ZMod.ChineseRemainder
 
 /-!
 # Local quadratic-character examples

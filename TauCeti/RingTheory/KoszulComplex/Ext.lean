@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.KoszulComplex.Basic
-public import TauCeti.Algebra.Homology.UniversalCoefficient.Naturality
+import TauCeti.Algebra.Homology.UniversalCoefficient.Naturality
 public import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.FiveLemma
+public import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
+public import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Ext and first Koszul cohomology

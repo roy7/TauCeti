@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Perfectoid.FontaineTheta
-public import TauCeti.RingTheory.Perfectoid.Untilt
-public import TauCeti.RingTheory.Teichmuller
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.Teichmuller
 public import TauCeti.RingTheory.WittVector.MapEquiv
-public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
 
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.RingTheory.Ideal.Span
 import TauCeti.RingTheory.AdicCompletion.Pi
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Functoriality of the tilt, the sharp map and Fontaine's map

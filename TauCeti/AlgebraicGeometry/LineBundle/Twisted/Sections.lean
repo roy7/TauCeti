@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.Localization
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GeneratingSections
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
-public import TauCeti.Algebra.Group.Action.Pow
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GeneratingSections
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+import TauCeti.Algebra.Group.Action.Pow
 import Mathlib.Algebra.GradedMonoid
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.Pullback.PowSections
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Sections of a module twisted by powers of a line bundle

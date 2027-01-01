@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
-public import TauCeti.Algebra.Ring.Commutator
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Ring.Commutator
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # Nilpotency of represented brackets

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import TauCeti.Topology.Grassmannian.StarProjection.Basic
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Hom
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Hom
 import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
 import TauCeti.Topology.FiberBundle.Proper
 import TauCeti.Topology.Maps.Proper.LocallyCompact
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
 
 /-!
 # The Grassmann bundle of a Riemannian vector bundle in projection form

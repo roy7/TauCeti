@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.TameDisc.Cover
+import TauCeti.Topology.TameDisc.Cover
 public import TauCeti.Topology.TameDisc.Subdivision
 import TauCeti.Topology.Frontier
 import TauCeti.Topology.TameDisc.Crosscut
+public import TauCeti.Geometry.Manifold.LocallyPlanar
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Subdividing a compact surface into discs

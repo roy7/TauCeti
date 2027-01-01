@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.Levy
+import TauCeti.Probability.Distributions.Stable.Levy
 import TauCeti.Probability.Distributions.Levy.Reflection
+public import TauCeti.Probability.Distributions.Stable.Basic
 
 /-!
 # Exponential transforms of the reflected Lévy stable law

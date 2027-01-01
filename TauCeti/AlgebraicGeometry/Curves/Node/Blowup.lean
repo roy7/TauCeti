@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
-public import TauCeti.AlgebraicGeometry.Blowup.BaseChange
+import TauCeti.AlgebraicGeometry.Blowup.BaseChange
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
-public import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
-public import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
-public import TauCeti.RingTheory.Node.TangentCone
+import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
+import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
+import TauCeti.RingTheory.Node.TangentCone
 
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Blowup.Pullback
@@ -18,6 +18,8 @@ import TauCeti.AlgebraicGeometry.Curves.Node.Cotangent
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.RingTheory.LocalRing.Localization
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 
 /-!
 # The branches of a nodal curve over a field

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Coupling
+import TauCeti.Analysis.PDE.Vortex.Coupling
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Divisor
 public import TauCeti.Analysis.PDE.Vortex.WindingPhase
 import Mathlib.Data.Fintype.Order
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Bilinear.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.DerivativeDecay
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth framed vortices in the affine Sobolev field spaces

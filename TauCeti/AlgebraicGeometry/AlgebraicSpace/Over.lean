@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Category
-public import TauCeti.CategoryTheory.MorphismProperty.Representable.Over
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Over
 public import TauCeti.CategoryTheory.ObjectProperty.Over
-public import TauCeti.CategoryTheory.Sites.Over.Yoneda
+import TauCeti.CategoryTheory.Sites.Over.Yoneda
 import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
 import TauCeti.CategoryTheory.Sites.Over.Sigma.Restrict
+public import TauCeti.CategoryTheory.Comma.Presheaf.OverYoneda
+public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Algebraic spaces over a base scheme

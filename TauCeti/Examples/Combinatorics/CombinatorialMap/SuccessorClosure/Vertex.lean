@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Vertex
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.SuccessorClosure.Successor
+import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Vertex
+import TauCeti.Examples.Combinatorics.CombinatorialMap.SuccessorClosure.Successor
 
 /-!
 # Examples of vertices of the closure of labelled corners

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Fourier multipliers with square-integrable symbols

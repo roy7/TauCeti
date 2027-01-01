@@ -14,6 +14,7 @@ import TauCeti.GroupTheory.Coset.Card
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
 import TauCeti.GroupTheory.PGroup.Coset
+import TauCeti.GroupTheory.Complement.Basic
 
 /-!
 # Conjugacy of coprime complements

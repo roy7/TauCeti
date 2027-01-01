@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import Mathlib.Geometry.Manifold.MFDeriv.Basic
-public import TauCeti.Geometry.Manifold.GroupAction.GermKernel
+import TauCeti.Geometry.Manifold.GroupAction.GermKernel
 
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.Analysis.Calculus.BochnerLinearization
+public import TauCeti.Topology.Algebra.GroupAction.GermKernel
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The tangent representation of an isotropy group

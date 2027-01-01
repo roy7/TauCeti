@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Order.Northcott.Stieltjes
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.AbelSummation
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.AbelSummation
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
 
 /-!
 # Stieltjes integration by parts and prime counting

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+public import Mathlib.RingTheory.Grassmannian
 
 /-!
 # Coordinate subspaces as points of the Grassmannian

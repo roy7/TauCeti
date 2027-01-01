@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeBoundary
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeBoundary
 import TauCeti.Data.Finset.Card
 import TauCeti.Data.Finset.Max
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
 public import TauCeti.Combinatorics.SimpleGraph.Transitive.Basic
 import TauCeti.Combinatorics.SimpleGraph.Transitive.EdgeConnectivity
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Boundary
 
 /-!
 # Connectivity of vertex-transitive graphs

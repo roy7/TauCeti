@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hive.LittlewoodRichardson
+import TauCeti.Combinatorics.Hive.LittlewoodRichardson
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
@@ -14,6 +14,17 @@ import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.LittlewoodRichard
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
 import TauCeti.RepresentationTheory.FDRep.DirectSum
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.LittlewoodRichardson
+import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.Combinatorics.Young.LittlewoodRichardson.Yamanouchi
+public import TauCeti.Combinatorics.Hive.Fibre
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tensor-product multiplicities, Schur expansions, and invariants via integer hives

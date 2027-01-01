@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Reconstruction.Basic
+import TauCeti.GroupTheory.GroupExtension.Lift
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Functorial Clifford reconstruction

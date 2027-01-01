@@ -7,9 +7,13 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Corner.Basis
 public import TauCeti.RepresentationTheory.KLR.DiagramForm.Basic
-public import TauCeti.RepresentationTheory.KLR.Graded.Dimension
+import TauCeti.RepresentationTheory.KLR.Graded.Dimension
 import TauCeti.Algebra.Module.GradedModule.Quotient
 import TauCeti.RingTheory.Idempotents.Corner.Grading
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Dimension
+public import TauCeti.RepresentationTheory.KLR.Grading
+public import TauCeti.LinearAlgebra.GradedDimension.Series
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded dimensions of sequence corners

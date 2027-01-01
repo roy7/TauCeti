@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
-public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Basic
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
 
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
@@ -17,6 +17,9 @@ import TauCeti.RingTheory.Valuation.Extension
 import TauCeti.RingTheory.Valuation.ValuationRing.CompleteOverPrime
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.RegularSequence
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A perfect valuation domain maps faithfully flatly to the tilt of a `p`-adic test

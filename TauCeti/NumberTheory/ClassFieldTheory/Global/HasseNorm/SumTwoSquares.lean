@@ -10,8 +10,10 @@ public import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.NumberTheory.ClassFieldTheory.Global.HasseNorm.Quadratic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
-import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The Hasse principle for sums of two squares

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Separation.Hausdorff
-public import TauCeti.Topology.Constructions.Basic
+import TauCeti.Topology.Constructions.Basic
 
 /-!
 # Quotients gluing only finitely many points

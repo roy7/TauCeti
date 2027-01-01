@@ -8,16 +8,18 @@ module
 public import TauCeti.Algebra.Group.Subgroup.Ker
 public import TauCeti.RepresentationTheory.WeilDeligne.Basic
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Dual
-public import TauCeti.RepresentationTheory.Stabilizer
-public import TauCeti.LinearAlgebra.Dual.Exp
-public import TauCeti.LinearAlgebra.End.Prod
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.LinearAlgebra.Dual.Exp
+import TauCeti.LinearAlgebra.End.Prod
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.Prod
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.TensorProduct
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.RepresentationTheory.Quotient
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Operations on raw Weil–Deligne parameters

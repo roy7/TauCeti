@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
 import TauCeti.Analysis.Matrix.SpectralPower
 import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 
 /-!
 # The Neumann series criterion for nonnegative matrices

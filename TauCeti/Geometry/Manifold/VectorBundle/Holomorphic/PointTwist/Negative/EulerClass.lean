@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Basic
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Comparison
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler number of a negative point twist

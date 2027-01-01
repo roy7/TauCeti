@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Dynamics.Ergodic.Action.Factor
 public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
-public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
+import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
 import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
 
 /-!

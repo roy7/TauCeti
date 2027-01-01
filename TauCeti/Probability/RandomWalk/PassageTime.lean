@@ -9,7 +9,7 @@ public import Mathlib.Analysis.RCLike.Sqrt
 public import Mathlib.Dynamics.HittingTime
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.WithTop
 public import TauCeti.Probability.IndependentSeries.PartialSum
-public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
+import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 public import TauCeti.Probability.RandomWalk.Simple
 import TauCeti.Analysis.SpecialFunctions.Complex.OneSubSqrt
 import TauCeti.MeasureTheory.Measure.NatCast
@@ -20,6 +20,9 @@ import TauCeti.Probability.RandomWalk.Endpoints
 import TauCeti.Probability.RandomWalk.FirstHit
 import TauCeti.Probability.RandomWalk.HittingTime
 import TauCeti.Probability.WithTop
+import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.GeneratingFunction
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # Passage times of the simple random walk

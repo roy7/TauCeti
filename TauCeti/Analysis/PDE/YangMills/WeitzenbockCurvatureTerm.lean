@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.Basic
-public import TauCeti.Analysis.PDE.YangMills.SelfDuality
-public import TauCeti.LinearAlgebra.ExteriorPower.Square
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import TauCeti.Analysis.PDE.YangMills.SelfDuality
+import TauCeti.LinearAlgebra.ExteriorPower.Square
+public import TauCeti.Analysis.PDE.YangMills.StructureGroup.Basic
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # The curvature term of the Weitzenböck formula and the cubic bound

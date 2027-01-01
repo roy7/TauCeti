@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Compression.Retraction
+import TauCeti.AlgebraicTopology.Singular.Cubical.Compression.Retraction
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Compression.Deformation
+import TauCeti.Algebra.Homology.Homotopy
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Relative cubical homology vanishes below the connectivity of a pair

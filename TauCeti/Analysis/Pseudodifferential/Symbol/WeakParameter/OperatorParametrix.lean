@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Composition
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Composition
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Parametrix
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
 

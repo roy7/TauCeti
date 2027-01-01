@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Minimizer
+import TauCeti.Analysis.PDE.Vortex.Minimizer
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.Laplacian.LpDecay
 import TauCeti.Analysis.PDE.Regularity.PlanarGradientEstimate
@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.Modular
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the minimizer of Taubes's functional in the polynomial

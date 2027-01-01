@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of cross-sections of moment maps

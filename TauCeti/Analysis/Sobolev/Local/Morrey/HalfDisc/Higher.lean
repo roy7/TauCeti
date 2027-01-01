@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ReImTopology
-public import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc
+import TauCeti.Analysis.Complex.ReImTopology
+import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc
 public import TauCeti.Analysis.Sobolev.Local.Norm
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.Sets.Opens
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Higher-order continuity and local bounds on half-discs

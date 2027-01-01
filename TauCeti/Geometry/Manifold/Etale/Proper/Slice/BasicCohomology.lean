@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
 public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
 
 /-!
 # Basic cohomology is the de Rham cohomology of the slice presentation

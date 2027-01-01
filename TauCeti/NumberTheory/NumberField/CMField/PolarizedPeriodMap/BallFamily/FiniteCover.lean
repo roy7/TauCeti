@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.BallFamily
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.BallFamily
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.NegReflection
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ModuliPoint.FiniteClasses
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ModuliPoint.LeftAction
+public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.AnalyticFamily
 
 /-!
 # Finite covers by analytic theta families

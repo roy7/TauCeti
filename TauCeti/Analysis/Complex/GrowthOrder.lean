@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Liouville
 public import Mathlib.Analysis.Polynomial.Basic
 public import Mathlib.Analysis.SpecificLimits.RCLike
-public import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 public import Mathlib.Topology.Algebra.Order.Floor
 
 /-!

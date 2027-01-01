@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.Transform.OperatorField.Path
-public import TauCeti.Probability.Martingale.Transform.OperatorField.RestrictScalars
+import TauCeti.Probability.Martingale.Transform.OperatorField.RestrictScalars
 import TauCeti.Probability.Martingale.Transform.Boundedness.Path
 import TauCeti.Probability.Martingale.Transform.OperatorField.OrderedLimits
 import TauCeti.MeasureTheory.Function.Lp.Complete

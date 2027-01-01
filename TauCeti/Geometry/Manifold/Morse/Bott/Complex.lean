@@ -14,7 +14,8 @@ public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Pi
 public import Mathlib.Tactic.Abel
 public import Mathlib.Tactic.Ring
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # The signs of the Bott complex and its total differential

@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
 public import TauCeti.AlgebraicGeometry.HyperellipticCurve.Model
 public import Mathlib.Algebra.Group.MinimalAxioms
 import TauCeti.RingTheory.Polynomial.Resultant.Covariance
+import Mathlib.Algebra.MvPolynomial.Division
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.MvPolynomial.Monad
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Changes of coordinates of hyperelliptic Weierstrass models

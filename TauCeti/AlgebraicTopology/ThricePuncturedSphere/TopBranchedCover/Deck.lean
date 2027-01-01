@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Basic
+public import TauCeti.Combinatorics.PermutationTriple.Regular
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Conjugation
 
 /-!
 # Deck groups of topological branched covers of the sphere

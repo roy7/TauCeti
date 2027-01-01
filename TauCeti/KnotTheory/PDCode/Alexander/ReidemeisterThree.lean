@@ -8,6 +8,7 @@ module
 public import TauCeti.KnotTheory.PDCode.Alexander.Basic
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic
 import TauCeti.Algebra.Module.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander module under the third Reidemeister move

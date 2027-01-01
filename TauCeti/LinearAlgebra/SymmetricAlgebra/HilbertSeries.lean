@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
-public import TauCeti.RingTheory.PowerSeries.InvOneSubPow
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.RingTheory.PowerSeries.InvOneSubPow
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Hilbert series of a symmetric algebra

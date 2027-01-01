@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
 
 import TauCeti.RingTheory.Iwasawa.LevelCoordinate
+import TauCeti.RingTheory.PowerSeries.Evaluation
 
 /-!
 # The finite levels of the power-series coordinate on `ℤ_p[[Γ]]`

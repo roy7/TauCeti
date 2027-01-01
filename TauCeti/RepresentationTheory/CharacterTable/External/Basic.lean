@@ -8,10 +8,13 @@ module
 public import TauCeti.Algebra.Group.Conj.Prod
 public import TauCeti.RepresentationTheory.Tensor.External
 public import TauCeti.RepresentationTheory.CharacterTable.External.Product
-public import TauCeti.RepresentationTheory.CharacterTable.Table
+import TauCeti.RepresentationTheory.CharacterTable.Table
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 import TauCeti.RepresentationTheory.Irreducible.ExternalTensor
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Irreducible representations of product groups

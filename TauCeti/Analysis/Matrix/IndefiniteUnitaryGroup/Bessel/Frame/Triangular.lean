@@ -13,6 +13,8 @@ import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Volume
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Inverse
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Triangular negative frames at a point of the Bessel group

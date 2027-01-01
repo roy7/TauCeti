@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Iterated
+import TauCeti.Analysis.Holder.Iterated
 public import TauCeti.Analysis.Holder.OpenSet.Basic
 import TauCeti.Analysis.Holder.Leibniz
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Topology.Algebra.Module.PerfectSpace
 
 /-!
 # Products in higher-order Hölder spaces

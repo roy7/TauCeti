@@ -12,6 +12,7 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.ExteriorStabilizer.Characte
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.SemiInvariant
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Submodule
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Normal subgroups with only constant invariant functions

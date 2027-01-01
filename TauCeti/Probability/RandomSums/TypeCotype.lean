@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.PiLp
-public import TauCeti.Probability.Independence.Sign
+import TauCeti.MeasureTheory.Function.Lp.PiLp
+import TauCeti.Probability.Independence.Sign
 public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
-public import TauCeti.Probability.Distributions.Rademacher.Moment
+import TauCeti.Probability.Distributions.Rademacher.Moment
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
+public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+public import Mathlib.Probability.Independence.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Type and cotype estimates for independent symmetric summands

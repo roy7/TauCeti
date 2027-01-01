@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Jump.Low
+import TauCeti.Computability.Jump.Low
 public import TauCeti.Computability.Problem.KonigLemma
 public import TauCeti.SecondOrderArithmetic.OmegaModels.TuringIdeal
 import TauCeti.SecondOrderArithmetic.OmegaModels.ConeAvoidance

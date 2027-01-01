@@ -8,8 +8,12 @@ module
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.LinearAlgebra.SModEq.Basic
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.Algebra.Module.CharacterModule
+import TauCeti.Algebra.Module.CharacterModule
 import TauCeti.Algebra.Module.CharacterModule.MulOpposite
+public import Mathlib.Algebra.Module.CharacterModule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reduction and torsion of additive character modules

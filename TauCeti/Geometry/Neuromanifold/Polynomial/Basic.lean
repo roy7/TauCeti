@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.Algebra.MvPolynomial.Sum
+import TauCeti.Algebra.MvPolynomial.Sum
 public import TauCeti.RingTheory.MvPolynomial.DegreePadding
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Polynomial realization maps and input coefficients

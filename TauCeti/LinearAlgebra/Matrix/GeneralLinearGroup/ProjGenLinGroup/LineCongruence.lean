@@ -11,7 +11,11 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.LineCongruen
 -- `Matrix.ProjGenLinGroup` and the quotient map `Matrix.ProjGenLinGroup.mk`.
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 -- `TauCeti.CommGroup.natCard_primaryComponent`, the order of the `p`-primary subgroup.
-public import TauCeti.Algebra.Group.Primary.Card
+import TauCeti.Algebra.Group.Primary.Card
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Projective line congruence levels `K₀ ⊇ K_H ⊇ K₁` in `PGL_n`

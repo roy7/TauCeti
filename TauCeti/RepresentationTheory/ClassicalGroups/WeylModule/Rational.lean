@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
+import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
 public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Irreducible
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Irreducible
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The determinant twist of a Weyl module, indexed by a dominant weight

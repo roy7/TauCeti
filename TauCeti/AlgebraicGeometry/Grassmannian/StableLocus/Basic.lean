@@ -7,14 +7,18 @@ module
 
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
+import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
 public import TauCeti.RingTheory.Grassmannian.Chart.StableLocus
-public import TauCeti.RingTheory.Grassmannian.StableLocus
+import TauCeti.RingTheory.Grassmannian.StableLocus
 
 import Mathlib.RingTheory.DualNumber
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # The closed subscheme of stable submodules in the Grassmannian scheme

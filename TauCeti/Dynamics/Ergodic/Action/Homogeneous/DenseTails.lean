@@ -10,6 +10,9 @@ public import TauCeti.Dynamics.Ergodic.Action.Homogeneous.Orbit
 import TauCeti.Dynamics.Ergodic.EmpiricalMeasure.Flow.ClusterPt
 import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Dynamics.Ergodic.Action.Homogeneous.FiniteVolume
+import TauCeti.MeasureTheory.Group.Action
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dense tails of equidistributed paths

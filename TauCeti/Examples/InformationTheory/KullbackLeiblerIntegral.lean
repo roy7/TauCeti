@@ -9,6 +9,7 @@ public import Mathlib.Probability.Distributions.Bernoulli
 public import TauCeti.InformationTheory.KullbackLeibler.Integral
 public import TauCeti.Topology.UnitInterval.Quarter
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples for the Kullback–Leibler integral

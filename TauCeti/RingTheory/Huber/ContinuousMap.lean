@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Huber.Pair
 public import TauCeti.RingTheory.Huber.Uniform
 public import TauCeti.Topology.ContinuousMap.Algebra
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Huber.RingOfDefinition
 
 /-!
 # Huber pairs of continuous functions

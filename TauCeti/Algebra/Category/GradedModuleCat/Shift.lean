@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Basic
-public import TauCeti.LinearAlgebra.Graded.Shift
+import TauCeti.LinearAlgebra.Graded.Shift
 
 /-!
 # Integer powers of the grading shift

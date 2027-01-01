@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Curve
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.IntegralCurve
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Distance
+import TauCeti.Analysis.InnerProductSpace.Sphere.Curve
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.IntegralCurve
 public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
 import TauCeti.Analysis.Normed.Module.Ball
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial Hessian endomorphisms and exponential Jacobi fields

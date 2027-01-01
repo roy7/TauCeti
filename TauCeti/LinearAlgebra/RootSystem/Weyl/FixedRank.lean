@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.DominantRepresentative
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Ranks of fixed cocharacter lattices under twists by the Weyl group

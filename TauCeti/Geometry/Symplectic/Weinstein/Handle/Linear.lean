@@ -7,13 +7,19 @@ module
 
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
-public import TauCeti.Geometry.Symplectic.Liouville.VectorField.Linear
+import TauCeti.Geometry.Symplectic.Liouville.VectorField.Linear
 public import TauCeti.Geometry.Symplectic.Weinstein.Handle.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
 import TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Symplectic.Liouville.Linear.Primitive
+public import TauCeti.Analysis.ODE.Linear
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hyperbolic linear Liouville fields are Weinstein handles

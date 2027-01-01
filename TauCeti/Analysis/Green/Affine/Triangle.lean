@@ -8,7 +8,9 @@ module
 public import TauCeti.Analysis.Green.Affine.Basic
 import TauCeti.LinearAlgebra.Complex.Determinant
 public import TauCeti.Analysis.Green.Polygonal.Geometry
-public import TauCeti.Analysis.Green.Division.Triangle.Green
+import TauCeti.Analysis.Green.Division.Triangle.Green
+public import TauCeti.Analysis.Green.Division.Triangle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Affine coordinates on nondegenerate triangles

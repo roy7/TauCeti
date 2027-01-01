@@ -10,6 +10,7 @@ public import Mathlib.Topology.QuasiSeparated
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Sets.CompactOpens
 import TauCeti.Topology.Spectral.Prespectral
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Taut spaces

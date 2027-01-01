@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Frame
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Frame
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Smooth
-public import TauCeti.Topology.FiberBundle.Separation
-public import TauCeti.Topology.MetricSpace.Isometry.Group
+import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Topology.MetricSpace.Isometry.Group
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.VariableBase
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
 import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Continuity of the differentials of isometries

@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import TauCeti.Probability.Process.MartingaleApproximation
 public import TauCeti.Probability.Process.SkorokhodSpace.Map.Basic
-public import TauCeti.Probability.Process.SkorokhodSpace.Measurable
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import Mathlib.Probability.Distributions.Bernoulli
 import Mathlib.Probability.Distributions.TwoValued
 import Mathlib.Probability.Independence.InfinitePi

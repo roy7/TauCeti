@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
-public import TauCeti.Analysis.PDE.Regularity.Oscillation
-public import TauCeti.Analysis.Sobolev.W1p.Truncation
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.Regularity.Oscillation
+import TauCeti.Analysis.Sobolev.W1p.Truncation
 import TauCeti.Algebra.Order.Ring.MaxOneMul
 import TauCeti.Analysis.PDE.Ellipticity.Extension
 import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
 import TauCeti.Analysis.SpecificLimits.DecayIteration
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+public import TauCeti.Analysis.Sobolev.W1p.Extension
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # De Giorgi's oscillation decay at the boundary

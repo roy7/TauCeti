@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Coordinates
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Coordinates
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Rotation
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The reduced spaces of planar central forces

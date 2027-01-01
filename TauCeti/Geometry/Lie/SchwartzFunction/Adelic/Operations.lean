@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.Algebra.Group.Basic
 public import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Basic
 public import TauCeti.Geometry.Lie.SchwartzFunction.Operations
+import TauCeti.Geometry.Lie.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Operations on adelic Schwartz functions

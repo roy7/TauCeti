@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
+import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
 public import TauCeti.Dynamics.TwistMap.OpenStrip.InvariantGraph
 import TauCeti.Analysis.Calculus.ContDiff.Shear
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Shear
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Lipschitz bound for invariant graphs: checks on the circle

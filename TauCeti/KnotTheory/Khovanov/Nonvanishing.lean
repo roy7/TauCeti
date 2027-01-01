@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Khovanov.EulerCharacteristic
+import TauCeti.KnotTheory.Khovanov.EulerCharacteristic
 public import TauCeti.KnotTheory.PDCode.ChangeCrossing
 public import TauCeti.KnotTheory.PDCode.Oriented.VertexResolution
 import Mathlib.Algebra.EuclideanDomain.Int
 import TauCeti.KnotTheory.Khovanov.EnhancedState.Evaluation
 import TauCeti.KnotTheory.Khovanov.EnhancedState.Parity
 import TauCeti.KnotTheory.PDCode.ResolvedCircle.Planar
+public import TauCeti.KnotTheory.Khovanov.Homology
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+public import Mathlib.Data.Int.Interval
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The enhanced-state Euler sum and nonvanishing of Khovanov homology

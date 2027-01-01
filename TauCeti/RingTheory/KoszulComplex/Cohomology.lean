@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KoszulComplex.Presentation
-public import TauCeti.Algebra.Homology.Kronecker
+import TauCeti.RingTheory.KoszulComplex.Presentation
+import TauCeti.Algebra.Homology.Kronecker
+public import Mathlib.Algebra.Homology.LinearYonedaObj
+public import TauCeti.RingTheory.KoszulComplex.Basic
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Koszul cohomology with module coefficients

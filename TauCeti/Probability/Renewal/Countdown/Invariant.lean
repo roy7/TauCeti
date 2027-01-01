@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Countdown.Basic
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
 public import Mathlib.Probability.Kernel.Invariance
 import Mathlib.Algebra.Order.Interval.Set.SuccPred
 import TauCeti.MeasureTheory.Measure.Interval

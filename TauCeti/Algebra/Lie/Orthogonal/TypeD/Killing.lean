@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Killing
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
 import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Classification
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Algebra.Lie.Basis.Root
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.Algebra.Lie.Classical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Simplicity of the split even orthogonal Lie algebra

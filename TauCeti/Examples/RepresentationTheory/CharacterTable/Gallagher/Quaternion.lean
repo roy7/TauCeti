@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.QuaternionEight
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.QuaternionEight
 import TauCeti.RepresentationTheory.LinearCharacter.Basic
+public import Mathlib.GroupTheory.SpecificGroups.Quaternion
+public import TauCeti.RepresentationTheory.CharacterTable.Table
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Gallagher's correspondence needs an extension: the centre of `Q₈`

@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Logic.Equiv.Fin.Basic
 import TauCeti.Logic.Equiv.Fin.ProdFin
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Operations
 
 /-!
 # Tensor compatibility of regular singular realization

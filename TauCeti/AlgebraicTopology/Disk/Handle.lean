@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Disk.Prod
-public import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Topology.Category.TopCat.Pushout
 import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Topology.Homotopy.Extension.Ball
 
 /-!
 # A handle attachment deformation retracts onto the attachment of its cores

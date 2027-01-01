@@ -9,6 +9,9 @@ public import TauCeti.Algebra.NilHecke.Restriction.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.LastStrand
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 public import Mathlib.Algebra.Module.TransferInstance
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The last-strand tensor model and the nilHecke action

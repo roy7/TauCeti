@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Geometry.Sphere.LinearIsometry
 import TauCeti.Algebra.Group.ZMultiples
 import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
 
 /-!
 # Pointed maps out of a sphere are classified by homology

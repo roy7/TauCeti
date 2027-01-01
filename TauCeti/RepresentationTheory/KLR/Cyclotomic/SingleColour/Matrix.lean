@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.KLR.Cyclotomic.SingleColour.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Basic
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Grassmannian.Basic
 import TauCeti.Algebra.NilHecke.Cyclotomic.Finite
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Grassmannian matrix models of single-colour cyclotomic KLR blocks

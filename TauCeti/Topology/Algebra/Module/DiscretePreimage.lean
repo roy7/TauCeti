@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Module.ZLattice.Basic
 public import Mathlib.Analysis.Convex.PathConnected
 public import Mathlib.Topology.Algebra.ConstMulAction
-public import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Module.Quotient
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # The preimage of a discrete subgroup modulo a subgroup

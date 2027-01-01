@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.RicciFlow.ReducedAction.Basic
 public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.ReducedPhase.SquareTime
 import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.ChartAction
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic

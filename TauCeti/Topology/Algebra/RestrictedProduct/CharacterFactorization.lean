@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.PontryaginDual
-public import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
 import Mathlib.Algebra.BigOperators.Finprod
 import TauCeti.Topology.Algebra.RestrictedProduct.ProductLevel
 import TauCeti.Topology.Circle.Arc
+public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # Pontryagin dual of a restricted product

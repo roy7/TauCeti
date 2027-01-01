@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 public import TauCeti.Analysis.SierpinskiGasket.Renormalisation
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm
+import TauCeti.Analysis.SierpinskiGasket.EdgeDecomposition
 
 /-!
 # The level forms of the Sierpiński gasket and the `(2/5, 2/5, 1/5)` rule

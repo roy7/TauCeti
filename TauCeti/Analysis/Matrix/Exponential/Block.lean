@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Normed
+import TauCeti.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
-public import TauCeti.Analysis.SpecialFunctions.Exponential
-public import TauCeti.Data.Matrix.Block
+import TauCeti.Analysis.SpecialFunctions.Exponential
+import TauCeti.Data.Matrix.Block
 import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Topology.Algebra.Module.Matrix
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Matrix.Normed
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The exponential of an upper block triangular matrix

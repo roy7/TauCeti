@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Nakayama
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Nakayama
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Basic
 import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Branch.Basis
+public import TauCeti.RingTheory.Serial.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # String presentations of Nakayama algebras

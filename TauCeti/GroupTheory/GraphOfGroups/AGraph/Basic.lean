@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Tree
+import TauCeti.Combinatorics.Graph.Serre.Tree
 public import TauCeti.GroupTheory.GraphOfGroups.Functoriality
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.GroupTheory.Rank

@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.WeilDeligne.Pure
 import TauCeti.RepresentationTheory.Intertwining.MonodromyGrading
 import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The monodromy operator of a pure Weil–Deligne parameter is unique

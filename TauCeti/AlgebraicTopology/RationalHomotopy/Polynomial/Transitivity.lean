@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicTopology.RationalHomotopy.SullivanAlgebra
 import TauCeti.AlgebraicTopology.RationalHomotopy.Lifting
 import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Square
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.TensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomial homotopy is an equivalence relation on maps out of a Sullivan algebra

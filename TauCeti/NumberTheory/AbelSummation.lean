@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Lemmas
-public import TauCeti.Analysis.SpecialFunctions.ImproperIntegrals
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Analysis.SpecialFunctions.ImproperIntegrals
 public import Mathlib.NumberTheory.AbelSummation
 public import Mathlib.Topology.Order.LeftRightLim
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals

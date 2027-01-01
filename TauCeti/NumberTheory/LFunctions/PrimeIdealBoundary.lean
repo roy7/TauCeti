@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.DedekindZeta
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.DedekindZeta
 import TauCeti.NumberTheory.NumberField.DedekindZeta
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Boundary
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Boundary data from the Dedekind zeta function

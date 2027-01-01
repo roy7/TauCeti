@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Energy
 public import TauCeti.Analysis.Complex.RealChart
-public import TauCeti.MeasureTheory.Function.Jacobian.Plane
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Green.Basic
 import TauCeti.Geometry.Symplectic.Floer.Translation.Basic
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 /-!
 # Pulling back Hamiltonian perturbation data along changes of domain coordinates

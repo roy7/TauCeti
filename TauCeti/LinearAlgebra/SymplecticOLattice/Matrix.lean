@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Matrices of a symplectic `O`-lattice in a basis

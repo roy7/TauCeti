@@ -9,6 +9,7 @@ public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.NumberTheory.AbelSummation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Sum of integers up to a real bound

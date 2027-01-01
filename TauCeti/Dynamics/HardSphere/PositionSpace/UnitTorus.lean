@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.HardSphere.PositionSpace.Torus
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unit flat torus

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Exact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Devissage
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.GroupTheory.Index.Exact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Devissage
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Basic
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finiteness of continuous cohomology with finite coefficients, from an open normal subgroup

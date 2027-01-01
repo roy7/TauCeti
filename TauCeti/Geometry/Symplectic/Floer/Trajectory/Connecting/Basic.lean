@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Action
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
@@ -21,6 +21,7 @@ import TauCeti.Geometry.Symplectic.Floer.Translation.Basic
 import TauCeti.Topology.Order.Compact
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
 import TauCeti.Topology.UniformSpace.UniformConvergence.Shift
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Connecting trajectories of the Floer equation

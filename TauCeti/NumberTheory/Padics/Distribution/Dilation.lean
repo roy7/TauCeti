@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
-public import TauCeti.NumberTheory.Padics.Measure.Dilation
+import TauCeti.NumberTheory.Padics.Measure.Dilation
+public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Dilation of locally analytic distributions on `ℤ_p`

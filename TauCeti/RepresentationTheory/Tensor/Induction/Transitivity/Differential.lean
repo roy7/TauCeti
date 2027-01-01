@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Basic
-public import TauCeti.LinearAlgebra.PiTensorProduct.Regrouping
+import TauCeti.LinearAlgebra.PiTensorProduct.Regrouping
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Differential compatibility of tensor-induction transitivity

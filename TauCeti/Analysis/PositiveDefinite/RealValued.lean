@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
-public import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.OfReal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real positive-definite functions

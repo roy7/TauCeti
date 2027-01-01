@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Complexification of real operators between `ℝⁿ`-valued Lebesgue spaces

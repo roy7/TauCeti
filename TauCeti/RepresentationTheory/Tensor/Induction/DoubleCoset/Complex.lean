@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.Discrete
-public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.Differential
+import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.Differential
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Mackey decomposition of the tensor-induced resolution

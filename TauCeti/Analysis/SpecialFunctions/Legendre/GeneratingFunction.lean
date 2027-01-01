@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.Polynomial.ShiftedLegendre
 import TauCeti.Analysis.SpecialFunctions.Jacobi.Gegenbauer.GeneratingFunction
 import TauCeti.Analysis.SpecialFunctions.Jacobi.Legendre
 import TauCeti.RingTheory.Polynomial.ShiftedLegendre.Rodrigues
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The generating function of the Legendre polynomials

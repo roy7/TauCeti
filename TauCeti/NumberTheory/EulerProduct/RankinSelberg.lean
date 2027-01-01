@@ -9,12 +9,13 @@ public import Mathlib.NumberTheory.LSeries.Basic
 public import Mathlib.NumberTheory.LSeries.RiemannZeta
 public import TauCeti.NumberTheory.ArithmeticFunction.HeckeEigensequence
 public import TauCeti.NumberTheory.EulerProduct.SymPower
-public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.RingTheory.PowerSeries.EvalAt
 import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
 import TauCeti.NumberTheory.LSeries.Convergence
 import TauCeti.NumberTheory.LSeries.EulerProduct
 import TauCeti.NumberTheory.LSeries.Moebius
 import TauCeti.NumberTheory.LucasSequence.Specializations
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # The Rankin–Selberg Euler product of a Hecke eigensequence

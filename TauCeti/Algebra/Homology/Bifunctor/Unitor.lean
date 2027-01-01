@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Bifunctor.Single
-public import TauCeti.Algebra.Homology.Bifunctor.Support
+import TauCeti.Algebra.Homology.Bifunctor.Single
+import TauCeti.Algebra.Homology.Bifunctor.Support
+public import Mathlib.Algebra.Homology.Bifunctor
+public import Mathlib.Algebra.Homology.Single
 
 /-!
 # The left unitor of a bifunctor on complexes

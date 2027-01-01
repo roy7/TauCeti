@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.SameSide
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Mixed.Pair
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Mixed.Pair
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.SameSideRecut
 import TauCeti.Algebra.BigOperators.Finset.Pairing
 import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Removing mixed-side pentagon pairs from the commutation homotopy equation

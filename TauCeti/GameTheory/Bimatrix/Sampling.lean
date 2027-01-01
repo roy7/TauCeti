@@ -8,6 +8,7 @@ module
 public import TauCeti.GameTheory.Bimatrix.Approximate
 public import TauCeti.GameTheory.KUniform
 import TauCeti.Analysis.SpecialFunctions.Log.Basic
+import TauCeti.Analysis.Convex.StdSimplex.DotProduct
 
 /-!
 # Small-support equilibria near a given bimatrix equilibrium

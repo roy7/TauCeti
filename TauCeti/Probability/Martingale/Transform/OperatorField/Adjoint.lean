@@ -11,6 +11,7 @@ import TauCeti.Data.Int.Interval
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Apply
 import TauCeti.Probability.Martingale.OnCover.OperatorField
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 
 /-!
 # The adjoint pairing of operator-valued martingale transforms

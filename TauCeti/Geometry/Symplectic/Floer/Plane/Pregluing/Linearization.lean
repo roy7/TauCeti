@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Coefficient
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p.Convergence
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.EndLift
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
 
 /-!
 # The linearized operator along the pre-glued PSS plane

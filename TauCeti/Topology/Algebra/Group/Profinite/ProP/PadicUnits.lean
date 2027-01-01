@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.NumberTheory.Padics.PrincipalUnits
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
 import TauCeti.Data.ZMod.PrincipalUnits
+import TauCeti.NumberTheory.Padics.TwistedUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pro-`p` groups and the unit group `ℤ_pˣ`

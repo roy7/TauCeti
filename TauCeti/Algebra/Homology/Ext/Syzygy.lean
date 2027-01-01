@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.ObjectProperty.Syzygy
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # `Ext` out of syzygies into objects of finite injective dimension

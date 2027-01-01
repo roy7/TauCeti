@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Rockafellar
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.Rockafellar
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.Pairing
+public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The quadratic cost and convex analysis

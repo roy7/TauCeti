@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Pairing
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Pairing
 public import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Weyl groups and opposition under Cartan-matching root bijections

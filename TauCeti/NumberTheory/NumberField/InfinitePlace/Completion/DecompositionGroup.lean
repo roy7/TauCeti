@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+public import TauCeti.Analysis.Normed.Field.WithAbs
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 
 /-!
 # The decomposition group of an infinite place acts on the completion

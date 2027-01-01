@@ -9,7 +9,7 @@ import Mathlib.RingTheory.Finiteness.Nakayama
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 public import Mathlib.RingTheory.Length
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 import TauCeti.LinearAlgebra.Span.Basic
@@ -19,6 +19,7 @@ import TauCeti.RingTheory.Ideal.Quotient.LinearEquiv
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.PruferDomain.Dedekind
 import TauCeti.RingTheory.PruferDomain.Projective
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The index of a top exterior power

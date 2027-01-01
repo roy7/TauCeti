@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Huber.Pair.Category
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Invariant
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tilting an invariant Huber pair

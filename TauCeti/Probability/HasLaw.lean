@@ -11,14 +11,15 @@ public import Mathlib.Probability.ConditionalProbability
 public import Mathlib.Probability.CDF
 public import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.MeasureTheory.Measure.Atom
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Atom
+import TauCeti.MeasureTheory.Measure.Dirac
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Probability.Process.FiniteDimensionalLaws
 import TauCeti.MeasureTheory.Measure.AEMeasurable
 import TauCeti.MeasureTheory.Measure.Prod
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Conditioning laws, source atoms, connected sources and almost-sure limits

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.PowerSum
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Character
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.PowerSum
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Character
+import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+import TauCeti.RepresentationTheory.Symmetric.Specht.Comparison
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+public import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Schur-Weyl decomposition of the character of a tensor power

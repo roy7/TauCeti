@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Determinant.SMul
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.RingTheory.Unramified.Field
+public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
+public import Mathlib.RingTheory.Unramified.Basic
 
 /-!
 # Representations with the type trace over the quotients of a CM algebra

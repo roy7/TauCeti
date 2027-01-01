@@ -12,7 +12,7 @@ public import Mathlib.NumberTheory.DirichletCharacter.Bounds
 public import Mathlib.RingTheory.Radical.NatInt
 public import TauCeti.NumberTheory.DirichletCharacter.IntervalSum
 
-import Mathlib.Analysis.Fourier.ZMod
+public import Mathlib.Analysis.Fourier.ZMod
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar

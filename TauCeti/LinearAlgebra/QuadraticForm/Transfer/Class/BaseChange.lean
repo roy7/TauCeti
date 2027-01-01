@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.BaseChange
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
+public import TauCeti.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Base change of Scharlau transfer on regular-form classes

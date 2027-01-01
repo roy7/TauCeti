@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing.Nondegenerate
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Integration
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing.Nondegenerate
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Integration
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Level
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Duality

@@ -7,9 +7,9 @@ module
 
 public import TauCeti.RingTheory.Patching.FiniteProjective.Basic
 public import TauCeti.RingTheory.Patching.Glueable
-public import TauCeti.CategoryTheory.Adjunction.Restrict
+import TauCeti.CategoryTheory.Adjunction.Restrict
 import Mathlib.Algebra.Module.LocalizedModule.Away
-import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
+public import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.Tactic.LinearCombination
 

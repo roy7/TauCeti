@@ -11,12 +11,14 @@ public import Mathlib.LinearAlgebra.TensorPower.Basic
 public import Mathlib.RingTheory.GradedAlgebra.RingHom
 public import TauCeti.LinearAlgebra.TensorSquare
 public import TauCeti.RingTheory.MilnorK.Homogeneous
-public import TauCeti.RingTheory.MilnorK.SteinbergPairing
+import TauCeti.RingTheory.MilnorK.SteinbergPairing
 
 import Mathlib.LinearAlgebra.Quotient.Basic
 import TauCeti.Algebra.Group.TypeTags.Hom
 import TauCeti.Algebra.Module.LinearMap.Defs
 import TauCeti.Algebra.Ring.Hom
+import TauCeti.LinearAlgebra.PiTensorProduct.TwoStrand
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Graded maps and degree-two symbol-group identification for Milnor K-theory

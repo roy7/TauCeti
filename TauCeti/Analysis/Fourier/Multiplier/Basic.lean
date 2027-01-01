@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Bounded Fourier multiplier tests on Banach-valued functions

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.End.LocallyNilpotent
-public import TauCeti.RingTheory.Derivation.PCurvature.Flat
+import TauCeti.RingTheory.Derivation.PCurvature.Flat
+public import TauCeti.RingTheory.Derivation.PCurvature.Basic
+public import TauCeti.RingTheory.Connection.Flat
 
 /-!
 # Nilpotent `p`-curvature connections and the canonical `p`-curvature filtration

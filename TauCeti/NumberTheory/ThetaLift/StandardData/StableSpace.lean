@@ -8,8 +8,8 @@ module
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.Topology.Instances.Matrix
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Basic
-public import TauCeti.NumberTheory.ThetaLift.StandardData.GaussSum
+import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.Basic
+import TauCeti.NumberTheory.ThetaLift.StandardData.GaussSum
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
 public import TauCeti.Topology.Instances.Matrix
@@ -26,6 +26,8 @@ import TauCeti.RingTheory.Jacobson.Semilocal
 import TauCeti.Topology.Algebra.Module.Nakayama
 import TauCeti.Topology.Instances.Matrix.LocallyConstant
 import TauCeti.Topology.LocallyConstant.Compact
+public import TauCeti.NumberTheory.ThetaLift.StandardData.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Stable spaces containing a standard column datum

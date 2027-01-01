@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 public import TauCeti.Order.Partition.Pairing
 public import TauCeti.Order.Partition.Perm
 

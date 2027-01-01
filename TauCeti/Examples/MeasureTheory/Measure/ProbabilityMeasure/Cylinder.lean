@@ -9,6 +9,9 @@ public import Mathlib.Probability.ProductMeasure
 public import Mathlib.Probability.UniformOn
 public import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
 
 /-!
 # Checks: the weak topology on spaces of configurations

@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import TauCeti.MeasureTheory.Integral.Entropy.Basic
 import TauCeti.MeasureTheory.Integral.Entropy.Product
 import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.MeasureTheory.Integral.Prod.MulLog
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # Functional entropy on finite product spaces

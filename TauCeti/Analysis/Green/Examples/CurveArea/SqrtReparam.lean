@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
-public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Reparam
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Rpow
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Reparam
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Rpow
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+import TauCeti.Analysis.Green.AbsolutelyContinuous
+import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A circle traversed with unbounded speed

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.HermitianLine.Tensor
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.Different
 public import TauCeti.NumberTheory.NumberField.CMType.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Separation

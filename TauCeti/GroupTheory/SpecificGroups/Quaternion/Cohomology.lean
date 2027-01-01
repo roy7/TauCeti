@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Quotient.Cohomology
+import TauCeti.GroupTheory.GroupExtension.Quotient.Cohomology
 public import TauCeti.GroupTheory.GroupExtension.Quotient.Inversion
 public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
+public import TauCeti.GroupTheory.GroupExtension.Cohomology
 
 /-!
 # Non-splitting second cohomology classes of generalized quaternion groups

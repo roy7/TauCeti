@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
+public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Sum
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sphere.Twist
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
 
 /-!
 # First cohomology of split holomorphic bundles on the projective line

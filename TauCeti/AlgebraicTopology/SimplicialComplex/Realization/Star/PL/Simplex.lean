@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.StdSimplex
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.ConvexJoin
-public import TauCeti.Topology.PL.FiniteInf
+import TauCeti.Analysis.Convex.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.ConvexJoin
+import TauCeti.Topology.PL.FiniteInf
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import TauCeti.Geometry.Convex.ConvexSpace.Defs
+public import TauCeti.Topology.PL.Map
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 
 /-!
 # Piecewise-linear simplex models of vertex stars with spherical or ball links

@@ -9,6 +9,9 @@ public import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.NumberTheory.Padics.Measure.Basic
 public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Locally analytic distributions on `ℤ_p`

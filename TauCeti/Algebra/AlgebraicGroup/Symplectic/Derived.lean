@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Perfect
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Character
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Derived.Perfect
+import TauCeti.Algebra.AlgebraicGroup.Derived.Character
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import Mathlib.RingTheory.Bialgebra.GroupLike
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic groups are scheme-theoretically perfect

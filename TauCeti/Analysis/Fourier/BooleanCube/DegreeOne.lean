@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.Plancherel
+import TauCeti.Analysis.Fourier.BooleanCube.Plancherel
+public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
 
 /-!
 # Sign-valued functions of degree at most one on the Boolean cube

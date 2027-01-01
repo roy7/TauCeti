@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.ConstMulAction
-public import TauCeti.Geometry.Diffeology.Basic
+import TauCeti.Geometry.Diffeology.Basic
 public import TauCeti.Geometry.Diffeology.Quotient
 import Mathlib.Topology.CompactOpen
 

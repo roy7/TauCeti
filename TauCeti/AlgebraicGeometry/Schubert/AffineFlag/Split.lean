@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # Splitting an affine-base flag at one step

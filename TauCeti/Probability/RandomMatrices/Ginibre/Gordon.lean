@@ -14,7 +14,7 @@ import TauCeti.Analysis.Matrix.EuclideanLin.Rows
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.FiniteExtrema
-import TauCeti.Order.MinCoord
+public import TauCeti.Order.MinCoord
 import TauCeti.Probability.Distributions.Gaussian.Gordon
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
 import TauCeti.Probability.RandomMatrices.Ginibre.OperatorNorm

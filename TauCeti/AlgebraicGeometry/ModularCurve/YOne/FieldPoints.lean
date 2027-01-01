@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TateNormalFor
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Weierstrass
 public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Geom
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The points of `Y₁(N)` with values in a field

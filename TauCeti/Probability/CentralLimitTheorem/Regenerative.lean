@@ -13,6 +13,7 @@ import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.MarkovChain.Excursion
 import TauCeti.Probability.MarkovChain.Occupation.Ergodic
 import TauCeti.Probability.MarkovChain.RatioLimit
+import TauCeti.Probability.Process.SuccessorArray
 
 /-!
 # The central limit theorem for countable Markov chains

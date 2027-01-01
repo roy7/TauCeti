@@ -13,6 +13,13 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Cohomology
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Cohomology
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Triviality
+import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Vector bundles on a nodal curve and on its normalization

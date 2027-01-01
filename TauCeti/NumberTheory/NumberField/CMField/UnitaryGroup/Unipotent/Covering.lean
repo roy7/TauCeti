@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.RadicalElem
+import TauCeti.Analysis.Matrix.UnitaryGroup.RadicalElem
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.RadicalElem
 public import Mathlib.RingTheory.DedekindDomain.Different
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.CentralPhase
@@ -21,6 +21,7 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ArchimedeanCoordinates
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Standard
 import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # Covering the adelic unipotent radical by rational points

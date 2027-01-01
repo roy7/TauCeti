@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Coproduct
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Product
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+import TauCeti.Algebra.Homology.Curved.Module.Right.Coproduct
+import TauCeti.Algebra.Homology.Curved.Module.Right.Product
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Triangulated
-public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
+import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Cokernel
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Totalizations and the acyclic classes of the second kind

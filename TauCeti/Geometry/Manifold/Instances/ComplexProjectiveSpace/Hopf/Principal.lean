@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.MapFiber
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Basic
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Principal
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Right
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 
 /-!
 # The smooth principal Hopf bundle

@@ -9,9 +9,10 @@ public import Mathlib.MeasureTheory.Constructions.UnitInterval
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
 public import TauCeti.MeasureTheory.OptimalTransport.DynamicPlan
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Bernoulli
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Bernoulli
 import TauCeti.MeasureTheory.Measure.ContinuousMap
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.KantorovichRubinstein
+public import Mathlib.Probability.Distributions.Bernoulli
 
 /-!
 # A Wasserstein geodesic with no continuous-path lift

@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+import TauCeti.AlgebraicTopology.EilenbergMacLane.WeakHomotopyEquivalence
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Product
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Sequence
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Sequence
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Functoriality
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Algebra.Homology.Semisimple
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The classifying space of a product of groups

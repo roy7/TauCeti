@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.Complete
+import TauCeti.RingTheory.Huber.ModuleTopology.Complete
 public import TauCeti.RingTheory.Huber.ModuleTopology.NaturallyComplete
-public import TauCeti.RingTheory.Huber.ModuleTopology.Strict
+import TauCeti.RingTheory.Huber.ModuleTopology.Strict
 public import TauCeti.RingTheory.Huber.NoetherianType.Basic
-public import TauCeti.RingTheory.Huber.StrictMorphism
+import TauCeti.RingTheory.Huber.StrictMorphism
+import TauCeti.RingTheory.Huber.FiniteModuleTopology
+import TauCeti.Topology.Algebra.Module.Finite
 
 /-!
 # Finite modules over a Huber ring of noetherian type

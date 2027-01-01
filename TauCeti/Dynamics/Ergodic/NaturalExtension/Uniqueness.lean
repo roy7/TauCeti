@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
-public import TauCeti.Dynamics.Ergodic.NaturalExtension.Universal
+import TauCeti.Dynamics.Ergodic.NaturalExtension.Universal
+public import TauCeti.Dynamics.Ergodic.NaturalExtension.HistoryLaw
 
 /-!
 # Uniqueness of the natural extension up to isomorphism mod 0

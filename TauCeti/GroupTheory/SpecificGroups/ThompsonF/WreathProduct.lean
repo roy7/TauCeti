@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.IntWreathInt
-public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Halves
+import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Halves
 import Mathlib.Algebra.Group.Subgroup.Actions
 import Mathlib.Algebra.Order.Group.Action.End
 import TauCeti.Algebra.Order.Group.End
 import TauCeti.Order.Hom.Set
+public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Generators
 
 /-!
 # The restricted wreath product `ℤ ≀ ℤ` in Thompson's group `F`

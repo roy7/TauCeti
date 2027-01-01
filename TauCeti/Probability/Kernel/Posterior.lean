@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Kernel.Invariance
 public import Mathlib.Probability.Kernel.Posterior
-public import TauCeti.MeasureTheory.Measure.Mixture.Basic
+import TauCeti.MeasureTheory.Measure.Mixture.Basic
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Kernel.Composition.WithDensity

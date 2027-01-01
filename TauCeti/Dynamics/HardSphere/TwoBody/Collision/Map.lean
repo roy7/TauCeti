@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.TwoBody.Map
-public import TauCeti.Dynamics.HardSphere.TwoBody.Collision.Differential
+import TauCeti.Dynamics.HardSphere.TwoBody.Collision.Differential
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.Analysis.InnerProductSpace.Reflection
 

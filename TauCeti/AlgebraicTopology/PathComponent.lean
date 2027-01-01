@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Subspace
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Subspace
+import TauCeti.Topology.ConnectedComponents
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+import TauCeti.Topology.PathComponent
+public import TauCeti.Topology.Homotopy.Path
 
 /-!
 # The algebraic topology of a path component
